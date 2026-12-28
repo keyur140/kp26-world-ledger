@@ -36,6 +36,7 @@ All documentation is made in the code repository itself. Every doc:
 
 ## Storage and monthly running
 - [STORAGE_SHRINK.md](STORAGE_SHRINK.md) — storage and KP26 Shrink, measured
+- [BENCHMARKS.md](BENCHMARKS.md) — measured benchmarks: validator, search, snapshot, chunks, storage, forecast baselines
 - [MONTHLY_UPDATE.md](MONTHLY_UPDATE.md) — monthly update pipeline
 
 ## Project root documents

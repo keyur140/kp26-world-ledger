@@ -5,6 +5,12 @@ Dated entries are records of what happened; they are not rewritten.
 
 ## Unreleased
 
+- Benchmarks (2026-12-28): `tools/run_benchmarks.py` measures validator
+  time, test count, country search, snapshot load, chunk dedupe/restore
+  hash, storage ratios, UI data size, coverage and Run A forecast
+  baselines; `docs/BENCHMARKS.md` + `benchmarks/results.json`, method/
+  machine/repeats/limits recorded, no comparative claim. Tests 89/89.
+
 - Repo lab-perfection (2026-12-28): colourful README (badges, at-a-glance
   and results tables, Mermaid flow, quickstart; no logo banner), in-repo
   wiki pages `docs/wiki/` interlinked, final GitHub topics in

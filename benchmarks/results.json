@@ -1,0 +1,221 @@
+{
+  "author": "KEYUR SHAILESHKUMAR PATEL",
+  "label": "measured_benchmarks_exploratory_build",
+  "measured_at_utc": "2026-12-28T21:30:11.452631+00:00",
+  "machine": {
+    "platform": "Linux-7.0.0-58-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "cpu_count_logical": 4,
+    "processor": "x86_64"
+  },
+  "method": "Median of repeated runs on this machine only; repeat counts recorded per row. Warm filesystem cache (files already read in this session). No competitor system was run on matched inputs, so no comparative claim is made.",
+  "limits": [
+    "Single machine, single run day; timings will differ elsewhere.",
+    "Phone/browser rendering and PWA install not measured here.",
+    "Forecast rows are Run A exploratory baseline checks, not live skill.",
+    "Compression ratios are for these exact files; real records compress only as far as their entropy allows."
+  ],
+  "validator": {
+    "command": "python3 tools/monthly_update.py --validate",
+    "output": "VALID records=20 countries=249 sources=11 signals=15 fresh=1 claims=16 decisions=11 registry_families=108 licence_verified=37 to_verify=71 storage_files=12 avg_decision_bytes=752.45 indicators=4 correlations=9 country_index=249 special_focus=India",
+    "repeats": 5,
+    "median_seconds": 0.640248,
+    "min_seconds": 0.635446,
+    "max_seconds": 0.668448
+  },
+  "tests": {
+    "discovered_test_cases": 89,
+    "note": "Count only here; pass/fail from the suite run."
+  },
+  "country_search": {
+    "index_entries": 249,
+    "search_per_query": {
+      "India": {
+        "hits": 2,
+        "median_microseconds": 63.0
+      },
+      "Pakistan": {
+        "hits": 1,
+        "median_microseconds": 61.0
+      },
+      "United": {
+        "hits": 2,
+        "median_microseconds": 62.0
+      },
+      "IN": {
+        "hits": 35,
+        "median_microseconds": 60.0
+      },
+      "germany": {
+        "hits": 1,
+        "median_microseconds": 61.0
+      },
+      "zz-no-match": {
+        "hits": 0,
+        "median_microseconds": 60.0
+      }
+    },
+    "find_india": {
+      "hits": 1,
+      "median_microseconds": 61.0
+    },
+    "repeats_per_query": 200
+  },
+  "snapshot_load": {
+    "file": "data/world_snapshot.json",
+    "bytes": 2729886,
+    "entities": 296,
+    "series": 12,
+    "repeats": 5,
+    "median_seconds": 0.065158,
+    "min_seconds": 0.064507,
+    "max_seconds": 0.068072
+  },
+  "chunk_store": {
+    "file": "data/world_snapshot.json",
+    "chunk_size_bytes": 65536,
+    "chunks_total": 42,
+    "chunks_unique": 42,
+    "duplicate_chunks_within_file": 0,
+    "new_chunks_on_identical_reput": 0,
+    "merkle_root": "a7cd30bf6525eefb0d527b93bd7f45d4ade1d3af5e31c03b2079d7b3affb4f43",
+    "restore_sha256_match": true,
+    "chunk_median_seconds": 0.013048,
+    "note": "Dedupe saving depends on repeated content; this file is measured as-is, not extrapolated."
+  },
+  "storage": [
+    {
+      "file": "data/world_snapshot.json",
+      "bytes": 2729886,
+      "sha256": "431170e62e20d67be6a5e99bc71a001e76baa8b3edd847157a7988dfa282f063",
+      "gzip": {
+        "packed_envelope_bytes": 1435345,
+        "ratio_original_over_packed": 1.902,
+        "pack_median_seconds": 0.684811,
+        "restore_median_seconds": 0.025369,
+        "restore_sha256_match": true
+      },
+      "brotli": {
+        "packed_envelope_bytes": 1042807,
+        "ratio_original_over_packed": 2.618,
+        "pack_median_seconds": 7.821425,
+        "restore_median_seconds": 0.030054,
+        "restore_sha256_match": true
+      }
+    },
+    {
+      "file": "data/records.json",
+      "bytes": 103178,
+      "sha256": "098ed6eaef9e9e16ab1760d29877d946b38c5821734c1a55ad9b8b342db16e97",
+      "gzip": {
+        "packed_envelope_bytes": 28341,
+        "ratio_original_over_packed": 3.641,
+        "pack_median_seconds": 0.007293,
+        "restore_median_seconds": 0.000743,
+        "restore_sha256_match": true
+      },
+      "brotli": {
+        "packed_envelope_bytes": 22467,
+        "ratio_original_over_packed": 4.592,
+        "pack_median_seconds": 0.188815,
+        "restore_median_seconds": 0.000591,
+        "restore_sha256_match": true
+      }
+    },
+    {
+      "file": "data/country_index.json",
+      "bytes": 372791,
+      "sha256": "b384ffb3c566b218eb560577047172b9d37b810ab8659b90b24f711cfdbe1723",
+      "gzip": {
+        "packed_envelope_bytes": 43107,
+        "ratio_original_over_packed": 8.648,
+        "pack_median_seconds": 0.016711,
+        "restore_median_seconds": 0.001302,
+        "restore_sha256_match": true
+      },
+      "brotli": {
+        "packed_envelope_bytes": 30781,
+        "ratio_original_over_packed": 12.111,
+        "pack_median_seconds": 0.879158,
+        "restore_median_seconds": 0.001186,
+        "restore_sha256_match": true
+      }
+    },
+    {
+      "file": "app/data.js",
+      "bytes": 689411,
+      "sha256": "841f8c5ff3e71dddf809d2b968f74d566fc3a4d0d53be0cf4e8824cc11fb5e53",
+      "gzip": {
+        "packed_envelope_bytes": 144731,
+        "ratio_original_over_packed": 4.763,
+        "pack_median_seconds": 0.051702,
+        "restore_median_seconds": 0.003399,
+        "restore_sha256_match": true
+      },
+      "brotli": {
+        "packed_envelope_bytes": 93673,
+        "ratio_original_over_packed": 7.36,
+        "pack_median_seconds": 1.34893,
+        "restore_median_seconds": 0.002772,
+        "restore_sha256_match": true
+      }
+    }
+  ],
+  "ui_data": {
+    "file": "app/data.js",
+    "bytes": 689411,
+    "gzip_bytes": 108386,
+    "note": "Offline UI payload as shipped in this build; browser parse/render time not measured here."
+  },
+  "coverage": {
+    "entities": 296,
+    "economies_non_aggregate": 217,
+    "aggregates": 79,
+    "series": 12,
+    "years_per_series": 65,
+    "possible_cells": 230880,
+    "values_present": 120593,
+    "values_missing": 110287,
+    "missing_pct": 47.77,
+    "country_frame_entries": 249,
+    "entries_with_latest_values": 215,
+    "entries_unknown_latest": 34,
+    "special_focus": [
+      "India"
+    ]
+  },
+  "forecast_run_a": {
+    "label": "exploratory_baseline_checks_not_live_skill",
+    "cells_reported": 60,
+    "origins": [
+      2017,
+      2021
+    ],
+    "horizons_years": [
+      1,
+      5
+    ],
+    "probabilities_issued": 0,
+    "methods": {
+      "no_change": {
+        "cells_present": 60,
+        "cells_best_by_mae": 54,
+        "mean_smape_pct_unweighted_cells": 23.67,
+        "mean_direction_accuracy_unweighted_cells": null
+      },
+      "drift": {
+        "cells_present": 60,
+        "cells_best_by_mae": 5,
+        "mean_smape_pct_unweighted_cells": 30.141,
+        "mean_direction_accuracy_unweighted_cells": 0.5182
+      },
+      "log_drift": {
+        "cells_present": 20,
+        "cells_best_by_mae": 1,
+        "mean_smape_pct_unweighted_cells": 10.333,
+        "mean_direction_accuracy_unweighted_cells": 0.6235
+      }
+    },
+    "honest_read": "No-change baseline best in most cells; naive drift does not beat it here. Live sealed forecasts must beat this bar to claim skill. Method means cover different cell sets (log_drift only where defined), so means are not directly comparable across methods."
+  }
+}

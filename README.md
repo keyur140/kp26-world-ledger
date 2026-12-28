@@ -1,6 +1,6 @@
 # 🌍 KP26 World Ledger — Global Uncertainty, Decisions and Forecasts
 
-[![Tests](https://img.shields.io/badge/tests-84%2F84-brightgreen)](#rebuild-validate-seal-test)
+[![Tests](https://img.shields.io/badge/tests-89%2F89-brightgreen)](#rebuild-validate-seal-test)
 [![Countries](https://img.shields.io/badge/countries-249_by_name-blue)](docs/COUNTRIES.md)
 [![Snapshot](https://img.shields.io/badge/snapshot-296_entities-orange)](docs/WORLD_SNAPSHOT.md)
 [![Licence](https://img.shields.io/badge/code-AGPL--3.0--only_or_commercial-purple)](LICENSE)
@@ -18,7 +18,7 @@ labelled, sourced and checkable. India special focus — never India only.**
 | 🗄️ Whole-world snapshot | **296 entities · 12 series · 120,593 values** (47.77% missing, honest) |
 | 🧪 Exploratory Run A (till 2022) | No-change baseline **54/60** vs drift 5 — honest null |
 | 🔭 Exploratory Run B (till 2026) | Indicators 2024 · ledger Dec 2026 · probabilities **0** |
-| ✅ Tests | **84/84** · validator VALID |
+| ✅ Tests | **89/89** · validator VALID |
 | 📅 Monthly | Snapshot + fresh signals + forecast scoring, 1st monthly |
 | 🔒 Status | Private, unreleased · OSF draft ready, not submitted |
 
@@ -28,6 +28,22 @@ labelled, sourced and checkable. India special focus — never India only.**
 |---|---|---|---|
 | Run A till 2022 | 92,951 values, 43.34% missing | No-change 54/60, drift 5, log-drift 1 | Naive drift does **not** beat no-change — the bar live forecasts must beat |
 | Run B till 2026 | 96,946 values, indicators 2024 | 45 correlation pairs (2024), null sectors listed | Correlation never causation; no probability issued |
+
+
+## Benchmarks (measured, honest)
+
+| Benchmark | Measured |
+|---|---|
+| Validator wall time | median 0.640248 s (5 runs) |
+| Country search, 249 entries | ~61.0 µs median |
+| Snapshot load | median 0.065158 s (2,729,886 B) |
+| Chunk dedupe | 42 unique chunks, 0 new on identical re-put, restore hash match |
+| Storage | world snapshot brotli ×2.618, records ×4.592 (exact files only) |
+| Forecast baselines (Run A) | no-change best 54/60 — honest null, the bar live forecasts must beat |
+
+Full method, machine, repeats and limits: [docs/BENCHMARKS.md](docs/BENCHMARKS.md)
+· raw data `benchmarks/results.json` · recompute `python3 tools/run_benchmarks.py`.
+No competitor was run on matched inputs, so no comparative claim is made.
 
 ## How it works
 
