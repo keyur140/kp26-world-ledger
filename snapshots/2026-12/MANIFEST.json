@@ -18,9 +18,9 @@
     "data/storage.json": "2a675b880dca7d3ee1592eaab375764c4611c922f08981558dbf118666ea42c6",
     "data/indicators.json": "bbef8abbd3051068bd9bf50b48600baeda0c1045f48acd355a765fa8455117c1",
     "exploratory/PROTOCOL.md": "a155b3c105bc44c367fe0f0a78cd969307100728e8e0b99bcc6426b13012d5bb",
-    "README.md": "5c85f64b276b7e598137be7af2eb76d07b893eb8466a844a6dff13282eb7dfbe",
+    "README.md": "dfadad26b0e74c81eb5fb7527f4fee4194454e9886c41bac7a469379834f54d8",
     "manifest.webmanifest": "7c9b2b88914f07f8829729e9ac53d84d5f54c0301a76817bf94d5eed595cc0dc"
   },
   "forecast_demo_sha256": "ad1b661a763ec1e29418854a5b53e79662784584753e65575303e3f4170b4e9f",
-  "manifest_sha256": "2641636480e7e72d7fb5934f17ab3d2eced19a64b55c24749de8cb317b8ec31f"
+  "manifest_sha256": "c96a1b7cfcd96189b7366a6696ca51d00c78e455d515de63c8e497130a6b101b"
 }

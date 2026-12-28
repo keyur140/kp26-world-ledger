@@ -13,4 +13,4 @@ Every country by name (249), India special focus, checkable decision-and-forecas
 - [Licence and Author](Licence-and-Author.md)
 - [Limits and Honesty](Limits-and-Honesty.md)
 
-Full docs index: [../README.md](../README.md) · Project: [../../README.md](../../README.md)
+All sources and licences: [../SOURCES_AND_LICENCES.md](../SOURCES_AND_LICENCES.md) · Full docs index: [../README.md](../README.md) · Project: [../../README.md](../../README.md)

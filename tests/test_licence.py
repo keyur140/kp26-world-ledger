@@ -65,6 +65,25 @@ class TestLicenceConsistency(unittest.TestCase):
             if rel == "docs/README.md":
                 continue
             self.assertIn(Path(rel).name, index, rel)
+        # Sources-and-licences doc is generated and cannot drift.
+        subprocess.check_call(
+            ["python3", "tools/build_sources_doc.py", "--check"],
+            cwd=ROOT)
+        doc = (ROOT / "docs" / "SOURCES_AND_LICENCES.md").read_text()
+        for needle in ("108", "37", "71", "3,984", "46,454", "401.6",
+                       "AGPL-3.0-only", "CC BY 4.0",
+                       "SP.DYN.LE00.IN", "MS.MIL.XPND.GD.ZS",
+                       "link-and-summarise"):
+            self.assertIn(needle, doc)
+        rows = [line for line in doc.splitlines()
+                if line.startswith("| ") and "licence_" in line]
+        self.assertEqual(len(rows), 108)
+        for rel in ("README.md", "docs/README.md",
+                    "docs/wiki/Home.md",
+                    "docs/wiki/Data-and-Snapshot.md",
+                    "docs/wiki/Licence-and-Author.md"):
+            self.assertIn("SOURCES_AND_LICENCES.md",
+                          (ROOT / rel).read_text(), rel)
 
     def test_contributing_main_protection(self):
         text = (ROOT / "CONTRIBUTING.md").read_text()

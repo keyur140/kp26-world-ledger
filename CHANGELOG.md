@@ -5,6 +5,23 @@ Dated entries are records of what happened; they are not rewritten.
 
 ## Unreleased
 
+- Advanced layer (2026-12-28): roadmap, security/ethics and
+  accessibility checklist docs; generated data-quality scorecard
+  (`tools/build_scorecard.py`); country profile generator for any
+  of 249 (`tools/country_profile.py`, India example committed);
+  forecast readiness gate in code (`src/world_ledger/readiness.py`)
+  refusing demo/null-probability/retrospective/unverified-licence
+  forecasts. Tests 98/98. Private, unreleased.
+
+- Sources and licences maxed (2026-12-28): `docs/SOURCES_AND_LICENCES.md`
+  generated from `data/source_registry.json` by
+  `tools/build_sources_doc.py` — all 108 source families with category,
+  scope, access, licence status, recorded terms, cadence and ingestion
+  gate; 37 licence-verified / 71 to-verify; category counts; counting
+  model 3,984 / 46,454 / 401.6; project dual licence; 6 refused
+  third-party World Bank series; attribution rules. Linked from README,
+  docs index and wiki. Private, unreleased.
+
 - Benchmarks (2026-12-28): `tools/run_benchmarks.py` measures validator
   time, test count, country search, snapshot load, chunk dedupe/restore
   hash, storage ratios, UI data size, coverage and Run A forecast
