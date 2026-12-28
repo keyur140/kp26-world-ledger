@@ -1,0 +1,3737 @@
+{
+  "generated_from": "/usr/share/zoneinfo/iso3166.tab",
+  "source_licence": "Public domain, as stated in the source file header (clarified 2009-05-17)",
+  "checked_date": "2026-12-28",
+  "note": "Frame level only. Inclusion is not a sovereignty judgement.",
+  "countries": [
+    {
+      "code_alpha2": "AF",
+      "name": "Afghanistan",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "AL",
+      "name": "Albania",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "DZ",
+      "name": "Algeria",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "AD",
+      "name": "Andorra",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "AO",
+      "name": "Angola",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "AI",
+      "name": "Anguilla",
+      "continent_primary": "North America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "AQ",
+      "name": "Antarctica",
+      "continent_primary": "Antarctica",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "AG",
+      "name": "Antigua & Barbuda",
+      "continent_primary": "North America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "AR",
+      "name": "Argentina",
+      "continent_primary": "South America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "AM",
+      "name": "Armenia",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "AW",
+      "name": "Aruba",
+      "continent_primary": "North America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "AU",
+      "name": "Australia",
+      "continent_primary": "Oceania",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "AT",
+      "name": "Austria",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "AZ",
+      "name": "Azerbaijan",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "BS",
+      "name": "Bahamas",
+      "continent_primary": "North America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "BH",
+      "name": "Bahrain",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "BD",
+      "name": "Bangladesh",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "BB",
+      "name": "Barbados",
+      "continent_primary": "North America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "BY",
+      "name": "Belarus",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "BE",
+      "name": "Belgium",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "BZ",
+      "name": "Belize",
+      "continent_primary": "North America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "BJ",
+      "name": "Benin",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "BM",
+      "name": "Bermuda",
+      "continent_primary": "North America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "BT",
+      "name": "Bhutan",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "BO",
+      "name": "Bolivia",
+      "continent_primary": "South America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "BA",
+      "name": "Bosnia & Herzegovina",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "BW",
+      "name": "Botswana",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "BV",
+      "name": "Bouvet Island",
+      "continent_primary": "Antarctica",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "BR",
+      "name": "Brazil",
+      "continent_primary": "South America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "GB",
+      "name": "Britain (UK)",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "IO",
+      "name": "British Indian Ocean Territory",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "BN",
+      "name": "Brunei",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "BG",
+      "name": "Bulgaria",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "BF",
+      "name": "Burkina Faso",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "BI",
+      "name": "Burundi",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "KH",
+      "name": "Cambodia",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "CM",
+      "name": "Cameroon",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "CA",
+      "name": "Canada",
+      "continent_primary": "North America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "CV",
+      "name": "Cape Verde",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "BQ",
+      "name": "Caribbean NL",
+      "continent_primary": "North America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "KY",
+      "name": "Cayman Islands",
+      "continent_primary": "North America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "CF",
+      "name": "Central African Rep.",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "TD",
+      "name": "Chad",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "CL",
+      "name": "Chile",
+      "continent_primary": "South America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "CN",
+      "name": "China",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "CX",
+      "name": "Christmas Island",
+      "continent_primary": "Oceania",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "CC",
+      "name": "Cocos (Keeling) Islands",
+      "continent_primary": "Oceania",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "CO",
+      "name": "Colombia",
+      "continent_primary": "South America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "KM",
+      "name": "Comoros",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "CD",
+      "name": "Congo (Dem. Rep.)",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "CG",
+      "name": "Congo (Rep.)",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "CK",
+      "name": "Cook Islands",
+      "continent_primary": "Oceania",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "CR",
+      "name": "Costa Rica",
+      "continent_primary": "North America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "HR",
+      "name": "Croatia",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "CU",
+      "name": "Cuba",
+      "continent_primary": "North America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "CW",
+      "name": "Curaçao",
+      "continent_primary": "North America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "CY",
+      "name": "Cyprus",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "CZ",
+      "name": "Czech Republic",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "CI",
+      "name": "Côte d’Ivoire",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "DK",
+      "name": "Denmark",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "DJ",
+      "name": "Djibouti",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "DM",
+      "name": "Dominica",
+      "continent_primary": "North America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "DO",
+      "name": "Dominican Republic",
+      "continent_primary": "North America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "TL",
+      "name": "East Timor",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "EC",
+      "name": "Ecuador",
+      "continent_primary": "South America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "EG",
+      "name": "Egypt",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "SV",
+      "name": "El Salvador",
+      "continent_primary": "North America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "GQ",
+      "name": "Equatorial Guinea",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "ER",
+      "name": "Eritrea",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "EE",
+      "name": "Estonia",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "SZ",
+      "name": "Eswatini (Swaziland)",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "ET",
+      "name": "Ethiopia",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "FK",
+      "name": "Falkland Islands",
+      "continent_primary": "South America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "FO",
+      "name": "Faroe Islands",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "FJ",
+      "name": "Fiji",
+      "continent_primary": "Oceania",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "FI",
+      "name": "Finland",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "FR",
+      "name": "France",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "GF",
+      "name": "French Guiana",
+      "continent_primary": "South America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "PF",
+      "name": "French Polynesia",
+      "continent_primary": "Oceania",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "TF",
+      "name": "French S. Terr.",
+      "continent_primary": "Antarctica",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "GA",
+      "name": "Gabon",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "GM",
+      "name": "Gambia",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "GE",
+      "name": "Georgia",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "DE",
+      "name": "Germany",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "GH",
+      "name": "Ghana",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "GI",
+      "name": "Gibraltar",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "GR",
+      "name": "Greece",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "GL",
+      "name": "Greenland",
+      "continent_primary": "North America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "GD",
+      "name": "Grenada",
+      "continent_primary": "North America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "GP",
+      "name": "Guadeloupe",
+      "continent_primary": "North America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "GU",
+      "name": "Guam",
+      "continent_primary": "Oceania",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "GT",
+      "name": "Guatemala",
+      "continent_primary": "North America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "GG",
+      "name": "Guernsey",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "GN",
+      "name": "Guinea",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "GW",
+      "name": "Guinea-Bissau",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "GY",
+      "name": "Guyana",
+      "continent_primary": "South America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "HT",
+      "name": "Haiti",
+      "continent_primary": "North America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "HM",
+      "name": "Heard Island & McDonald Islands",
+      "continent_primary": "Oceania",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "HN",
+      "name": "Honduras",
+      "continent_primary": "North America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "HK",
+      "name": "Hong Kong",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "HU",
+      "name": "Hungary",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "IS",
+      "name": "Iceland",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "IN",
+      "name": "India",
+      "continent_primary": "Asia",
+      "coverage_tier": 3,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": []
+    },
+    {
+      "code_alpha2": "ID",
+      "name": "Indonesia",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "IR",
+      "name": "Iran",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "IQ",
+      "name": "Iraq",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "IE",
+      "name": "Ireland",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "IM",
+      "name": "Isle of Man",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "IL",
+      "name": "Israel",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "IT",
+      "name": "Italy",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "JM",
+      "name": "Jamaica",
+      "continent_primary": "North America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "JP",
+      "name": "Japan",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "JE",
+      "name": "Jersey",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "JO",
+      "name": "Jordan",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "KZ",
+      "name": "Kazakhstan",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "KE",
+      "name": "Kenya",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "KI",
+      "name": "Kiribati",
+      "continent_primary": "Oceania",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "KP",
+      "name": "Korea (North)",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "KR",
+      "name": "Korea (South)",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "KW",
+      "name": "Kuwait",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "KG",
+      "name": "Kyrgyzstan",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "LA",
+      "name": "Laos",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "LV",
+      "name": "Latvia",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "LB",
+      "name": "Lebanon",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "LS",
+      "name": "Lesotho",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "LR",
+      "name": "Liberia",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "LY",
+      "name": "Libya",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "LI",
+      "name": "Liechtenstein",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "LT",
+      "name": "Lithuania",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "LU",
+      "name": "Luxembourg",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "MO",
+      "name": "Macau",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "MG",
+      "name": "Madagascar",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "MW",
+      "name": "Malawi",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "MY",
+      "name": "Malaysia",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "MV",
+      "name": "Maldives",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "ML",
+      "name": "Mali",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "MT",
+      "name": "Malta",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "MH",
+      "name": "Marshall Islands",
+      "continent_primary": "Oceania",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "MQ",
+      "name": "Martinique",
+      "continent_primary": "North America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "MR",
+      "name": "Mauritania",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "MU",
+      "name": "Mauritius",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "YT",
+      "name": "Mayotte",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "MX",
+      "name": "Mexico",
+      "continent_primary": "North America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "FM",
+      "name": "Micronesia",
+      "continent_primary": "Oceania",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "MD",
+      "name": "Moldova",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "MC",
+      "name": "Monaco",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "MN",
+      "name": "Mongolia",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "ME",
+      "name": "Montenegro",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "MS",
+      "name": "Montserrat",
+      "continent_primary": "North America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "MA",
+      "name": "Morocco",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "MZ",
+      "name": "Mozambique",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "MM",
+      "name": "Myanmar (Burma)",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "NA",
+      "name": "Namibia",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "NR",
+      "name": "Nauru",
+      "continent_primary": "Oceania",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "NP",
+      "name": "Nepal",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "NL",
+      "name": "Netherlands",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "NC",
+      "name": "New Caledonia",
+      "continent_primary": "Oceania",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "NZ",
+      "name": "New Zealand",
+      "continent_primary": "Oceania",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "NI",
+      "name": "Nicaragua",
+      "continent_primary": "North America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "NE",
+      "name": "Niger",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "NG",
+      "name": "Nigeria",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "NU",
+      "name": "Niue",
+      "continent_primary": "Oceania",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "NF",
+      "name": "Norfolk Island",
+      "continent_primary": "Oceania",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "MK",
+      "name": "North Macedonia",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "MP",
+      "name": "Northern Mariana Islands",
+      "continent_primary": "Oceania",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "NO",
+      "name": "Norway",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "OM",
+      "name": "Oman",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "PK",
+      "name": "Pakistan",
+      "continent_primary": "Asia",
+      "coverage_tier": 3,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": []
+    },
+    {
+      "code_alpha2": "PW",
+      "name": "Palau",
+      "continent_primary": "Oceania",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "PS",
+      "name": "Palestine",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "PA",
+      "name": "Panama",
+      "continent_primary": "North America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "PG",
+      "name": "Papua New Guinea",
+      "continent_primary": "Oceania",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "PY",
+      "name": "Paraguay",
+      "continent_primary": "South America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "PE",
+      "name": "Peru",
+      "continent_primary": "South America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "PH",
+      "name": "Philippines",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "PN",
+      "name": "Pitcairn",
+      "continent_primary": "Oceania",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "PL",
+      "name": "Poland",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "PT",
+      "name": "Portugal",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "PR",
+      "name": "Puerto Rico",
+      "continent_primary": "North America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "QA",
+      "name": "Qatar",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "RO",
+      "name": "Romania",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "RU",
+      "name": "Russia",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "RW",
+      "name": "Rwanda",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "RE",
+      "name": "Réunion",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "AS",
+      "name": "Samoa (American)",
+      "continent_primary": "Oceania",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "WS",
+      "name": "Samoa (western)",
+      "continent_primary": "Oceania",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "SM",
+      "name": "San Marino",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "ST",
+      "name": "Sao Tome & Principe",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "SA",
+      "name": "Saudi Arabia",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "SN",
+      "name": "Senegal",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "RS",
+      "name": "Serbia",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "SC",
+      "name": "Seychelles",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "SL",
+      "name": "Sierra Leone",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "SG",
+      "name": "Singapore",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "SK",
+      "name": "Slovakia",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "SI",
+      "name": "Slovenia",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "SB",
+      "name": "Solomon Islands",
+      "continent_primary": "Oceania",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "SO",
+      "name": "Somalia",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "ZA",
+      "name": "South Africa",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "GS",
+      "name": "South Georgia & the South Sandwich Islands",
+      "continent_primary": "Antarctica",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "SS",
+      "name": "South Sudan",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "ES",
+      "name": "Spain",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "LK",
+      "name": "Sri Lanka",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "BL",
+      "name": "St Barthelemy",
+      "continent_primary": "North America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "SH",
+      "name": "St Helena",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "KN",
+      "name": "St Kitts & Nevis",
+      "continent_primary": "North America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "LC",
+      "name": "St Lucia",
+      "continent_primary": "North America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "SX",
+      "name": "St Maarten (Dutch)",
+      "continent_primary": "North America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "MF",
+      "name": "St Martin (French)",
+      "continent_primary": "North America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "PM",
+      "name": "St Pierre & Miquelon",
+      "continent_primary": "North America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "VC",
+      "name": "St Vincent",
+      "continent_primary": "North America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "SD",
+      "name": "Sudan",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "SR",
+      "name": "Suriname",
+      "continent_primary": "South America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "SJ",
+      "name": "Svalbard & Jan Mayen",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "SE",
+      "name": "Sweden",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "CH",
+      "name": "Switzerland",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "SY",
+      "name": "Syria",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "TW",
+      "name": "Taiwan",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "TJ",
+      "name": "Tajikistan",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "TZ",
+      "name": "Tanzania",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "TH",
+      "name": "Thailand",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "TG",
+      "name": "Togo",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "TK",
+      "name": "Tokelau",
+      "continent_primary": "Oceania",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "TO",
+      "name": "Tonga",
+      "continent_primary": "Oceania",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "TT",
+      "name": "Trinidad & Tobago",
+      "continent_primary": "North America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "TN",
+      "name": "Tunisia",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "TR",
+      "name": "Turkey",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "TM",
+      "name": "Turkmenistan",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "TC",
+      "name": "Turks & Caicos Is",
+      "continent_primary": "North America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "TV",
+      "name": "Tuvalu",
+      "continent_primary": "Oceania",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "UM",
+      "name": "US minor outlying islands",
+      "continent_primary": "Oceania",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "UG",
+      "name": "Uganda",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "UA",
+      "name": "Ukraine",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "AE",
+      "name": "United Arab Emirates",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "US",
+      "name": "United States",
+      "continent_primary": "North America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "UY",
+      "name": "Uruguay",
+      "continent_primary": "South America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "UZ",
+      "name": "Uzbekistan",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "VU",
+      "name": "Vanuatu",
+      "continent_primary": "Oceania",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "VA",
+      "name": "Vatican City",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "VE",
+      "name": "Venezuela",
+      "continent_primary": "South America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "VN",
+      "name": "Vietnam",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "VG",
+      "name": "Virgin Islands (UK)",
+      "continent_primary": "North America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "VI",
+      "name": "Virgin Islands (US)",
+      "continent_primary": "North America",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "WF",
+      "name": "Wallis & Futuna",
+      "continent_primary": "Oceania",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "EH",
+      "name": "Western Sahara",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "YE",
+      "name": "Yemen",
+      "continent_primary": "Asia",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "ZM",
+      "name": "Zambia",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "ZW",
+      "name": "Zimbabwe",
+      "continent_primary": "Africa",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    },
+    {
+      "code_alpha2": "AX",
+      "name": "Åland Islands",
+      "continent_primary": "Europe",
+      "coverage_tier": 1,
+      "entity_type": "state_or_territory_frame",
+      "claim_type": "fact",
+      "source_id": "iso3166_alpha2_public_domain",
+      "checked_date": "2026-12-28",
+      "freshness": "frame_only_not_live_verified",
+      "unknowns": [
+        "Deep decision record not built yet",
+        "Live indicators not loaded yet"
+      ]
+    }
+  ]
+}

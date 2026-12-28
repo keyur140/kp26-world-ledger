@@ -1,0 +1,2622 @@
+{
+  "author": "KEYUR SHAILESHKUMAR PATEL",
+  "checked_date": "2026-12-28",
+  "completeness_audit": {
+    "checked_date": "2026-12-28",
+    "checked_scope": {
+      "country_frame_entries": 249,
+      "deep_countries": [
+        "IN",
+        "PK"
+      ],
+      "fresh_month": "2026-12",
+      "note": "Deep decision coverage is India + Pakistan only in this example. Other frame entries have no deep decision records checked yet.",
+      "period": "origins to 2026; latest primary statement checked 2026-12-10"
+    },
+    "counts": {
+      "by_label": {
+        "fact": 1,
+        "official_claim": 5,
+        "report": 12,
+        "unknown": 2
+      },
+      "by_sector": {
+        "climate_environment": 2,
+        "culture_language": 3,
+        "development_infrastructure": 2,
+        "diplomacy_treaties": 11,
+        "energy": 4,
+        "food_agriculture": 2,
+        "law_governance": 4,
+        "migration": 4,
+        "security_military": 13,
+        "trade_economy_finance": 3
+      },
+      "context_loaded": 2,
+      "decisions_found": 11,
+      "decisions_loaded": 11,
+      "events_loaded": 5,
+      "fresh_items_loaded": 1,
+      "gaps_loaded": 2,
+      "records_loaded": 20,
+      "rejected_counted": 0
+    },
+    "coverage_statement": "Everything in the checked public record within the stated coverage below. This is not literal global completeness: unchecked sources and gaps are listed, and secret or unpublished decisions are unknown, never invented.",
+    "principle": "Everything, not only the biggest stuff. A view of everything: each and every decision made or taken within stated coverage. Ranking may sort, never hide.",
+    "ranking_rule": "Sort and filter only. No top-N cut, no biggest-only view: the ledger lists every loaded record, and filters report how many of how many are shown.",
+    "rejected": [
+      {
+        "count": null,
+        "count_note": "Number of such claims was not recorded in this build, so no count is claimed; decisions_found counts only decision records found in checked registered sources.",
+        "description": "December 2026 claims after 10 Dec 2026 seen only in social/news summaries",
+        "id": "rejected_post_2026_12_10_summaries",
+        "reason": "Not verified from a primary or registered source, so not loaded as a decision record."
+      }
+    ],
+    "sources_checked": [
+      {
+        "checked_date": "2026-12-28",
+        "source_id": "iso3166_alpha2_public_domain"
+      },
+      {
+        "checked_date": "2026-12-28",
+        "source_id": "mea_ccs_2025_04_23"
+      },
+      {
+        "checked_date": "2026-12-28",
+        "source_id": "mea_ceasefire_2025_07_25"
+      },
+      {
+        "checked_date": "2026-12-28",
+        "source_id": "mea_operation_sindoor"
+      },
+      {
+        "checked_date": "2026-12-28",
+        "source_id": "mofa_briefing_2025_05_16"
+      },
+      {
+        "checked_date": "2026-12-28",
+        "source_id": "mofa_rejects_2025_05_13"
+      },
+      {
+        "checked_date": "2026-12-28",
+        "source_id": "mofa_south_asia"
+      },
+      {
+        "checked_date": "2026-12-28",
+        "source_id": "mofa_us_consultations_2026_12_10"
+      },
+      {
+        "checked_date": "2026-12-28",
+        "source_id": "indus_compass_pakistan"
+      },
+      {
+        "checked_date": "2026-12-28",
+        "source_id": "dailylife_india_pakistan"
+      },
+      {
+        "checked_date": "2026-12-28",
+        "source_id": "upsc_groupings"
+      }
+    ],
+    "unchecked_sources": [
+      {
+        "name": "Official government statements for countries other than the deep pair",
+        "note": "Fresh and decision status for other frame entries is unknown, not quiet.",
+        "status": "not_yet_checked"
+      },
+      {
+        "name": "UN / treaty texts / summit declarations (primary texts)",
+        "note": "Secondary timelines are labelled report until primary texts are ingested.",
+        "status": "not_yet_loaded"
+      },
+      {
+        "name": "World Bank WDI indicators (beyond first batch)",
+        "note": "First batch loaded: 4 licence-checked series x India/Pakistan/World 2000-2024. All other series/countries not loaded; third-party series need own-terms check.",
+        "status": "partially_loaded"
+      },
+      {
+        "name": "UCDP/PRIO Armed Conflict",
+        "note": "Candidate security-sector source, not ingested in this example.",
+        "status": "not_yet_loaded"
+      },
+      {
+        "name": "Correlates of War",
+        "note": "1816 state-system layer remains a labelled gap here.",
+        "status": "licence_not_verified"
+      },
+      {
+        "name": "Maddison Project Database",
+        "note": "Origins/economy numeric layer not ingested.",
+        "status": "not_yet_loaded"
+      },
+      {
+        "name": "V-Dem",
+        "note": "Governance series not ingested; share-alike terms to keep separate.",
+        "status": "not_yet_loaded"
+      },
+      {
+        "name": "GDELT",
+        "note": "Machine-coded events would be report signal only, never fact alone.",
+        "status": "terms_not_verified"
+      },
+      {
+        "name": "SIPRI military expenditure",
+        "note": "Cite/link only unless permission; not redistributed.",
+        "status": "permission_terms"
+      },
+      {
+        "name": "Our World in Data",
+        "note": "Per-series licence check required.",
+        "status": "not_yet_loaded"
+      },
+      {
+        "name": "Early-modern and 1816-1945 records for India/Pakistan land",
+        "note": "Shown as gap records in the ledger, not filled.",
+        "status": "labelled_gap"
+      },
+      {
+        "name": "Secret or unpublished decisions",
+        "note": "Cannot be covered from public record; labelled unknown, never invented.",
+        "status": "unknown"
+      }
+    ]
+  },
+  "continent_notes": [
+    {
+      "continent": "Africa",
+      "note": "Country frame loaded. No deep decision records yet. African Union G20 membership (2023) is a candidate first deep record.",
+      "status": "frame_only"
+    },
+    {
+      "continent": "Asia",
+      "note": "India + Pakistan deep example. Rest frame only.",
+      "status": "one_deep_pair"
+    },
+    {
+      "continent": "Europe",
+      "note": "Country frame loaded. No deep records yet.",
+      "status": "frame_only"
+    },
+    {
+      "continent": "North America",
+      "note": "Country frame loaded. No deep records yet.",
+      "status": "frame_only"
+    },
+    {
+      "continent": "South America",
+      "note": "Country frame loaded. No deep records yet.",
+      "status": "frame_only"
+    },
+    {
+      "continent": "Oceania",
+      "note": "Country frame loaded. No deep records yet.",
+      "status": "frame_only"
+    },
+    {
+      "continent": "Antarctica",
+      "note": "Territory frame only. Treaty-system record not yet built.",
+      "status": "frame_only"
+    }
+  ],
+  "correlation_policy": "First numeric batch loaded 2026-12-28 (exploratory): 4 World Bank WDI series (CC BY 4.0, per-series source checked; third-party series refused) for India, Pakistan and World, 2000-2024, in data/indicators.json. Correlations carry n, period and missingness and are labelled correlation, never causation; shared trends can inflate r. See section 16.",
+  "decision_universe": {
+    "known_denominators": [
+      {
+        "completeness_pct": 100.0,
+        "denominator": 249,
+        "id": "country_frame",
+        "label": "Country/territory frame entries listed",
+        "note": "Frame completeness only; not decision completeness.",
+        "numerator": 249
+      },
+      {
+        "completeness_pct": 100.0,
+        "denominator": 20,
+        "id": "loaded_ledger",
+        "label": "Loaded records shown in Everything view",
+        "note": "Ledger shows every loaded record; not global decision completeness.",
+        "numerator": 20
+      }
+    ],
+    "principle": "Each and every single decision across the whole globe/earth, not a generalised category and not only the biggest stuff. Coverage is audited tier by tier; completeness % is shown only where the denominator is known, otherwise unknown.",
+    "tiers": [
+      {
+        "completeness_pct": null,
+        "coverage_audit_fields": [
+          "sources_checked",
+          "decisions_found",
+          "decisions_loaded",
+          "rejected_with_reason",
+          "unchecked_sources",
+          "denominator_definition",
+          "denominator_known",
+          "completeness_pct_or_unknown"
+        ],
+        "coverage_note": "1 loaded decision touches a global body (G20 2023 record); global-body decision lists not yet systematically checked.",
+        "denominator": null,
+        "denominator_definition": "All decisions issued by registered global bodies in the period; body census from source registry, decision denominator counted only when a body's official decision list is fully checked.",
+        "denominator_known": false,
+        "id": "global_bodies",
+        "loaded_decisions": 1,
+        "name": "Global bodies",
+        "scope": "UN organs/agencies, G20/G7/G5/BRICS-style groupings, treaty bodies, global courts and standard-setters: resolutions, decisions, treaties, sanctions regimes, summit declarations."
+      },
+      {
+        "completeness_pct": null,
+        "coverage_audit_fields": [
+          "sources_checked",
+          "decisions_found",
+          "decisions_loaded",
+          "rejected_with_reason",
+          "unchecked_sources",
+          "denominator_definition",
+          "denominator_known",
+          "completeness_pct_or_unknown"
+        ],
+        "coverage_note": "Deep coverage India + Pakistan only; other frame entries unchecked, decision denominator unknown.",
+        "denominator": null,
+        "denominator_definition": "All decisions issued by national governments in the period across the 249-entry frame; denominator known only per country-period where gazette/official lists are fully checked.",
+        "denominator_known": false,
+        "id": "national_governments",
+        "loaded_decisions": 11,
+        "name": "National governments",
+        "scope": "Every frame entry's government: laws, policies, budgets, treaties signed, sanctions, appointments, posture changes, summit/talks announcements (16-type official pattern per entry)."
+      },
+      {
+        "completeness_pct": null,
+        "coverage_audit_fields": [
+          "sources_checked",
+          "decisions_found",
+          "decisions_loaded",
+          "rejected_with_reason",
+          "unchecked_sources",
+          "denominator_definition",
+          "denominator_known",
+          "completeness_pct_or_unknown"
+        ],
+        "coverage_note": "No subnational decisions loaded yet; denominator unknown.",
+        "denominator": null,
+        "denominator_definition": "All decisions by subnational authorities in scope; no census of authorities or their decision lists loaded yet.",
+        "denominator_known": false,
+        "id": "subnational",
+        "loaded_decisions": 0,
+        "name": "Subnational governments",
+        "scope": "States, provinces, regions and municipalities: laws, budgets, infrastructure, health/education/energy decisions with cross-border or sector effects."
+      },
+      {
+        "completeness_pct": null,
+        "coverage_audit_fields": [
+          "sources_checked",
+          "decisions_found",
+          "decisions_loaded",
+          "rejected_with_reason",
+          "unchecked_sources",
+          "denominator_definition",
+          "denominator_known",
+          "completeness_pct_or_unknown"
+        ],
+        "coverage_note": "No institutional decisions loaded yet as their own tier; denominator unknown.",
+        "denominator": null,
+        "denominator_definition": "All binding decisions by registered institutions in the period; institution census and decision lists not yet loaded.",
+        "denominator_known": false,
+        "id": "institutional",
+        "loaded_decisions": 0,
+        "name": "Institutional decision-makers",
+        "scope": "Courts, central banks, electoral commissions, universities, cities and regulators: rulings, rate decisions, election calls, standards and binding institutional acts."
+      }
+    ]
+  },
+  "deep_example": {
+    "basis": "Synthesis of the labelled records below only. Not a live assessment.",
+    "checked_date": "2026-12-28",
+    "claim_type": "inference",
+    "clear_answer": "India and Pakistan share deep roots on the same land, became separate states in 1947, and have alternated wars and crises with treaties and peace attempts. In 2025 they fought a short, intense crisis after the Pahalgam attack, agreed a cessation of firing on 10 May 2025, and still disagree publicly about causes, mediation, Kashmir and the Indus Waters Treaty. As of the latest primary statements checked for this example (Pakistan MOFA, 10 Dec 2026), the treaty dispute and confrontational rhetoric were still being raised officially. Anything beyond those checked statements is labelled unknown in this first example.",
+    "clear_answer_claim_ids": [
+      "claim_roots_1947",
+      "claim_wars_treaties",
+      "claim_crisis_2025",
+      "claim_disagree",
+      "claim_latest_checked",
+      "claim_beyond_unknown"
+    ],
+    "connections": [
+      {
+        "claim_type": "fact",
+        "label": "Same subcontinent; Indus cities and later empires predate both states",
+        "source_id": "indus_compass_pakistan",
+        "type": "shared_land_and_history"
+      },
+      {
+        "claim_type": "fact",
+        "label": "International border plus Line of Control in Kashmir (renamed under Simla, 1972)",
+        "source_id": "indus_compass_pakistan",
+        "type": "border_and_loc"
+      },
+      {
+        "claim_type": "fact",
+        "label": "Indus system: western rivers allocated to Pakistan, eastern rivers to India under the 1960 treaty",
+        "source_id": "indus_compass_pakistan",
+        "type": "rivers"
+      },
+      {
+        "claim_type": "report",
+        "label": "Both in SAARC (8 members) and SCO (full members since 2017); India held G20 presidency with New Delhi summit Sep 2023",
+        "source_id": "upsc_groupings",
+        "type": "groupings"
+      },
+      {
+        "claim_type": "official_claim",
+        "label": "High Commissions reduced; visas and check-post movement restricted in Apr-May 2025 measures",
+        "source_id": "mea_ccs_2025_04_23",
+        "type": "diplomatic"
+      }
+    ],
+    "disagreements": [
+      "Cause and responsibility for the Pahalgam attack.",
+      "How the 10 May 2025 cessation was achieved: direct DGMO contact (India) versus facilitation by friendly nations (Pakistan).",
+      "Legal status of holding the Indus Waters Treaty in abeyance.",
+      "Whether Kashmir is bilateral-only or subject to UN Security Council resolutions and third-party engagement."
+    ],
+    "pair": [
+      "IN",
+      "PK"
+    ],
+    "sector_status": [
+      {
+        "note": "Wars/crises and 2025 operations from checked sources. No force numbers loaded; SIPRI terms restrict reuse, so no military-spending series in v1.",
+        "sector": "security_military",
+        "status": "sourced_partial"
+      },
+      {
+        "note": "Indus Waters Treaty, Simla, Lahore, SAARC/SCO/G20 frame. Full treaty texts not yet ingested.",
+        "sector": "diplomacy_treaties",
+        "status": "sourced_partial"
+      },
+      {
+        "note": "No bilateral trade series loaded yet. Regional Opportunity Finder BACI/ILOSTAT reuse is catalogued, not yet imported.",
+        "sector": "trade_economy_finance",
+        "status": "unknown"
+      },
+      {
+        "note": "River/energy link identified; no sourced energy numbers loaded yet.",
+        "sector": "energy",
+        "status": "unknown"
+      },
+      {
+        "note": "Water/climate exposure not yet sourced. CHIRPS reuse via EARLY-ACT is catalogued.",
+        "sector": "climate_environment",
+        "status": "unknown"
+      },
+      {
+        "note": "Not yet sourced for this pair.",
+        "sector": "technology_ai_space",
+        "status": "unknown"
+      },
+      {
+        "note": "Not yet sourced for this pair.",
+        "sector": "health",
+        "status": "unknown"
+      },
+      {
+        "note": "WFP/FAO reuse via EARLY-ACT catalogued; no pair series loaded yet.",
+        "sector": "food_agriculture",
+        "status": "unknown"
+      },
+      {
+        "note": "Partition displacement and 2025 visa measures noted qualitatively. MEWS route data does not cover this pair directly.",
+        "sector": "migration",
+        "status": "sourced_partial"
+      },
+      {
+        "note": "Not yet sourced for this pair.",
+        "sector": "education",
+        "status": "unknown"
+      },
+      {
+        "note": "Article 370 change (2019) and treaty-law dispute noted from checked summaries/statements; primary legal texts not yet ingested.",
+        "sector": "law_governance",
+        "status": "sourced_partial"
+      },
+      {
+        "note": "Kartarpur Corridor (2019) noted; no infrastructure dataset loaded yet.",
+        "sector": "development_infrastructure",
+        "status": "unknown"
+      },
+      {
+        "note": "Shared history/culture stated in checked timeline; language data not loaded yet.",
+        "sector": "culture_language",
+        "status": "sourced_partial"
+      }
+    ],
+    "sides": [
+      {
+        "actor": "Government of India (MEA statements checked)",
+        "claim_type": "official_claim",
+        "points": [
+          "Pahalgam attack (22 Apr 2025) killed 25 Indians and one Nepali citizen; CCS held the Indus Waters Treaty in abeyance, closed Attari check post, cancelled SAARC visa exemptions for Pakistani nationals, expelled defence advisers and cut High Commission strength from 55 to 30.",
+          "Cessation on 10 May 2025 came from direct DGMO contact; outstanding issues with Pakistan will be discussed only bilaterally, no third-party mediation.",
+          "Operation Sindoor is presented as a focused, measured, non-escalatory response against terrorism infrastructure."
+        ],
+        "source_ids": [
+          "mea_ccs_2025_04_23",
+          "mea_ceasefire_2025_07_25",
+          "mea_operation_sindoor"
+        ]
+      },
+      {
+        "actor": "Government of Pakistan (MOFA statements checked)",
+        "claim_type": "official_claim",
+        "points": [
+          "Pakistan rejects blame for Pahalgam without credible evidence and says it proposed an independent investigation.",
+          "The ceasefire was achieved through facilitation of several friendly nations; Pakistan says it remains committed to it and to phased de-escalation through DGMO contact.",
+          "Holding the Indus Waters Treaty in abeyance is called illegal; Pakistan says it will preserve its treaty rights and seeks dialogue including on Jammu and Kashmir under UN Security Council resolutions."
+        ],
+        "source_ids": [
+          "mofa_briefing_2025_05_16",
+          "mofa_rejects_2025_05_13",
+          "mofa_south_asia"
+        ]
+      }
+    ],
+    "unknowns": [
+      "No verified live feed: latest primary statement checked is 10 Dec 2026 (Pakistan MOFA). December 2026 claims seen only in social/news summaries were not loaded.",
+      "Casualty, aircraft-loss and damage claims from May 2025 are disputed between the governments and are not asserted here.",
+      "Early-modern (c.1500-1815) and state-system (1816-1945) layers for this land are not yet populated with sourced records in v1.",
+      "Only 4 numeric indicators loaded so far (GDP per capita, GDP growth, trade % GDP, electricity access; India/Pakistan/World 2000-2024). Military spending, water flows, prices and all other countries/series remain unknown here.",
+      "Pakistan G20 membership status was not verified from a primary source in this build, so it is not asserted."
+    ],
+    "what_changed": [
+      {
+        "claim_id": "claim_change_1",
+        "claim_type": "official_claim",
+        "date": "2026-12-10",
+        "source_id": "mofa_us_consultations_2026_12_10",
+        "text": "Pakistan told US consultations it appreciated facilitation of the May 2025 ceasefire and called India's Indus Waters Treaty measures illegal."
+      },
+      {
+        "claim_id": "claim_change_2",
+        "claim_type": "official_claim",
+        "date": "2026-05-07",
+        "source_id": "mea_operation_sindoor",
+        "text": "India's PM marked one year since Operation Sindoor, restating resolve against terrorism."
+      },
+      {
+        "claim_id": "claim_change_3",
+        "claim_type": "fact",
+        "date": "2025-05-10",
+        "source_id": "mea_ceasefire_2025_07_25",
+        "text": "Cessation of firing/military activity agreed; the two governments describe how it was achieved differently."
+      }
+    ]
+  },
+  "effect_chains": [
+    {
+      "claim_type": "inference",
+      "decision": "India holds Indus Waters Treaty in abeyance (23 Apr 2025)",
+      "falsifier": "A joint statement restoring treaty operation and data-sharing would break this chain.",
+      "id": "chain_iwt",
+      "steps": [
+        {
+          "claim_id": "claim_chain_iwt_step1",
+          "effect": "Water-sharing certainty falls; hydropower and irrigation planning risk rises on both sides.",
+          "evidence": "Treaty allocates western/eastern rivers; legal status disputed.",
+          "sector": "energy",
+          "source_id": "indus_compass_pakistan"
+        },
+        {
+          "claim_id": "claim_chain_iwt_step2",
+          "effect": "Farm water expectations become a forecast variable, not a settled input.",
+          "evidence": "Inference from river allocation; no flow numbers loaded.",
+          "sector": "food_agriculture",
+          "source_id": "mea_ccs_2025_04_23"
+        },
+        {
+          "claim_id": "claim_chain_iwt_step3",
+          "effect": "Treaty-law dispute becomes a standing agenda item in third-country talks.",
+          "evidence": "Pakistan raised it with the US on 10 Dec 2026.",
+          "sector": "diplomacy_treaties",
+          "source_id": "mofa_us_consultations_2026_12_10"
+        }
+      ]
+    },
+    {
+      "claim_type": "inference",
+      "decision": "Cessation of firing (10 May 2025) with DGMO contact",
+      "falsifier": "Resumed cross-border firing or a formal dialogue/trade reopening would change this chain.",
+      "id": "chain_ceasefire",
+      "steps": [
+        {
+          "claim_id": "claim_chain_ceasefire_step1",
+          "effect": "Immediate escalation risk falls while contact mechanism holds.",
+          "evidence": "Both sides state DGMO contact and de-escalation mechanism.",
+          "sector": "security_military",
+          "source_id": "mofa_briefing_2025_05_16"
+        },
+        {
+          "claim_id": "claim_chain_ceasefire_step2",
+          "effect": "Trade/visa normalisation does not automatically follow; restrictions were imposed separately.",
+          "evidence": "Attari closure and visa cancellation in CCS measures.",
+          "sector": "trade_economy_finance",
+          "source_id": "mea_ccs_2025_04_23"
+        },
+        {
+          "claim_id": "claim_chain_ceasefire_step3",
+          "effect": "People movement stays restricted until visa/check-post decisions change.",
+          "evidence": "SAARC visa exemption cancellation.",
+          "sector": "migration",
+          "source_id": "mea_ccs_2025_04_23"
+        }
+      ]
+    }
+  ],
+  "eras": [
+    {
+      "id": "origins",
+      "label": "Origins / deep history",
+      "span": "earliest record to c.1500"
+    },
+    {
+      "id": "early_modern",
+      "label": "Early-modern",
+      "span": "c.1500/1600-1815"
+    },
+    {
+      "id": "state_system",
+      "label": "State-system",
+      "span": "1816-1945"
+    },
+    {
+      "id": "modern_core",
+      "label": "Modern institutional core",
+      "span": "1946-present"
+    },
+    {
+      "id": "dense_live",
+      "label": "Dense-data / live",
+      "span": "c.1960-present, recent first"
+    },
+    {
+      "id": "future",
+      "label": "Future (sealed forecasts)",
+      "span": "1-5 years ahead"
+    }
+  ],
+  "forecast_format_demo": {
+    "claim_type": "forecast",
+    "fast_effect_rule": "Harsh decisions get a fast-effect flag that automatically creates 3- and 6-month checks. Short horizons are scored monthly and must never be presented as more certain because they are nearer.",
+    "horizons": [
+      {
+        "falsifier": "None of the defined fast effects verified from primary statements by horizon date.",
+        "fast_effect_flag": true,
+        "months": 3,
+        "outcome": "A harsh-decision fast effect is visible within 3 months: new firing episode, new sanctions/trade shock, or formal dialogue restart (any one, defined at issue).",
+        "probability": null,
+        "reasons_against": [
+          "Short horizons are hard to call; rhetoric is not action"
+        ],
+        "reasons_for": [
+          "Harsh decisions can bite quickly; DGMO contact is a fast signal"
+        ],
+        "role": "early_warning_fast_signals",
+        "scoring_cadence": "monthly",
+        "uncertainty": "wide"
+      },
+      {
+        "falsifier": "No defined step verified from primary statements by horizon date.",
+        "fast_effect_flag": true,
+        "months": 6,
+        "outcome": "A decision effect or promise check resolves within 6 months: treaty process step, visa/trade restriction change, or formal talks scheduled.",
+        "probability": null,
+        "reasons_against": [
+          "Six months is still hard to call; delays are common"
+        ],
+        "reasons_for": [
+          "Policy implementation and promise deadlines begin to show"
+        ],
+        "role": "decision_effect_promise_check",
+        "scoring_cadence": "monthly",
+        "uncertainty": "wide"
+      },
+      {
+        "falsifier": "No such meeting by horizon date, verified from both foreign ministries.",
+        "fast_effect_flag": false,
+        "months": 12,
+        "outcome": "Formal India-Pakistan dialogue at foreign-secretary level or above resumes within 12 months of issue date.",
+        "probability": null,
+        "reasons_against": [
+          "Bilateral-only vs facilitation dispute; treaty dispute open"
+        ],
+        "reasons_for": [
+          "DGMO contact mechanism exists"
+        ],
+        "role": "structural",
+        "scoring_cadence": "at_horizon",
+        "uncertainty": "scenario_range"
+      },
+      {
+        "falsifier": "No joint/commissioner statement confirming resumption by horizon date.",
+        "fast_effect_flag": false,
+        "months": 24,
+        "outcome": "Indus Waters Treaty data-sharing/inspection process formally resumes within 24 months.",
+        "probability": null,
+        "reasons_against": [
+          "Abeyance stated as conditional on terrorism support ending"
+        ],
+        "reasons_for": [
+          "Treaty survived earlier wars"
+        ],
+        "role": "structural",
+        "scoring_cadence": "at_horizon",
+        "uncertainty": "scenario_range"
+      },
+      {
+        "falsifier": "Restrictions still formally in place at horizon date.",
+        "fast_effect_flag": false,
+        "months": 36,
+        "outcome": "Bilateral trade/visa restrictions imposed in Apr-May 2025 are substantially reversed within 36 months.",
+        "probability": null,
+        "reasons_against": [
+          "No dialogue loaded in checked record"
+        ],
+        "reasons_for": [
+          "Ceasefire mechanism"
+        ],
+        "role": "structural",
+        "scoring_cadence": "at_horizon",
+        "uncertainty": "scenario_range"
+      },
+      {
+        "falsifier": "No signed agreement text published by either government by horizon date.",
+        "fast_effect_flag": false,
+        "months": 48,
+        "outcome": "A new signed bilateral agreement (any sector) is concluded within 48 months.",
+        "probability": null,
+        "reasons_against": [
+          "Kashmir and terrorism disputes unresolved in checked statements"
+        ],
+        "reasons_for": [
+          "Shared SAARC/SCO forums"
+        ],
+        "role": "structural",
+        "scoring_cadence": "at_horizon",
+        "uncertainty": "scenario_range"
+      },
+      {
+        "falsifier": "A verified episode at or above that scale, from primary statements plus independent conflict data.",
+        "fast_effect_flag": false,
+        "months": 60,
+        "outcome": "No India-Pakistan interstate firing episode above the May 2025 scale occurs within 60 months.",
+        "probability": null,
+        "reasons_against": [
+          "Repeated crisis pattern 2019 and 2025 in checked timeline"
+        ],
+        "reasons_for": [
+          "Ceasefire commitment stated by both sides"
+        ],
+        "role": "structural",
+        "scoring_cadence": "at_horizon",
+        "uncertainty": "scenario_range"
+      }
+    ],
+    "label": "FORMAT DEMO ONLY - NOT A FORECAST - NO PROBABILITY ISSUED",
+    "scoring": "Binary outcomes: Brier score and log score against (a) no-change baseline and (b) historical base rate. Ranges: interval score. Misses stay published.",
+    "seal_demo": "SHA-256 of the canonical demo JSON is computed by tools/monthly_update.py --demo-seal and shown in the app trust panel after build. A demo seal proves format only.",
+    "universe": "forecast_futures"
+  },
+  "fresh_this_month": {
+    "checked_date": "2026-12-28",
+    "coverage_label": "Global fresh-feed structure ready; deep fresh coverage currently India + Pakistan only. Other countries are Tier 1 frame: fresh status unknown / not yet checked this month.",
+    "coverage_status": "structure_ready_deep_pair_only",
+    "items": [
+      {
+        "actor": "Government of Pakistan (MOFA), in Bilateral Political Consultations with the US",
+        "checked_date": "2026-12-28",
+        "claim_id": "claim_fresh_2026_12_pakistan_us",
+        "claim_type": "official_claim",
+        "continent": "Asia",
+        "countries": [
+          "PK",
+          "US",
+          "IN"
+        ],
+        "date": "2026-12-10",
+        "fast_effect": false,
+        "fast_effect_note": "Not a new harsh decision itself; it keeps a harsh 2025 treaty decision on the agenda, so it feeds the 6-month promise check.",
+        "id": "fresh_2026_12_pakistan_us_consultations",
+        "record_id": "rec_pakistan_us_2026",
+        "sectors": [
+          "diplomacy_treaties",
+          "energy",
+          "security_military"
+        ],
+        "signal_type": "summit_talks_announcements",
+        "source_id": "mofa_us_consultations_2026_12_10",
+        "summary": "Pakistan MOFA said it appreciated facilitation of the May 2025 ceasefire and called India's Indus Waters Treaty measures unilateral and illegal. Latest primary statement checked for this example.",
+        "title": "Pakistan raises Indus Waters Treaty dispute in talks with the US",
+        "universe": "fresh_this_month",
+        "unknowns": [
+          "Anything after 10 Dec 2026 not verified from primary sources in this example",
+          "Fresh December 2026 decisions for other countries not yet checked"
+        ]
+      }
+    ],
+    "month": "2026-12",
+    "rollover_rule": "At month end, fresh items expire from this panel and remain in the timeline as dated records; the new month starts empty until sourced items are checked. Nothing is carried forward as fresh."
+  },
+  "information_multiverse": {
+    "empirical_views": [
+      {
+        "count": 4,
+        "id": "disagreement",
+        "membership_rule": "deep_example.disagreements entries",
+        "name": "Disagreement view",
+        "simple": "Where sides do not agree, both sides shown. Nobody is hidden.",
+        "standard": "Labelled view over disagreement records: each side's position kept separate with sources; no forced consensus."
+      },
+      {
+        "count": 5,
+        "id": "unknowns",
+        "membership_rule": "deep_example.unknowns entries",
+        "name": "Unknowns view",
+        "simple": "What we do not know yet, shown clearly. Unknown means unknown.",
+        "standard": "Labelled view over unknowns board entries plus record-level unknowns; gaps are first-class, never filled by invention."
+      },
+      {
+        "count": 3,
+        "id": "promises_vs_evidence",
+        "membership_rule": "promise_tracker entries",
+        "name": "Promises vs Evidence view",
+        "simple": "What was promised, and what evidence shows so far.",
+        "standard": "Promise tracker entries with status and evidence; disputed/unknown statuses kept visible (AI AUDIT ACT style)."
+      },
+      {
+        "count": 0,
+        "id": "scored_outcomes",
+        "membership_rule": "sealed forecasts past due date with published score",
+        "name": "Scored Outcomes view",
+        "simple": "Forecasts we made, and later, honestly, whether they were right.",
+        "standard": "Sealed forecasts scored when due (Brier/log/interval vs baselines); misses stay published. No scored outcomes yet: forecast section is a format demo with no probability issued."
+      }
+    ],
+    "forecast_engine_roles": [
+      {
+        "engine_id": "kp26_method",
+        "role": "Seal forecast before outcome; known-answer gates; honest scoring vs baselines."
+      },
+      {
+        "engine_id": "vidya_open",
+        "role": "Plain-language forecast explanation + chunk-hash provenance of inputs."
+      },
+      {
+        "engine_id": "early_act",
+        "role": "Early-warning signals (food/rainfall/conflict) feeding 3/6-month horizons."
+      },
+      {
+        "engine_id": "mews",
+        "role": "Migration early-warning discipline, baselines, future-data guard."
+      },
+      {
+        "engine_id": "regional",
+        "role": "Trade/jobs indicator routes for sector number ranges."
+      },
+      {
+        "engine_id": "ai_audit_act",
+        "role": "Promise-vs-evidence checks at 6-month decision-effect horizon."
+      },
+      {
+        "engine_id": "discovery_replication",
+        "role": "Source disagreement + independent rerun before upgrading forecast skill claims."
+      },
+      {
+        "engine_id": "charter_eval",
+        "role": "Placebo/baseline controls so skill is not claimed from noise."
+      },
+      {
+        "engine_id": "kp26_shrink",
+        "role": "Sealed exact forecast packs; restore hash gate at scoring time."
+      },
+      {
+        "engine_id": "fs_ai",
+        "role": "Fast deep retrieval/index over universes for precision checks (designed, to-confirm)."
+      },
+      {
+        "engine_id": "pwa",
+        "role": "Offline forecast scoreboard on phone from sealed snapshot."
+      },
+      {
+        "engine_id": "public_surfaces",
+        "role": "Approval-gated public forecast record after Keyur yes."
+      }
+    ],
+    "interpretation_note": "Keyur approved the five universes 2026-12-28 and authorised more only if more rigorous/empirical. Empirical sub-universes below are labelled views over the same records, not decoration. End answer: for every human on earth, reality labelled as reality.",
+    "interpretation_status": "approved_by_keyur_2026_12_28",
+    "principle": "Five universes over the same entities inside one big information multiverse. Every record and claim line carries a universe label; forecast and counterfactual content never mixes into reality.",
+    "rules": [
+      "Universe label required on every record and claim line.",
+      "Validator refuses forecast/counterfactual claim types in Past, Reality Now and Fresh universes.",
+      "Forecast Futures lines must be forecast/inference/unknown; Counterfactual lines must be counterfactual/inference/unknown.",
+      "Same entity can appear in all five universes; identity links by entity/record ID, labels never merge.",
+      "Deep storage: chunk-hash store + Shrink exact packs per universe snapshot; FS-AI index retrieves across universes fast, returning universe label with every result."
+    ],
+    "universes": [
+      {
+        "claim_types_allowed": [
+          "fact",
+          "official_claim",
+          "report",
+          "inference",
+          "unknown"
+        ],
+        "id": "past_origins",
+        "name": "Past / Origins",
+        "role": "Origins to historical record: roots, treaties, wars, state formation. Context, sparse, survival-biased."
+      },
+      {
+        "claim_types_allowed": [
+          "fact",
+          "official_claim",
+          "report",
+          "inference",
+          "unknown"
+        ],
+        "id": "reality_now",
+        "name": "Reality Now",
+        "role": "Checked present reality: decisions taken, effects observed, disagreements, unknowns."
+      },
+      {
+        "claim_types_allowed": [
+          "fact",
+          "official_claim",
+          "report",
+          "unknown"
+        ],
+        "id": "fresh_this_month",
+        "name": "Fresh This Month",
+        "role": "This month's announcements/decisions, newest first, rolling into Reality Now next month."
+      },
+      {
+        "claim_types_allowed": [
+          "forecast",
+          "inference",
+          "unknown"
+        ],
+        "id": "forecast_futures",
+        "name": "Forecast Futures (scenarios)",
+        "role": "Sealed 3/6-month and 1-5-year forecasts and scenarios, scored when due; never presented as reality."
+      },
+      {
+        "claim_types_allowed": [
+          "counterfactual",
+          "inference",
+          "unknown"
+        ],
+        "id": "counterfactual_what_if",
+        "name": "Counterfactual What-If",
+        "role": "What-if branches: if a decision had differed, modelled effects labelled counterfactual, never reality."
+      }
+    ]
+  },
+  "kp26_tech": [
+    {
+      "evidence": "Local SHA-256 snapshot manifest and validator gates run here; kp26kit package itself not imported or tested in this project.",
+      "id": "kp26_method",
+      "name": "KP26 Method / kp26kit",
+      "next_test": "Import kp26kit, run its seal/verify on the 2026-12 snapshot, compare hashes.",
+      "role": "Sealing, SHA-256 hashes, known-answer gates, honest scoring of every forecast and claim line.",
+      "status": "designed"
+    },
+    {
+      "evidence": "Glossary, reading levels and measured chunk-dedupe design built in this prototype (docs/STORAGE_SHRINK.md); Vidya engine code not imported or run, no translation built or tested. Vidya v0.2.0 Merkle root is prior lab record. Author-checked Gujarati/Hindi/English only.",
+      "id": "vidya_open",
+      "name": "Vidya Open language engine",
+      "next_test": "Run chunk store through Vidya code route; run one summary through Vidya lesson/translation and native-check.",
+      "role": "Plain-language layers, glossary lessons, language map, future translation; plus Vidya hash mechanism: content-addressed chunk store, dedupe across countries/months/languages, Merkle root per snapshot.",
+      "status": "designed"
+    },
+    {
+      "evidence": "Source routes and licences audited in docs/DATA_CATALOGUE.md; no EARLY-ACT data or code loaded here.",
+      "id": "early_act",
+      "name": "EARLY-ACT",
+      "next_test": "Download one series fresh from publisher with licence re-check and hash snapshot.",
+      "role": "Early-warning discipline and source routes for food prices, rainfall and conflict events (WFP/CHIRPS/UCDP/FAO).",
+      "status": "candidate"
+    },
+    {
+      "evidence": "Method reuse designed; MEWS data-card/licence audit not done, no MEWS data loaded.",
+      "id": "mews",
+      "name": "MEWS",
+      "next_test": "Read MEWS data card, then design one migration signal with baselines.",
+      "role": "Migration early warning: monthly sealing, scoring, baselines and future-data guard for the 3/6-month horizons.",
+      "status": "candidate"
+    },
+    {
+      "evidence": "Licence audit done; first WDI indicator batch loaded separately (section 16); no Regional/BACI/ILOSTAT series loaded yet.",
+      "id": "regional",
+      "name": "Regional Opportunity Finder",
+      "next_test": "Load one BACI/ILOSTAT series after licence re-check, with definition and freshness.",
+      "role": "Trade/jobs indicators route (BACI, ILOSTAT) for sector numbers and correlations.",
+      "status": "candidate"
+    },
+    {
+      "evidence": "Promise tracker built in that style here; Audit engine code not imported or run.",
+      "id": "ai_audit_act",
+      "name": "AI AUDIT ACT KP26",
+      "next_test": "Run promise tracker records through Audit evidence checks.",
+      "role": "Promise-versus-evidence audit style for the promise tracker and decision follow-through.",
+      "status": "designed"
+    },
+    {
+      "evidence": "Disagreements board and rerun rule designed; no independent rerun has happened.",
+      "id": "discovery_replication",
+      "name": "Discovery Horizon + Replication-Oracle",
+      "next_test": "Second calculation of one month's records by a separate route, compare.",
+      "role": "Source disagreement kept visible; independent rerun/replication checks before any claim is upgraded.",
+      "status": "designed"
+    },
+    {
+      "evidence": "Design rule only; no Charter-Eval code or labels used here.",
+      "id": "charter_eval",
+      "name": "Charter-Eval",
+      "next_test": "Add baseline/placebo scoring to first real forecast month.",
+      "role": "Evaluation integrity: placebo/baseline controls so forecast skill is not claimed from noise.",
+      "status": "candidate"
+    },
+    {
+      "evidence": "Measured storage + text-class tests in docs/STORAGE_SHRINK.md; local kp26shrink.py exact pack/unpack of data/records.json tested with container stored in snapshot and restore hash matched. Installed PyPI kp26-shrink package not tested; local copy is old.",
+      "id": "kp26_shrink",
+      "name": "KP26 Shrink",
+      "next_test": "Pack with current kp26-shrink package, restore byte-identical on phone, measure restore time there.",
+      "role": "Store every decision record precisely in small data: columnar recipe+residual records, delta snapshots, sealed .kp26 evidence packs, exact restore hash gate.",
+      "status": "designed"
+    },
+    {
+      "evidence": "Manifest, service worker and local icons built and file-checked here; install on a real phone not tested.",
+      "id": "pwa",
+      "name": "PWA (installable offline app)",
+      "next_test": "Serve locally, install on Keyur's phone, open offline, check panels.",
+      "role": "Installable, offline-capable shell so the checked monthly snapshot works on a phone without a live feed.",
+      "status": "integrated"
+    },
+    {
+      "evidence": "Nothing published; approval-gated by Keyur's separate yes for each surface.",
+      "id": "public_surfaces",
+      "name": "Dashboard / website / Hugging Face",
+      "next_test": "Keyur decision first; then one surface, read-back verified.",
+      "role": "Public surfaces for the lab record once Keyur approves each exact step.",
+      "status": "candidate"
+    },
+    {
+      "evidence": "Design + measured local retrieval timing on current prototype data in docs/STORAGE_SHRINK.md; FS-AI code not imported, audited or run here. Interpretation to-confirm with Keyur.",
+      "id": "fs_ai",
+      "name": "FS-AI infrastructure",
+      "next_test": "Audit FS-AI repo route, run its retrieval on this snapshot, compare timing/precision vs local index.",
+      "role": "Fast deep retrieval/index layer over the five universes: precise lookup, deep storage access, forecast input assembly in the deep.",
+      "status": "candidate"
+    }
+  ],
+  "language_engine": {
+    "design": "Vidya Open language-engine layer: explain terms, teach concepts in lesson style, and build a language map from country/continent data (official languages and scripts) as sourced records are loaded. Plain language is generated only from labelled records.",
+    "glossary": [
+      {
+        "claim_type": "inference",
+        "lesson": "Check: who signed, when it starts, what each side must do, and what happens if one side stops.",
+        "simple": "A written agreement between countries.",
+        "standard": "A formal agreement between states, with duties each side accepted.",
+        "term": "treaty"
+      },
+      {
+        "claim_type": "inference",
+        "lesson": "Check: who imposed it, on whom, from when, and what is exempt.",
+        "simple": "A punishment or limit one country puts on another.",
+        "standard": "A restrictive measure, such as trade or finance limits, imposed to pressure behaviour.",
+        "term": "sanction"
+      },
+      {
+        "claim_type": "inference",
+        "lesson": "Check: who agreed, how each side says it was reached, and what mechanism keeps contact.",
+        "simple": "Both sides agree to stop firing.",
+        "standard": "An agreed halt to firing or military activity; it is not by itself a peace treaty.",
+        "term": "ceasefire / cessation of firing"
+      },
+      {
+        "claim_type": "inference",
+        "lesson": "Check: who says it is paused, who says that is illegal, and what a court or treaty body has said.",
+        "simple": "Paused or held back for now.",
+        "standard": "A state of being temporarily set aside; legal effect can be disputed.",
+        "term": "abeyance"
+      },
+      {
+        "claim_type": "inference",
+        "lesson": "Check: how many years, missing data, and whether a cause chain has its own evidence.",
+        "simple": "Two things moving together.",
+        "standard": "A measured association between series; it does not by itself prove one caused the other.",
+        "term": "correlation"
+      },
+      {
+        "claim_type": "inference",
+        "lesson": "Check: outcome definition, horizon, falsifier, seal date, and score when due.",
+        "simple": "A checked guess about the future, written before it happens.",
+        "standard": "A sealed probability or range for a defined outcome, scored when due against baselines.",
+        "term": "forecast"
+      },
+      {
+        "claim_type": "inference",
+        "lesson": "Check: the other side's statement and independent sources before treating it as fact.",
+        "simple": "What a government says. It may be disputed.",
+        "standard": "A statement attributed to an official actor, kept separate from independent reporting.",
+        "term": "official claim"
+      }
+    ],
+    "language_map": [
+      {
+        "claim_type": "unknown",
+        "countries": [
+          "IN",
+          "PK"
+        ],
+        "note": "Official languages and scripts for India and Pakistan are not yet loaded from a registered source, so none are asserted here. Author-checked languages for explanations: Gujarati, Hindi, English.",
+        "scope": "deep_pair",
+        "status": "candidate_to_verify"
+      },
+      {
+        "claim_type": "unknown",
+        "countries": [],
+        "note": "Continent/country language map will be built from sourced official-language and script records per country; until then language coverage is unknown, not guessed.",
+        "scope": "continents",
+        "status": "not_yet_loaded"
+      }
+    ],
+    "native_check": {
+      "author_checked": [
+        "Gujarati",
+        "Hindi",
+        "English"
+      ],
+      "note": "Author native-speaker check covers Gujarati/Hindi/English only. Any other language version must carry the not-native-validated label.",
+      "others_label": "not native-validated until checked"
+    },
+    "reading_levels": [
+      {
+        "id": "simple",
+        "label": "Simple",
+        "rule": "Short sentences, attribution kept, no new numbers, no stronger claim."
+      },
+      {
+        "id": "standard",
+        "label": "Standard",
+        "rule": "Full answer line with label and date."
+      },
+      {
+        "id": "deep",
+        "label": "Deep",
+        "rule": "Answer line plus evidence records and reasoning chain."
+      }
+    ]
+  },
+  "open_checker": {
+    "claim_lines": [
+      {
+        "checked_date": "2026-12-28",
+        "claim_type": "report",
+        "date": "Aug 1947",
+        "id": "claim_roots_1947",
+        "reading_levels": {
+          "deep": "India and Pakistan share deep roots on the same land and became separate states in 1947. Evidence records: rec_mehrgarh, rec_indus_cities, rec_partition_1947.",
+          "simple": "Reports say both countries share old roots on the same land and became separate countries in 1947.",
+          "standard": "India and Pakistan share deep roots on the same land and became separate states in 1947."
+        },
+        "reasoning_chain": [
+          "Labelled record rec_mehrgarh: Early farming at Mehrgarh (report)",
+          "Labelled record rec_indus_cities: Indus Valley cities (report)",
+          "Labelled record rec_partition_1947: Partition and independence (report)",
+          "Answer line keeps the weakest label of its records; simplification adds no new fact."
+        ],
+        "record_ids": [
+          "rec_mehrgarh",
+          "rec_indus_cities",
+          "rec_partition_1947"
+        ],
+        "source_ids": [
+          "dailylife_india_pakistan",
+          "indus_compass_pakistan"
+        ],
+        "text": "India and Pakistan share deep roots on the same land and became separate states in 1947.",
+        "universe": "reality_now"
+      },
+      {
+        "checked_date": "2026-12-28",
+        "claim_type": "report",
+        "date": "Feb-Jul 1999",
+        "id": "claim_wars_treaties",
+        "reading_levels": {
+          "deep": "They have alternated wars and crises with treaties and peace attempts. Evidence records: rec_ceasefire_1949, rec_iwt_1960, rec_war_1965, rec_war_1971, rec_simla_1972, rec_lahore_kargil_1999.",
+          "simple": "Reports say wars and crises have taken turns with treaties and peace attempts.",
+          "standard": "They have alternated wars and crises with treaties and peace attempts."
+        },
+        "reasoning_chain": [
+          "Labelled record rec_ceasefire_1949: First Kashmir war ceasefire (report)",
+          "Labelled record rec_iwt_1960: Indus Waters Treaty signed (report)",
+          "Labelled record rec_war_1965: Second war and Tashkent (report)",
+          "Labelled record rec_war_1971: 1971 war; Bangladesh independent (report)",
+          "Labelled record rec_simla_1972: Simla Agreement; Line of Control (report)",
+          "Labelled record rec_lahore_kargil_1999: Lahore Declaration, then Kargil fighting (report)",
+          "Answer line keeps the weakest label of its records; simplification adds no new fact."
+        ],
+        "record_ids": [
+          "rec_ceasefire_1949",
+          "rec_iwt_1960",
+          "rec_war_1965",
+          "rec_war_1971",
+          "rec_simla_1972",
+          "rec_lahore_kargil_1999"
+        ],
+        "source_ids": [
+          "dailylife_india_pakistan",
+          "indus_compass_pakistan"
+        ],
+        "text": "They have alternated wars and crises with treaties and peace attempts.",
+        "universe": "reality_now"
+      },
+      {
+        "checked_date": "2026-12-28",
+        "claim_type": "official_claim",
+        "date": "10 May 2025",
+        "id": "claim_crisis_2025",
+        "reading_levels": {
+          "deep": "In 2025 they fought a short, intense crisis after the Pahalgam attack and agreed a cessation of firing on 10 May 2025. Evidence records: rec_pahalgam_ccs_2025, rec_may_2025_strikes, rec_ceasefire_2025.",
+          "simple": "Officials say there was a short, intense crisis in 2025, and firing stopped by agreement on 10 May 2025.",
+          "standard": "In 2025 they fought a short, intense crisis after the Pahalgam attack and agreed a cessation of firing on 10 May 2025."
+        },
+        "reasoning_chain": [
+          "Labelled record rec_pahalgam_ccs_2025: Pahalgam attack and India's CCS measures (official_claim)",
+          "Labelled record rec_may_2025_strikes: May 2025 strikes and operations (official_claim)",
+          "Labelled record rec_ceasefire_2025: Cessation of firing agreed (fact)",
+          "Answer line keeps the weakest label of its records; simplification adds no new fact."
+        ],
+        "record_ids": [
+          "rec_pahalgam_ccs_2025",
+          "rec_may_2025_strikes",
+          "rec_ceasefire_2025"
+        ],
+        "source_ids": [
+          "mea_ccs_2025_04_23",
+          "mea_ceasefire_2025_07_25",
+          "mofa_south_asia"
+        ],
+        "text": "In 2025 they fought a short, intense crisis after the Pahalgam attack and agreed a cessation of firing on 10 May 2025.",
+        "universe": "reality_now"
+      },
+      {
+        "checked_date": "2026-12-28",
+        "claim_type": "official_claim",
+        "date": "10 Dec 2026",
+        "id": "claim_disagree",
+        "reading_levels": {
+          "deep": "They still disagree publicly about causes, mediation, Kashmir and the Indus Waters Treaty. Evidence records: rec_pakistan_position_2025, rec_india_position_2026, rec_pakistan_us_2026.",
+          "simple": "Both governments say different things about the causes, mediation, Kashmir and the river treaty.",
+          "standard": "They still disagree publicly about causes, mediation, Kashmir and the Indus Waters Treaty."
+        },
+        "reasoning_chain": [
+          "Labelled record rec_pakistan_position_2025: Pakistan position after ceasefire (official_claim)",
+          "Labelled record rec_india_position_2026: India marks one year since Operation Sindoor (official_claim)",
+          "Labelled record rec_pakistan_us_2026: Pakistan raises treaty dispute with the US (official_claim)",
+          "Answer line keeps the weakest label of its records; simplification adds no new fact."
+        ],
+        "record_ids": [
+          "rec_pakistan_position_2025",
+          "rec_india_position_2026",
+          "rec_pakistan_us_2026"
+        ],
+        "source_ids": [
+          "mea_operation_sindoor",
+          "mofa_rejects_2025_05_13",
+          "mofa_us_consultations_2026_12_10"
+        ],
+        "text": "They still disagree publicly about causes, mediation, Kashmir and the Indus Waters Treaty.",
+        "universe": "reality_now"
+      },
+      {
+        "checked_date": "2026-12-28",
+        "claim_type": "official_claim",
+        "date": "10 Dec 2026",
+        "id": "claim_latest_checked",
+        "reading_levels": {
+          "deep": "As of the latest primary statement checked (Pakistan MOFA, 10 Dec 2026), the treaty dispute was still being raised officially. Evidence records: rec_pakistan_us_2026.",
+          "simple": "Pakistan's government said on 10 Dec 2026 that the river treaty dispute is still open.",
+          "standard": "As of the latest primary statement checked (Pakistan MOFA, 10 Dec 2026), the treaty dispute was still being raised officially."
+        },
+        "reasoning_chain": [
+          "Labelled record rec_pakistan_us_2026: Pakistan raises treaty dispute with the US (official_claim)",
+          "Answer line keeps the weakest label of its records; simplification adds no new fact."
+        ],
+        "record_ids": [
+          "rec_pakistan_us_2026"
+        ],
+        "source_ids": [
+          "mofa_us_consultations_2026_12_10"
+        ],
+        "text": "As of the latest primary statement checked (Pakistan MOFA, 10 Dec 2026), the treaty dispute was still being raised officially.",
+        "universe": "reality_now"
+      },
+      {
+        "checked_date": "2026-12-28",
+        "claim_type": "unknown",
+        "date": "10 Dec 2026",
+        "id": "claim_beyond_unknown",
+        "reading_levels": {
+          "deep": "Anything beyond the checked statements is labelled unknown in this first example. Evidence records: rec_pakistan_us_2026.",
+          "simple": "Anything after the checked statements is unknown here.",
+          "standard": "Anything beyond the checked statements is labelled unknown in this first example."
+        },
+        "reasoning_chain": [
+          "Labelled record rec_pakistan_us_2026: Pakistan raises treaty dispute with the US (official_claim)",
+          "Answer line keeps the weakest label of its records; simplification adds no new fact."
+        ],
+        "record_ids": [
+          "rec_pakistan_us_2026"
+        ],
+        "source_ids": [
+          "mofa_us_consultations_2026_12_10"
+        ],
+        "text": "Anything beyond the checked statements is labelled unknown in this first example.",
+        "universe": "reality_now"
+      },
+      {
+        "checked_date": "2026-12-28",
+        "claim_type": "official_claim",
+        "date": "10 Dec 2026",
+        "id": "claim_change_1",
+        "reading_levels": {
+          "deep": "Pakistan told US consultations it appreciated facilitation of the May 2025 ceasefire and called India's Indus Waters Treaty measures illegal. Evidence records: rec_pakistan_us_2026.",
+          "simple": "Officials say: Pakistan told US consultations it appreciated facilitation of the May 2025 ceasefire and called India's Indus Waters Treaty measures illegal.",
+          "standard": "Pakistan told US consultations it appreciated facilitation of the May 2025 ceasefire and called India's Indus Waters Treaty measures illegal."
+        },
+        "reasoning_chain": [
+          "Labelled record rec_pakistan_us_2026: Pakistan raises treaty dispute with the US (official_claim)",
+          "Answer line keeps the weakest label of its records; simplification adds no new fact."
+        ],
+        "record_ids": [
+          "rec_pakistan_us_2026"
+        ],
+        "source_ids": [
+          "mofa_us_consultations_2026_12_10"
+        ],
+        "text": "Pakistan told US consultations it appreciated facilitation of the May 2025 ceasefire and called India's Indus Waters Treaty measures illegal.",
+        "universe": "reality_now"
+      },
+      {
+        "checked_date": "2026-12-28",
+        "claim_type": "official_claim",
+        "date": "7 May 2026",
+        "id": "claim_change_2",
+        "reading_levels": {
+          "deep": "India's PM marked one year since Operation Sindoor, restating resolve against terrorism. Evidence records: rec_india_position_2026.",
+          "simple": "Officials say: India's PM marked one year since Operation Sindoor, restating resolve against terrorism.",
+          "standard": "India's PM marked one year since Operation Sindoor, restating resolve against terrorism."
+        },
+        "reasoning_chain": [
+          "Labelled record rec_india_position_2026: India marks one year since Operation Sindoor (official_claim)",
+          "Answer line keeps the weakest label of its records; simplification adds no new fact."
+        ],
+        "record_ids": [
+          "rec_india_position_2026"
+        ],
+        "source_ids": [
+          "mea_operation_sindoor"
+        ],
+        "text": "India's PM marked one year since Operation Sindoor, restating resolve against terrorism.",
+        "universe": "reality_now"
+      },
+      {
+        "checked_date": "2026-12-28",
+        "claim_type": "fact",
+        "date": "10 May 2025",
+        "id": "claim_change_3",
+        "reading_levels": {
+          "deep": "Cessation of firing/military activity agreed; the two governments describe how it was achieved differently. Evidence records: rec_ceasefire_2025.",
+          "simple": "Checked record says: Cessation of firing/military activity agreed; the two governments describe how it was achieved differently.",
+          "standard": "Cessation of firing/military activity agreed; the two governments describe how it was achieved differently."
+        },
+        "reasoning_chain": [
+          "Labelled record rec_ceasefire_2025: Cessation of firing agreed (fact)",
+          "Answer line keeps the weakest label of its records; simplification adds no new fact."
+        ],
+        "record_ids": [
+          "rec_ceasefire_2025"
+        ],
+        "source_ids": [
+          "mea_ceasefire_2025_07_25"
+        ],
+        "text": "Cessation of firing/military activity agreed; the two governments describe how it was achieved differently.",
+        "universe": "reality_now"
+      },
+      {
+        "checked_date": "2026-12-28",
+        "claim_type": "inference",
+        "date": "1972",
+        "id": "claim_chain_iwt_step1",
+        "reading_levels": {
+          "deep": "Water-sharing certainty falls; hydropower and irrigation planning risk rises on both sides. Evidence records: rec_simla_1972.",
+          "simple": "This may happen: Water-sharing certainty falls; hydropower and irrigation planning risk rises on both sides.",
+          "standard": "Water-sharing certainty falls; hydropower and irrigation planning risk rises on both sides."
+        },
+        "reasoning_chain": [
+          "Decision: India holds Indus Waters Treaty in abeyance (23 Apr 2025)",
+          "Evidence: Treaty allocates western/eastern rivers; legal status disputed.",
+          "Labelled record rec_simla_1972",
+          "Effect is inference, not observed fact; falsifier: A joint statement restoring treaty operation and data-sharing would break this chain."
+        ],
+        "record_ids": [
+          "rec_simla_1972"
+        ],
+        "source_ids": [
+          "indus_compass_pakistan"
+        ],
+        "text": "Water-sharing certainty falls; hydropower and irrigation planning risk rises on both sides.",
+        "universe": "reality_now"
+      },
+      {
+        "checked_date": "2026-12-28",
+        "claim_type": "inference",
+        "date": "22-23 Apr 2025",
+        "id": "claim_chain_iwt_step2",
+        "reading_levels": {
+          "deep": "Farm water expectations become a forecast variable, not a settled input. Evidence records: rec_pahalgam_ccs_2025.",
+          "simple": "This may happen: Farm water expectations become a forecast variable, not a settled input.",
+          "standard": "Farm water expectations become a forecast variable, not a settled input."
+        },
+        "reasoning_chain": [
+          "Decision: India holds Indus Waters Treaty in abeyance (23 Apr 2025)",
+          "Evidence: Inference from river allocation; no flow numbers loaded.",
+          "Labelled record rec_pahalgam_ccs_2025",
+          "Effect is inference, not observed fact; falsifier: A joint statement restoring treaty operation and data-sharing would break this chain."
+        ],
+        "record_ids": [
+          "rec_pahalgam_ccs_2025"
+        ],
+        "source_ids": [
+          "mea_ccs_2025_04_23"
+        ],
+        "text": "Farm water expectations become a forecast variable, not a settled input.",
+        "universe": "reality_now"
+      },
+      {
+        "checked_date": "2026-12-28",
+        "claim_type": "inference",
+        "date": "10 Dec 2026",
+        "id": "claim_chain_iwt_step3",
+        "reading_levels": {
+          "deep": "Treaty-law dispute becomes a standing agenda item in third-country talks. Evidence records: rec_pakistan_us_2026.",
+          "simple": "This may happen: Treaty-law dispute becomes a standing agenda item in third-country talks.",
+          "standard": "Treaty-law dispute becomes a standing agenda item in third-country talks."
+        },
+        "reasoning_chain": [
+          "Decision: India holds Indus Waters Treaty in abeyance (23 Apr 2025)",
+          "Evidence: Pakistan raised it with the US on 10 Dec 2026.",
+          "Labelled record rec_pakistan_us_2026",
+          "Effect is inference, not observed fact; falsifier: A joint statement restoring treaty operation and data-sharing would break this chain."
+        ],
+        "record_ids": [
+          "rec_pakistan_us_2026"
+        ],
+        "source_ids": [
+          "mofa_us_consultations_2026_12_10"
+        ],
+        "text": "Treaty-law dispute becomes a standing agenda item in third-country talks.",
+        "universe": "reality_now"
+      },
+      {
+        "checked_date": "2026-12-28",
+        "claim_type": "inference",
+        "date": "10 May 2025",
+        "id": "claim_chain_ceasefire_step1",
+        "reading_levels": {
+          "deep": "Immediate escalation risk falls while contact mechanism holds. Evidence records: rec_ceasefire_2025.",
+          "simple": "This may happen: Immediate escalation risk falls while contact mechanism holds.",
+          "standard": "Immediate escalation risk falls while contact mechanism holds."
+        },
+        "reasoning_chain": [
+          "Decision: Cessation of firing (10 May 2025) with DGMO contact",
+          "Evidence: Both sides state DGMO contact and de-escalation mechanism.",
+          "Labelled record rec_ceasefire_2025",
+          "Effect is inference, not observed fact; falsifier: Resumed cross-border firing or a formal dialogue/trade reopening would change this chain."
+        ],
+        "record_ids": [
+          "rec_ceasefire_2025"
+        ],
+        "source_ids": [
+          "mea_ceasefire_2025_07_25"
+        ],
+        "text": "Immediate escalation risk falls while contact mechanism holds.",
+        "universe": "reality_now"
+      },
+      {
+        "checked_date": "2026-12-28",
+        "claim_type": "inference",
+        "date": "22-23 Apr 2025",
+        "id": "claim_chain_ceasefire_step2",
+        "reading_levels": {
+          "deep": "Trade/visa normalisation does not automatically follow; restrictions were imposed separately. Evidence records: rec_pahalgam_ccs_2025.",
+          "simple": "This may happen: Trade/visa normalisation does not automatically follow; restrictions were imposed separately.",
+          "standard": "Trade/visa normalisation does not automatically follow; restrictions were imposed separately."
+        },
+        "reasoning_chain": [
+          "Decision: Cessation of firing (10 May 2025) with DGMO contact",
+          "Evidence: Attari closure and visa cancellation in CCS measures.",
+          "Labelled record rec_pahalgam_ccs_2025",
+          "Effect is inference, not observed fact; falsifier: Resumed cross-border firing or a formal dialogue/trade reopening would change this chain."
+        ],
+        "record_ids": [
+          "rec_pahalgam_ccs_2025"
+        ],
+        "source_ids": [
+          "mea_ccs_2025_04_23"
+        ],
+        "text": "Trade/visa normalisation does not automatically follow; restrictions were imposed separately.",
+        "universe": "reality_now"
+      },
+      {
+        "checked_date": "2026-12-28",
+        "claim_type": "inference",
+        "date": "22-23 Apr 2025",
+        "id": "claim_chain_ceasefire_step3",
+        "reading_levels": {
+          "deep": "People movement stays restricted until visa/check-post decisions change. Evidence records: rec_pahalgam_ccs_2025.",
+          "simple": "This may happen: People movement stays restricted until visa/check-post decisions change.",
+          "standard": "People movement stays restricted until visa/check-post decisions change."
+        },
+        "reasoning_chain": [
+          "Decision: Cessation of firing (10 May 2025) with DGMO contact",
+          "Evidence: SAARC visa exemption cancellation.",
+          "Labelled record rec_pahalgam_ccs_2025",
+          "Effect is inference, not observed fact; falsifier: Resumed cross-border firing or a formal dialogue/trade reopening would change this chain."
+        ],
+        "record_ids": [
+          "rec_pahalgam_ccs_2025"
+        ],
+        "source_ids": [
+          "mea_ccs_2025_04_23"
+        ],
+        "text": "People movement stays restricted until visa/check-post decisions change.",
+        "universe": "reality_now"
+      },
+      {
+        "checked_date": "2026-12-28",
+        "claim_type": "official_claim",
+        "date": "10 Dec 2026",
+        "id": "claim_fresh_2026_12_pakistan_us",
+        "reading_levels": {
+          "deep": "Pakistan MOFA said it appreciated facilitation of the May 2025 ceasefire and called India's Indus Waters Treaty measures unilateral and illegal. Latest primary statement checked for this example. Evidence records: rec_pakistan_us_2026.",
+          "simple": "Pakistan's government said the river treaty dispute is still open, in talks with the US.",
+          "standard": "Pakistan MOFA said it appreciated facilitation of the May 2025 ceasefire and called India's Indus Waters Treaty measures unilateral and illegal. Latest primary statement checked for this example."
+        },
+        "reasoning_chain": [
+          "Labelled record rec_pakistan_us_2026: Pakistan raises treaty dispute with the US (official_claim)",
+          "Answer line keeps the weakest label of its records; simplification adds no new fact."
+        ],
+        "record_ids": [
+          "rec_pakistan_us_2026"
+        ],
+        "source_ids": [
+          "mofa_us_consultations_2026_12_10"
+        ],
+        "text": "Pakistan MOFA said it appreciated facilitation of the May 2025 ceasefire and called India's Indus Waters Treaty measures unilateral and illegal. Latest primary statement checked for this example.",
+        "universe": "fresh_this_month"
+      }
+    ],
+    "deep_available": true,
+    "default_reading_levels": [
+      "simple",
+      "standard"
+    ],
+    "policy": "Every answer, change and effect line carries a claim ID. Expanding a line shows its label, records, sources, date, checked date, reasoning chain and snapshot hash. A line without a claim ID is refused by the validator. Simplification never strengthens a claim: non-fact lines keep attribution or hedging at every reading level, and numbers in the simple level must already appear in the standard level.",
+    "reading_levels": [
+      "simple",
+      "standard",
+      "deep"
+    ]
+  },
+  "project": "KP26 World Ledger",
+  "subtitle": "Global Uncertainty, Decisions and Forecasts",
+  "promise_tracker": [
+    {
+      "claim_type": "official_claim",
+      "evidence": "India: held in abeyance. Pakistan: illegal, rights preserved.",
+      "id": "promise_iwt",
+      "made": "1960",
+      "promise": "Indus Waters Treaty river allocation and dispute process",
+      "source_ids": [
+        "mea_ccs_2025_04_23",
+        "mofa_rejects_2025_05_13"
+      ],
+      "status": "disputed"
+    },
+    {
+      "claim_type": "unknown",
+      "evidence": "Both sides stated commitment in May 2025; no independent compliance series loaded in v1.",
+      "id": "promise_ceasefire",
+      "made": "2025-05-10",
+      "promise": "Cessation of firing and phased de-escalation",
+      "source_ids": [
+        "mea_ceasefire_2025_07_25",
+        "mofa_briefing_2025_05_16"
+      ],
+      "status": "unknown"
+    },
+    {
+      "claim_type": "official_claim",
+      "evidence": "India: bilateral only. Pakistan: UN resolutions and facilitation welcomed.",
+      "id": "promise_bilateral",
+      "made": "1972 onward",
+      "promise": "Bilateral settlement of outstanding issues (India position)",
+      "source_ids": [
+        "mea_ceasefire_2025_07_25",
+        "mofa_rejects_2025_05_13"
+      ],
+      "status": "disputed"
+    }
+  ],
+  "records": [
+    {
+      "actors": [
+        "Mehrgarh"
+      ],
+      "checked_date": "2026-12-28",
+      "claim_type": "report",
+      "continent": "Asia",
+      "countries": [],
+      "coverage_tier": 3,
+      "date_label": "c.7000 BCE",
+      "entity_type": "people_place",
+      "era": "origins",
+      "freshness": "historical",
+      "id": "rec_mehrgarh",
+      "ledger_kind": "context",
+      "quality": "secondary_timeline",
+      "sectors": [
+        "food_agriculture",
+        "culture_language"
+      ],
+      "signal_type": null,
+      "source_date": "",
+      "source_id": "indus_compass_pakistan",
+      "summary": "Farming and cattle-keeping at Mehrgarh, at the foot of the Bolan Pass, by about 7000 BCE.",
+      "title": "Early farming at Mehrgarh",
+      "universe": "past_origins",
+      "unknowns": [
+        "Primary archaeological source not yet ingested"
+      ],
+      "year_start": -7000
+    },
+    {
+      "actors": [
+        "Indus Valley Civilisation"
+      ],
+      "checked_date": "2026-12-28",
+      "claim_type": "report",
+      "continent": "Asia",
+      "countries": [],
+      "coverage_tier": 3,
+      "date_label": "c.3300-1300 BCE",
+      "entity_type": "civilisation",
+      "era": "origins",
+      "freshness": "historical",
+      "id": "rec_indus_cities",
+      "ledger_kind": "context",
+      "quality": "secondary_timeline",
+      "sectors": [
+        "development_infrastructure",
+        "trade_economy_finance",
+        "culture_language"
+      ],
+      "signal_type": null,
+      "source_date": "",
+      "source_id": "indus_compass_pakistan",
+      "summary": "Planned cities such as Mohenjo-daro and Harappa, with grid streets, brick houses and covered drains; script undeciphered.",
+      "title": "Indus Valley cities",
+      "universe": "past_origins",
+      "unknowns": [
+        "UNESCO primary record not yet ingested"
+      ],
+      "year_start": -3300
+    },
+    {
+      "actors": [
+        "IN",
+        "PK"
+      ],
+      "checked_date": "2026-12-28",
+      "claim_type": "unknown",
+      "continent": "Asia",
+      "countries": [
+        "IN",
+        "PK"
+      ],
+      "coverage_tier": 3,
+      "date_label": "c.1500-1815",
+      "entity_type": "unknown",
+      "era": "early_modern",
+      "freshness": "gap",
+      "id": "rec_early_modern_gap",
+      "ledger_kind": "gap",
+      "quality": "gap_label",
+      "sectors": [
+        "diplomacy_treaties",
+        "trade_economy_finance"
+      ],
+      "signal_type": null,
+      "source_date": "",
+      "source_id": "indus_compass_pakistan",
+      "summary": "Empires, trade and colonisation on this land belong in this layer, but no sourced record was ingested in the first example. Shown as a gap, not filled from memory.",
+      "title": "Early-modern layer not yet populated",
+      "universe": "past_origins",
+      "unknowns": [
+        "Needs sourced empire/trade/treaty records"
+      ],
+      "year_start": 1500
+    },
+    {
+      "actors": [
+        "IN",
+        "PK"
+      ],
+      "checked_date": "2026-12-28",
+      "claim_type": "unknown",
+      "continent": "Asia",
+      "countries": [
+        "IN",
+        "PK"
+      ],
+      "coverage_tier": 3,
+      "date_label": "1816-1945",
+      "entity_type": "unknown",
+      "era": "state_system",
+      "freshness": "gap",
+      "id": "rec_state_system_gap",
+      "ledger_kind": "gap",
+      "quality": "gap_label",
+      "sectors": [
+        "security_military",
+        "law_governance"
+      ],
+      "signal_type": null,
+      "source_date": "",
+      "source_id": "dailylife_india_pakistan",
+      "summary": "Comparable state/war/alliance records start in 1816 in candidate datasets, but none were imported in v1.",
+      "title": "State-system layer not yet populated",
+      "universe": "past_origins",
+      "unknowns": [
+        "Needs Correlates of War licence check and import"
+      ],
+      "year_start": 1816
+    },
+    {
+      "actors": [
+        "IN",
+        "PK"
+      ],
+      "checked_date": "2026-12-28",
+      "claim_type": "report",
+      "continent": "Asia",
+      "countries": [
+        "IN",
+        "PK"
+      ],
+      "coverage_tier": 3,
+      "date_label": "Aug 1947",
+      "entity_type": "state",
+      "era": "modern_core",
+      "freshness": "historical",
+      "id": "rec_partition_1947",
+      "ledger_kind": "decision",
+      "quality": "secondary_timeline",
+      "sectors": [
+        "law_governance",
+        "migration",
+        "security_military"
+      ],
+      "signal_type": "government_decisions",
+      "source_date": "",
+      "source_id": "dailylife_india_pakistan",
+      "summary": "Pakistan and India became independent within a day of each other in August 1947, out of the Partition of British India, followed by war over Jammu and Kashmir.",
+      "title": "Partition and independence",
+      "universe": "reality_now",
+      "unknowns": [
+        "Displacement and casualty estimates disputed; none asserted here"
+      ],
+      "year_start": 1947
+    },
+    {
+      "actors": [
+        "IN",
+        "PK"
+      ],
+      "checked_date": "2026-12-28",
+      "claim_type": "report",
+      "continent": "Asia",
+      "countries": [
+        "IN",
+        "PK"
+      ],
+      "coverage_tier": 3,
+      "date_label": "1 Jan 1949",
+      "entity_type": "state",
+      "era": "modern_core",
+      "freshness": "historical",
+      "id": "rec_ceasefire_1949",
+      "ledger_kind": "decision",
+      "quality": "secondary_timeline",
+      "sectors": [
+        "security_military",
+        "diplomacy_treaties"
+      ],
+      "signal_type": "treaty_actions",
+      "source_date": "",
+      "source_id": "dailylife_india_pakistan",
+      "summary": "UN-brokered ceasefire ended the first war; territory remained divided along a ceasefire line.",
+      "title": "First Kashmir war ceasefire",
+      "universe": "reality_now",
+      "unknowns": [],
+      "year_start": 1949
+    },
+    {
+      "actors": [
+        "IN",
+        "PK"
+      ],
+      "checked_date": "2026-12-28",
+      "claim_type": "report",
+      "continent": "Asia",
+      "countries": [
+        "IN",
+        "PK"
+      ],
+      "coverage_tier": 3,
+      "date_label": "19 Sep 1960",
+      "entity_type": "treaty",
+      "era": "modern_core",
+      "freshness": "historical",
+      "id": "rec_iwt_1960",
+      "ledger_kind": "decision",
+      "quality": "secondary_timeline",
+      "sectors": [
+        "energy",
+        "food_agriculture",
+        "climate_environment",
+        "diplomacy_treaties"
+      ],
+      "signal_type": "treaty_actions",
+      "source_date": "",
+      "source_id": "indus_compass_pakistan",
+      "summary": "World Bank-brokered treaty dividing the Indus system: western rivers to Pakistan, eastern rivers to India.",
+      "title": "Indus Waters Treaty signed",
+      "universe": "reality_now",
+      "unknowns": [
+        "Treaty text not yet ingested"
+      ],
+      "year_start": 1960
+    },
+    {
+      "actors": [
+        "IN",
+        "PK"
+      ],
+      "checked_date": "2026-12-28",
+      "claim_type": "report",
+      "continent": "Asia",
+      "countries": [
+        "IN",
+        "PK"
+      ],
+      "coverage_tier": 3,
+      "date_label": "1965-1966",
+      "entity_type": "state",
+      "era": "modern_core",
+      "freshness": "historical",
+      "id": "rec_war_1965",
+      "ledger_kind": "event",
+      "quality": "secondary_timeline",
+      "sectors": [
+        "security_military"
+      ],
+      "signal_type": "military_posture",
+      "source_date": "",
+      "source_id": "dailylife_india_pakistan",
+      "summary": "Major hostilities from August 1965; UN ceasefire 22 September; Tashkent Declaration signed 10 January 1966.",
+      "title": "Second war and Tashkent",
+      "universe": "reality_now",
+      "unknowns": [
+        "Causes and outcomes described differently by each government"
+      ],
+      "year_start": 1965
+    },
+    {
+      "actors": [
+        "IN",
+        "PK"
+      ],
+      "checked_date": "2026-12-28",
+      "claim_type": "report",
+      "continent": "Asia",
+      "countries": [
+        "IN",
+        "PK"
+      ],
+      "coverage_tier": 3,
+      "date_label": "Dec 1971",
+      "entity_type": "state",
+      "era": "modern_core",
+      "freshness": "historical",
+      "id": "rec_war_1971",
+      "ledger_kind": "event",
+      "quality": "secondary_timeline",
+      "sectors": [
+        "security_military",
+        "migration"
+      ],
+      "signal_type": "military_posture",
+      "source_date": "",
+      "source_id": "dailylife_india_pakistan",
+      "summary": "War during the East Pakistan crisis ended with surrender in Dhaka on 16 December 1971 and the independence of Bangladesh.",
+      "title": "1971 war; Bangladesh independent",
+      "universe": "reality_now",
+      "unknowns": [],
+      "year_start": 1971
+    },
+    {
+      "actors": [
+        "IN",
+        "PK"
+      ],
+      "checked_date": "2026-12-28",
+      "claim_type": "report",
+      "continent": "Asia",
+      "countries": [
+        "IN",
+        "PK"
+      ],
+      "coverage_tier": 3,
+      "date_label": "1972",
+      "entity_type": "treaty",
+      "era": "modern_core",
+      "freshness": "historical",
+      "id": "rec_simla_1972",
+      "ledger_kind": "decision",
+      "quality": "secondary_timeline",
+      "sectors": [
+        "diplomacy_treaties",
+        "security_military"
+      ],
+      "signal_type": "treaty_actions",
+      "source_date": "",
+      "source_id": "indus_compass_pakistan",
+      "summary": "The 1949 ceasefire line was renamed the Line of Control under the Simla Agreement of 1972.",
+      "title": "Simla Agreement; Line of Control",
+      "universe": "reality_now",
+      "unknowns": [
+        "Agreement text not yet ingested"
+      ],
+      "year_start": 1972
+    },
+    {
+      "actors": [
+        "IN",
+        "PK"
+      ],
+      "checked_date": "2026-12-28",
+      "claim_type": "report",
+      "continent": "Asia",
+      "countries": [
+        "IN",
+        "PK"
+      ],
+      "coverage_tier": 3,
+      "date_label": "Feb-Jul 1999",
+      "entity_type": "state",
+      "era": "dense_live",
+      "freshness": "historical",
+      "id": "rec_lahore_kargil_1999",
+      "ledger_kind": "event",
+      "quality": "secondary_timeline",
+      "sectors": [
+        "diplomacy_treaties",
+        "security_military"
+      ],
+      "signal_type": "summit_talks_announcements",
+      "source_date": "",
+      "source_id": "dailylife_india_pakistan",
+      "summary": "Peace declaration in February 1999 was followed by fighting along the Line of Control in the Kargil sector, ending 26 July 1999.",
+      "title": "Lahore Declaration, then Kargil fighting",
+      "universe": "reality_now",
+      "unknowns": [
+        "Origins of Kargil fighting described differently by each government"
+      ],
+      "year_start": 1999
+    },
+    {
+      "actors": [
+        "IN",
+        "PK"
+      ],
+      "checked_date": "2026-12-28",
+      "claim_type": "report",
+      "continent": "Asia",
+      "countries": [
+        "IN",
+        "PK"
+      ],
+      "coverage_tier": 3,
+      "date_label": "Feb-Aug 2019",
+      "entity_type": "state",
+      "era": "dense_live",
+      "freshness": "historical",
+      "id": "rec_crisis_2019",
+      "ledger_kind": "event",
+      "quality": "secondary_timeline",
+      "sectors": [
+        "security_military",
+        "law_governance",
+        "diplomacy_treaties"
+      ],
+      "signal_type": "military_posture",
+      "source_date": "",
+      "source_id": "dailylife_india_pakistan",
+      "summary": "Pulwama attack was followed by Indian air strikes at Balakot and an aerial clash; in August Pakistan downgraded ties after India's Article 370 changes.",
+      "title": "Pulwama, Balakot and Article 370",
+      "universe": "reality_now",
+      "unknowns": [],
+      "year_start": 2019
+    },
+    {
+      "actors": [
+        "IN",
+        "PK"
+      ],
+      "checked_date": "2026-12-28",
+      "claim_type": "report",
+      "continent": "Asia",
+      "countries": [
+        "IN",
+        "PK"
+      ],
+      "coverage_tier": 3,
+      "date_label": "2019",
+      "entity_type": "state",
+      "era": "dense_live",
+      "freshness": "historical",
+      "id": "rec_kartarpur_2019",
+      "ledger_kind": "decision",
+      "quality": "secondary_timeline",
+      "sectors": [
+        "culture_language",
+        "migration",
+        "development_infrastructure"
+      ],
+      "signal_type": "government_decisions",
+      "source_date": "",
+      "source_id": "dailylife_india_pakistan",
+      "summary": "Listed among peace initiatives between the two countries in the checked timeline.",
+      "title": "Kartarpur Corridor",
+      "universe": "reality_now",
+      "unknowns": [
+        "Current operating status not verified in v1"
+      ],
+      "year_start": 2019
+    },
+    {
+      "actors": [
+        "IN",
+        "G20"
+      ],
+      "checked_date": "2026-12-28",
+      "claim_type": "report",
+      "continent": "Asia",
+      "countries": [
+        "IN"
+      ],
+      "coverage_tier": 3,
+      "date_label": "Sep 2023",
+      "entity_type": "global_body",
+      "era": "dense_live",
+      "freshness": "historical",
+      "id": "rec_g20_2023",
+      "ledger_kind": "decision",
+      "quality": "secondary_summary",
+      "sectors": [
+        "diplomacy_treaties",
+        "trade_economy_finance",
+        "climate_environment"
+      ],
+      "signal_type": "summit_talks_announcements",
+      "source_date": "2026-12-28",
+      "source_id": "upsc_groupings",
+      "summary": "Held under India's presidency; the African Union was admitted as a permanent member.",
+      "title": "G20 Leaders' Summit, New Delhi",
+      "universe": "reality_now",
+      "unknowns": [
+        "Summit declaration text and effect chain not yet ingested"
+      ],
+      "year_start": 2023
+    },
+    {
+      "actors": [
+        "IN",
+        "PK"
+      ],
+      "checked_date": "2026-12-28",
+      "claim_type": "official_claim",
+      "continent": "Asia",
+      "countries": [
+        "IN",
+        "PK"
+      ],
+      "coverage_tier": 3,
+      "date_label": "22-23 Apr 2025",
+      "entity_type": "state",
+      "era": "dense_live",
+      "freshness": "primary_statement",
+      "id": "rec_pahalgam_ccs_2025",
+      "ledger_kind": "decision",
+      "quality": "primary_official",
+      "sectors": [
+        "security_military",
+        "diplomacy_treaties",
+        "energy",
+        "migration"
+      ],
+      "signal_type": "government_decisions",
+      "source_date": "2025-04-23",
+      "source_id": "mea_ccs_2025_04_23",
+      "summary": "India MEA: attack killed 25 Indians and one Nepali citizen. CCS held the Indus Waters Treaty in abeyance, closed Attari, cancelled SAARC visa exemptions, expelled defence advisers, cut High Commissions 55 to 30.",
+      "title": "Pahalgam attack and India's CCS measures",
+      "universe": "reality_now",
+      "unknowns": [
+        "Responsibility disputed; Pakistan rejects blame without credible evidence"
+      ],
+      "year_start": 2025
+    },
+    {
+      "actors": [
+        "IN",
+        "PK"
+      ],
+      "checked_date": "2026-12-28",
+      "claim_type": "official_claim",
+      "continent": "Asia",
+      "countries": [
+        "IN",
+        "PK"
+      ],
+      "coverage_tier": 3,
+      "date_label": "6-10 May 2025",
+      "entity_type": "state",
+      "era": "dense_live",
+      "freshness": "primary_statement",
+      "id": "rec_may_2025_strikes",
+      "ledger_kind": "event",
+      "quality": "primary_official_disputed",
+      "sectors": [
+        "security_military"
+      ],
+      "signal_type": "military_posture",
+      "source_date": "",
+      "source_id": "mofa_south_asia",
+      "summary": "India presents Operation Sindoor as strikes on terrorism infrastructure. Pakistan MOFA says India struck inside Pakistan and Azad Jammu and Kashmir on the night of 6-7 May and Pakistan launched Operation Bunyan-um-Marsoos on 10 May. Damage and loss claims are disputed and not asserted here.",
+      "title": "May 2025 strikes and operations",
+      "universe": "reality_now",
+      "unknowns": [
+        "Independent battle-damage assessment not ingested"
+      ],
+      "year_start": 2025
+    },
+    {
+      "actors": [
+        "IN",
+        "PK"
+      ],
+      "checked_date": "2026-12-28",
+      "claim_type": "fact",
+      "continent": "Asia",
+      "countries": [
+        "IN",
+        "PK"
+      ],
+      "coverage_tier": 3,
+      "date_label": "10 May 2025",
+      "entity_type": "state",
+      "era": "dense_live",
+      "freshness": "primary_statement",
+      "id": "rec_ceasefire_2025",
+      "ledger_kind": "decision",
+      "quality": "primary_official",
+      "sectors": [
+        "security_military",
+        "diplomacy_treaties"
+      ],
+      "signal_type": "government_decisions",
+      "source_date": "2025-07-25",
+      "source_id": "mea_ceasefire_2025_07_25",
+      "summary": "Both governments agree a cessation was agreed on 10 May 2025 and DGMOs stayed in contact. They disagree on whether third-party facilitation caused it.",
+      "title": "Cessation of firing agreed",
+      "universe": "reality_now",
+      "unknowns": [
+        "Mediation role disputed"
+      ],
+      "year_start": 2025
+    },
+    {
+      "actors": [
+        "PK",
+        "IN"
+      ],
+      "checked_date": "2026-12-28",
+      "claim_type": "official_claim",
+      "continent": "Asia",
+      "countries": [
+        "PK",
+        "IN"
+      ],
+      "coverage_tier": 3,
+      "date_label": "13-16 May 2025",
+      "entity_type": "state",
+      "era": "dense_live",
+      "freshness": "primary_statement",
+      "id": "rec_pakistan_position_2025",
+      "ledger_kind": "decision",
+      "quality": "primary_official",
+      "sectors": [
+        "diplomacy_treaties",
+        "energy",
+        "law_governance"
+      ],
+      "signal_type": "government_decisions",
+      "source_date": "2025-05-13",
+      "source_id": "mofa_rejects_2025_05_13",
+      "summary": "Pakistan MOFA: committed to ceasefire and de-escalation; rejects Pahalgam blame; calls treaty abeyance illegal; supports Kashmir resolution under UN Security Council resolutions.",
+      "title": "Pakistan position after ceasefire",
+      "universe": "reality_now",
+      "unknowns": [],
+      "year_start": 2025
+    },
+    {
+      "actors": [
+        "IN"
+      ],
+      "checked_date": "2026-12-28",
+      "claim_type": "official_claim",
+      "continent": "Asia",
+      "countries": [
+        "IN"
+      ],
+      "coverage_tier": 3,
+      "date_label": "7 May 2026",
+      "entity_type": "state",
+      "era": "dense_live",
+      "freshness": "primary_statement",
+      "id": "rec_india_position_2026",
+      "ledger_kind": "decision",
+      "quality": "primary_official",
+      "sectors": [
+        "security_military"
+      ],
+      "signal_type": "government_decisions",
+      "source_date": "2026-05-07",
+      "source_id": "mea_operation_sindoor",
+      "summary": "MEA page quotes PM on 7 May 2026 restating resolve to defeat terrorism and destroy its enabling ecosystem.",
+      "title": "India marks one year since Operation Sindoor",
+      "universe": "reality_now",
+      "unknowns": [],
+      "year_start": 2026
+    },
+    {
+      "actors": [
+        "PK",
+        "US",
+        "IN"
+      ],
+      "checked_date": "2026-12-28",
+      "claim_type": "official_claim",
+      "continent": "Asia",
+      "countries": [
+        "PK",
+        "US",
+        "IN"
+      ],
+      "coverage_tier": 3,
+      "date_label": "10 Dec 2026",
+      "entity_type": "state",
+      "era": "dense_live",
+      "fast_effect": false,
+      "freshness": "latest_checked_primary",
+      "id": "rec_pakistan_us_2026",
+      "ledger_kind": "decision",
+      "quality": "primary_official",
+      "sectors": [
+        "diplomacy_treaties",
+        "energy",
+        "security_military"
+      ],
+      "signal_type": "summit_talks_announcements",
+      "source_date": "2026-12-10",
+      "source_id": "mofa_us_consultations_2026_12_10",
+      "summary": "Pakistan MOFA: appreciation for facilitation of the May 2025 ceasefire; India's Indus Waters Treaty measures called unilateral and illegal. Latest primary statement checked for v1.",
+      "title": "Pakistan raises treaty dispute with the US",
+      "universe": "reality_now",
+      "unknowns": [
+        "Anything after 10 Dec 2026 not verified from primary sources in v1"
+      ],
+      "year_start": 2026
+    }
+  ],
+  "sectors": [
+    "security_military",
+    "diplomacy_treaties",
+    "trade_economy_finance",
+    "energy",
+    "climate_environment",
+    "technology_ai_space",
+    "health",
+    "food_agriculture",
+    "migration",
+    "education",
+    "law_governance",
+    "development_infrastructure",
+    "culture_language"
+  ],
+  "signal_taxonomy": [
+    {
+      "description": "Decisions or positions announced at summits, bilateral talks and global-body meetings.",
+      "forecast_horizons_months": [
+        3,
+        6,
+        12,
+        24
+      ],
+      "freshness_rule": "Fresh only in announcement month; then rolls into timeline",
+      "id": "summit_talks_announcements",
+      "label": "Summit / talks announcements",
+      "sectors": [
+        "diplomacy_treaties"
+      ],
+      "source_family": "Official summit declarations, joint statements, foreign-ministry readouts",
+      "update_cadence": "monthly, plus event-driven check"
+    },
+    {
+      "description": "Cabinet, executive and ministry decisions and stated reasons.",
+      "forecast_horizons_months": [
+        3,
+        6,
+        12,
+        24,
+        36
+      ],
+      "freshness_rule": "Fresh in decision month; stale if not re-checked next month",
+      "id": "government_decisions",
+      "label": "Government decisions",
+      "sectors": [
+        "law_governance"
+      ],
+      "source_family": "Official gazettes, ministry statements, government releases",
+      "update_cadence": "monthly"
+    },
+    {
+      "description": "Signing, ratification, suspension, withdrawal, entry into force.",
+      "forecast_horizons_months": [
+        6,
+        12,
+        24,
+        36,
+        60
+      ],
+      "freshness_rule": "Fresh in action month; legal status re-checked monthly",
+      "id": "treaty_actions",
+      "label": "Treaty actions",
+      "sectors": [
+        "diplomacy_treaties",
+        "law_governance"
+      ],
+      "source_family": "Treaty texts, depositary notices, foreign-ministry records",
+      "update_cadence": "monthly"
+    },
+    {
+      "description": "Sanctions, tariffs, export controls, trade deals and restrictions.",
+      "forecast_horizons_months": [
+        3,
+        6,
+        12,
+        24
+      ],
+      "freshness_rule": "Fresh in announcement/effective month, labelled which",
+      "id": "sanctions_trade",
+      "label": "Sanctions / trade",
+      "sectors": [
+        "trade_economy_finance"
+      ],
+      "source_family": "Official sanctions lists, customs/trade notices, treaty texts",
+      "update_cadence": "monthly"
+    },
+    {
+      "description": "Public posture, deployments announced officially, exercises, ceasefire mechanisms. No operational targeting detail.",
+      "forecast_horizons_months": [
+        3,
+        6,
+        12
+      ],
+      "freshness_rule": "Fresh in announcement month; posture claims expire next month unless re-checked",
+      "id": "military_posture",
+      "label": "Military posture (public policy level)",
+      "sectors": [
+        "security_military"
+      ],
+      "source_family": "Defence-ministry statements, official communiques, UCDP conflict data",
+      "update_cadence": "monthly"
+    },
+    {
+      "description": "Budget speeches, allocations, spending and debt decisions.",
+      "forecast_horizons_months": [
+        6,
+        12,
+        24,
+        36
+      ],
+      "freshness_rule": "Fresh in budget month; figures keep vintage date",
+      "id": "budgets",
+      "label": "Budgets",
+      "sectors": [
+        "trade_economy_finance"
+      ],
+      "source_family": "Budget documents, finance-ministry releases, IMF/World Bank series",
+      "update_cadence": "monthly in budget season, else quarterly check"
+    },
+    {
+      "description": "Rate decisions, reserves, currency and financial-stability actions.",
+      "forecast_horizons_months": [
+        3,
+        6,
+        12,
+        24
+      ],
+      "freshness_rule": "Fresh in decision month",
+      "id": "central_bank_finance",
+      "label": "Central bank / finance",
+      "sectors": [
+        "trade_economy_finance"
+      ],
+      "source_family": "Central-bank statements, IMF data, official statistics",
+      "update_cadence": "monthly"
+    },
+    {
+      "description": "Price shocks, supply decisions, export bans, stock releases.",
+      "forecast_horizons_months": [
+        3,
+        6,
+        12
+      ],
+      "freshness_rule": "Fresh only with series month and vintage; never undated",
+      "id": "energy_food_prices",
+      "label": "Energy / food prices",
+      "sectors": [
+        "energy",
+        "food_agriculture"
+      ],
+      "source_family": "FAO/WFP price series, energy agencies, official notices",
+      "update_cadence": "monthly"
+    },
+    {
+      "description": "Extreme weather, disasters, climate policy and pledges.",
+      "forecast_horizons_months": [
+        3,
+        6,
+        12,
+        36,
+        60
+      ],
+      "freshness_rule": "Fresh in event/announcement month; impacts tracked after",
+      "id": "climate_disasters",
+      "label": "Climate / disasters",
+      "sectors": [
+        "climate_environment"
+      ],
+      "source_family": "CHIRPS/NASA data routes, disaster agencies, UNFCCC records",
+      "update_cadence": "monthly, plus event-driven check"
+    },
+    {
+      "description": "Outbreaks, health policy, vaccination and system decisions.",
+      "forecast_horizons_months": [
+        3,
+        6,
+        12,
+        24
+      ],
+      "freshness_rule": "Fresh in report month with report date",
+      "id": "health",
+      "label": "Health",
+      "sectors": [
+        "health"
+      ],
+      "source_family": "WHO and national health-authority statements",
+      "update_cadence": "monthly, plus event-driven check"
+    },
+    {
+      "description": "Border, visa, asylum and displacement signals.",
+      "forecast_horizons_months": [
+        3,
+        6,
+        12,
+        24
+      ],
+      "freshness_rule": "Fresh in series/decision month; counts are detections where so defined",
+      "id": "migration",
+      "label": "Migration",
+      "sectors": [
+        "migration"
+      ],
+      "source_family": "IOM, Frontex/Home Office/CBP-type official series, government notices",
+      "update_cadence": "monthly"
+    },
+    {
+      "description": "AI, chip, telecom, cyber-policy and space decisions/launches.",
+      "forecast_horizons_months": [
+        6,
+        12,
+        24,
+        36,
+        60
+      ],
+      "freshness_rule": "Fresh in announcement month",
+      "id": "technology_ai_space",
+      "label": "Technology / AI / space",
+      "sectors": [
+        "technology_ai_space"
+      ],
+      "source_family": "Official regulator/space-agency statements, laws",
+      "update_cadence": "monthly"
+    },
+    {
+      "description": "Election results, government formation, key appointments.",
+      "forecast_horizons_months": [
+        3,
+        6,
+        12,
+        24
+      ],
+      "freshness_rule": "Fresh in result/appointment month",
+      "id": "elections_appointments",
+      "label": "Elections / appointments",
+      "sectors": [
+        "law_governance"
+      ],
+      "source_family": "Election commissions, official gazettes",
+      "update_cadence": "monthly, plus event-driven check"
+    },
+    {
+      "description": "Court rulings, constitutional changes, legal disputes between states.",
+      "forecast_horizons_months": [
+        6,
+        12,
+        24,
+        36
+      ],
+      "freshness_rule": "Fresh in ruling month; appeal status labelled",
+      "id": "court_legal",
+      "label": "Court / legal",
+      "sectors": [
+        "law_governance"
+      ],
+      "source_family": "Court records, official legal notices",
+      "update_cadence": "monthly"
+    },
+    {
+      "description": "Corridors, ports, dams, energy and transport projects/decisions.",
+      "forecast_horizons_months": [
+        6,
+        12,
+        24,
+        36,
+        60
+      ],
+      "freshness_rule": "Fresh in decision month; completion claims need evidence",
+      "id": "infrastructure",
+      "label": "Infrastructure",
+      "sectors": [
+        "development_infrastructure",
+        "energy"
+      ],
+      "source_family": "Government project notices, lender disclosures",
+      "update_cadence": "monthly"
+    }
+  ],
+  "sources": [
+    {
+      "checked_date": "2026-12-28",
+      "id": "iso3166_alpha2_public_domain",
+      "licence": "Public domain per file header",
+      "name": "ISO 3166 alpha-2 table (system copy)",
+      "reuse": "frame_only",
+      "url": ""
+    },
+    {
+      "checked_date": "2026-12-28",
+      "id": "mea_ccs_2025_04_23",
+      "licence": "Government statement; reuse terms not verified",
+      "name": "India MEA, Foreign Secretary statement on CCS decisions",
+      "reuse": "link_and_summarise_only",
+      "url": "https://www.mea.gov.in/media-briefings?dtl/39442/Statement_by_Foreign_Secretary_on_the_decision_of_the_Cabinet_Committee_on_Security_CCS"
+    },
+    {
+      "checked_date": "2026-12-28",
+      "id": "mea_ceasefire_2025_07_25",
+      "licence": "Government statement; reuse terms not verified",
+      "name": "India MEA answer to Parliament on ceasefire",
+      "reuse": "link_and_summarise_only",
+      "url": "https://www.mea.gov.in/lok-sabha?dtl/39853/QUESTION_NO_922_ROLE_OF_US_IN_INDOPAK_CEASEFIRE"
+    },
+    {
+      "checked_date": "2026-12-28",
+      "id": "mea_operation_sindoor",
+      "licence": "Government statement; reuse terms not verified",
+      "name": "India MEA Operation Sindoor page (includes 7 May 2026 statement)",
+      "reuse": "link_and_summarise_only",
+      "url": "https://www.mea.gov.in:443/operation-sindoor"
+    },
+    {
+      "checked_date": "2026-12-28",
+      "id": "mofa_briefing_2025_05_16",
+      "licence": "Government statement; reuse terms not verified",
+      "name": "Pakistan MOFA weekly media briefing",
+      "reuse": "link_and_summarise_only",
+      "url": "https://mofa.gov.pk/press-releases/transcript-of-the-weekly-media-briefing-by-the-spokesperson-on-friday-16th-may-2025"
+    },
+    {
+      "checked_date": "2026-12-28",
+      "id": "mofa_rejects_2025_05_13",
+      "licence": "Government statement; reuse terms not verified",
+      "name": "Pakistan MOFA statement rejecting Indian PM assertions",
+      "reuse": "link_and_summarise_only",
+      "url": "https://mofa.gov.pk/press-releases/pakistan-rejects-provocative-and-inflammatory-assertions-by-the-indian-prime-minister-2"
+    },
+    {
+      "checked_date": "2026-12-28",
+      "id": "mofa_south_asia",
+      "licence": "Government statement; reuse terms not verified",
+      "name": "Pakistan MOFA South Asia page",
+      "reuse": "link_and_summarise_only",
+      "url": "https://mofa.gov.pk/south-asia"
+    },
+    {
+      "checked_date": "2026-12-28",
+      "id": "mofa_us_consultations_2026_12_10",
+      "licence": "Government statement; reuse terms not verified",
+      "name": "Pakistan MOFA, Bilateral Political Consultations with the US, 10 Dec 2026",
+      "reuse": "link_and_summarise_only",
+      "url": "https://mofa.gov.pk/press-releases/bilateral-political-consultations-between-pakistan-and-the-us"
+    },
+    {
+      "checked_date": "2026-12-28",
+      "id": "indus_compass_pakistan",
+      "licence": "Not verified",
+      "name": "The Indus Compass, history of Pakistan timeline",
+      "reuse": "link_and_summarise_only",
+      "url": "https://www.theinduscompass.com/atlas/pakistan/"
+    },
+    {
+      "checked_date": "2026-12-28",
+      "id": "dailylife_india_pakistan",
+      "licence": "Not verified",
+      "name": "DailyLife.pk, India and Pakistan relations since 1947",
+      "reuse": "link_and_summarise_only",
+      "url": "https://dailylife.pk/history/india-pakistan-relations-explained/"
+    },
+    {
+      "checked_date": "2026-12-28",
+      "id": "upsc_groupings",
+      "licence": "Not verified",
+      "name": "UPSC Notes, India in regional and global groupings (updated 28 Dec 2026)",
+      "reuse": "link_and_summarise_only",
+      "url": "https://upscnotes.co/international-relations/regional-and-global-groupings/india-in-groupings/"
+    }
+  ],
+  "status": "PRIVATE LOCAL FIRST EXAMPLE. Not published. Not a live feed.",
+  "version": "private-first-example-2026-12-28"
+}
