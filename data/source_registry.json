@@ -1,0 +1,1853 @@
+{
+  "checked_date": "2026-12-28",
+  "unit": "source families (organisations/dataset families/patterns), not endpoints",
+  "seed_count": 108,
+  "counts_by_licence_status": {
+    "to_verify": 71,
+    "verified": 37
+  },
+  "counts_by_category": {
+    "un_global": 12,
+    "law_treaties": 4,
+    "migration": 2,
+    "health_food": 5,
+    "energy_climate": 14,
+    "economy_trade": 9,
+    "tech_space": 6,
+    "humanitarian": 3,
+    "groupings": 3,
+    "research": 10,
+    "regional": 13,
+    "conflict": 6,
+    "elections": 2,
+    "portals": 3,
+    "national_pattern": 16
+  },
+  "counting_model": {
+    "frame_entries": 249,
+    "per_country_core_types": 16,
+    "per_country_core_type_ids": [
+      "nat_foreign_ministry",
+      "nat_head_government",
+      "nat_gazette",
+      "nat_parliament",
+      "nat_statistics",
+      "nat_central_bank",
+      "nat_finance_ministry",
+      "nat_defence",
+      "nat_health",
+      "nat_education",
+      "nat_energy",
+      "nat_environment",
+      "nat_interior_migration",
+      "nat_justice_courts",
+      "nat_electoral",
+      "nat_open_data"
+    ],
+    "core_endpoints_estimate": 3984,
+    "core_maths": "249 frame entries x 16 core official source types = 3984 endpoints (pattern estimate; not every entry has every institution)",
+    "scenario_assumptions": {
+      "extra_agencies_per_country": 30,
+      "extra_agencies_endpoints": 7470,
+      "city_feeds": 10000,
+      "university_feeds": 5000,
+      "subnational_feeds": 20000
+    },
+    "scenario_total_endpoints_estimate": 46454,
+    "scenario_maths": "3984 core + 7470 agencies (249x30) + 10000 cities + 5000 universities + 20000 subnational = 46454 endpoints (scenario estimate, assumptions labelled)",
+    "hundred_k_maths": "100,000 endpoints / 249 frame entries = 401.6 endpoints per entry on average; reachable only counting pages/feeds/sub-agencies/cities, never as distinct global databases",
+    "honesty": "Seed registry counts source families. Endpoints/feeds/pages are a different unit from organisations and datasets and must never be inflated into one another. No 10,000 or 100,000 verified-source claim is made."
+  },
+  "pipeline": [
+    "1 Watchlist: registry entries with cadence and licence gate status",
+    "2 Fetch: official API/bulk/RSS first; scrape only where robots and terms allow, rate-limited, identified agent",
+    "3 Licence gate: verified terms archived with date; to_verify sources are link-and-summarise only until cleared",
+    "4 Change detection: hash new items; dedupe by source id + date + title hash",
+    "5 Claim labelling: fact/official_claim/report/inference/forecast/unknown with claim IDs",
+    "6 Fresh panel: this month's decisions with sector and effect chain",
+    "7 Forecast scoring: due 3m/6m/1-5y forecasts scored against baselines",
+    "8 Snapshot seal: SHA-256 manifest; precomputed monthly view + fresh deltas for instant clear view"
+  ],
+  "scraping_rules": [
+    "Official APIs, bulk downloads and RSS before any scraping",
+    "Respect robots.txt, terms of use and rate limits; identify the agent; cache politely",
+    "Link-and-summarise where reuse is restricted; never republish restricted text wholesale",
+    "No paywall or access-control circumvention; no personal data; public policy level only for security sources",
+    "Archive licence/terms snapshot and checked date for every ingested source"
+  ],
+  "entries": [
+    {
+      "id": "un_news",
+      "name": "UN News / UN press releases",
+      "category": "un_global",
+      "scope": "Global",
+      "sectors": [
+        "diplomacy"
+      ],
+      "access_type": "RSS/web",
+      "licence": "UN terms; link-and-summarise",
+      "licence_status": "to_verify",
+      "cadence": "daily",
+      "monthly_role": "Fresh decisions and statements discovery",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "unsc",
+      "name": "UN Security Council documents & sanctions lists",
+      "category": "un_global",
+      "scope": "Global",
+      "sectors": [
+        "security",
+        "sanctions"
+      ],
+      "access_type": "web/bulk lists",
+      "licence": "UN terms; facts link-and-summarise",
+      "licence_status": "to_verify",
+      "cadence": "as issued",
+      "monthly_role": "Sanctions and security decisions",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "unga",
+      "name": "UN General Assembly resolutions & votes",
+      "category": "un_global",
+      "scope": "Global",
+      "sectors": [
+        "diplomacy",
+        "law"
+      ],
+      "access_type": "web/bulk",
+      "licence": "UN terms",
+      "licence_status": "to_verify",
+      "cadence": "session",
+      "monthly_role": "Votes and resolutions ledger",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "un_treaty",
+      "name": "UN Treaty Collection",
+      "category": "law_treaties",
+      "scope": "Global",
+      "sectors": [
+        "law",
+        "diplomacy"
+      ],
+      "access_type": "web",
+      "licence": "UN terms",
+      "licence_status": "to_verify",
+      "cadence": "as deposited",
+      "monthly_role": "Treaty actions: sign/ratify/withdraw",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "un_stats_sdg",
+      "name": "UN Statistics Division / SDG Global Database",
+      "category": "un_global",
+      "scope": "Global",
+      "sectors": [
+        "development",
+        "economy"
+      ],
+      "access_type": "API/bulk",
+      "licence": "UN terms; free use with attribution reported",
+      "licence_status": "to_verify",
+      "cadence": "annual/rolling",
+      "monthly_role": "Indicator backbone",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "un_desa_wpp",
+      "name": "UN DESA World Population Prospects",
+      "category": "un_global",
+      "scope": "Global",
+      "sectors": [
+        "population"
+      ],
+      "access_type": "bulk",
+      "licence": "CC BY 3.0 IGO reported",
+      "licence_status": "verified",
+      "cadence": "biennial",
+      "monthly_role": "Population denominators",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_verified"
+    },
+    {
+      "id": "undp_hdi",
+      "name": "UNDP Human Development data",
+      "category": "un_global",
+      "scope": "Global",
+      "sectors": [
+        "development"
+      ],
+      "access_type": "bulk/API",
+      "licence": "CC BY 3.0 IGO reported",
+      "licence_status": "verified",
+      "cadence": "annual",
+      "monthly_role": "Development indicators",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_verified"
+    },
+    {
+      "id": "unhcr",
+      "name": "UNHCR Refugee Data Finder",
+      "category": "migration",
+      "scope": "Global",
+      "sectors": [
+        "migration"
+      ],
+      "access_type": "API/bulk",
+      "licence": "CC BY 4.0 unless marked otherwise",
+      "licence_status": "verified",
+      "cadence": "annual/rolling",
+      "monthly_role": "Displacement numbers",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_verified"
+    },
+    {
+      "id": "iom",
+      "name": "IOM migration data / Missing Migrants",
+      "category": "migration",
+      "scope": "Global",
+      "sectors": [
+        "migration"
+      ],
+      "access_type": "web/bulk",
+      "licence": "IOM terms",
+      "licence_status": "to_verify",
+      "cadence": "rolling",
+      "monthly_role": "Migration routes and deaths",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "who_gho",
+      "name": "WHO Global Health Observatory",
+      "category": "health_food",
+      "scope": "Global",
+      "sectors": [
+        "health"
+      ],
+      "access_type": "API",
+      "licence": "CC BY 4.0 reported",
+      "licence_status": "verified",
+      "cadence": "rolling",
+      "monthly_role": "Health indicators",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_verified"
+    },
+    {
+      "id": "who_don",
+      "name": "WHO Disease Outbreak News",
+      "category": "health_food",
+      "scope": "Global",
+      "sectors": [
+        "health"
+      ],
+      "access_type": "RSS/web",
+      "licence": "WHO terms; non-commercial reported",
+      "licence_status": "to_verify",
+      "cadence": "as issued",
+      "monthly_role": "Fresh health signals",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "fao_faostat",
+      "name": "FAO FAOSTAT",
+      "category": "health_food",
+      "scope": "Global",
+      "sectors": [
+        "food",
+        "agriculture"
+      ],
+      "access_type": "bulk/API",
+      "licence": "CC BY 4.0 for FAO data reported",
+      "licence_status": "verified",
+      "cadence": "annual/rolling",
+      "monthly_role": "Food and agriculture numbers",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_verified"
+    },
+    {
+      "id": "fao_prices",
+      "name": "FAO Food Price Index",
+      "category": "health_food",
+      "scope": "Global",
+      "sectors": [
+        "food",
+        "prices"
+      ],
+      "access_type": "web/bulk",
+      "licence": "CC BY 4.0 per EARLY-ACT audit; raw not redistributed there",
+      "licence_status": "verified",
+      "cadence": "monthly",
+      "monthly_role": "Monthly food-price signal",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_verified"
+    },
+    {
+      "id": "wfp_hdx",
+      "name": "WFP food prices via HDX",
+      "category": "health_food",
+      "scope": "About 90 countries",
+      "sectors": [
+        "food",
+        "prices"
+      ],
+      "access_type": "bulk via HDX",
+      "licence": "CC BY-IGO per EARLY-ACT audit",
+      "licence_status": "verified",
+      "cadence": "monthly",
+      "monthly_role": "Market price early warning",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_verified"
+    },
+    {
+      "id": "ilo_ilostat",
+      "name": "ILO ILOSTAT",
+      "category": "un_global",
+      "scope": "Global",
+      "sectors": [
+        "labour",
+        "economy"
+      ],
+      "access_type": "API/bulk",
+      "licence": "CC BY 4.0 (data since 2023-05-03 reported)",
+      "licence_status": "verified",
+      "cadence": "rolling",
+      "monthly_role": "Jobs and labour indicators",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_verified"
+    },
+    {
+      "id": "unesco_uis",
+      "name": "UNESCO Institute for Statistics",
+      "category": "un_global",
+      "scope": "Global",
+      "sectors": [
+        "education",
+        "culture"
+      ],
+      "access_type": "API/bulk",
+      "licence": "CC BY-SA 4.0 reported",
+      "licence_status": "verified",
+      "cadence": "annual",
+      "monthly_role": "Education indicators; share-alike kept separate",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_verified"
+    },
+    {
+      "id": "unicef_data",
+      "name": "UNICEF Data",
+      "category": "un_global",
+      "scope": "Global",
+      "sectors": [
+        "health",
+        "education"
+      ],
+      "access_type": "API/bulk",
+      "licence": "UNICEF terms",
+      "licence_status": "to_verify",
+      "cadence": "rolling",
+      "monthly_role": "Child health/education indicators",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "unep",
+      "name": "UNEP environment data",
+      "category": "energy_climate",
+      "scope": "Global",
+      "sectors": [
+        "environment"
+      ],
+      "access_type": "web/API",
+      "licence": "UNEP terms",
+      "licence_status": "to_verify",
+      "cadence": "rolling",
+      "monthly_role": "Environment signals",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "unodc",
+      "name": "UNODC data",
+      "category": "un_global",
+      "scope": "Global",
+      "sectors": [
+        "law",
+        "security"
+      ],
+      "access_type": "web/bulk",
+      "licence": "May copy/distribute with citation reported",
+      "licence_status": "verified",
+      "cadence": "annual",
+      "monthly_role": "Crime and prison indicators",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_verified"
+    },
+    {
+      "id": "unctadstat",
+      "name": "UNCTADstat",
+      "category": "economy_trade",
+      "scope": "Global",
+      "sectors": [
+        "trade",
+        "economy"
+      ],
+      "access_type": "API/bulk",
+      "licence": "CC BY 3.0 IGO reported",
+      "licence_status": "verified",
+      "cadence": "rolling",
+      "monthly_role": "Trade and maritime indicators",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_verified"
+    },
+    {
+      "id": "un_comtrade",
+      "name": "UN Comtrade",
+      "category": "economy_trade",
+      "scope": "Global",
+      "sectors": [
+        "trade"
+      ],
+      "access_type": "API",
+      "licence": "Licence agreement: raw redistribution restricted; transformed free reported",
+      "licence_status": "verified",
+      "cadence": "monthly/annual",
+      "monthly_role": "Bilateral trade; transform, do not re-host raw",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_verified"
+    },
+    {
+      "id": "iaea_pris",
+      "name": "IAEA PRIS reactor database",
+      "category": "energy_climate",
+      "scope": "Global",
+      "sectors": [
+        "energy",
+        "security"
+      ],
+      "access_type": "web",
+      "licence": "IAEA terms",
+      "licence_status": "to_verify",
+      "cadence": "rolling",
+      "monthly_role": "Nuclear capacity signals",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "icao",
+      "name": "ICAO aviation data",
+      "category": "un_global",
+      "scope": "Global",
+      "sectors": [
+        "transport"
+      ],
+      "access_type": "web/API",
+      "licence": "ICAO terms",
+      "licence_status": "to_verify",
+      "cadence": "rolling",
+      "monthly_role": "Aviation signals",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "imo",
+      "name": "IMO maritime data",
+      "category": "un_global",
+      "scope": "Global",
+      "sectors": [
+        "transport",
+        "trade"
+      ],
+      "access_type": "web",
+      "licence": "IMO terms",
+      "licence_status": "to_verify",
+      "cadence": "rolling",
+      "monthly_role": "Shipping signals",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "itu_datahub",
+      "name": "ITU DataHub",
+      "category": "tech_space",
+      "scope": "Global",
+      "sectors": [
+        "technology"
+      ],
+      "access_type": "API/bulk",
+      "licence": "ITU terms; via World Bank CC BY reported",
+      "licence_status": "to_verify",
+      "cadence": "annual",
+      "monthly_role": "Connectivity indicators",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "wmo",
+      "name": "WMO weather/climate data",
+      "category": "energy_climate",
+      "scope": "Global",
+      "sectors": [
+        "climate"
+      ],
+      "access_type": "API/bulk",
+      "licence": "WMO data policy; per-centre terms",
+      "licence_status": "to_verify",
+      "cadence": "daily/monthly",
+      "monthly_role": "Weather and climate signals",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "ocha_reliefweb",
+      "name": "OCHA ReliefWeb",
+      "category": "humanitarian",
+      "scope": "Global",
+      "sectors": [
+        "humanitarian",
+        "disasters"
+      ],
+      "access_type": "API (approved appname) / HDX CSV",
+      "licence": "API terms + source IP; HDX disasters CSV CC BY reported",
+      "licence_status": "verified",
+      "cadence": "daily",
+      "monthly_role": "Fresh humanitarian reports; link-and-summarise",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_verified"
+    },
+    {
+      "id": "ocha_hdx",
+      "name": "OCHA Humanitarian Data Exchange (HDX)",
+      "category": "humanitarian",
+      "scope": "Global",
+      "sectors": [
+        "humanitarian"
+      ],
+      "access_type": "API/bulk (CKAN)",
+      "licence": "Per-dataset licence on HDX",
+      "licence_status": "verified",
+      "cadence": "daily",
+      "monthly_role": "Humanitarian datasets; licence gate per dataset",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_verified"
+    },
+    {
+      "id": "gdacs",
+      "name": "GDACS disaster alerts",
+      "category": "humanitarian",
+      "scope": "Global",
+      "sectors": [
+        "disasters"
+      ],
+      "access_type": "RSS/API",
+      "licence": "GDACS terms with attribution reported",
+      "licence_status": "to_verify",
+      "cadence": "as issued",
+      "monthly_role": "Fresh disaster signals",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "g20",
+      "name": "G20 declarations and documents",
+      "category": "groupings",
+      "scope": "G20 members",
+      "sectors": [
+        "diplomacy",
+        "economy"
+      ],
+      "access_type": "web (rotating presidency site)",
+      "licence": "Presidency terms; link-and-summarise",
+      "licence_status": "to_verify",
+      "cadence": "summit/ministerial",
+      "monthly_role": "Summit decisions ledger",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "g7",
+      "name": "G7 declarations",
+      "category": "groupings",
+      "scope": "G7 members",
+      "sectors": [
+        "diplomacy",
+        "security"
+      ],
+      "access_type": "web",
+      "licence": "Presidency terms",
+      "licence_status": "to_verify",
+      "cadence": "summit",
+      "monthly_role": "Summit decisions ledger",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "g5_brics",
+      "name": "BRICS / G5-style groupings declarations",
+      "category": "groupings",
+      "scope": "Members",
+      "sectors": [
+        "diplomacy",
+        "trade"
+      ],
+      "access_type": "web",
+      "licence": "Presidency terms",
+      "licence_status": "to_verify",
+      "cadence": "summit",
+      "monthly_role": "Grouping decisions ledger",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "imf_data",
+      "name": "IMF Data (WEO, IFS, GFS)",
+      "category": "economy_trade",
+      "scope": "Global",
+      "sectors": [
+        "economy",
+        "finance"
+      ],
+      "access_type": "API/bulk",
+      "licence": "IMF data terms: reuse with attribution; commercial permission; no bulk automated download without permission",
+      "licence_status": "verified",
+      "cadence": "monthly/quarterly",
+      "monthly_role": "Macro indicators via API within terms",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_verified"
+    },
+    {
+      "id": "world_bank_wdi",
+      "name": "World Bank WDI and Data Catalog",
+      "category": "economy_trade",
+      "scope": "Global",
+      "sectors": [
+        "economy",
+        "development"
+      ],
+      "access_type": "API/bulk",
+      "licence": "CC BY 4.0 default; third-party series keep own terms",
+      "licence_status": "verified",
+      "cadence": "rolling",
+      "monthly_role": "Indicator backbone; per-series check",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_verified"
+    },
+    {
+      "id": "world_bank_projects",
+      "name": "World Bank Projects / IATI files",
+      "category": "economy_trade",
+      "scope": "Global",
+      "sectors": [
+        "development"
+      ],
+      "access_type": "API/bulk",
+      "licence": "CC BY 4.0 reported for catalog data",
+      "licence_status": "verified",
+      "cadence": "rolling",
+      "monthly_role": "Development project decisions",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_verified"
+    },
+    {
+      "id": "wto_data",
+      "name": "WTO Data / trade monitoring",
+      "category": "economy_trade",
+      "scope": "Members",
+      "sectors": [
+        "trade"
+      ],
+      "access_type": "API/web",
+      "licence": "WTO terms",
+      "licence_status": "to_verify",
+      "cadence": "rolling",
+      "monthly_role": "Trade measures and disputes",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "bis_stats",
+      "name": "BIS statistics",
+      "category": "economy_trade",
+      "scope": "Global",
+      "sectors": [
+        "finance"
+      ],
+      "access_type": "bulk/API",
+      "licence": "Use/reproduce with source cited, BIS terms",
+      "licence_status": "verified",
+      "cadence": "monthly/quarterly",
+      "monthly_role": "Central-bank and finance signals",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_verified"
+    },
+    {
+      "id": "oecd_data",
+      "name": "OECD Data Explorer",
+      "category": "economy_trade",
+      "scope": "Members/partners",
+      "sectors": [
+        "economy"
+      ],
+      "access_type": "API/bulk",
+      "licence": "OECD terms; reuse clause to re-read at gate",
+      "licence_status": "to_verify",
+      "cadence": "rolling",
+      "monthly_role": "Economy indicators",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "cepii_baci",
+      "name": "CEPII BACI trade",
+      "category": "economy_trade",
+      "scope": "Global",
+      "sectors": [
+        "trade"
+      ],
+      "access_type": "bulk",
+      "licence": "Not stated in doc read; verify",
+      "licence_status": "to_verify",
+      "cadence": "annual, lagged",
+      "monthly_role": "Trade structure history",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "owid",
+      "name": "Our World in Data",
+      "category": "research",
+      "scope": "Global",
+      "sectors": [
+        "multi-sector"
+      ],
+      "access_type": "Grapher CSV/API",
+      "licence": "CC BY for OWID-produced; third-party keep producer licence",
+      "licence_status": "verified",
+      "cadence": "rolling",
+      "monthly_role": "Processed indicators; per-series check",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_verified"
+    },
+    {
+      "id": "maddison",
+      "name": "Maddison Project Database",
+      "category": "research",
+      "scope": "169 countries, year 1-2022",
+      "sectors": [
+        "economy",
+        "history"
+      ],
+      "access_type": "Dataverse bulk",
+      "licence": "CC BY 4.0; cite original papers",
+      "licence_status": "verified",
+      "cadence": "periodic",
+      "monthly_role": "Origins-to-modern economy layer",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_verified"
+    },
+    {
+      "id": "eu_data",
+      "name": "data.europa.eu / EU open data",
+      "category": "regional",
+      "scope": "EU + EFTA/candidates",
+      "sectors": [
+        "multi-sector"
+      ],
+      "access_type": "API/bulk catalogue",
+      "licence": "Per-dataset; Commission reuse generally CC BY 4.0",
+      "licence_status": "verified",
+      "cadence": "daily",
+      "monthly_role": "European datasets; licence gate per dataset",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_verified"
+    },
+    {
+      "id": "eurostat",
+      "name": "Eurostat",
+      "category": "regional",
+      "scope": "EU/EFTA/candidates",
+      "sectors": [
+        "economy",
+        "society"
+      ],
+      "access_type": "API/bulk SDMX",
+      "licence": "CC BY 4.0 editorial; statistical reuse with source; exceptions listed",
+      "licence_status": "verified",
+      "cadence": "rolling",
+      "monthly_role": "European indicators",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_verified"
+    },
+    {
+      "id": "ecb_data",
+      "name": "ECB Data Portal",
+      "category": "regional",
+      "scope": "Euro area",
+      "sectors": [
+        "finance"
+      ],
+      "access_type": "API/bulk",
+      "licence": "ECB terms",
+      "licence_status": "to_verify",
+      "cadence": "daily/monthly",
+      "monthly_role": "Euro finance signals",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "council_eu",
+      "name": "European Council / Council conclusions",
+      "category": "regional",
+      "scope": "EU",
+      "sectors": [
+        "diplomacy",
+        "policy"
+      ],
+      "access_type": "web/RSS",
+      "licence": "EU reuse policy; check per document",
+      "licence_status": "to_verify",
+      "cadence": "as issued",
+      "monthly_role": "EU decisions ledger",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "au",
+      "name": "African Union decisions/communiques",
+      "category": "regional",
+      "scope": "Africa",
+      "sectors": [
+        "diplomacy",
+        "security"
+      ],
+      "access_type": "web",
+      "licence": "AU terms; link-and-summarise",
+      "licence_status": "to_verify",
+      "cadence": "as issued",
+      "monthly_role": "AU decisions ledger",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "asean",
+      "name": "ASEAN statements/declarations",
+      "category": "regional",
+      "scope": "Southeast Asia",
+      "sectors": [
+        "diplomacy",
+        "trade"
+      ],
+      "access_type": "web",
+      "licence": "ASEAN terms",
+      "licence_status": "to_verify",
+      "cadence": "as issued",
+      "monthly_role": "ASEAN decisions ledger",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "gcc",
+      "name": "GCC statements",
+      "category": "regional",
+      "scope": "Gulf",
+      "sectors": [
+        "diplomacy",
+        "energy"
+      ],
+      "access_type": "web",
+      "licence": "GCC terms",
+      "licence_status": "to_verify",
+      "cadence": "as issued",
+      "monthly_role": "GCC decisions ledger",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "oas",
+      "name": "OAS resolutions/data",
+      "category": "regional",
+      "scope": "Americas",
+      "sectors": [
+        "diplomacy",
+        "law"
+      ],
+      "access_type": "web",
+      "licence": "OAS terms",
+      "licence_status": "to_verify",
+      "cadence": "as issued",
+      "monthly_role": "OAS decisions ledger",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "pacific_forum",
+      "name": "Pacific Islands Forum communiques",
+      "category": "regional",
+      "scope": "Pacific",
+      "sectors": [
+        "diplomacy",
+        "climate"
+      ],
+      "access_type": "web",
+      "licence": "Forum terms",
+      "licence_status": "to_verify",
+      "cadence": "as issued",
+      "monthly_role": "Pacific decisions ledger",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "arab_league",
+      "name": "Arab League statements",
+      "category": "regional",
+      "scope": "Arab states",
+      "sectors": [
+        "diplomacy"
+      ],
+      "access_type": "web",
+      "licence": "League terms",
+      "licence_status": "to_verify",
+      "cadence": "as issued",
+      "monthly_role": "Decisions ledger",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "sco",
+      "name": "Shanghai Cooperation Organisation declarations",
+      "category": "regional",
+      "scope": "Members",
+      "sectors": [
+        "security",
+        "diplomacy"
+      ],
+      "access_type": "web",
+      "licence": "SCO terms",
+      "licence_status": "to_verify",
+      "cadence": "summit",
+      "monthly_role": "Decisions ledger",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "nato",
+      "name": "NATO statements/decisions",
+      "category": "regional",
+      "scope": "Members",
+      "sectors": [
+        "security"
+      ],
+      "access_type": "web/RSS",
+      "licence": "NATO terms; link-and-summarise",
+      "licence_status": "to_verify",
+      "cadence": "as issued",
+      "monthly_role": "Alliance decisions ledger",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "osce",
+      "name": "OSCE decisions/reports",
+      "category": "regional",
+      "scope": "Europe/Central Asia",
+      "sectors": [
+        "security",
+        "law"
+      ],
+      "access_type": "web",
+      "licence": "OSCE terms",
+      "licence_status": "to_verify",
+      "cadence": "as issued",
+      "monthly_role": "Decisions and monitoring",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "ucdp",
+      "name": "UCDP armed conflict + GED events",
+      "category": "conflict",
+      "scope": "Global, 1946/1989-now",
+      "sectors": [
+        "security"
+      ],
+      "access_type": "bulk/API (token reported)",
+      "licence": "CC BY 4.0",
+      "licence_status": "verified",
+      "cadence": "annual + candidate monthly",
+      "monthly_role": "Conflict backbone",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_verified"
+    },
+    {
+      "id": "acled",
+      "name": "ACLED political violence events",
+      "category": "conflict",
+      "scope": "Global",
+      "sectors": [
+        "security"
+      ],
+      "access_type": "API with account/key",
+      "licence": "EULA; commercial licence; redistribution restricted",
+      "licence_status": "verified",
+      "cadence": "weekly",
+      "monthly_role": "Restricted: use only within EULA or exclude",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_verified"
+    },
+    {
+      "id": "cow",
+      "name": "Correlates of War",
+      "category": "conflict",
+      "scope": "Global, 1816-now",
+      "sectors": [
+        "security",
+        "history"
+      ],
+      "access_type": "bulk",
+      "licence": "Non-commercial reported; verify per dataset",
+      "licence_status": "verified",
+      "cadence": "periodic",
+      "monthly_role": "State-system history layer",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_verified"
+    },
+    {
+      "id": "sipri",
+      "name": "SIPRI military expenditure / arms transfers",
+      "category": "conflict",
+      "scope": "Global, 1949-now",
+      "sectors": [
+        "security"
+      ],
+      "access_type": "bulk/web",
+      "licence": "Reproduction subject to permission except fair use",
+      "licence_status": "verified",
+      "cadence": "annual",
+      "monthly_role": "Cite/link only unless permission",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_verified"
+    },
+    {
+      "id": "gdelt",
+      "name": "GDELT events/news discovery",
+      "category": "conflict",
+      "scope": "Global, 1979-now",
+      "sectors": [
+        "multi-sector"
+      ],
+      "access_type": "bulk/API",
+      "licence": "Unrestricted with citation and link reported",
+      "licence_status": "verified",
+      "cadence": "15-min/daily",
+      "monthly_role": "Discovery signal only; never fact alone",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_verified"
+    },
+    {
+      "id": "vdem",
+      "name": "V-Dem democracy/governance",
+      "category": "research",
+      "scope": "Global, 1789-now",
+      "sectors": [
+        "governance"
+      ],
+      "access_type": "bulk",
+      "licence": "CC BY-SA 4.0 reported; producer wording inconsistent in one audit",
+      "licence_status": "verified",
+      "cadence": "annual",
+      "monthly_role": "Governance layer; share-alike separate; re-verify at gate",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_verified"
+    },
+    {
+      "id": "ipu_parline",
+      "name": "IPU Parline parliaments",
+      "category": "research",
+      "scope": "Global",
+      "sectors": [
+        "governance"
+      ],
+      "access_type": "API/bulk",
+      "licence": "CC BY-NC-SA 4.0 reported",
+      "licence_status": "verified",
+      "cadence": "rolling",
+      "monthly_role": "Parliament composition; non-commercial",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_verified"
+    },
+    {
+      "id": "transparency_cpi",
+      "name": "Transparency International CPI",
+      "category": "research",
+      "scope": "Global",
+      "sectors": [
+        "governance"
+      ],
+      "access_type": "bulk",
+      "licence": "CC BY 4.0 reported",
+      "licence_status": "verified",
+      "cadence": "annual",
+      "monthly_role": "Corruption perception indicator",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_verified"
+    },
+    {
+      "id": "opensanctions",
+      "name": "OpenSanctions",
+      "category": "conflict",
+      "scope": "Global",
+      "sectors": [
+        "sanctions"
+      ],
+      "access_type": "bulk/API",
+      "licence": "CC BY-NC 4.0 reported for bulk",
+      "licence_status": "verified",
+      "cadence": "daily",
+      "monthly_role": "Sanctions discovery; non-commercial gate",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_verified"
+    },
+    {
+      "id": "iea",
+      "name": "IEA energy data/reports",
+      "category": "energy_climate",
+      "scope": "Global",
+      "sectors": [
+        "energy"
+      ],
+      "access_type": "web/bulk",
+      "licence": "IEA terms; many datasets restricted/paid",
+      "licence_status": "to_verify",
+      "cadence": "monthly",
+      "monthly_role": "Energy signals within terms; link where restricted",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "irena",
+      "name": "IRENA renewable statistics",
+      "category": "energy_climate",
+      "scope": "Global",
+      "sectors": [
+        "energy"
+      ],
+      "access_type": "bulk/web",
+      "licence": "IRENA terms",
+      "licence_status": "to_verify",
+      "cadence": "annual",
+      "monthly_role": "Renewables indicators",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "ember",
+      "name": "Ember electricity data",
+      "category": "energy_climate",
+      "scope": "Global",
+      "sectors": [
+        "energy"
+      ],
+      "access_type": "bulk",
+      "licence": "CC BY 4.0 reported",
+      "licence_status": "verified",
+      "cadence": "monthly/annual",
+      "monthly_role": "Electricity mix signals",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_verified"
+    },
+    {
+      "id": "eia",
+      "name": "US EIA energy data",
+      "category": "energy_climate",
+      "scope": "US + international",
+      "sectors": [
+        "energy"
+      ],
+      "access_type": "API/bulk",
+      "licence": "Public domain (US government) reported",
+      "licence_status": "verified",
+      "cadence": "daily/monthly",
+      "monthly_role": "Energy prices and stocks",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_verified"
+    },
+    {
+      "id": "noaa",
+      "name": "NOAA climate/weather data",
+      "category": "energy_climate",
+      "scope": "Global",
+      "sectors": [
+        "climate"
+      ],
+      "access_type": "API/bulk",
+      "licence": "Public domain (US government) reported",
+      "licence_status": "verified",
+      "cadence": "daily/monthly",
+      "monthly_role": "Climate signals",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_verified"
+    },
+    {
+      "id": "nasa_earthdata",
+      "name": "NASA Earthdata / POWER",
+      "category": "energy_climate",
+      "scope": "Global",
+      "sectors": [
+        "climate",
+        "space"
+      ],
+      "access_type": "API/bulk",
+      "licence": "Open data; per-collection terms",
+      "licence_status": "to_verify",
+      "cadence": "daily",
+      "monthly_role": "Earth observation signals",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "copernicus",
+      "name": "Copernicus (C3S/CAMS/Sentinel)",
+      "category": "energy_climate",
+      "scope": "Global/Europe",
+      "sectors": [
+        "climate"
+      ],
+      "access_type": "API/bulk",
+      "licence": "Free, full and open with attribution (EU regulation/ECMWF terms)",
+      "licence_status": "verified",
+      "cadence": "daily/monthly",
+      "monthly_role": "Climate and land signals",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_verified"
+    },
+    {
+      "id": "chirps",
+      "name": "CHIRPS rainfall",
+      "category": "energy_climate",
+      "scope": "60S-60N, 1981-now",
+      "sectors": [
+        "climate",
+        "food"
+      ],
+      "access_type": "bulk",
+      "licence": "CC0 per EARLY-ACT audit",
+      "licence_status": "verified",
+      "cadence": "monthly",
+      "monthly_role": "Rainfall early warning",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_verified"
+    },
+    {
+      "id": "global_carbon",
+      "name": "Global Carbon Project",
+      "category": "energy_climate",
+      "scope": "Global",
+      "sectors": [
+        "climate"
+      ],
+      "access_type": "bulk",
+      "licence": "Per-dataset terms",
+      "licence_status": "to_verify",
+      "cadence": "annual",
+      "monthly_role": "Emissions indicators",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "usgs",
+      "name": "USGS earthquake/geology data",
+      "category": "energy_climate",
+      "scope": "Global",
+      "sectors": [
+        "disasters"
+      ],
+      "access_type": "API/bulk",
+      "licence": "Public domain reported; verify per product",
+      "licence_status": "to_verify",
+      "cadence": "daily",
+      "monthly_role": "Earthquake signals",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "openaq",
+      "name": "OpenAQ air quality",
+      "category": "energy_climate",
+      "scope": "Global stations",
+      "sectors": [
+        "environment",
+        "health"
+      ],
+      "access_type": "API",
+      "licence": "Per-source licences aggregated",
+      "licence_status": "to_verify",
+      "cadence": "hourly/daily",
+      "monthly_role": "Air-quality signals; licence per station source",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "icj",
+      "name": "ICJ cases/judgments",
+      "category": "law_treaties",
+      "scope": "Global",
+      "sectors": [
+        "law"
+      ],
+      "access_type": "web",
+      "licence": "ICJ terms; link-and-summarise",
+      "licence_status": "to_verify",
+      "cadence": "as issued",
+      "monthly_role": "Court decisions ledger",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "icc",
+      "name": "ICC cases/decisions",
+      "category": "law_treaties",
+      "scope": "States parties",
+      "sectors": [
+        "law"
+      ],
+      "access_type": "web",
+      "licence": "ICC terms",
+      "licence_status": "to_verify",
+      "cadence": "as issued",
+      "monthly_role": "Court decisions ledger",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "wto_disputes",
+      "name": "WTO dispute settlement",
+      "category": "law_treaties",
+      "scope": "Members",
+      "sectors": [
+        "trade",
+        "law"
+      ],
+      "access_type": "web",
+      "licence": "WTO terms",
+      "licence_status": "to_verify",
+      "cadence": "as issued",
+      "monthly_role": "Trade dispute decisions",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "idea_elections",
+      "name": "International IDEA electoral data",
+      "category": "elections",
+      "scope": "Global",
+      "sectors": [
+        "governance"
+      ],
+      "access_type": "bulk/web",
+      "licence": "IDEA terms",
+      "licence_status": "to_verify",
+      "cadence": "rolling",
+      "monthly_role": "Election calendar/results context",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "ifes_electionguide",
+      "name": "IFES ElectionGuide",
+      "category": "elections",
+      "scope": "Global",
+      "sectors": [
+        "governance"
+      ],
+      "access_type": "web",
+      "licence": "IFES terms",
+      "licence_status": "to_verify",
+      "cadence": "rolling",
+      "monthly_role": "Election dates discovery",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "itu_ai",
+      "name": "ITU AI for Good / AI governance trackers",
+      "category": "tech_space",
+      "scope": "Global",
+      "sectors": [
+        "technology",
+        "ai"
+      ],
+      "access_type": "web",
+      "licence": "ITU terms",
+      "licence_status": "to_verify",
+      "cadence": "rolling",
+      "monthly_role": "AI policy signals",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "oecd_ai",
+      "name": "OECD AI Policy Observatory",
+      "category": "tech_space",
+      "scope": "Global",
+      "sectors": [
+        "ai",
+        "policy"
+      ],
+      "access_type": "web/API",
+      "licence": "OECD terms",
+      "licence_status": "to_verify",
+      "cadence": "rolling",
+      "monthly_role": "AI policy decisions",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "unesco_ai",
+      "name": "UNESCO AI ethics / readiness",
+      "category": "tech_space",
+      "scope": "Global",
+      "sectors": [
+        "ai",
+        "policy"
+      ],
+      "access_type": "web",
+      "licence": "UNESCO terms",
+      "licence_status": "to_verify",
+      "cadence": "rolling",
+      "monthly_role": "AI policy signals",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "esa",
+      "name": "ESA space data/missions",
+      "category": "tech_space",
+      "scope": "Europe/global",
+      "sectors": [
+        "space"
+      ],
+      "access_type": "API/web",
+      "licence": "ESA terms per product",
+      "licence_status": "to_verify",
+      "cadence": "rolling",
+      "monthly_role": "Space signals",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "cneos",
+      "name": "NASA CNEOS / space objects",
+      "category": "tech_space",
+      "scope": "Global",
+      "sectors": [
+        "space"
+      ],
+      "access_type": "API",
+      "licence": "NASA open data terms",
+      "licence_status": "to_verify",
+      "cadence": "daily",
+      "monthly_role": "Near-Earth object signals",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "openalex",
+      "name": "OpenAlex research graph",
+      "category": "research",
+      "scope": "Global",
+      "sectors": [
+        "research"
+      ],
+      "access_type": "API/bulk",
+      "licence": "CC0 reported; verify at gate",
+      "licence_status": "to_verify",
+      "cadence": "daily",
+      "monthly_role": "Research output signals",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "crossref",
+      "name": "Crossref metadata",
+      "category": "research",
+      "scope": "Global",
+      "sectors": [
+        "research"
+      ],
+      "access_type": "API/bulk",
+      "licence": "Metadata reuse terms",
+      "licence_status": "to_verify",
+      "cadence": "daily",
+      "monthly_role": "Publication signals",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "dataverse",
+      "name": "Harvard Dataverse / research repositories",
+      "category": "research",
+      "scope": "Global",
+      "sectors": [
+        "research"
+      ],
+      "access_type": "API/bulk",
+      "licence": "Per-dataset licence",
+      "licence_status": "to_verify",
+      "cadence": "rolling",
+      "monthly_role": "Research datasets; licence gate per dataset",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "natural_earth",
+      "name": "Natural Earth geography",
+      "category": "research",
+      "scope": "Global",
+      "sectors": [
+        "geography"
+      ],
+      "access_type": "bulk",
+      "licence": "Public domain reported",
+      "licence_status": "verified",
+      "cadence": "periodic",
+      "monthly_role": "Map frame",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_verified"
+    },
+    {
+      "id": "osm",
+      "name": "OpenStreetMap",
+      "category": "research",
+      "scope": "Global",
+      "sectors": [
+        "geography",
+        "infrastructure"
+      ],
+      "access_type": "bulk/API",
+      "licence": "ODbL; attribution and share-alike for derived databases",
+      "licence_status": "to_verify",
+      "cadence": "daily",
+      "monthly_role": "Infrastructure geography; ODbL gate",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "ckan_portals",
+      "name": "National CKAN open-data portals (pattern)",
+      "category": "portals",
+      "scope": "Per country",
+      "sectors": [
+        "multi-sector"
+      ],
+      "access_type": "API (CKAN)",
+      "licence": "Per-dataset licence in portal metadata",
+      "licence_status": "to_verify",
+      "cadence": "daily",
+      "monthly_role": "Discovery of national datasets",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "data_gov_pattern",
+      "name": "National open data portals, non-CKAN (pattern)",
+      "category": "portals",
+      "scope": "Per country",
+      "sectors": [
+        "multi-sector"
+      ],
+      "access_type": "API/web",
+      "licence": "Per-dataset licence",
+      "licence_status": "to_verify",
+      "cadence": "daily",
+      "monthly_role": "Discovery of national datasets",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "iati",
+      "name": "IATI aid/development activity data",
+      "category": "portals",
+      "scope": "Global",
+      "sectors": [
+        "development"
+      ],
+      "access_type": "API/bulk",
+      "licence": "Per-publisher licence",
+      "licence_status": "to_verify",
+      "cadence": "daily",
+      "monthly_role": "Aid decisions and flows",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "nat_foreign_ministry",
+      "name": "Foreign ministry statements (per-country pattern)",
+      "category": "national_pattern",
+      "scope": "249 frame entries",
+      "sectors": [
+        "diplomacy"
+      ],
+      "access_type": "RSS/web; scrape only where terms/robots allow",
+      "licence": "Per-country terms; link-and-summarise default",
+      "licence_status": "to_verify",
+      "cadence": "daily/monthly check",
+      "monthly_role": "Each government's stated position",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "nat_head_government",
+      "name": "Head of government / presidency (pattern)",
+      "category": "national_pattern",
+      "scope": "249 frame entries",
+      "sectors": [
+        "policy"
+      ],
+      "access_type": "RSS/web",
+      "licence": "Per-country terms",
+      "licence_status": "to_verify",
+      "cadence": "daily/monthly check",
+      "monthly_role": "Executive decisions",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "nat_gazette",
+      "name": "Official gazette / legal journal (pattern)",
+      "category": "national_pattern",
+      "scope": "249 frame entries",
+      "sectors": [
+        "law",
+        "policy"
+      ],
+      "access_type": "web/bulk where offered",
+      "licence": "Per-country terms; law text rules vary",
+      "licence_status": "to_verify",
+      "cadence": "daily/monthly check",
+      "monthly_role": "Laws and decrees as enacted",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "nat_parliament",
+      "name": "Parliament bills/votes (pattern)",
+      "category": "national_pattern",
+      "scope": "249 frame entries",
+      "sectors": [
+        "law",
+        "governance"
+      ],
+      "access_type": "API/web",
+      "licence": "Per-parliament terms",
+      "licence_status": "to_verify",
+      "cadence": "session/monthly",
+      "monthly_role": "Bills, votes, questions",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "nat_statistics",
+      "name": "National statistics office (pattern)",
+      "category": "national_pattern",
+      "scope": "249 frame entries",
+      "sectors": [
+        "economy",
+        "society"
+      ],
+      "access_type": "API/bulk/SDMX",
+      "licence": "Per-office licence; many CC BY/OGL-like",
+      "licence_status": "to_verify",
+      "cadence": "monthly",
+      "monthly_role": "National indicators",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "nat_central_bank",
+      "name": "Central bank (pattern)",
+      "category": "national_pattern",
+      "scope": "249 frame entries",
+      "sectors": [
+        "finance"
+      ],
+      "access_type": "API/RSS/web",
+      "licence": "Per-bank terms",
+      "licence_status": "to_verify",
+      "cadence": "monthly",
+      "monthly_role": "Rates, reserves, decisions",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "nat_finance_ministry",
+      "name": "Finance ministry / budget (pattern)",
+      "category": "national_pattern",
+      "scope": "249 frame entries",
+      "sectors": [
+        "economy",
+        "budgets"
+      ],
+      "access_type": "web/bulk",
+      "licence": "Per-country terms",
+      "licence_status": "to_verify",
+      "cadence": "budget cycle/monthly",
+      "monthly_role": "Budgets and fiscal decisions",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "nat_defence",
+      "name": "Defence ministry public statements (pattern)",
+      "category": "national_pattern",
+      "scope": "249 frame entries",
+      "sectors": [
+        "security"
+      ],
+      "access_type": "RSS/web",
+      "licence": "Per-country terms; public policy level only",
+      "licence_status": "to_verify",
+      "cadence": "monthly check",
+      "monthly_role": "Posture statements; no operational detail",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "nat_health",
+      "name": "Health ministry / public health agency (pattern)",
+      "category": "national_pattern",
+      "scope": "249 frame entries",
+      "sectors": [
+        "health"
+      ],
+      "access_type": "API/RSS/web",
+      "licence": "Per-country terms",
+      "licence_status": "to_verify",
+      "cadence": "monthly",
+      "monthly_role": "Health decisions and outbreaks",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "nat_education",
+      "name": "Education ministry (pattern)",
+      "category": "national_pattern",
+      "scope": "249 frame entries",
+      "sectors": [
+        "education"
+      ],
+      "access_type": "web/bulk",
+      "licence": "Per-country terms",
+      "licence_status": "to_verify",
+      "cadence": "termly/monthly",
+      "monthly_role": "Education policy decisions",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "nat_energy",
+      "name": "Energy ministry/regulator (pattern)",
+      "category": "national_pattern",
+      "scope": "249 frame entries",
+      "sectors": [
+        "energy"
+      ],
+      "access_type": "API/web",
+      "licence": "Per-country terms",
+      "licence_status": "to_verify",
+      "cadence": "monthly",
+      "monthly_role": "Energy decisions and prices",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "nat_environment",
+      "name": "Environment ministry/met office (pattern)",
+      "category": "national_pattern",
+      "scope": "249 frame entries",
+      "sectors": [
+        "climate",
+        "environment"
+      ],
+      "access_type": "API/RSS/web",
+      "licence": "Per-country terms",
+      "licence_status": "to_verify",
+      "cadence": "monthly",
+      "monthly_role": "Climate/environment decisions and warnings",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "nat_interior_migration",
+      "name": "Interior/migration authority (pattern)",
+      "category": "national_pattern",
+      "scope": "249 frame entries",
+      "sectors": [
+        "migration",
+        "security"
+      ],
+      "access_type": "web/bulk",
+      "licence": "Per-country terms",
+      "licence_status": "to_verify",
+      "cadence": "monthly",
+      "monthly_role": "Migration/border decisions and counts",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "nat_justice_courts",
+      "name": "Justice ministry / apex court (pattern)",
+      "category": "national_pattern",
+      "scope": "249 frame entries",
+      "sectors": [
+        "law"
+      ],
+      "access_type": "web",
+      "licence": "Per-court terms",
+      "licence_status": "to_verify",
+      "cadence": "monthly",
+      "monthly_role": "Major judgments",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "nat_electoral",
+      "name": "Electoral commission (pattern)",
+      "category": "national_pattern",
+      "scope": "249 frame entries",
+      "sectors": [
+        "governance"
+      ],
+      "access_type": "web/bulk",
+      "licence": "Per-commission terms",
+      "licence_status": "to_verify",
+      "cadence": "election cycle",
+      "monthly_role": "Elections and results",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    },
+    {
+      "id": "nat_open_data",
+      "name": "National open data portal (pattern)",
+      "category": "national_pattern",
+      "scope": "249 frame entries",
+      "sectors": [
+        "multi-sector"
+      ],
+      "access_type": "API",
+      "licence": "Per-dataset licence",
+      "licence_status": "to_verify",
+      "cadence": "daily/monthly",
+      "monthly_role": "Dataset discovery per country",
+      "checked_date": "2026-12-28",
+      "ingestion_gate": "licence_to_verify_before_ingestion"
+    }
+  ]
+}

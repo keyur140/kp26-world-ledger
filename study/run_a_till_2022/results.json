@@ -1,0 +1,2473 @@
+{
+  "author": "KEYUR SHAILESHKUMAR PATEL",
+  "run": "A_till_2022",
+  "label": "exploratory_not_confirmatory",
+  "protocol_sha256": "503a3af13b27f584c80b52f7084475b886078ad90fcf04bb5afd2c283e54df4f",
+  "cutoff_year": 2022,
+  "coverage": {
+    "max_year": 2022,
+    "economies": 217,
+    "entities_total": 296,
+    "series": 12,
+    "values_present_economies": 92951,
+    "possible_cells_economies": 164052,
+    "missing_pct_economies": 43.34,
+    "per_series": {
+      "NY.GDP.PCAP.CD": {
+        "sector": "economy",
+        "values_present": 11174,
+        "possible_cells": 13671,
+        "missing_pct": 18.26,
+        "latest_year_present": 2022
+      },
+      "NY.GDP.MKTP.KD.ZG": {
+        "sector": "economy",
+        "values_present": 10818,
+        "possible_cells": 13671,
+        "missing_pct": 20.87,
+        "latest_year_present": 2022
+      },
+      "NY.GNP.PCAP.CD": {
+        "sector": "economy",
+        "values_present": 10043,
+        "possible_cells": 13671,
+        "missing_pct": 26.54,
+        "latest_year_present": 2022
+      },
+      "NE.TRD.GNFS.ZS": {
+        "sector": "trade",
+        "values_present": 8517,
+        "possible_cells": 13671,
+        "missing_pct": 37.7,
+        "latest_year_present": 2022
+      },
+      "NE.EXP.GNFS.ZS": {
+        "sector": "trade",
+        "values_present": 8517,
+        "possible_cells": 13671,
+        "missing_pct": 37.7,
+        "latest_year_present": 2022
+      },
+      "NE.IMP.GNFS.ZS": {
+        "sector": "trade",
+        "values_present": 8526,
+        "possible_cells": 13671,
+        "missing_pct": 37.63,
+        "latest_year_present": 2022
+      },
+      "NV.AGR.TOTL.ZS": {
+        "sector": "sector_structure",
+        "values_present": 8559,
+        "possible_cells": 13671,
+        "missing_pct": 37.39,
+        "latest_year_present": 2022
+      },
+      "NV.IND.MANF.ZS": {
+        "sector": "sector_structure",
+        "values_present": 7708,
+        "possible_cells": 13671,
+        "missing_pct": 43.62,
+        "latest_year_present": 2022
+      },
+      "NV.SRV.TOTL.ZS": {
+        "sector": "sector_structure",
+        "values_present": 8084,
+        "possible_cells": 13671,
+        "missing_pct": 40.87,
+        "latest_year_present": 2022
+      },
+      "EG.ELC.ACCS.ZS": {
+        "sector": "energy_access",
+        "values_present": 6317,
+        "possible_cells": 13671,
+        "missing_pct": 53.79,
+        "latest_year_present": 2022
+      },
+      "SI.POV.DDAY": {
+        "sector": "poverty_inequality",
+        "values_present": 2344,
+        "possible_cells": 13671,
+        "missing_pct": 82.85,
+        "latest_year_present": 2022
+      },
+      "SI.POV.GINI": {
+        "sector": "poverty_inequality",
+        "values_present": 2344,
+        "possible_cells": 13671,
+        "missing_pct": 82.85,
+        "latest_year_present": 2022
+      }
+    },
+    "per_continent": {
+      "North America": {
+        "economies": 34,
+        "values": 12954,
+        "possible": 25704,
+        "coverage_pct": 50.4
+      },
+      "Asia": {
+        "economies": 50,
+        "values": 21838,
+        "possible": 37800,
+        "coverage_pct": 57.77
+      },
+      "Africa": {
+        "economies": 54,
+        "values": 25101,
+        "possible": 40824,
+        "coverage_pct": 61.49
+      },
+      "Europe": {
+        "economies": 46,
+        "values": 19040,
+        "possible": 34776,
+        "coverage_pct": 54.75
+      },
+      "South America": {
+        "economies": 12,
+        "values": 7127,
+        "possible": 9072,
+        "coverage_pct": 78.56
+      },
+      "Oceania": {
+        "economies": 19,
+        "values": 6624,
+        "possible": 14364,
+        "coverage_pct": 46.12
+      },
+      "Unjoined": {
+        "economies": 2,
+        "values": 267,
+        "possible": 1512,
+        "coverage_pct": 17.66
+      }
+    }
+  },
+  "correlations_2022": [
+    {
+      "series_a": "NY.GDP.PCAP.CD",
+      "series_b": "NY.GNP.PCAP.CD",
+      "pearson_r": 0.9815,
+      "n_countries": 201,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.TRD.GNFS.ZS",
+      "series_b": "NE.EXP.GNFS.ZS",
+      "pearson_r": 0.9587,
+      "n_countries": 183,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.TRD.GNFS.ZS",
+      "series_b": "NE.IMP.GNFS.ZS",
+      "pearson_r": 0.946,
+      "n_countries": 183,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "EG.ELC.ACCS.ZS",
+      "series_b": "SI.POV.DDAY",
+      "pearson_r": -0.8617,
+      "n_countries": 72,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.EXP.GNFS.ZS",
+      "series_b": "NE.IMP.GNFS.ZS",
+      "pearson_r": 0.8148,
+      "n_countries": 183,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NV.AGR.TOTL.ZS",
+      "series_b": "EG.ELC.ACCS.ZS",
+      "pearson_r": -0.6616,
+      "n_countries": 196,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NV.AGR.TOTL.ZS",
+      "series_b": "NV.SRV.TOTL.ZS",
+      "pearson_r": -0.5368,
+      "n_countries": 197,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GNP.PCAP.CD",
+      "series_b": "NV.AGR.TOTL.ZS",
+      "pearson_r": -0.5279,
+      "n_countries": 193,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NV.AGR.TOTL.ZS",
+      "series_b": "SI.POV.DDAY",
+      "pearson_r": 0.5139,
+      "n_countries": 73,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GNP.PCAP.CD",
+      "series_b": "NV.SRV.TOTL.ZS",
+      "pearson_r": 0.5116,
+      "n_countries": 194,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.EXP.GNFS.ZS",
+      "series_b": "NV.AGR.TOTL.ZS",
+      "pearson_r": -0.5024,
+      "n_countries": 173,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.PCAP.CD",
+      "series_b": "NE.EXP.GNFS.ZS",
+      "pearson_r": 0.4989,
+      "n_countries": 182,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.PCAP.CD",
+      "series_b": "NV.AGR.TOTL.ZS",
+      "pearson_r": -0.4944,
+      "n_countries": 196,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.PCAP.CD",
+      "series_b": "NV.SRV.TOTL.ZS",
+      "pearson_r": 0.4639,
+      "n_countries": 198,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GNP.PCAP.CD",
+      "series_b": "NE.EXP.GNFS.ZS",
+      "pearson_r": 0.4546,
+      "n_countries": 177,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.IMP.GNFS.ZS",
+      "series_b": "NV.SRV.TOTL.ZS",
+      "pearson_r": 0.4375,
+      "n_countries": 174,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NV.SRV.TOTL.ZS",
+      "series_b": "EG.ELC.ACCS.ZS",
+      "pearson_r": 0.4358,
+      "n_countries": 198,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.TRD.GNFS.ZS",
+      "series_b": "NV.AGR.TOTL.ZS",
+      "pearson_r": -0.43,
+      "n_countries": 173,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.PCAP.CD",
+      "series_b": "NE.TRD.GNFS.ZS",
+      "pearson_r": 0.4159,
+      "n_countries": 182,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "SI.POV.DDAY",
+      "series_b": "SI.POV.GINI",
+      "pearson_r": 0.3922,
+      "n_countries": 73,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.TRD.GNFS.ZS",
+      "series_b": "NV.SRV.TOTL.ZS",
+      "pearson_r": 0.3902,
+      "n_countries": 174,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GNP.PCAP.CD",
+      "series_b": "EG.ELC.ACCS.ZS",
+      "pearson_r": 0.3811,
+      "n_countries": 200,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GNP.PCAP.CD",
+      "series_b": "NE.TRD.GNFS.ZS",
+      "pearson_r": 0.3713,
+      "n_countries": 177,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NV.SRV.TOTL.ZS",
+      "series_b": "SI.POV.DDAY",
+      "pearson_r": -0.3501,
+      "n_countries": 73,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.IMP.GNFS.ZS",
+      "series_b": "SI.POV.GINI",
+      "pearson_r": -0.3329,
+      "n_countries": 71,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.PCAP.CD",
+      "series_b": "EG.ELC.ACCS.ZS",
+      "pearson_r": 0.3314,
+      "n_countries": 207,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.EXP.GNFS.ZS",
+      "series_b": "NV.SRV.TOTL.ZS",
+      "pearson_r": 0.3179,
+      "n_countries": 174,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.TRD.GNFS.ZS",
+      "series_b": "SI.POV.GINI",
+      "pearson_r": -0.3167,
+      "n_countries": 71,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GNP.PCAP.CD",
+      "series_b": "SI.POV.DDAY",
+      "pearson_r": -0.3109,
+      "n_countries": 73,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.IMP.GNFS.ZS",
+      "series_b": "NV.AGR.TOTL.ZS",
+      "pearson_r": -0.3075,
+      "n_countries": 173,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NV.IND.MANF.ZS",
+      "series_b": "NV.SRV.TOTL.ZS",
+      "pearson_r": -0.2946,
+      "n_countries": 188,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.PCAP.CD",
+      "series_b": "SI.POV.DDAY",
+      "pearson_r": -0.2913,
+      "n_countries": 73,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GNP.PCAP.CD",
+      "series_b": "SI.POV.GINI",
+      "pearson_r": -0.2881,
+      "n_countries": 73,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.EXP.GNFS.ZS",
+      "series_b": "SI.POV.GINI",
+      "pearson_r": -0.2847,
+      "n_countries": 71,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "EG.ELC.ACCS.ZS",
+      "series_b": "SI.POV.GINI",
+      "pearson_r": -0.2817,
+      "n_countries": 72,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.PCAP.CD",
+      "series_b": "NE.IMP.GNFS.ZS",
+      "pearson_r": 0.2792,
+      "n_countries": 182,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.EXP.GNFS.ZS",
+      "series_b": "EG.ELC.ACCS.ZS",
+      "pearson_r": 0.2684,
+      "n_countries": 181,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.TRD.GNFS.ZS",
+      "series_b": "EG.ELC.ACCS.ZS",
+      "pearson_r": 0.2682,
+      "n_countries": 181,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.PCAP.CD",
+      "series_b": "SI.POV.GINI",
+      "pearson_r": -0.2677,
+      "n_countries": 73,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NV.IND.MANF.ZS",
+      "series_b": "SI.POV.DDAY",
+      "pearson_r": -0.2501,
+      "n_countries": 70,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.IMP.GNFS.ZS",
+      "series_b": "EG.ELC.ACCS.ZS",
+      "pearson_r": 0.2413,
+      "n_countries": 181,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GNP.PCAP.CD",
+      "series_b": "NE.IMP.GNFS.ZS",
+      "pearson_r": 0.2404,
+      "n_countries": 177,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.EXP.GNFS.ZS",
+      "series_b": "SI.POV.DDAY",
+      "pearson_r": -0.1756,
+      "n_countries": 71,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.TRD.GNFS.ZS",
+      "series_b": "SI.POV.DDAY",
+      "pearson_r": -0.1575,
+      "n_countries": 71,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NV.AGR.TOTL.ZS",
+      "series_b": "NV.IND.MANF.ZS",
+      "pearson_r": -0.1332,
+      "n_countries": 187,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.EXP.GNFS.ZS",
+      "series_b": "NV.IND.MANF.ZS",
+      "pearson_r": 0.129,
+      "n_countries": 165,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.IMP.GNFS.ZS",
+      "series_b": "SI.POV.DDAY",
+      "pearson_r": -0.1276,
+      "n_countries": 71,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NV.IND.MANF.ZS",
+      "series_b": "EG.ELC.ACCS.ZS",
+      "pearson_r": 0.1208,
+      "n_countries": 187,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.MKTP.KD.ZG",
+      "series_b": "NV.IND.MANF.ZS",
+      "pearson_r": -0.094,
+      "n_countries": 187,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.MKTP.KD.ZG",
+      "series_b": "NV.SRV.TOTL.ZS",
+      "pearson_r": -0.0881,
+      "n_countries": 198,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.TRD.GNFS.ZS",
+      "series_b": "NV.IND.MANF.ZS",
+      "pearson_r": 0.0696,
+      "n_countries": 165,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NV.SRV.TOTL.ZS",
+      "series_b": "SI.POV.GINI",
+      "pearson_r": -0.0686,
+      "n_countries": 73,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.PCAP.CD",
+      "series_b": "NV.IND.MANF.ZS",
+      "pearson_r": 0.0679,
+      "n_countries": 187,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.MKTP.KD.ZG",
+      "series_b": "NE.IMP.GNFS.ZS",
+      "pearson_r": -0.066,
+      "n_countries": 183,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.MKTP.KD.ZG",
+      "series_b": "SI.POV.DDAY",
+      "pearson_r": 0.0558,
+      "n_countries": 73,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.MKTP.KD.ZG",
+      "series_b": "NV.AGR.TOTL.ZS",
+      "pearson_r": -0.0546,
+      "n_countries": 196,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.MKTP.KD.ZG",
+      "series_b": "NE.TRD.GNFS.ZS",
+      "pearson_r": -0.0534,
+      "n_countries": 183,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.PCAP.CD",
+      "series_b": "NY.GDP.MKTP.KD.ZG",
+      "pearson_r": 0.0468,
+      "n_countries": 208,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NV.IND.MANF.ZS",
+      "series_b": "SI.POV.GINI",
+      "pearson_r": -0.0425,
+      "n_countries": 70,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.MKTP.KD.ZG",
+      "series_b": "NE.EXP.GNFS.ZS",
+      "pearson_r": -0.0375,
+      "n_countries": 183,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GNP.PCAP.CD",
+      "series_b": "NV.IND.MANF.ZS",
+      "pearson_r": -0.0292,
+      "n_countries": 184,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.MKTP.KD.ZG",
+      "series_b": "SI.POV.GINI",
+      "pearson_r": 0.0255,
+      "n_countries": 73,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NV.AGR.TOTL.ZS",
+      "series_b": "SI.POV.GINI",
+      "pearson_r": 0.0066,
+      "n_countries": 73,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.MKTP.KD.ZG",
+      "series_b": "EG.ELC.ACCS.ZS",
+      "pearson_r": 0.0065,
+      "n_countries": 207,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.MKTP.KD.ZG",
+      "series_b": "NY.GNP.PCAP.CD",
+      "pearson_r": 0.0059,
+      "n_countries": 201,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.IMP.GNFS.ZS",
+      "series_b": "NV.IND.MANF.ZS",
+      "pearson_r": -0.0054,
+      "n_countries": 165,
+      "basis": "2022 cross-section",
+      "label": "correlation_not_causation"
+    }
+  ],
+  "change_2000_2022": {
+    "NY.GDP.PCAP.CD": {
+      "n": 201,
+      "min": -4204.6729,
+      "q1": 1842.4144,
+      "median": 4877.8973,
+      "q3": 15467.407,
+      "max": 144852.7166,
+      "share_rising": 0.9751
+    },
+    "NY.GDP.MKTP.KD.ZG": {
+      "n": 196,
+      "min": -78.4289,
+      "q1": -2.3009,
+      "median": 0.1483,
+      "q3": 3.1697,
+      "max": 64.6984,
+      "share_rising": 0.5153
+    },
+    "NY.GNP.PCAP.CD": {
+      "n": 189,
+      "min": -1800,
+      "q1": 1900,
+      "median": 4550,
+      "q3": 13590,
+      "max": 60230,
+      "share_rising": 0.9841
+    },
+    "NE.TRD.GNFS.ZS": {
+      "n": 158,
+      "min": -109.9157,
+      "q1": -6.6413,
+      "median": 14.489,
+      "q3": 37.5307,
+      "max": 139.7651,
+      "share_rising": 0.6772
+    },
+    "NE.EXP.GNFS.ZS": {
+      "n": 158,
+      "min": -70.399,
+      "q1": -4.4507,
+      "median": 7.2476,
+      "q3": 19.816,
+      "max": 74.6637,
+      "share_rising": 0.6519
+    },
+    "NE.IMP.GNFS.ZS": {
+      "n": 158,
+      "min": -123.0287,
+      "q1": -2.2035,
+      "median": 8.1465,
+      "q3": 20.0996,
+      "max": 68.7752,
+      "share_rising": 0.6962
+    },
+    "NV.AGR.TOTL.ZS": {
+      "n": 179,
+      "min": -39.8715,
+      "q1": -4.5923,
+      "median": -1.5216,
+      "q3": -0.0344,
+      "max": 18.9964,
+      "share_rising": 0.2346
+    },
+    "NV.IND.MANF.ZS": {
+      "n": 158,
+      "min": -34.763,
+      "q1": -4.5103,
+      "median": -2.0327,
+      "q3": 0.3348,
+      "max": 14.5497,
+      "share_rising": 0.2785
+    },
+    "NV.SRV.TOTL.ZS": {
+      "n": 173,
+      "min": -41.466,
+      "q1": -0.4459,
+      "median": 3.3992,
+      "q3": 7.2317,
+      "max": 31.308,
+      "share_rising": 0.7052
+    },
+    "EG.ELC.ACCS.ZS": {
+      "n": 211,
+      "min": -29.8,
+      "q1": 0,
+      "median": 3.1,
+      "q3": 21.2,
+      "max": 81.9,
+      "share_rising": 0.6825
+    },
+    "SI.POV.DDAY": {
+      "n": 41,
+      "min": -89.4,
+      "q1": -14.6,
+      "median": -2.5,
+      "q3": 0.0,
+      "max": 1.2,
+      "share_rising": 0.2195
+    },
+    "SI.POV.GINI": {
+      "n": 41,
+      "min": -20.4,
+      "q1": -7.0,
+      "median": -2.8,
+      "q3": 0.4,
+      "max": 5.5,
+      "share_rising": 0.2683
+    }
+  },
+  "forecast_style_checks": {
+    "origins": [
+      2017,
+      2021
+    ],
+    "horizons_years": [
+      1,
+      5
+    ],
+    "target_max_year": 2022,
+    "cells": [
+      {
+        "series": "NY.GDP.PCAP.CD",
+        "horizon_years": 1,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 1049,
+            "mae": 1577.1741,
+            "rmse": 3750.5692,
+            "smape_pct": 8.924,
+            "direction_accuracy": null,
+            "direction_n": 1049
+          },
+          "drift": {
+            "n": 1049,
+            "mae": 1613.0411,
+            "rmse": 3819.4741,
+            "smape_pct": 9.194,
+            "direction_accuracy": 0.5863,
+            "direction_n": 1049
+          },
+          "log_drift": {
+            "n": 1049,
+            "mae": 1619.4,
+            "rmse": 3820.6123,
+            "smape_pct": 9.088,
+            "direction_accuracy": 0.5863,
+            "direction_n": 1049
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NY.GDP.PCAP.CD",
+        "horizon_years": 2,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 839,
+            "mae": 2250.0487,
+            "rmse": 5186.4024,
+            "smape_pct": 13.045,
+            "direction_accuracy": null,
+            "direction_n": 839
+          },
+          "drift": {
+            "n": 838,
+            "mae": 2424.2394,
+            "rmse": 5509.9451,
+            "smape_pct": 14.624,
+            "direction_accuracy": 0.5537,
+            "direction_n": 838
+          },
+          "log_drift": {
+            "n": 838,
+            "mae": 2401.0783,
+            "rmse": 5481.4792,
+            "smape_pct": 13.85,
+            "direction_accuracy": 0.5537,
+            "direction_n": 838
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NY.GDP.PCAP.CD",
+        "horizon_years": 3,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 628,
+            "mae": 2243.4249,
+            "rmse": 5233.8279,
+            "smape_pct": 13.3,
+            "direction_accuracy": null,
+            "direction_n": 628
+          },
+          "drift": {
+            "n": 628,
+            "mae": 2655.6364,
+            "rmse": 5996.5418,
+            "smape_pct": 16.704,
+            "direction_accuracy": 0.5748,
+            "direction_n": 628
+          },
+          "log_drift": {
+            "n": 628,
+            "mae": 2605.3597,
+            "rmse": 5978.4216,
+            "smape_pct": 14.959,
+            "direction_accuracy": 0.5748,
+            "direction_n": 628
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NY.GDP.PCAP.CD",
+        "horizon_years": 4,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 418,
+            "mae": 2953.4404,
+            "rmse": 6575.0346,
+            "smape_pct": 16.139,
+            "direction_accuracy": null,
+            "direction_n": 418
+          },
+          "drift": {
+            "n": 418,
+            "mae": 3581.9568,
+            "rmse": 7656.546,
+            "smape_pct": 22.161,
+            "direction_accuracy": 0.5909,
+            "direction_n": 418
+          },
+          "log_drift": {
+            "n": 418,
+            "mae": 3494.8388,
+            "rmse": 7481.4901,
+            "smape_pct": 19.339,
+            "direction_accuracy": 0.5909,
+            "direction_n": 418
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NY.GDP.PCAP.CD",
+        "horizon_years": 5,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 209,
+            "mae": 3688.6497,
+            "rmse": 7753.681,
+            "smape_pct": 19.944,
+            "direction_accuracy": null,
+            "direction_n": 209
+          },
+          "drift": {
+            "n": 209,
+            "mae": 4550.5269,
+            "rmse": 10017.5537,
+            "smape_pct": 28.873,
+            "direction_accuracy": 0.5742,
+            "direction_n": 209
+          },
+          "log_drift": {
+            "n": 209,
+            "mae": 4424.1322,
+            "rmse": 9576.6994,
+            "smape_pct": 25.099,
+            "direction_accuracy": 0.5742,
+            "direction_n": 209
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NY.GDP.MKTP.KD.ZG",
+        "horizon_years": 1,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 1049,
+            "mae": 5.9818,
+            "rmse": 10.1243,
+            "smape_pct": 110.72,
+            "direction_accuracy": null,
+            "direction_n": 1049
+          },
+          "drift": {
+            "n": 1042,
+            "mae": 6.6307,
+            "rmse": 11.1741,
+            "smape_pct": 114.225,
+            "direction_accuracy": 0.333,
+            "direction_n": 1042
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NY.GDP.MKTP.KD.ZG",
+        "horizon_years": 2,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 838,
+            "mae": 7.0925,
+            "rmse": 10.9061,
+            "smape_pct": 130.791,
+            "direction_accuracy": null,
+            "direction_n": 838
+          },
+          "drift": {
+            "n": 832,
+            "mae": 8.3663,
+            "rmse": 13.0029,
+            "smape_pct": 134.927,
+            "direction_accuracy": 0.3438,
+            "direction_n": 832
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NY.GDP.MKTP.KD.ZG",
+        "horizon_years": 3,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 628,
+            "mae": 6.3376,
+            "rmse": 10.5936,
+            "smape_pct": 118.557,
+            "direction_accuracy": null,
+            "direction_n": 628
+          },
+          "drift": {
+            "n": 623,
+            "mae": 7.2164,
+            "rmse": 12.3885,
+            "smape_pct": 122.93,
+            "direction_accuracy": 0.4318,
+            "direction_n": 623
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NY.GDP.MKTP.KD.ZG",
+        "horizon_years": 4,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 418,
+            "mae": 4.5977,
+            "rmse": 7.5153,
+            "smape_pct": 90.871,
+            "direction_accuracy": null,
+            "direction_n": 418
+          },
+          "drift": {
+            "n": 415,
+            "mae": 6.2297,
+            "rmse": 10.9463,
+            "smape_pct": 101.735,
+            "direction_accuracy": 0.4602,
+            "direction_n": 415
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NY.GDP.MKTP.KD.ZG",
+        "horizon_years": 5,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 208,
+            "mae": 5.0181,
+            "rmse": 9.2413,
+            "smape_pct": 91.745,
+            "direction_accuracy": null,
+            "direction_n": 208
+          },
+          "drift": {
+            "n": 207,
+            "mae": 7.7185,
+            "rmse": 14.6964,
+            "smape_pct": 108.158,
+            "direction_accuracy": 0.4396,
+            "direction_n": 207
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NY.GNP.PCAP.CD",
+        "horizon_years": 1,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 1004,
+            "mae": 1154.7112,
+            "rmse": 2217.1372,
+            "smape_pct": 7.636,
+            "direction_accuracy": null,
+            "direction_n": 990
+          },
+          "drift": {
+            "n": 991,
+            "mae": 1161.7528,
+            "rmse": 2309.4119,
+            "smape_pct": 8.061,
+            "direction_accuracy": 0.6018,
+            "direction_n": 977
+          },
+          "log_drift": {
+            "n": 991,
+            "mae": 1138.8961,
+            "rmse": 2286.2158,
+            "smape_pct": 7.584,
+            "direction_accuracy": 0.6018,
+            "direction_n": 977
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "log_drift"
+      },
+      {
+        "series": "NY.GNP.PCAP.CD",
+        "horizon_years": 2,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 801,
+            "mae": 1722.4594,
+            "rmse": 3330.6935,
+            "smape_pct": 11.529,
+            "direction_accuracy": null,
+            "direction_n": 794
+          },
+          "drift": {
+            "n": 790,
+            "mae": 1891.9722,
+            "rmse": 3760.879,
+            "smape_pct": 14.005,
+            "direction_accuracy": 0.567,
+            "direction_n": 783
+          },
+          "log_drift": {
+            "n": 790,
+            "mae": 1818.8946,
+            "rmse": 3677.3748,
+            "smape_pct": 12.398,
+            "direction_accuracy": 0.567,
+            "direction_n": 783
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NY.GNP.PCAP.CD",
+        "horizon_years": 3,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 599,
+            "mae": 1787.3122,
+            "rmse": 3560.622,
+            "smape_pct": 12.095,
+            "direction_accuracy": null,
+            "direction_n": 589
+          },
+          "drift": {
+            "n": 591,
+            "mae": 2293.9932,
+            "rmse": 4489.5467,
+            "smape_pct": 16.814,
+            "direction_accuracy": 0.58,
+            "direction_n": 581
+          },
+          "log_drift": {
+            "n": 591,
+            "mae": 2203.1316,
+            "rmse": 4338.7639,
+            "smape_pct": 14.536,
+            "direction_accuracy": 0.58,
+            "direction_n": 581
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NY.GNP.PCAP.CD",
+        "horizon_years": 4,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 398,
+            "mae": 2606.1558,
+            "rmse": 4709.5086,
+            "smape_pct": 16.857,
+            "direction_accuracy": null,
+            "direction_n": 398
+          },
+          "drift": {
+            "n": 393,
+            "mae": 3304.2748,
+            "rmse": 6280.4601,
+            "smape_pct": 23.531,
+            "direction_accuracy": 0.5725,
+            "direction_n": 393
+          },
+          "log_drift": {
+            "n": 393,
+            "mae": 3123.6707,
+            "rmse": 5894.9441,
+            "smape_pct": 19.988,
+            "direction_accuracy": 0.5725,
+            "direction_n": 393
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NY.GNP.PCAP.CD",
+        "horizon_years": 5,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 199,
+            "mae": 3543.9698,
+            "rmse": 6001.3891,
+            "smape_pct": 22.679,
+            "direction_accuracy": null,
+            "direction_n": 199
+          },
+          "drift": {
+            "n": 196,
+            "mae": 4402.2449,
+            "rmse": 8094.2224,
+            "smape_pct": 31.792,
+            "direction_accuracy": 0.5663,
+            "direction_n": 196
+          },
+          "log_drift": {
+            "n": 196,
+            "mae": 4113.6843,
+            "rmse": 7412.3691,
+            "smape_pct": 26.691,
+            "direction_accuracy": 0.5663,
+            "direction_n": 196
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NE.TRD.GNFS.ZS",
+        "horizon_years": 1,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 917,
+            "mae": 8.0261,
+            "rmse": 12.2461,
+            "smape_pct": 9.873,
+            "direction_accuracy": null,
+            "direction_n": 917
+          },
+          "drift": {
+            "n": 899,
+            "mae": 8.8196,
+            "rmse": 13.0253,
+            "smape_pct": 11.097,
+            "direction_accuracy": 0.4505,
+            "direction_n": 899
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NE.TRD.GNFS.ZS",
+        "horizon_years": 2,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 731,
+            "mae": 11.8023,
+            "rmse": 17.4695,
+            "smape_pct": 14.453,
+            "direction_accuracy": null,
+            "direction_n": 731
+          },
+          "drift": {
+            "n": 715,
+            "mae": 13.7713,
+            "rmse": 19.6985,
+            "smape_pct": 17.802,
+            "direction_accuracy": 0.4448,
+            "direction_n": 715
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NE.TRD.GNFS.ZS",
+        "horizon_years": 3,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 547,
+            "mae": 11.8819,
+            "rmse": 17.3909,
+            "smape_pct": 14.446,
+            "direction_accuracy": null,
+            "direction_n": 547
+          },
+          "drift": {
+            "n": 534,
+            "mae": 14.1068,
+            "rmse": 20.437,
+            "smape_pct": 18.953,
+            "direction_accuracy": 0.5112,
+            "direction_n": 534
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NE.TRD.GNFS.ZS",
+        "horizon_years": 4,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 364,
+            "mae": 12.507,
+            "rmse": 19.0964,
+            "smape_pct": 14.85,
+            "direction_accuracy": null,
+            "direction_n": 364
+          },
+          "drift": {
+            "n": 354,
+            "mae": 17.3046,
+            "rmse": 25.3639,
+            "smape_pct": 24.087,
+            "direction_accuracy": 0.4661,
+            "direction_n": 354
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NE.TRD.GNFS.ZS",
+        "horizon_years": 5,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 182,
+            "mae": 15.9235,
+            "rmse": 21.9659,
+            "smape_pct": 18.49,
+            "direction_accuracy": null,
+            "direction_n": 182
+          },
+          "drift": {
+            "n": 176,
+            "mae": 23.5422,
+            "rmse": 32.1385,
+            "smape_pct": 33.604,
+            "direction_accuracy": 0.3864,
+            "direction_n": 176
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NE.EXP.GNFS.ZS",
+        "horizon_years": 1,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 917,
+            "mae": 4.5687,
+            "rmse": 7.2527,
+            "smape_pct": 13.636,
+            "direction_accuracy": null,
+            "direction_n": 917
+          },
+          "drift": {
+            "n": 899,
+            "mae": 4.9737,
+            "rmse": 7.7639,
+            "smape_pct": 15.553,
+            "direction_accuracy": 0.4739,
+            "direction_n": 899
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NE.EXP.GNFS.ZS",
+        "horizon_years": 2,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 731,
+            "mae": 6.7424,
+            "rmse": 10.3947,
+            "smape_pct": 19.609,
+            "direction_accuracy": null,
+            "direction_n": 731
+          },
+          "drift": {
+            "n": 715,
+            "mae": 7.7932,
+            "rmse": 11.636,
+            "smape_pct": 24.226,
+            "direction_accuracy": 0.4476,
+            "direction_n": 715
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NE.EXP.GNFS.ZS",
+        "horizon_years": 3,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 547,
+            "mae": 7.0861,
+            "rmse": 10.7446,
+            "smape_pct": 20.893,
+            "direction_accuracy": null,
+            "direction_n": 547
+          },
+          "drift": {
+            "n": 534,
+            "mae": 8.3785,
+            "rmse": 12.3883,
+            "smape_pct": 26.497,
+            "direction_accuracy": 0.4794,
+            "direction_n": 534
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NE.EXP.GNFS.ZS",
+        "horizon_years": 4,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 364,
+            "mae": 7.4414,
+            "rmse": 11.8189,
+            "smape_pct": 21.546,
+            "direction_accuracy": null,
+            "direction_n": 364
+          },
+          "drift": {
+            "n": 354,
+            "mae": 10.1872,
+            "rmse": 15.6307,
+            "smape_pct": 32.702,
+            "direction_accuracy": 0.4294,
+            "direction_n": 354
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NE.EXP.GNFS.ZS",
+        "horizon_years": 5,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 182,
+            "mae": 8.6769,
+            "rmse": 12.6167,
+            "smape_pct": 23.305,
+            "direction_accuracy": null,
+            "direction_n": 182
+          },
+          "drift": {
+            "n": 176,
+            "mae": 12.6194,
+            "rmse": 18.8118,
+            "smape_pct": 40.085,
+            "direction_accuracy": 0.4261,
+            "direction_n": 176
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NE.IMP.GNFS.ZS",
+        "horizon_years": 1,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 917,
+            "mae": 4.3884,
+            "rmse": 6.7207,
+            "smape_pct": 9.853,
+            "direction_accuracy": null,
+            "direction_n": 917
+          },
+          "drift": {
+            "n": 899,
+            "mae": 4.7925,
+            "rmse": 7.192,
+            "smape_pct": 11.294,
+            "direction_accuracy": 0.4739,
+            "direction_n": 899
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NE.IMP.GNFS.ZS",
+        "horizon_years": 2,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 731,
+            "mae": 6.3463,
+            "rmse": 9.517,
+            "smape_pct": 14.344,
+            "direction_accuracy": null,
+            "direction_n": 731
+          },
+          "drift": {
+            "n": 715,
+            "mae": 7.4694,
+            "rmse": 10.8764,
+            "smape_pct": 18.23,
+            "direction_accuracy": 0.428,
+            "direction_n": 715
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NE.IMP.GNFS.ZS",
+        "horizon_years": 3,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 547,
+            "mae": 6.4874,
+            "rmse": 9.9298,
+            "smape_pct": 14.642,
+            "direction_accuracy": null,
+            "direction_n": 547
+          },
+          "drift": {
+            "n": 534,
+            "mae": 8.1256,
+            "rmse": 12.0077,
+            "smape_pct": 20.257,
+            "direction_accuracy": 0.4625,
+            "direction_n": 534
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NE.IMP.GNFS.ZS",
+        "horizon_years": 4,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 364,
+            "mae": 7.0061,
+            "rmse": 10.8003,
+            "smape_pct": 15.744,
+            "direction_accuracy": null,
+            "direction_n": 364
+          },
+          "drift": {
+            "n": 354,
+            "mae": 10.1182,
+            "rmse": 14.2755,
+            "smape_pct": 26.125,
+            "direction_accuracy": 0.4379,
+            "direction_n": 354
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NE.IMP.GNFS.ZS",
+        "horizon_years": 5,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 182,
+            "mae": 9.491,
+            "rmse": 12.8399,
+            "smape_pct": 20.911,
+            "direction_accuracy": null,
+            "direction_n": 182
+          },
+          "drift": {
+            "n": 176,
+            "mae": 14.5064,
+            "rmse": 18.6562,
+            "smape_pct": 37.737,
+            "direction_accuracy": 0.3523,
+            "direction_n": 176
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NV.AGR.TOTL.ZS",
+        "horizon_years": 1,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 989,
+            "mae": 0.7125,
+            "rmse": 1.3255,
+            "smape_pct": 9.099,
+            "direction_accuracy": null,
+            "direction_n": 989
+          },
+          "drift": {
+            "n": 981,
+            "mae": 0.8018,
+            "rmse": 1.4732,
+            "smape_pct": 10.188,
+            "direction_accuracy": 0.4934,
+            "direction_n": 981
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NV.AGR.TOTL.ZS",
+        "horizon_years": 2,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 791,
+            "mae": 1.0049,
+            "rmse": 1.861,
+            "smape_pct": 12.614,
+            "direction_accuracy": null,
+            "direction_n": 791
+          },
+          "drift": {
+            "n": 783,
+            "mae": 1.2453,
+            "rmse": 2.2006,
+            "smape_pct": 15.072,
+            "direction_accuracy": 0.484,
+            "direction_n": 783
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NV.AGR.TOTL.ZS",
+        "horizon_years": 3,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 592,
+            "mae": 1.1689,
+            "rmse": 2.1702,
+            "smape_pct": 13.963,
+            "direction_accuracy": null,
+            "direction_n": 592
+          },
+          "drift": {
+            "n": 584,
+            "mae": 1.5927,
+            "rmse": 2.8266,
+            "smape_pct": 19.157,
+            "direction_accuracy": 0.4966,
+            "direction_n": 584
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NV.AGR.TOTL.ZS",
+        "horizon_years": 4,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 394,
+            "mae": 1.2901,
+            "rmse": 2.4105,
+            "smape_pct": 15.179,
+            "direction_accuracy": null,
+            "direction_n": 394
+          },
+          "drift": {
+            "n": 388,
+            "mae": 1.8702,
+            "rmse": 3.2466,
+            "smape_pct": 22.476,
+            "direction_accuracy": 0.518,
+            "direction_n": 388
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NV.AGR.TOTL.ZS",
+        "horizon_years": 5,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 197,
+            "mae": 1.2508,
+            "rmse": 2.2521,
+            "smape_pct": 15.715,
+            "direction_accuracy": null,
+            "direction_n": 197
+          },
+          "drift": {
+            "n": 194,
+            "mae": 1.9489,
+            "rmse": 3.3497,
+            "smape_pct": 24.642,
+            "direction_accuracy": 0.5309,
+            "direction_n": 194
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NV.IND.MANF.ZS",
+        "horizon_years": 1,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 956,
+            "mae": 0.5977,
+            "rmse": 0.9605,
+            "smape_pct": 6.843,
+            "direction_accuracy": null,
+            "direction_n": 956
+          },
+          "drift": {
+            "n": 942,
+            "mae": 0.6387,
+            "rmse": 1.0045,
+            "smape_pct": 7.645,
+            "direction_accuracy": 0.5393,
+            "direction_n": 942
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NV.IND.MANF.ZS",
+        "horizon_years": 2,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 763,
+            "mae": 0.8558,
+            "rmse": 1.3059,
+            "smape_pct": 9.893,
+            "direction_accuracy": null,
+            "direction_n": 763
+          },
+          "drift": {
+            "n": 750,
+            "mae": 0.9775,
+            "rmse": 1.4815,
+            "smape_pct": 12.032,
+            "direction_accuracy": 0.5413,
+            "direction_n": 750
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NV.IND.MANF.ZS",
+        "horizon_years": 3,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 570,
+            "mae": 1.0534,
+            "rmse": 1.641,
+            "smape_pct": 12.289,
+            "direction_accuracy": null,
+            "direction_n": 570
+          },
+          "drift": {
+            "n": 559,
+            "mae": 1.2636,
+            "rmse": 1.9294,
+            "smape_pct": 15.335,
+            "direction_accuracy": 0.5564,
+            "direction_n": 559
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NV.IND.MANF.ZS",
+        "horizon_years": 4,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 378,
+            "mae": 1.2213,
+            "rmse": 1.8254,
+            "smape_pct": 13.896,
+            "direction_accuracy": null,
+            "direction_n": 378
+          },
+          "drift": {
+            "n": 370,
+            "mae": 1.5806,
+            "rmse": 2.3743,
+            "smape_pct": 18.894,
+            "direction_accuracy": 0.5649,
+            "direction_n": 370
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NV.IND.MANF.ZS",
+        "horizon_years": 5,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 188,
+            "mae": 1.3992,
+            "rmse": 2.0495,
+            "smape_pct": 15.529,
+            "direction_accuracy": null,
+            "direction_n": 188
+          },
+          "drift": {
+            "n": 184,
+            "mae": 1.9556,
+            "rmse": 2.8975,
+            "smape_pct": 23.593,
+            "direction_accuracy": 0.5163,
+            "direction_n": 184
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NV.SRV.TOTL.ZS",
+        "horizon_years": 1,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 1003,
+            "mae": 1.5671,
+            "rmse": 2.8457,
+            "smape_pct": 3.014,
+            "direction_accuracy": null,
+            "direction_n": 1003
+          },
+          "drift": {
+            "n": 995,
+            "mae": 1.725,
+            "rmse": 3.0446,
+            "smape_pct": 3.327,
+            "direction_accuracy": 0.5015,
+            "direction_n": 995
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NV.SRV.TOTL.ZS",
+        "horizon_years": 2,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 802,
+            "mae": 2.2112,
+            "rmse": 4.0017,
+            "smape_pct": 4.254,
+            "direction_accuracy": null,
+            "direction_n": 802
+          },
+          "drift": {
+            "n": 794,
+            "mae": 2.7193,
+            "rmse": 4.5018,
+            "smape_pct": 5.139,
+            "direction_accuracy": 0.4798,
+            "direction_n": 794
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NV.SRV.TOTL.ZS",
+        "horizon_years": 3,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 600,
+            "mae": 2.358,
+            "rmse": 4.0405,
+            "smape_pct": 4.579,
+            "direction_accuracy": null,
+            "direction_n": 600
+          },
+          "drift": {
+            "n": 592,
+            "mae": 3.2302,
+            "rmse": 5.0156,
+            "smape_pct": 6.107,
+            "direction_accuracy": 0.4747,
+            "direction_n": 592
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NV.SRV.TOTL.ZS",
+        "horizon_years": 4,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 399,
+            "mae": 2.6735,
+            "rmse": 4.7589,
+            "smape_pct": 5.267,
+            "direction_accuracy": null,
+            "direction_n": 399
+          },
+          "drift": {
+            "n": 393,
+            "mae": 4.5076,
+            "rmse": 7.0734,
+            "smape_pct": 8.53,
+            "direction_accuracy": 0.4275,
+            "direction_n": 393
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "NV.SRV.TOTL.ZS",
+        "horizon_years": 5,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 199,
+            "mae": 3.2079,
+            "rmse": 5.45,
+            "smape_pct": 6.417,
+            "direction_accuracy": null,
+            "direction_n": 199
+          },
+          "drift": {
+            "n": 196,
+            "mae": 5.8952,
+            "rmse": 9.3544,
+            "smape_pct": 11.066,
+            "direction_accuracy": 0.4082,
+            "direction_n": 196
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "EG.ELC.ACCS.ZS",
+        "horizon_years": 1,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 1075,
+            "mae": 0.8086,
+            "rmse": 1.8894,
+            "smape_pct": 1.681,
+            "direction_accuracy": null,
+            "direction_n": 535
+          },
+          "drift": {
+            "n": 1075,
+            "mae": 0.7113,
+            "rmse": 1.9492,
+            "smape_pct": 1.434,
+            "direction_accuracy": 0.7383,
+            "direction_n": 535
+          },
+          "log_drift": {
+            "n": 1075,
+            "mae": 0.8051,
+            "rmse": 2.1678,
+            "smape_pct": 1.607,
+            "direction_accuracy": 0.7383,
+            "direction_n": 535
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "drift"
+      },
+      {
+        "series": "EG.ELC.ACCS.ZS",
+        "horizon_years": 2,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 860,
+            "mae": 1.244,
+            "rmse": 2.4794,
+            "smape_pct": 2.491,
+            "direction_accuracy": null,
+            "direction_n": 448
+          },
+          "drift": {
+            "n": 860,
+            "mae": 1.0273,
+            "rmse": 2.497,
+            "smape_pct": 1.922,
+            "direction_accuracy": 0.7857,
+            "direction_n": 448
+          },
+          "log_drift": {
+            "n": 860,
+            "mae": 1.306,
+            "rmse": 3.3167,
+            "smape_pct": 2.404,
+            "direction_accuracy": 0.7857,
+            "direction_n": 448
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "drift"
+      },
+      {
+        "series": "EG.ELC.ACCS.ZS",
+        "horizon_years": 3,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 645,
+            "mae": 1.7198,
+            "rmse": 3.3326,
+            "smape_pct": 3.345,
+            "direction_accuracy": null,
+            "direction_n": 346
+          },
+          "drift": {
+            "n": 645,
+            "mae": 1.3944,
+            "rmse": 3.3154,
+            "smape_pct": 2.453,
+            "direction_accuracy": 0.8179,
+            "direction_n": 346
+          },
+          "log_drift": {
+            "n": 645,
+            "mae": 1.9584,
+            "rmse": 5.0719,
+            "smape_pct": 3.359,
+            "direction_accuracy": 0.8179,
+            "direction_n": 346
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "drift"
+      },
+      {
+        "series": "EG.ELC.ACCS.ZS",
+        "horizon_years": 4,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 430,
+            "mae": 2.2377,
+            "rmse": 4.3136,
+            "smape_pct": 4.28,
+            "direction_accuracy": null,
+            "direction_n": 235
+          },
+          "drift": {
+            "n": 430,
+            "mae": 1.8913,
+            "rmse": 4.6431,
+            "smape_pct": 3.076,
+            "direction_accuracy": 0.8426,
+            "direction_n": 235
+          },
+          "log_drift": {
+            "n": 430,
+            "mae": 2.8415,
+            "rmse": 7.7449,
+            "smape_pct": 4.446,
+            "direction_accuracy": 0.8426,
+            "direction_n": 235
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "drift"
+      },
+      {
+        "series": "EG.ELC.ACCS.ZS",
+        "horizon_years": 5,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 215,
+            "mae": 2.7358,
+            "rmse": 5.2254,
+            "smape_pct": 5.344,
+            "direction_accuracy": null,
+            "direction_n": 116
+          },
+          "drift": {
+            "n": 215,
+            "mae": 2.3163,
+            "rmse": 5.876,
+            "smape_pct": 3.573,
+            "direction_accuracy": 0.8534,
+            "direction_n": 116
+          },
+          "log_drift": {
+            "n": 215,
+            "mae": 3.4731,
+            "rmse": 9.7806,
+            "smape_pct": 5.059,
+            "direction_accuracy": 0.8534,
+            "direction_n": 116
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "drift"
+      },
+      {
+        "series": "SI.POV.DDAY",
+        "horizon_years": 1,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 307,
+            "mae": 0.6238,
+            "rmse": 1.5558,
+            "smape_pct": 45.89,
+            "direction_accuracy": null,
+            "direction_n": 239
+          },
+          "drift": {
+            "n": 295,
+            "mae": 0.6697,
+            "rmse": 1.7967,
+            "smape_pct": 62.637,
+            "direction_accuracy": 0.4609,
+            "direction_n": 230
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "SI.POV.DDAY",
+        "horizon_years": 2,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 248,
+            "mae": 0.7653,
+            "rmse": 1.6485,
+            "smape_pct": 57.047,
+            "direction_accuracy": null,
+            "direction_n": 198
+          },
+          "drift": {
+            "n": 231,
+            "mae": 0.9596,
+            "rmse": 2.0895,
+            "smape_pct": 83.126,
+            "direction_accuracy": 0.4121,
+            "direction_n": 182
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "SI.POV.DDAY",
+        "horizon_years": 3,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 186,
+            "mae": 0.7866,
+            "rmse": 1.5656,
+            "smape_pct": 63.927,
+            "direction_accuracy": null,
+            "direction_n": 160
+          },
+          "drift": {
+            "n": 167,
+            "mae": 1.0091,
+            "rmse": 1.8327,
+            "smape_pct": 99.203,
+            "direction_accuracy": 0.4296,
+            "direction_n": 142
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "SI.POV.DDAY",
+        "horizon_years": 4,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 118,
+            "mae": 0.9169,
+            "rmse": 1.9543,
+            "smape_pct": 65.568,
+            "direction_accuracy": null,
+            "direction_n": 107
+          },
+          "drift": {
+            "n": 109,
+            "mae": 1.1444,
+            "rmse": 2.9844,
+            "smape_pct": 98.558,
+            "direction_accuracy": 0.5204,
+            "direction_n": 98
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "SI.POV.DDAY",
+        "horizon_years": 5,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 55,
+            "mae": 0.9218,
+            "rmse": 1.749,
+            "smape_pct": 69.765,
+            "direction_accuracy": null,
+            "direction_n": 49
+          },
+          "drift": {
+            "n": 52,
+            "mae": 1.4365,
+            "rmse": 3.1353,
+            "smape_pct": 97.141,
+            "direction_accuracy": 0.587,
+            "direction_n": 46
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "SI.POV.GINI",
+        "horizon_years": 1,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 307,
+            "mae": 0.959,
+            "rmse": 1.7469,
+            "smape_pct": 2.677,
+            "direction_accuracy": null,
+            "direction_n": 295
+          },
+          "drift": {
+            "n": 295,
+            "mae": 1.0493,
+            "rmse": 1.9842,
+            "smape_pct": 2.913,
+            "direction_accuracy": 0.523,
+            "direction_n": 283
+          },
+          "log_drift": {
+            "n": 295,
+            "mae": 1.0679,
+            "rmse": 2.1301,
+            "smape_pct": 2.935,
+            "direction_accuracy": 0.523,
+            "direction_n": 283
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "SI.POV.GINI",
+        "horizon_years": 2,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 248,
+            "mae": 1.3363,
+            "rmse": 2.2439,
+            "smape_pct": 3.693,
+            "direction_accuracy": null,
+            "direction_n": 242
+          },
+          "drift": {
+            "n": 231,
+            "mae": 1.5078,
+            "rmse": 2.8337,
+            "smape_pct": 4.209,
+            "direction_accuracy": 0.5022,
+            "direction_n": 225
+          },
+          "log_drift": {
+            "n": 231,
+            "mae": 1.52,
+            "rmse": 3.2617,
+            "smape_pct": 4.18,
+            "direction_accuracy": 0.5022,
+            "direction_n": 225
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "SI.POV.GINI",
+        "horizon_years": 3,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 186,
+            "mae": 1.5462,
+            "rmse": 2.213,
+            "smape_pct": 4.329,
+            "direction_accuracy": null,
+            "direction_n": 181
+          },
+          "drift": {
+            "n": 167,
+            "mae": 1.7746,
+            "rmse": 2.4445,
+            "smape_pct": 5.107,
+            "direction_accuracy": 0.5309,
+            "direction_n": 162
+          },
+          "log_drift": {
+            "n": 167,
+            "mae": 1.7764,
+            "rmse": 2.6107,
+            "smape_pct": 5.059,
+            "direction_accuracy": 0.5309,
+            "direction_n": 162
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "SI.POV.GINI",
+        "horizon_years": 4,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 118,
+            "mae": 1.6754,
+            "rmse": 2.2056,
+            "smape_pct": 4.736,
+            "direction_accuracy": null,
+            "direction_n": 118
+          },
+          "drift": {
+            "n": 109,
+            "mae": 2.244,
+            "rmse": 3.4363,
+            "smape_pct": 6.35,
+            "direction_accuracy": 0.5596,
+            "direction_n": 109
+          },
+          "log_drift": {
+            "n": 109,
+            "mae": 2.342,
+            "rmse": 4.1079,
+            "smape_pct": 6.415,
+            "direction_accuracy": 0.5596,
+            "direction_n": 109
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      },
+      {
+        "series": "SI.POV.GINI",
+        "horizon_years": 5,
+        "n_unit": "country_origin_pairs",
+        "methods": {
+          "no_change": {
+            "n": 55,
+            "mae": 1.9473,
+            "rmse": 2.6377,
+            "smape_pct": 5.463,
+            "direction_accuracy": null,
+            "direction_n": 54
+          },
+          "drift": {
+            "n": 52,
+            "mae": 2.7,
+            "rmse": 4.2077,
+            "smape_pct": 7.595,
+            "direction_accuracy": 0.549,
+            "direction_n": 51
+          },
+          "log_drift": {
+            "n": 52,
+            "mae": 2.8174,
+            "rmse": 5.0395,
+            "smape_pct": 7.655,
+            "direction_accuracy": 0.549,
+            "direction_n": 51
+          }
+        },
+        "status": "reported",
+        "best_by_mae": "no_change"
+      }
+    ],
+    "cells_reported": 60,
+    "cells_insufficient": 0,
+    "best_by_mae_cell_wins": {
+      "no_change": 54,
+      "log_drift": 1,
+      "drift": 5
+    },
+    "label": "pseudo_out_of_sample_exploratory_revised_data_caveat"
+  },
+  "probabilities_issued": 0,
+  "deviations": [],
+  "nulls": [
+    "0 series/horizon cells insufficient (n<30), reported not hidden.",
+    "Health/education/technology/environment/military/population: no series loaded (third-party refused)."
+  ]
+}

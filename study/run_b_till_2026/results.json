@@ -1,0 +1,1330 @@
+{
+  "author": "KEYUR SHAILESHKUMAR PATEL",
+  "run": "B_till_2026",
+  "label": "exploratory_not_confirmatory",
+  "protocol_sha256": "87fcafe9a732877bdef05eca7e4dcbf0279ec0d0f565c44ebc9b18fa638ec7be",
+  "latest_by_source": {
+    "indicators_max_year": 2024,
+    "records_checked_date": "2026-12-28",
+    "fresh_month": "2026-12",
+    "fresh_items": 1
+  },
+  "coverage": {
+    "max_year": 2024,
+    "economies": 217,
+    "entities_total": 296,
+    "series": 12,
+    "values_present_economies": 96946,
+    "possible_cells_economies": 169260,
+    "missing_pct_economies": 42.72,
+    "per_series": {
+      "NY.GDP.PCAP.CD": {
+        "sector": "economy",
+        "values_present": 11578,
+        "possible_cells": 14105,
+        "missing_pct": 17.92,
+        "latest_year_present": 2024
+      },
+      "NY.GDP.MKTP.KD.ZG": {
+        "sector": "economy",
+        "values_present": 11222,
+        "possible_cells": 14105,
+        "missing_pct": 20.44,
+        "latest_year_present": 2024
+      },
+      "NY.GNP.PCAP.CD": {
+        "sector": "economy",
+        "values_present": 10441,
+        "possible_cells": 14105,
+        "missing_pct": 25.98,
+        "latest_year_present": 2024
+      },
+      "NE.TRD.GNFS.ZS": {
+        "sector": "trade",
+        "values_present": 8867,
+        "possible_cells": 14105,
+        "missing_pct": 37.14,
+        "latest_year_present": 2024
+      },
+      "NE.EXP.GNFS.ZS": {
+        "sector": "trade",
+        "values_present": 8867,
+        "possible_cells": 14105,
+        "missing_pct": 37.14,
+        "latest_year_present": 2024
+      },
+      "NE.IMP.GNFS.ZS": {
+        "sector": "trade",
+        "values_present": 8876,
+        "possible_cells": 14105,
+        "missing_pct": 37.07,
+        "latest_year_present": 2024
+      },
+      "NV.AGR.TOTL.ZS": {
+        "sector": "sector_structure",
+        "values_present": 8942,
+        "possible_cells": 14105,
+        "missing_pct": 36.6,
+        "latest_year_present": 2024
+      },
+      "NV.IND.MANF.ZS": {
+        "sector": "sector_structure",
+        "values_present": 8075,
+        "possible_cells": 14105,
+        "missing_pct": 42.75,
+        "latest_year_present": 2024
+      },
+      "NV.SRV.TOTL.ZS": {
+        "sector": "sector_structure",
+        "values_present": 8471,
+        "possible_cells": 14105,
+        "missing_pct": 39.94,
+        "latest_year_present": 2024
+      },
+      "EG.ELC.ACCS.ZS": {
+        "sector": "energy_access",
+        "values_present": 6747,
+        "possible_cells": 14105,
+        "missing_pct": 52.17,
+        "latest_year_present": 2024
+      },
+      "SI.POV.DDAY": {
+        "sector": "poverty_inequality",
+        "values_present": 2430,
+        "possible_cells": 14105,
+        "missing_pct": 82.77,
+        "latest_year_present": 2024
+      },
+      "SI.POV.GINI": {
+        "sector": "poverty_inequality",
+        "values_present": 2430,
+        "possible_cells": 14105,
+        "missing_pct": 82.77,
+        "latest_year_present": 2024
+      }
+    },
+    "per_continent": {
+      "North America": {
+        "economies": 34,
+        "values": 13499,
+        "possible": 26520,
+        "coverage_pct": 50.9
+      },
+      "Asia": {
+        "economies": 50,
+        "values": 22800,
+        "possible": 39000,
+        "coverage_pct": 58.46
+      },
+      "Africa": {
+        "economies": 54,
+        "values": 26117,
+        "possible": 42120,
+        "coverage_pct": 62.01
+      },
+      "Europe": {
+        "economies": 46,
+        "values": 19944,
+        "possible": 35880,
+        "coverage_pct": 55.59
+      },
+      "South America": {
+        "economies": 12,
+        "values": 7383,
+        "possible": 9360,
+        "coverage_pct": 78.88
+      },
+      "Oceania": {
+        "economies": 19,
+        "values": 6911,
+        "possible": 14820,
+        "coverage_pct": 46.63
+      },
+      "Unjoined": {
+        "economies": 2,
+        "values": 292,
+        "possible": 1560,
+        "coverage_pct": 18.72
+      }
+    }
+  },
+  "correlations_2024": [
+    {
+      "series_a": "NY.GDP.PCAP.CD",
+      "series_b": "NY.GNP.PCAP.CD",
+      "pearson_r": 0.9836,
+      "n_countries": 198,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.TRD.GNFS.ZS",
+      "series_b": "NE.EXP.GNFS.ZS",
+      "pearson_r": 0.9575,
+      "n_countries": 174,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.TRD.GNFS.ZS",
+      "series_b": "NE.IMP.GNFS.ZS",
+      "pearson_r": 0.9442,
+      "n_countries": 174,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.EXP.GNFS.ZS",
+      "series_b": "NE.IMP.GNFS.ZS",
+      "pearson_r": 0.8091,
+      "n_countries": 174,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NV.AGR.TOTL.ZS",
+      "series_b": "EG.ELC.ACCS.ZS",
+      "pearson_r": -0.685,
+      "n_countries": 187,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NV.AGR.TOTL.ZS",
+      "series_b": "NV.SRV.TOTL.ZS",
+      "pearson_r": -0.6219,
+      "n_countries": 188,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.PCAP.CD",
+      "series_b": "NE.EXP.GNFS.ZS",
+      "pearson_r": 0.5412,
+      "n_countries": 173,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.PCAP.CD",
+      "series_b": "NV.SRV.TOTL.ZS",
+      "pearson_r": 0.5364,
+      "n_countries": 189,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GNP.PCAP.CD",
+      "series_b": "NV.SRV.TOTL.ZS",
+      "pearson_r": 0.5332,
+      "n_countries": 188,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GNP.PCAP.CD",
+      "series_b": "NV.AGR.TOTL.ZS",
+      "pearson_r": -0.5242,
+      "n_countries": 187,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.PCAP.CD",
+      "series_b": "NV.AGR.TOTL.ZS",
+      "pearson_r": -0.5155,
+      "n_countries": 187,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.EXP.GNFS.ZS",
+      "series_b": "NV.AGR.TOTL.ZS",
+      "pearson_r": -0.4923,
+      "n_countries": 165,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NV.SRV.TOTL.ZS",
+      "series_b": "EG.ELC.ACCS.ZS",
+      "pearson_r": 0.4788,
+      "n_countries": 189,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GNP.PCAP.CD",
+      "series_b": "NE.EXP.GNFS.ZS",
+      "pearson_r": 0.477,
+      "n_countries": 173,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.PCAP.CD",
+      "series_b": "NE.TRD.GNFS.ZS",
+      "pearson_r": 0.4454,
+      "n_countries": 173,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.TRD.GNFS.ZS",
+      "series_b": "NV.AGR.TOTL.ZS",
+      "pearson_r": -0.4279,
+      "n_countries": 165,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.TRD.GNFS.ZS",
+      "series_b": "NV.SRV.TOTL.ZS",
+      "pearson_r": 0.4276,
+      "n_countries": 166,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.IMP.GNFS.ZS",
+      "series_b": "NV.SRV.TOTL.ZS",
+      "pearson_r": 0.416,
+      "n_countries": 166,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.EXP.GNFS.ZS",
+      "series_b": "NV.SRV.TOTL.ZS",
+      "pearson_r": 0.4015,
+      "n_countries": 166,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GNP.PCAP.CD",
+      "series_b": "NE.TRD.GNFS.ZS",
+      "pearson_r": 0.3819,
+      "n_countries": 173,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GNP.PCAP.CD",
+      "series_b": "EG.ELC.ACCS.ZS",
+      "pearson_r": 0.3812,
+      "n_countries": 197,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.IMP.GNFS.ZS",
+      "series_b": "NV.AGR.TOTL.ZS",
+      "pearson_r": -0.3134,
+      "n_countries": 165,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.PCAP.CD",
+      "series_b": "EG.ELC.ACCS.ZS",
+      "pearson_r": 0.3105,
+      "n_countries": 199,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.PCAP.CD",
+      "series_b": "NE.IMP.GNFS.ZS",
+      "pearson_r": 0.2899,
+      "n_countries": 173,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.TRD.GNFS.ZS",
+      "series_b": "EG.ELC.ACCS.ZS",
+      "pearson_r": 0.2776,
+      "n_countries": 173,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.EXP.GNFS.ZS",
+      "series_b": "EG.ELC.ACCS.ZS",
+      "pearson_r": 0.2764,
+      "n_countries": 173,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NV.IND.MANF.ZS",
+      "series_b": "NV.SRV.TOTL.ZS",
+      "pearson_r": -0.2736,
+      "n_countries": 180,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.MKTP.KD.ZG",
+      "series_b": "NV.SRV.TOTL.ZS",
+      "pearson_r": -0.2697,
+      "n_countries": 190,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.IMP.GNFS.ZS",
+      "series_b": "EG.ELC.ACCS.ZS",
+      "pearson_r": 0.2502,
+      "n_countries": 173,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GNP.PCAP.CD",
+      "series_b": "NE.IMP.GNFS.ZS",
+      "pearson_r": 0.2337,
+      "n_countries": 173,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.MKTP.KD.ZG",
+      "series_b": "NV.IND.MANF.ZS",
+      "pearson_r": -0.124,
+      "n_countries": 180,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NV.IND.MANF.ZS",
+      "series_b": "EG.ELC.ACCS.ZS",
+      "pearson_r": 0.1216,
+      "n_countries": 179,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NV.AGR.TOTL.ZS",
+      "series_b": "NV.IND.MANF.ZS",
+      "pearson_r": -0.1198,
+      "n_countries": 179,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.MKTP.KD.ZG",
+      "series_b": "NE.EXP.GNFS.ZS",
+      "pearson_r": 0.1191,
+      "n_countries": 174,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.MKTP.KD.ZG",
+      "series_b": "NV.AGR.TOTL.ZS",
+      "pearson_r": 0.1184,
+      "n_countries": 188,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.IMP.GNFS.ZS",
+      "series_b": "NV.IND.MANF.ZS",
+      "pearson_r": -0.1167,
+      "n_countries": 158,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.MKTP.KD.ZG",
+      "series_b": "NE.TRD.GNFS.ZS",
+      "pearson_r": 0.0984,
+      "n_countries": 174,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.MKTP.KD.ZG",
+      "series_b": "NY.GNP.PCAP.CD",
+      "pearson_r": -0.0874,
+      "n_countries": 198,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.MKTP.KD.ZG",
+      "series_b": "EG.ELC.ACCS.ZS",
+      "pearson_r": -0.0773,
+      "n_countries": 199,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.MKTP.KD.ZG",
+      "series_b": "NE.IMP.GNFS.ZS",
+      "pearson_r": 0.0644,
+      "n_countries": 174,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GNP.PCAP.CD",
+      "series_b": "NV.IND.MANF.ZS",
+      "pearson_r": -0.0539,
+      "n_countries": 179,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.EXP.GNFS.ZS",
+      "series_b": "NV.IND.MANF.ZS",
+      "pearson_r": 0.0533,
+      "n_countries": 158,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.PCAP.CD",
+      "series_b": "NV.IND.MANF.ZS",
+      "pearson_r": -0.0347,
+      "n_countries": 179,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.TRD.GNFS.ZS",
+      "series_b": "NV.IND.MANF.ZS",
+      "pearson_r": -0.0263,
+      "n_countries": 158,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.PCAP.CD",
+      "series_b": "NY.GDP.MKTP.KD.ZG",
+      "pearson_r": -0.0128,
+      "n_countries": 199,
+      "basis": "2024 cross-section",
+      "label": "correlation_not_causation"
+    }
+  ],
+  "correlations_2000_2024_means": [
+    {
+      "series_a": "NY.GDP.PCAP.CD",
+      "series_b": "NY.GNP.PCAP.CD",
+      "pearson_r": 0.9753,
+      "n_countries": 202,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.TRD.GNFS.ZS",
+      "series_b": "NE.EXP.GNFS.ZS",
+      "pearson_r": 0.9571,
+      "n_countries": 182,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.TRD.GNFS.ZS",
+      "series_b": "NE.IMP.GNFS.ZS",
+      "pearson_r": 0.9485,
+      "n_countries": 182,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.EXP.GNFS.ZS",
+      "series_b": "NE.IMP.GNFS.ZS",
+      "pearson_r": 0.816,
+      "n_countries": 182,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NV.AGR.TOTL.ZS",
+      "series_b": "EG.ELC.ACCS.ZS",
+      "pearson_r": -0.7537,
+      "n_countries": 199,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NV.AGR.TOTL.ZS",
+      "series_b": "SI.POV.DDAY",
+      "pearson_r": 0.7415,
+      "n_countries": 71,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "EG.ELC.ACCS.ZS",
+      "series_b": "SI.POV.DDAY",
+      "pearson_r": -0.6771,
+      "n_countries": 70,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NV.AGR.TOTL.ZS",
+      "series_b": "NV.SRV.TOTL.ZS",
+      "pearson_r": -0.5442,
+      "n_countries": 198,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.PCAP.CD",
+      "series_b": "NV.SRV.TOTL.ZS",
+      "pearson_r": 0.5411,
+      "n_countries": 201,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.PCAP.CD",
+      "series_b": "NV.AGR.TOTL.ZS",
+      "pearson_r": -0.5388,
+      "n_countries": 200,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GNP.PCAP.CD",
+      "series_b": "NV.AGR.TOTL.ZS",
+      "pearson_r": -0.5371,
+      "n_countries": 197,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GNP.PCAP.CD",
+      "series_b": "NV.SRV.TOTL.ZS",
+      "pearson_r": 0.527,
+      "n_countries": 197,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GNP.PCAP.CD",
+      "series_b": "SI.POV.DDAY",
+      "pearson_r": -0.5084,
+      "n_countries": 71,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.PCAP.CD",
+      "series_b": "SI.POV.DDAY",
+      "pearson_r": -0.4924,
+      "n_countries": 71,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "EG.ELC.ACCS.ZS",
+      "series_b": "SI.POV.GINI",
+      "pearson_r": -0.4781,
+      "n_countries": 70,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NV.SRV.TOTL.ZS",
+      "series_b": "SI.POV.DDAY",
+      "pearson_r": -0.4751,
+      "n_countries": 71,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.EXP.GNFS.ZS",
+      "series_b": "NV.AGR.TOTL.ZS",
+      "pearson_r": -0.4674,
+      "n_countries": 175,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.MKTP.KD.ZG",
+      "series_b": "SI.POV.DDAY",
+      "pearson_r": 0.4552,
+      "n_countries": 71,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NV.SRV.TOTL.ZS",
+      "series_b": "EG.ELC.ACCS.ZS",
+      "pearson_r": 0.4495,
+      "n_countries": 200,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.PCAP.CD",
+      "series_b": "NE.EXP.GNFS.ZS",
+      "pearson_r": 0.4436,
+      "n_countries": 182,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GNP.PCAP.CD",
+      "series_b": "EG.ELC.ACCS.ZS",
+      "pearson_r": 0.4381,
+      "n_countries": 201,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GNP.PCAP.CD",
+      "series_b": "SI.POV.GINI",
+      "pearson_r": -0.4112,
+      "n_countries": 71,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.PCAP.CD",
+      "series_b": "EG.ELC.ACCS.ZS",
+      "pearson_r": 0.4061,
+      "n_countries": 210,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GNP.PCAP.CD",
+      "series_b": "NE.EXP.GNFS.ZS",
+      "pearson_r": 0.4049,
+      "n_countries": 176,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.IMP.GNFS.ZS",
+      "series_b": "NV.SRV.TOTL.ZS",
+      "pearson_r": 0.399,
+      "n_countries": 175,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.PCAP.CD",
+      "series_b": "SI.POV.GINI",
+      "pearson_r": -0.3946,
+      "n_countries": 71,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.TRD.GNFS.ZS",
+      "series_b": "SI.POV.GINI",
+      "pearson_r": -0.3862,
+      "n_countries": 71,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.IMP.GNFS.ZS",
+      "series_b": "SI.POV.GINI",
+      "pearson_r": -0.3789,
+      "n_countries": 71,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.EXP.GNFS.ZS",
+      "series_b": "SI.POV.GINI",
+      "pearson_r": -0.3771,
+      "n_countries": 71,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.TRD.GNFS.ZS",
+      "series_b": "NV.SRV.TOTL.ZS",
+      "pearson_r": 0.3763,
+      "n_countries": 175,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.TRD.GNFS.ZS",
+      "series_b": "NV.AGR.TOTL.ZS",
+      "pearson_r": -0.3743,
+      "n_countries": 175,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "SI.POV.DDAY",
+      "series_b": "SI.POV.GINI",
+      "pearson_r": 0.3715,
+      "n_countries": 71,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.MKTP.KD.ZG",
+      "series_b": "NV.AGR.TOTL.ZS",
+      "pearson_r": 0.341,
+      "n_countries": 199,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.PCAP.CD",
+      "series_b": "NE.TRD.GNFS.ZS",
+      "pearson_r": 0.3394,
+      "n_countries": 182,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.EXP.GNFS.ZS",
+      "series_b": "NV.SRV.TOTL.ZS",
+      "pearson_r": 0.3204,
+      "n_countries": 175,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.EXP.GNFS.ZS",
+      "series_b": "EG.ELC.ACCS.ZS",
+      "pearson_r": 0.3105,
+      "n_countries": 180,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.EXP.GNFS.ZS",
+      "series_b": "SI.POV.DDAY",
+      "pearson_r": -0.3053,
+      "n_countries": 71,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.MKTP.KD.ZG",
+      "series_b": "NV.SRV.TOTL.ZS",
+      "pearson_r": -0.3048,
+      "n_countries": 200,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GNP.PCAP.CD",
+      "series_b": "NE.TRD.GNFS.ZS",
+      "pearson_r": 0.2927,
+      "n_countries": 176,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.MKTP.KD.ZG",
+      "series_b": "NY.GNP.PCAP.CD",
+      "pearson_r": -0.2696,
+      "n_countries": 202,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.MKTP.KD.ZG",
+      "series_b": "EG.ELC.ACCS.ZS",
+      "pearson_r": -0.2602,
+      "n_countries": 209,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.TRD.GNFS.ZS",
+      "series_b": "EG.ELC.ACCS.ZS",
+      "pearson_r": 0.2585,
+      "n_countries": 180,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.TRD.GNFS.ZS",
+      "series_b": "SI.POV.DDAY",
+      "pearson_r": -0.2461,
+      "n_countries": 71,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.PCAP.CD",
+      "series_b": "NY.GDP.MKTP.KD.ZG",
+      "pearson_r": -0.2356,
+      "n_countries": 211,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.IMP.GNFS.ZS",
+      "series_b": "NV.AGR.TOTL.ZS",
+      "pearson_r": -0.2325,
+      "n_countries": 175,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NV.IND.MANF.ZS",
+      "series_b": "NV.SRV.TOTL.ZS",
+      "pearson_r": -0.2206,
+      "n_countries": 194,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.MKTP.KD.ZG",
+      "series_b": "SI.POV.GINI",
+      "pearson_r": 0.2001,
+      "n_countries": 71,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.PCAP.CD",
+      "series_b": "NE.IMP.GNFS.ZS",
+      "pearson_r": 0.1921,
+      "n_countries": 182,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NV.AGR.TOTL.ZS",
+      "series_b": "SI.POV.GINI",
+      "pearson_r": 0.1765,
+      "n_countries": 71,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.IMP.GNFS.ZS",
+      "series_b": "EG.ELC.ACCS.ZS",
+      "pearson_r": 0.1759,
+      "n_countries": 180,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.IMP.GNFS.ZS",
+      "series_b": "SI.POV.DDAY",
+      "pearson_r": -0.1691,
+      "n_countries": 71,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NV.AGR.TOTL.ZS",
+      "series_b": "NV.IND.MANF.ZS",
+      "pearson_r": -0.1418,
+      "n_countries": 194,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NV.IND.MANF.ZS",
+      "series_b": "EG.ELC.ACCS.ZS",
+      "pearson_r": 0.1415,
+      "n_countries": 195,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GNP.PCAP.CD",
+      "series_b": "NE.IMP.GNFS.ZS",
+      "pearson_r": 0.1364,
+      "n_countries": 176,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NV.IND.MANF.ZS",
+      "series_b": "SI.POV.DDAY",
+      "pearson_r": 0.0962,
+      "n_countries": 70,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.IMP.GNFS.ZS",
+      "series_b": "NV.IND.MANF.ZS",
+      "pearson_r": -0.0836,
+      "n_countries": 171,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.MKTP.KD.ZG",
+      "series_b": "NV.IND.MANF.ZS",
+      "pearson_r": 0.0786,
+      "n_countries": 195,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.EXP.GNFS.ZS",
+      "series_b": "NV.IND.MANF.ZS",
+      "pearson_r": 0.0746,
+      "n_countries": 171,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NV.SRV.TOTL.ZS",
+      "series_b": "SI.POV.GINI",
+      "pearson_r": -0.0705,
+      "n_countries": 71,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.MKTP.KD.ZG",
+      "series_b": "NE.IMP.GNFS.ZS",
+      "pearson_r": -0.0628,
+      "n_countries": 181,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.PCAP.CD",
+      "series_b": "NV.IND.MANF.ZS",
+      "pearson_r": -0.0619,
+      "n_countries": 196,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GNP.PCAP.CD",
+      "series_b": "NV.IND.MANF.ZS",
+      "pearson_r": -0.0595,
+      "n_countries": 193,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.MKTP.KD.ZG",
+      "series_b": "NE.TRD.GNFS.ZS",
+      "pearson_r": -0.0393,
+      "n_countries": 181,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NV.IND.MANF.ZS",
+      "series_b": "SI.POV.GINI",
+      "pearson_r": -0.0361,
+      "n_countries": 70,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NY.GDP.MKTP.KD.ZG",
+      "series_b": "NE.EXP.GNFS.ZS",
+      "pearson_r": -0.0143,
+      "n_countries": 181,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    },
+    {
+      "series_a": "NE.TRD.GNFS.ZS",
+      "series_b": "NV.IND.MANF.ZS",
+      "pearson_r": -0.0002,
+      "n_countries": 171,
+      "basis": "2000-2024 country mean (>=10 years each)",
+      "label": "correlation_not_causation"
+    }
+  ],
+  "change_2000_2024": {
+    "NY.GDP.PCAP.CD": {
+      "n": 196,
+      "min": -5955.836,
+      "q1": 1972.381,
+      "median": 5480.2796,
+      "q3": 17320.7945,
+      "max": 206882.2011,
+      "share_rising": 0.9847
+    },
+    "NY.GDP.MKTP.KD.ZG": {
+      "n": 192,
+      "min": -65.5132,
+      "q1": -3.5693,
+      "median": -1.2443,
+      "q3": 1.251,
+      "max": 45.1831,
+      "share_rising": 0.3646
+    },
+    "NY.GNP.PCAP.CD": {
+      "n": 187,
+      "min": -220,
+      "q1": 1870,
+      "median": 5150,
+      "q3": 15320,
+      "max": 61080,
+      "share_rising": 0.984
+    },
+    "NE.TRD.GNFS.ZS": {
+      "n": 156,
+      "min": -116.2613,
+      "q1": -11.7615,
+      "median": 9.9575,
+      "q3": 26.0248,
+      "max": 111.7722,
+      "share_rising": 0.6474
+    },
+    "NE.EXP.GNFS.ZS": {
+      "n": 156,
+      "min": -75.5395,
+      "q1": -5.3419,
+      "median": 5.0683,
+      "q3": 14.0421,
+      "max": 55.6114,
+      "share_rising": 0.6603
+    },
+    "NE.IMP.GNFS.ZS": {
+      "n": 156,
+      "min": -80.6001,
+      "q1": -3.3312,
+      "median": 4.0473,
+      "q3": 13.4306,
+      "max": 65.4471,
+      "share_rising": 0.641
+    },
+    "NV.AGR.TOTL.ZS": {
+      "n": 175,
+      "min": -42.2418,
+      "q1": -5.2813,
+      "median": -1.717,
+      "q3": -0.1618,
+      "max": 17.1072,
+      "share_rising": 0.1886
+    },
+    "NV.IND.MANF.ZS": {
+      "n": 155,
+      "min": -35.5258,
+      "q1": -5.1916,
+      "median": -2.5833,
+      "q3": 0.2555,
+      "max": 13.4588,
+      "share_rising": 0.2581
+    },
+    "NV.SRV.TOTL.ZS": {
+      "n": 169,
+      "min": -19.5213,
+      "q1": 0.8503,
+      "median": 4.7432,
+      "q3": 8.7387,
+      "max": 36.6299,
+      "share_rising": 0.7929
+    },
+    "EG.ELC.ACCS.ZS": {
+      "n": 211,
+      "min": -22.4,
+      "q1": 0,
+      "median": 2.9,
+      "q3": 24.0,
+      "max": 83.4,
+      "share_rising": 0.6825
+    },
+    "SI.POV.DDAY": {
+      "n": 18,
+      "min": -91.1,
+      "q1": -30.8,
+      "median": -15.05,
+      "q3": -8.2,
+      "max": 0.3,
+      "share_rising": 0.0556
+    },
+    "SI.POV.GINI": {
+      "n": 18,
+      "min": -20.7,
+      "q1": -9.8,
+      "median": -7.75,
+      "q3": -3.4,
+      "max": 4.6,
+      "share_rising": 0.1111
+    }
+  },
+  "change_2022_2024": {
+    "NY.GDP.PCAP.CD": {
+      "n": 200,
+      "min": -23233.0643,
+      "q1": 82.3281,
+      "median": 711.0407,
+      "q3": 3231.9975,
+      "max": 62029.4845,
+      "share_rising": 0.815
+    },
+    "NY.GDP.MKTP.KD.ZG": {
+      "n": 200,
+      "min": -26.9401,
+      "q1": -3.5609,
+      "median": -1.0102,
+      "q3": 1.0857,
+      "max": 32.0067,
+      "share_rising": 0.385
+    },
+    "NY.GNP.PCAP.CD": {
+      "n": 198,
+      "min": -7130,
+      "q1": 20,
+      "median": 435.0,
+      "q3": 1410,
+      "max": 24610,
+      "share_rising": 0.7879
+    },
+    "NE.TRD.GNFS.ZS": {
+      "n": 174,
+      "min": -61.0479,
+      "q1": -11.9647,
+      "median": -6.4966,
+      "q3": -0.7034,
+      "max": 45.9516,
+      "share_rising": 0.2184
+    },
+    "NE.EXP.GNFS.ZS": {
+      "n": 174,
+      "min": -44.9772,
+      "q1": -6.3589,
+      "median": -2.6499,
+      "q3": 0.4852,
+      "max": 21.4641,
+      "share_rising": 0.2931
+    },
+    "NE.IMP.GNFS.ZS": {
+      "n": 174,
+      "min": -37.0586,
+      "q1": -8.0278,
+      "median": -3.5534,
+      "q3": -0.4615,
+      "max": 42.4286,
+      "share_rising": 0.2241
+    },
+    "NV.AGR.TOTL.ZS": {
+      "n": 188,
+      "min": -8.3728,
+      "q1": -0.8014,
+      "median": -0.0369,
+      "q3": 0.2346,
+      "max": 9.7094,
+      "share_rising": 0.4362
+    },
+    "NV.IND.MANF.ZS": {
+      "n": 180,
+      "min": -7.9708,
+      "q1": -1.0227,
+      "median": -0.405,
+      "q3": 0.1155,
+      "max": 4.4739,
+      "share_rising": 0.3111
+    },
+    "NV.SRV.TOTL.ZS": {
+      "n": 190,
+      "min": -5.0262,
+      "q1": -0.2063,
+      "median": 0.951,
+      "q3": 2.5547,
+      "max": 36.4196,
+      "share_rising": 0.7053
+    },
+    "EG.ELC.ACCS.ZS": {
+      "n": 215,
+      "min": -8.2,
+      "q1": 0,
+      "median": 0,
+      "q3": 1.4,
+      "max": 24.3,
+      "share_rising": 0.3302
+    },
+    "SI.POV.DDAY": {
+      "n": 21,
+      "min": -3.5,
+      "q1": -1.7,
+      "median": -0.7,
+      "q3": -0.2,
+      "max": 2.9,
+      "share_rising": 0.0952
+    },
+    "SI.POV.GINI": {
+      "n": 21,
+      "min": -3.4,
+      "q1": -0.6,
+      "median": -0.3,
+      "q3": 0.4,
+      "max": 3.4,
+      "share_rising": 0.3333
+    }
+  },
+  "ledger_state": {
+    "universe": {
+      "past_origins": 4,
+      "reality_now": 16
+    },
+    "signal_type": {
+      "None": 4,
+      "government_decisions": 6,
+      "treaty_actions": 3,
+      "military_posture": 4,
+      "summit_talks_announcements": 3
+    },
+    "claim_type": {
+      "report": 12,
+      "unknown": 2,
+      "official_claim": 5,
+      "fact": 1
+    },
+    "ledger_kind": {
+      "context": 2,
+      "gap": 2,
+      "decision": 11,
+      "event": 5
+    },
+    "sectors": {
+      "food_agriculture": 2,
+      "culture_language": 3,
+      "development_infrastructure": 2,
+      "trade_economy_finance": 3,
+      "diplomacy_treaties": 11,
+      "security_military": 13,
+      "law_governance": 4,
+      "migration": 4,
+      "energy": 4,
+      "climate_environment": 2
+    }
+  },
+  "records_total": 20,
+  "promise_tracker_entries": 3,
+  "forecast_dry_run": {
+    "label": "FORMAT DEMO ONLY - NOT A FORECAST - NO PROBABILITY ISSUED",
+    "horizons_months": [
+      3,
+      6,
+      12,
+      24,
+      36,
+      48,
+      60
+    ],
+    "probabilities_issued": 0,
+    "all_falsifiers_present": true,
+    "all_reasons_present": true,
+    "fast_effect_months": [
+      3,
+      6
+    ],
+    "scored_outcomes": 0
+  },
+  "probabilities_issued": 0,
+  "world_snapshot_sha256": "431170e62e20d67be6a5e99bc71a001e76baa8b3edd847157a7988dfa282f063",
+  "deviations": [],
+  "nulls": [
+    "No 2025/2026 indicator values exist in snapshot; none invented.",
+    "Health/education/technology/environment/military/population: no whole-world series loaded.",
+    "Scored outcomes = 0; forecast is format demo only."
+  ]
+}
