@@ -1,0 +1,594 @@
+{
+  "author": "KEYUR SHAILESHKUMAR PATEL",
+  "batch": "first_ingestion_world_bank_wdi",
+  "status": "exploratory_ingested",
+  "registry_source_id": "world_bank_wdi",
+  "retrieved_date": "2026-12-28",
+  "entities": {
+    "IND": "India",
+    "PAK": "Pakistan",
+    "WLD": "World"
+  },
+  "year_range": [
+    2000,
+    2024
+  ],
+  "indicators": [
+    {
+      "code": "NY.GDP.PCAP.CD",
+      "name": "GDP per capita (current US$)",
+      "sector": "economy",
+      "definition_source_note": "Gross domestic product is the total income earned through the production of goods and services in an economic territory during an accounting period. It can be measured in three different ways: using either the expenditure approach, the income approach, or the production approach. The core indicator has been divided by the general population to achieve a per capita estimate.This indicator is expressed in current prices, meaning no adjustment has been made to account for price changes over time. This indicator is expressed in United States dollars.",
+      "source_organisation": "Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB)",
+      "source_database": "World Development Indicators",
+      "licence": "CC BY 4.0 (World Bank Data Catalog default; per-series source checked, see source_organisation)",
+      "attribution": "World Bank, World Development Indicators",
+      "api_url": "https://api.worldbank.org/v2/country/IND;PAK;WLD/indicator/NY.GDP.PCAP.CD?format=json&date=2000:2024&per_page=200",
+      "api_last_updated": "2026-12-16",
+      "values": {
+        "IND": {
+          "2000": 442.750218937263,
+          "2001": 450.357900514128,
+          "2002": 469.149928973927,
+          "2003": 544.143133545002,
+          "2004": 624.258826510066,
+          "2005": 710.488080408949,
+          "2006": 801.668353659022,
+          "2007": 1021.88707706826,
+          "2008": 992.519584923828,
+          "2009": 1094.94974598436,
+          "2010": 1347.51939071367,
+          "2011": 1445.46127486037,
+          "2012": 1429.32199520032,
+          "2013": 1432.84397512195,
+          "2014": 1553.88396075118,
+          "2015": 1583.99815907985,
+          "2016": 1707.50892912243,
+          "2017": 1950.10468280866,
+          "2018": 1966.25455171679,
+          "2019": 2041.42863698585,
+          "2020": 1907.04251637669,
+          "2021": 2239.61384367482,
+          "2022": 2285.16465192042,
+          "2023": 2441.95535031146,
+          "2024": 2591.27580724352
+        },
+        "PAK": {
+          "2000": 642.338346499898,
+          "2001": 609.939506905073,
+          "2002": 599.937345723927,
+          "2003": 672.44178669894,
+          "2004": 771.902247348954,
+          "2005": 827.619861189926,
+          "2006": 900.873564984808,
+          "2007": 998.090114197524,
+          "2008": 1067.04324565284,
+          "2009": 963.788066395225,
+          "2010": 987.304571124485,
+          "2011": 1131.73513834324,
+          "2012": 1204.36475491585,
+          "2013": 1225.4340119198,
+          "2014": 1266.61340849959,
+          "2015": 1380.47020838317,
+          "2016": 1424.69161195897,
+          "2017": 1519.23459514248,
+          "2018": 1569.33814626355,
+          "2019": 1390.41690981745,
+          "2020": 1278.39735206896,
+          "2021": 1456.7316356035,
+          "2022": 1540.89066683913,
+          "2023": 1361.53533381657,
+          "2024": 1483.37079105098
+        },
+        "WLD": {
+          "2000": 5510.69339925572,
+          "2001": 5402.82513820439,
+          "2002": 5537.98832727948,
+          "2003": 6128.24042015342,
+          "2004": 6815.51870767631,
+          "2005": 7287.87734127854,
+          "2006": 7800.99904326887,
+          "2007": 8682.93064971679,
+          "2008": 9422.69677892674,
+          "2009": 8825.60140480575,
+          "2010": 9552.94836190871,
+          "2011": 10494.9585971792,
+          "2012": 10595.2578726374,
+          "2013": 10757.9642208644,
+          "2014": 10910.9287452024,
+          "2015": 10193.590253001,
+          "2016": 10241.2602261878,
+          "2017": 10788.8166340568,
+          "2018": 11351.3879167628,
+          "2019": 11425.3978721488,
+          "2020": 11008.2432164981,
+          "2021": 12483.3567005297,
+          "2022": 12885.3637474586,
+          "2023": 13330.3927191823,
+          "2024": 13747.007461383
+        }
+      },
+      "missing_years": {
+        "IND": [],
+        "PAK": [],
+        "WLD": []
+      },
+      "latest": {
+        "IND": {
+          "year": 2024,
+          "value": 2591.27580724352
+        },
+        "PAK": {
+          "year": 2024,
+          "value": 1483.37079105098
+        },
+        "WLD": {
+          "year": 2024,
+          "value": 13747.007461383
+        }
+      }
+    },
+    {
+      "code": "NY.GDP.MKTP.KD.ZG",
+      "name": "GDP growth (annual %)",
+      "sector": "economy",
+      "definition_source_note": "Gross domestic product is the total income earned through the production of goods and services in an economic territory during an accounting period. It can be measured in three different ways: using either the expenditure approach, the income approach, or the production approach. This indicator denotes the percentage change over each previous year of the constant price (base year 2015) series in United States dollars.",
+      "source_organisation": "Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB)",
+      "source_database": "World Development Indicators",
+      "licence": "CC BY 4.0 (World Bank Data Catalog default; per-series source checked, see source_organisation)",
+      "attribution": "World Bank, World Development Indicators",
+      "api_url": "https://api.worldbank.org/v2/country/IND;PAK;WLD/indicator/NY.GDP.MKTP.KD.ZG?format=json&date=2000:2024&per_page=200",
+      "api_last_updated": "2026-12-16",
+      "values": {
+        "IND": {
+          "2000": 3.84099115686554,
+          "2001": 4.82396626397303,
+          "2002": 3.80397532120038,
+          "2003": 7.86038147545045,
+          "2004": 7.92293661307978,
+          "2005": 7.92343062131789,
+          "2006": 8.06073257305057,
+          "2007": 7.66081506510766,
+          "2008": 3.08669805950082,
+          "2009": 7.8618888330338,
+          "2010": 8.49758470165625,
+          "2011": 5.24131620024293,
+          "2012": 5.45638755164772,
+          "2013": 6.38610640091713,
+          "2014": 7.41022760516977,
+          "2015": 7.99625378567987,
+          "2016": 8.25630550176662,
+          "2017": 6.79538341902422,
+          "2018": 6.45385134495295,
+          "2019": 3.87143694070524,
+          "2020": -5.77772470687303,
+          "2021": 9.68959249191741,
+          "2022": 7.85399867475213,
+          "2023": 7.32458491438675,
+          "2024": 7.19386279098725
+        },
+        "PAK": {
+          "2000": 4.2600880111325,
+          "2001": 3.65135017083765,
+          "2002": 2.59481668445784,
+          "2003": 5.40131087314342,
+          "2004": 7.83125556961251,
+          "2005": 7.2765744364722,
+          "2006": 6.05163767569996,
+          "2007": 4.4448143398844,
+          "2008": 2.1204410433083,
+          "2009": 3.47255059567348,
+          "2010": 1.50171752152883,
+          "2011": 2.68011685421705,
+          "2012": 3.02758391088629,
+          "2013": 4.36686504978387,
+          "2014": 4.11642817161422,
+          "2015": 4.21794209572506,
+          "2016": 6.57383828511043,
+          "2017": 4.43262590683975,
+          "2018": 6.15170261099519,
+          "2019": 2.49763692943365,
+          "2020": -1.27408744338709,
+          "2021": 6.57873941041036,
+          "2022": 4.84013924040798,
+          "2023": -0.52806800063064,
+          "2024": 3.05592556737891
+        },
+        "WLD": {
+          "2000": 4.55380658216869,
+          "2001": 2.02732746498285,
+          "2002": 2.32389942102103,
+          "2003": 3.08520807840851,
+          "2004": 4.48048172778772,
+          "2005": 4.06220521044169,
+          "2006": 4.48842167955132,
+          "2007": 4.43197781301312,
+          "2008": 2.08779430849353,
+          "2009": -1.32972218515556,
+          "2010": 4.51921282095714,
+          "2011": 3.32354227346367,
+          "2012": 2.7455975335198,
+          "2013": 2.90270191345074,
+          "2014": 3.17189923327108,
+          "2015": 3.1532288652316,
+          "2016": 2.79841528816081,
+          "2017": 3.47596437997014,
+          "2018": 3.29469378794866,
+          "2019": 2.68721363448334,
+          "2020": -2.8729835314235,
+          "2021": 6.49508547243994,
+          "2022": 3.45755895562081,
+          "2023": 2.86043018935295,
+          "2024": 2.98309191782802
+        }
+      },
+      "missing_years": {
+        "IND": [],
+        "PAK": [],
+        "WLD": []
+      },
+      "latest": {
+        "IND": {
+          "year": 2024,
+          "value": 7.19386279098725
+        },
+        "PAK": {
+          "year": 2024,
+          "value": 3.05592556737891
+        },
+        "WLD": {
+          "year": 2024,
+          "value": 2.98309191782802
+        }
+      }
+    },
+    {
+      "code": "NE.TRD.GNFS.ZS",
+      "name": "Trade (% of GDP)",
+      "sector": "trade_economy",
+      "definition_source_note": "Trade is the sum of exports and imports of goods and services. This indicator is expressed as a percentage of Gross Domestic Product (GDP) which is the total income earned through the production of goods and services in an economic territory during an accounting period.",
+      "source_organisation": "Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB)",
+      "source_database": "World Development Indicators",
+      "licence": "CC BY 4.0 (World Bank Data Catalog default; per-series source checked, see source_organisation)",
+      "attribution": "World Bank, World Development Indicators",
+      "api_url": "https://api.worldbank.org/v2/country/IND;PAK;WLD/indicator/NE.TRD.GNFS.ZS?format=json&date=2000:2024&per_page=200",
+      "api_last_updated": "2026-12-16",
+      "values": {
+        "IND": {
+          "2000": 26.9009229104474,
+          "2001": 25.9932547534365,
+          "2002": 29.5086629350614,
+          "2003": 30.592436132908,
+          "2004": 37.503814059447,
+          "2005": 42.0016696148691,
+          "2006": 45.7244804992652,
+          "2007": 45.686268679348,
+          "2008": 53.3682204392226,
+          "2009": 46.2728696428837,
+          "2010": 49.2552064974161,
+          "2011": 55.6238800135298,
+          "2012": 55.7937217287511,
+          "2013": 53.8441319466777,
+          "2014": 48.9221857470669,
+          "2015": 41.9229138658647,
+          "2016": 40.082485713276,
+          "2017": 40.7424969545225,
+          "2018": 43.6169693323889,
+          "2019": 39.9054035306442,
+          "2020": 37.7581053292768,
+          "2021": 45.4230887840446,
+          "2022": 50.5829478023889,
+          "2023": 46.1805433988988,
+          "2024": 45.9374793540432
+        },
+        "PAK": {
+          "2000": 21.4599638884654,
+          "2001": 23.5772074298467,
+          "2002": 23.1290159545291,
+          "2003": 24.6501585248398,
+          "2004": 24.8083348519064,
+          "2005": 29.8784940550747,
+          "2006": 33.0497193672284,
+          "2007": 30.7878814312746,
+          "2008": 34.3489608135242,
+          "2009": 33.3268872863988,
+          "2010": 31.9890020462315,
+          "2011": 32.3626382751438,
+          "2012": 31.3189732760076,
+          "2013": 30.8902743401844,
+          "2014": 29.4698256903998,
+          "2015": 26.6881860172247,
+          "2016": 24.7015780480573,
+          "2017": 25.472035002344,
+          "2018": 27.6260570796337,
+          "2019": 28.9055769867032,
+          "2020": 26.7162807328814,
+          "2021": 27.0042123680778,
+          "2022": 32.9763076015195,
+          "2023": 28.4423690593867,
+          "2024": 27.4929832466999
+        },
+        "WLD": {
+          "2000": 50.2308184897611,
+          "2001": 49.1105675438748,
+          "2002": 49.0948010477944,
+          "2003": 50.8624833262782,
+          "2004": 54.3508919524969,
+          "2005": 56.3607890902257,
+          "2006": 58.4281773508714,
+          "2007": 58.7934752194079,
+          "2008": 60.3849795503898,
+          "2009": 51.9423236423948,
+          "2010": 56.2874199534329,
+          "2011": 59.3862150703477,
+          "2012": 59.3791988580584,
+          "2013": 58.7080245731902,
+          "2014": 58.108963618846,
+          "2015": 55.6779380413468,
+          "2016": 53.8491017048413,
+          "2017": 55.4862498313548,
+          "2018": 56.9980360767144,
+          "2019": 55.7866709530612,
+          "2020": 51.833917387389,
+          "2021": 56.4916680948772,
+          "2022": 62.1488983183731,
+          "2023": 58.0390564987088,
+          "2024": 57.4262464420788
+        }
+      },
+      "missing_years": {
+        "IND": [],
+        "PAK": [],
+        "WLD": []
+      },
+      "latest": {
+        "IND": {
+          "year": 2024,
+          "value": 45.9374793540432
+        },
+        "PAK": {
+          "year": 2024,
+          "value": 27.4929832466999
+        },
+        "WLD": {
+          "year": 2024,
+          "value": 57.4262464420788
+        }
+      }
+    },
+    {
+      "code": "EG.ELC.ACCS.ZS",
+      "name": "Access to electricity (% of population)",
+      "sector": "energy",
+      "definition_source_note": "Access to electricity is the percentage of population with access to electricity. Electrification data are collected from industry, national surveys and international sources.",
+      "source_organisation": "SDG 7.1.1 Electrification Dataset, World Bank (WB), uri: https://trackingsdg7.esmap.org/downloads, note: Data is downloaded from ESMAP website. Data is released when a new Tracking SDG7 report is released., publisher: World Bank (WB), date accessed: 2024-05-16, date published: 2023",
+      "source_database": "World Development Indicators",
+      "licence": "CC BY 4.0 (World Bank Data Catalog default; per-series source checked, see source_organisation)",
+      "attribution": "World Bank, World Development Indicators",
+      "api_url": "https://api.worldbank.org/v2/country/IND;PAK;WLD/indicator/EG.ELC.ACCS.ZS?format=json&date=2000:2024&per_page=200",
+      "api_last_updated": "2026-12-16",
+      "values": {
+        "IND": {
+          "2000": 60.3,
+          "2001": 62,
+          "2002": 62.3,
+          "2003": 65.4,
+          "2004": 64.4,
+          "2005": 68.8,
+          "2006": 67.9,
+          "2007": 72.3,
+          "2008": 74.1,
+          "2009": 75,
+          "2010": 76.3,
+          "2011": 79.5,
+          "2012": 79.9,
+          "2013": 83.1,
+          "2014": 85.1,
+          "2015": 88,
+          "2016": 89.6,
+          "2017": 91.8,
+          "2018": 95.7,
+          "2019": 95.9,
+          "2020": 96.5,
+          "2021": 99.6,
+          "2022": 99.2,
+          "2023": 99.5,
+          "2024": 99.9
+        },
+        "PAK": {
+          "2000": 72.8,
+          "2001": 73.9,
+          "2002": 74.9,
+          "2003": 76,
+          "2004": 77,
+          "2005": 78.1,
+          "2006": 79.1,
+          "2007": 80.2,
+          "2008": 81.4,
+          "2009": 82.5,
+          "2010": 87.1,
+          "2011": 87.8,
+          "2012": 88.6,
+          "2013": 89.3,
+          "2014": 90.1,
+          "2015": 91,
+          "2016": 91.8,
+          "2017": 92.7,
+          "2018": 93.4,
+          "2019": 93.9,
+          "2020": 94.5,
+          "2021": 94.9,
+          "2022": 95,
+          "2023": 95.6,
+          "2024": 95.7
+        },
+        "WLD": {
+          "2000": 78.2248543659586,
+          "2001": 78.7186910306344,
+          "2002": 79.1042432287796,
+          "2003": 79.9683742469949,
+          "2004": 79.9557841447938,
+          "2005": 80.7048149290972,
+          "2006": 81.3569268245365,
+          "2007": 81.9745986583486,
+          "2008": 82.6714734205807,
+          "2009": 82.8688996524087,
+          "2010": 83.4503895520362,
+          "2011": 84.5091271869234,
+          "2012": 84.9394231181673,
+          "2013": 85.7138644027493,
+          "2014": 86.1986258250033,
+          "2015": 86.9275015776406,
+          "2016": 88.1083081069903,
+          "2017": 88.9359690162572,
+          "2018": 89.8014193242766,
+          "2019": 90.1091908355853,
+          "2020": 90.3996217559175,
+          "2021": 91.3389194646685,
+          "2022": 91.2826731075471,
+          "2023": 91.6047251874962,
+          "2024": 91.927707906267
+        }
+      },
+      "missing_years": {
+        "IND": [],
+        "PAK": [],
+        "WLD": []
+      },
+      "latest": {
+        "IND": {
+          "year": 2024,
+          "value": 99.9
+        },
+        "PAK": {
+          "year": 2024,
+          "value": 95.7
+        },
+        "WLD": {
+          "year": 2024,
+          "value": 91.927707906267
+        }
+      }
+    }
+  ],
+  "correlations": [
+    {
+      "entity": "IND",
+      "series_a": "NY.GDP.PCAP.CD",
+      "series_b": "EG.ELC.ACCS.ZS",
+      "pearson_r": 0.9853,
+      "n_years": 25,
+      "period": [
+        2000,
+        2024
+      ],
+      "label": "correlation_not_causation",
+      "note": "Annual time-series correlation; shared trends can inflate r. No causal claim. Era split and confounders not modelled in this exploratory batch."
+    },
+    {
+      "entity": "IND",
+      "series_a": "NE.TRD.GNFS.ZS",
+      "series_b": "NY.GDP.MKTP.KD.ZG",
+      "pearson_r": 0.2187,
+      "n_years": 25,
+      "period": [
+        2000,
+        2024
+      ],
+      "label": "correlation_not_causation",
+      "note": "Annual time-series correlation; shared trends can inflate r. No causal claim. Era split and confounders not modelled in this exploratory batch."
+    },
+    {
+      "entity": "IND",
+      "series_a": "NY.GDP.PCAP.CD",
+      "series_b": "NE.TRD.GNFS.ZS",
+      "pearson_r": 0.4648,
+      "n_years": 25,
+      "period": [
+        2000,
+        2024
+      ],
+      "label": "correlation_not_causation",
+      "note": "Annual time-series correlation; shared trends can inflate r. No causal claim. Era split and confounders not modelled in this exploratory batch."
+    },
+    {
+      "entity": "PAK",
+      "series_a": "NY.GDP.PCAP.CD",
+      "series_b": "EG.ELC.ACCS.ZS",
+      "pearson_r": 0.9601,
+      "n_years": 25,
+      "period": [
+        2000,
+        2024
+      ],
+      "label": "correlation_not_causation",
+      "note": "Annual time-series correlation; shared trends can inflate r. No causal claim. Era split and confounders not modelled in this exploratory batch."
+    },
+    {
+      "entity": "PAK",
+      "series_a": "NE.TRD.GNFS.ZS",
+      "series_b": "NY.GDP.MKTP.KD.ZG",
+      "pearson_r": -0.156,
+      "n_years": 25,
+      "period": [
+        2000,
+        2024
+      ],
+      "label": "correlation_not_causation",
+      "note": "Annual time-series correlation; shared trends can inflate r. No causal claim. Era split and confounders not modelled in this exploratory batch."
+    },
+    {
+      "entity": "PAK",
+      "series_a": "NY.GDP.PCAP.CD",
+      "series_b": "NE.TRD.GNFS.ZS",
+      "pearson_r": 0.2463,
+      "n_years": 25,
+      "period": [
+        2000,
+        2024
+      ],
+      "label": "correlation_not_causation",
+      "note": "Annual time-series correlation; shared trends can inflate r. No causal claim. Era split and confounders not modelled in this exploratory batch."
+    },
+    {
+      "entity": "WLD",
+      "series_a": "NY.GDP.PCAP.CD",
+      "series_b": "EG.ELC.ACCS.ZS",
+      "pearson_r": 0.9507,
+      "n_years": 25,
+      "period": [
+        2000,
+        2024
+      ],
+      "label": "correlation_not_causation",
+      "note": "Annual time-series correlation; shared trends can inflate r. No causal claim. Era split and confounders not modelled in this exploratory batch."
+    },
+    {
+      "entity": "WLD",
+      "series_a": "NE.TRD.GNFS.ZS",
+      "series_b": "NY.GDP.MKTP.KD.ZG",
+      "pearson_r": 0.3234,
+      "n_years": 25,
+      "period": [
+        2000,
+        2024
+      ],
+      "label": "correlation_not_causation",
+      "note": "Annual time-series correlation; shared trends can inflate r. No causal claim. Era split and confounders not modelled in this exploratory batch."
+    },
+    {
+      "entity": "WLD",
+      "series_a": "NY.GDP.PCAP.CD",
+      "series_b": "NE.TRD.GNFS.ZS",
+      "pearson_r": 0.6522,
+      "n_years": 25,
+      "period": [
+        2000,
+        2024
+      ],
+      "label": "correlation_not_causation",
+      "note": "Annual time-series correlation; shared trends can inflate r. No causal claim. Era split and confounders not modelled in this exploratory batch."
+    }
+  ],
+  "honesty": "Small first batch only: 4 series x India/Pakistan/World. Third-party WDI series refused until own terms verified. Values are as returned by the API on retrieved_date; World Bank revises series, so re-fetch before quoting."
+}

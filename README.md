@@ -1,0 +1,301 @@
+# 🌍 KP26 World Ledger — Global Uncertainty, Decisions and Forecasts
+
+[![Tests](https://img.shields.io/badge/tests-84%2F84-brightgreen)](#rebuild-validate-seal-test)
+[![Countries](https://img.shields.io/badge/countries-249_by_name-blue)](docs/COUNTRIES.md)
+[![Snapshot](https://img.shields.io/badge/snapshot-296_entities-orange)](docs/WORLD_SNAPSHOT.md)
+[![Licence](https://img.shields.io/badge/code-AGPL--3.0--only_or_commercial-purple)](LICENSE)
+[![Docs](https://img.shields.io/badge/docs-CC_BY_4.0-teal)](LICENSE-DOCS.md)
+[![Status](https://img.shields.io/badge/status-private_unreleased-red)](#limits-and-not-tested)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0008--5261--043X-green)](https://orcid.org/0009-0008-5261-043X)
+
+**Every country by name. Every decision in the checked record. Every claim
+labelled, sourced and checkable. India special focus — never India only.**
+
+| At a glance | Value |
+|---|---|
+| 🌐 Countries by name | **249** across 7 continents ([full list](docs/COUNTRIES.md)) |
+| ⭐ Special focus | **India** (Tier 3 deep) · Pakistan Tier 3 deep pair |
+| 🗄️ Whole-world snapshot | **296 entities · 12 series · 120,593 values** (47.77% missing, honest) |
+| 🧪 Exploratory Run A (till 2022) | No-change baseline **54/60** vs drift 5 — honest null |
+| 🔭 Exploratory Run B (till 2026) | Indicators 2024 · ledger Dec 2026 · probabilities **0** |
+| ✅ Tests | **84/84** · validator VALID |
+| 📅 Monthly | Snapshot + fresh signals + forecast scoring, 1st monthly |
+| 🔒 Status | Private, unreleased · OSF draft ready, not submitted |
+
+## Results (exploratory, never confirmatory)
+
+| Run | Data | Headline result | Honest read |
+|---|---|---|---|
+| Run A till 2022 | 92,951 values, 43.34% missing | No-change 54/60, drift 5, log-drift 1 | Naive drift does **not** beat no-change — the bar live forecasts must beat |
+| Run B till 2026 | 96,946 values, indicators 2024 | 45 correlation pairs (2024), null sectors listed | Correlation never causation; no probability issued |
+
+## How it works
+
+```mermaid
+flowchart LR
+    A[Licence-verified sources] --> B[Licence gate]
+    B --> C[Labelled ledger<br/>fact / claim / report /<br/>inference / forecast / unknown]
+    C --> D[Open checker<br/>simple + standard]
+    C --> E[Sealed monthly snapshot<br/>SHA-256 + Merkle]
+    E --> F[Sealed forecasts<br/>3m · 6m · 1-5y]
+    F --> G[Scored vs baselines<br/>misses stay visible]
+```
+
+## Quickstart
+
+```bash
+python3 tools/monthly_update.py --validate
+PYTHONPATH=src python3 -m world_ledger countries --search India
+PYTHONPATH=src python3 -m world_ledger country India
+python3 -m unittest discover -s tests
+# open index.html in a browser — offline, no server needed
+```
+
+*Renamed 2026-12-28 by Keyur's choice (formerly KP26 Global Uncertainty;
+folder name and the sealed exploratory protocol keep the historical name
+so the seal stays valid).*
+
+**Author:** KEYUR SHAILESHKUMAR PATEL · ORCID https://orcid.org/0009-0008-5261-043X
+**Affiliations:** (1) MSc Artificial Intelligence student, Department of
+Computer Science, Brunel University London, UK; (2) Independent researcher.
+*Conducted independently; not an official Brunel University London project.*
+KP26 Research Lab is the author's personal research name, not a registered
+company. AI assistance was used to draft and test this prototype; the author
+takes responsibility for decisions. Contact: kp26.research.lab@gmail.com
+
+> **Private build. Not published. Not a live feed.**
+> Private GitHub repo `keyur140/kp26-world-ledger` was created empty
+> 2026-12-28; push, OSF, Hugging Face, Zenodo and LinkedIn each need
+> Keyur's separate yes for that exact step.
+
+## In easy words
+
+Pick one, two or three countries. See everything in the checked record —
+not only the biggest stuff — what each government decided and said, how the countries connect, what is disputed, what is
+unknown, and what may happen in 3 months, 6 months and 1–5 years — with every
+claim labelled and sourced. Unknown means unknown.
+
+## What this build contains (real vs demo)
+
+Real, sourced, checked 2026-12-28:
+
+- **Every country by name**: 249 country/territory entries across seven
+  continents (Africa 58, Asia 52, Europe 51, North America 41, South
+  America 14, Oceania 29, Antarctica 4), grouped and searchable in UI
+  section 18, CLI `world-ledger countries` / `country NAME`, generated
+  index `data/country_index.json`, full list `docs/COUNTRIES.md`.
+  **India is special focus** (Tier 3, author-checked Gujarati/Hindi/
+  English); Pakistan remains Tier 3 deep pair; nobody is demoted or
+  hidden. 215 entries join the sealed snapshot with latest values;
+  34 are unknown, labelled. Inclusion is not a sovereignty judgement.
+- One deep pair, India + Pakistan: origins-to-2026 layered timeline
+  (20 labelled records), both governments' sides kept separate, connections,
+  13-sector status, decision → effect chains, promise tracker, disagreements
+  and unknowns board.
+- Latest primary statement checked: Pakistan MOFA, 10 Dec 2026.
+- **Everything view / decision ledger**: every loaded record listed (20:
+  11 decisions, 5 events, 2 context, 2 gaps), filterable by country,
+  continent, sector, signal type, label, kind and year, always showing
+  "X of Y". Ranking may sort, never hide; no top-N cut. The completeness
+  audit lists sources checked, decisions found/loaded, rejected material
+  with reasons, and unchecked sources/gaps. "Everything" means everything
+  in the checked public record within stated coverage — not literal global
+  completeness; secret/unpublished decisions are unknown. See
+  `docs/COMPLETENESS.md`.
+- **Fresh this month** panel near the top: December 2026 sourced
+  summit/talks/government announcements, newest first, labelled with source,
+  checked date and fast-effect flags. One verified item so far (Pakistan
+  MOFA, 10 Dec 2026). Coverage is labelled honestly: global structure ready,
+  deep fresh coverage India + Pakistan only, other countries Tier 1 unknown /
+  not yet checked. Fresh items roll into the timeline next month.
+- **Open checker**: every answer/change/effect/fresh line carries a claim ID;
+  expanding it shows label, records, sources, date, checked date, reasoning
+  chain and snapshot SHA-256. Reading levels: **simple and standard shown
+  together by default**, deep available; simplification never strengthens a
+  claim (validator-enforced).
+- **Language engine (Vidya Open layer)**: glossary with lesson-style checks,
+  language-map structure from country/continent data (honestly
+  candidate-to-verify until sourced), native-check honesty — author-checked
+  Gujarati/Hindi/English only, others labelled not native-validated.
+  See `docs/CHECKER_LANGUAGE.md`.
+- **All signals mix** taxonomy: 15 signal types (summit/talks, government
+  decisions, treaty actions, sanctions/trade, military posture at public
+  policy level, budgets, central bank/finance, energy/food prices,
+  climate/disasters, health, migration, technology/AI/space,
+  elections/appointments, court/legal, infrastructure), each with source
+  family, cadence, freshness rule and forecast horizons. See
+  `docs/SIGNALS.md`.
+- **KP26 lab tech inside (mixed advanced)**: Method/kp26kit, Vidya Open,
+  EARLY-ACT, MEWS, Regional, AI AUDIT ACT, Discovery/Replication,
+  Charter-Eval, KP26 Shrink evidence packs, PWA, and approval-gated public
+  surfaces — each labelled integrated/designed/candidate with evidence and
+  next test. See `docs/KP26_TECH.md`. Only the PWA shell is integrated;
+  Shrink storage measured; local exact container tested, installed package not yet.
+- **Source registry (double-checked seed)**: 108 source families
+  (37 licence-verified, 71 to-verify) across UN/global bodies, regional
+  bodies, conflict, economy/trade, energy/climate, health/food, migration,
+  tech/AI/space, law/treaties, elections, portals and a 16-type per-country
+  official pattern. Counting honesty: families are not endpoints —
+  249 x 16 = 3,984 core endpoints estimated; a wider labelled scenario
+  reaches 46,454 endpoints; 100,000 would need about 401.6 endpoints per
+  frame entry and is never claimed as verified sources. Monthly
+  living-architecture pipeline and scraping rules (APIs/feeds first,
+  robots/terms/rate limits, licence gate) in `docs/SOURCE_REGISTRY.md`;
+  data in `data/source_registry.json`. First licence-gated ingestion done (World Bank, below); no scraping run yet.
+- **Decision universe**: each and every single decision across the whole
+  globe, tier by tier — global bodies, national governments, subnational,
+  institutional — each with denominator definition and coverage audit
+  fields. Completeness % only where the denominator is known (frame and
+  loaded-ledger counts); decision denominators are honestly unknown.
+- **Storage & KP26 Shrink (measured)**: exact file sizes, gzip/brotli
+  ratios, per-decision-record bytes and labelled projections to 1M
+  records in `docs/STORAGE_SHRINK.md` + `data/storage.json`. Text classes
+  tested separately: repetitive/templated and synthetic recipe
+  regeneration reach extreme ratios only because synthetic; real
+  structured records and prose measure single-digit ratios. Local
+  kp26shrink.py exact pack/unpack tested with restore hash gate;
+  installed PyPI package not tested. Vidya-mechanism content-addressed
+  chunk store measured: string chunks deduped by SHA-256 address
+  (hash = address + proof, not storage itself), Merkle root per
+  snapshot; Vidya engine designed, not run here.
+- **Information multiverse + FS-AI (five universes approved by Keyur)**: five
+  universes over the same entities (Past/Origins, Reality Now, Fresh
+  This Month, Forecast Futures, Counterfactual What-If), universe label
+  on every record/claim line, validator refuses mixing
+  forecast/counterfactual into reality; FS-AI fast retrieval/index
+  layer candidate with measured local timing. See `docs/MULTIVERSE.md`.
+- **PWA**: manifest + service worker + local icons; served over http(s) it
+  is installable/offline-capable from the checked snapshot. `file://`
+  opening still works. Phone install not tested yet.
+
+- **First numeric ingestion + exploratory run (2026-12-28)**: World Bank WDI
+  via official API, licence-verified registry source, per-series source
+  check (third-party series refused): GDP per capita, GDP growth, trade
+  (% of GDP), access to electricity — India/Pakistan/World, 2000–2024,
+  300 values, 0 missing, API last updated 2026-12-16, retrieved
+  2026-12-28 (`data/indicators.json`, section 16). 9 correlations with
+  n=25, labelled correlation, never causation. Exploratory run KP26 way:
+  protocol sealed first (`exploratory/PROTOCOL.md`, SHA-256 in
+  `exploratory/PROTOCOL.sha256`), results `exploratory/RESULTS.md` +
+  `results.json` — **exploratory, not confirmatory**, nulls/failures
+  reported (none failed; empty sectors/universes/signals listed).
+
+Format demo only, clearly labelled:
+
+- Forecast horizons 3 months (early warning, wide uncertainty, scored
+  monthly), 6 months (decision effect / promise check) and 1–5 years
+  (structural), with defined outcomes, reasons and falsifiers.
+  **No probability is issued.** The SHA-256 shown proves format only.
+- Correlations: first batch computed (see below), labelled
+  correlation-not-causation with n/period; shared trends can inflate r.
+
+Known gaps, shown in the app: early-modern and 1816–1945 layers for the deep
+pair are not yet populated; most sectors for the pair are partial or unknown;
+government-statement reuse terms are unverified, so statements are linked and
+summarised, not republished.
+
+## Full build 2026-12-28: code package, whole-world snapshot, study, OSF pack
+
+- **Actual code package** `src/world_ledger/` (CLI `world-ledger`:
+  validate, ingest-world-bank, snapshot, seal, chunk, shrink-pack,
+  restore, query/index, countries/country, forecast-score, study-check), `pyproject.toml`
+  0.1.0 unreleased, `CITATION.cff` (no DOI invented), `CONTRIBUTING.md`,
+  `CHANGELOG.md`, CI workflow (read-only permissions), dual licence
+  (below).
+- **Whole-world snapshot** `data/world_snapshot.json`: World Bank WDI,
+  296 entities (217 economies + 79 aggregates), 12 licence-gated series,
+  1960–2024, 120,593 values present of 230,880 cells (47.77% missing,
+  never imputed). Third-party series (health, education, technology,
+  environment, military, population) refused and listed. Sealed in
+  `snapshots/world-2026-12-28/` with SHA-256 manifest, Merkle root and
+  exact Shrink-style container; restore hash verified. See
+  `docs/WORLD_SNAPSHOT.md` and UI section 17.
+- **Whole exploratory study** `study/`: protocol sealed before analysis,
+  results exploratory-not-confirmatory, continent coverage, 45 reported
+  2024 correlation pairs and 66 mean pairs (n≥30, correlation never
+  causation), change distributions, nulls. Recompute:
+  `python3 tools/run_study.py`.
+- **Reuse audit** `docs/REUSE_AUDIT.md`: EARLY-ACT/MEWS/Regional/Vidya
+  routes and methods reused; locked/dated/results files never copied.
+- **OSF pack ready, not submitted**: `osf/REGISTRATION_DRAFT.md`
+  (exploratory done vs confirmatory future separated),
+  `osf/SUBMISSION_CHECKLIST.md`, `osf/REPO_METADATA.md`. Submission and
+  private GitHub repo each need Keyur's exact approval of final form.
+
+## Open it
+
+Offline, no server needed: open `index.html` in a browser.
+Or serve locally:
+
+```bash
+cd ~/workspace/kp26-global-uncertainty
+python3 -m http.server 8000
+# then open http://localhost:8000
+```
+
+## Rebuild, validate, seal, test
+
+```bash
+python3 tools/build_countries.py
+python3 tools/build_country_index.py  # every country by name + docs/COUNTRIES.md
+python3 tools/build_source_registry.py
+python3 tools/ingest_world_bank.py  # licence-verified WDI batch (official API)
+python3 tools/ingest_world_snapshot.py  # whole-world snapshot, sealed
+python3 tools/run_study.py  # exploratory study vs sealed protocol
+PYTHONPATH=src python3 -m world_ledger --help  # code package CLI
+python3 tools/run_exploratory.py  # exploratory audit vs sealed protocol
+python3 tools/measure_storage.py  # measured sizes + Shrink text tests
+python3 tools/monthly_update.py --validate
+python3 tools/monthly_update.py --seal 2026-12
+python3 tools/build_app_data.py  # after sealing, so checker shows snapshot hash
+python3 tools/evidence_pack.py 2026-12  # Shrink-layer pack manifest (designed)
+python3 -m unittest discover -s tests -v
+```
+
+The monthly pipeline refuses unlabelled or unsourced records and seals a
+SHA-256 snapshot manifest. Monthly schedule set 2026-12-28 (1st monthly, first run 1 Jan 2027); it never publishes without Keyur approval.
+Design: `docs/MONTHLY_UPDATE.md`, `docs/SIGNALS.md`, `docs/CHECKER_LANGUAGE.md`, `docs/KP26_TECH.md`, `docs/COMPLETENESS.md`, `docs/SOURCE_REGISTRY.md`,
+`docs/STORAGE_SHRINK.md`. Data audit: `docs/DATA_CATALOGUE.md`.
+Schema: `docs/SCHEMA.md` and `schema/`. Brief: `PROJECT_BRIEF.md`.
+
+## Limits and not tested
+
+- Not live: checked 2026-12-28; anything after the latest checked primary
+  statement is unknown here. The fresh panel is not a global live feed:
+  only the deep pair has checked December 2026 fresh items.
+- Secondary timelines are labelled `report`; primary treaty/legal texts and
+  most numeric indicators are not ingested yet (first batch below).
+- MEWS data-card/licence audit not done yet (method reuse only).
+- kp26kit integration not tested; sealing here is a local SHA-256 manifest.
+- Installed PyPI kp26-shrink package not tested; local old kp26shrink.py
+  exact container tested (see `docs/STORAGE_SHRINK.md`), phone restore
+  time not tested. PWA install on a real phone not tested.
+- No release, tag, PyPI upload or DOI exists yet.
+- Browser rendering checked headlessly where available; real-phone check by
+  Keyur still owed before any public step.
+
+## Your decision next
+
+Name chosen: KP26 World Ledger. Licence decided 2026-12-28 (below).
+Next exact approvals: OSF registration submission —
+each separately, on the final form. Phone check still owed.
+
+## Licence (same dual licence as AI AUDIT ACT KP26)
+
+- **Code:** GNU AGPL-3.0-only (full text in `LICENSE`) **or** a separate
+  commercial licence from KP26 Research Lab (`COMMERCIAL.md`).
+  Every code file carries `SPDX-License-Identifier: AGPL-3.0-only`.
+- **Documents:** Creative Commons Attribution 4.0 International
+  (CC BY 4.0), see `LICENSE-DOCS.md`.
+- **Third-party source data:** each source keeps its own licence/terms
+  (`data/source_registry.json`, `docs/DATA_CATALOGUE.md`); ingestion is
+  licence-gated. Government statements linked and summarised only.
+
+Author and copyright holder: KEYUR SHAILESHKUMAR PATEL, KP26 Research
+Lab. See `NOTICE.md` for author, ORCID and citation.
+
+## Documentation
+
+All docs are made in this repository itself. Full index:
+[`docs/README.md`](docs/README.md) — design/method, data/sources,
+storage/monthly running, root documents, study and OSF pack.
