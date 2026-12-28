@@ -1,0 +1,343 @@
+{
+  "author": "KEYUR SHAILESHKUMAR PATEL",
+  "run": "exploratory_not_confirmatory",
+  "protocol_sha256": "a155b3c105bc44c367fe0f0a78cd969307100728e8e0b99bcc6426b13012d5bb",
+  "q1_coverage": {
+    "frame_entries": 249,
+    "continents": 7,
+    "coverage_tiers": {
+      "1": 247,
+      "3": 2
+    },
+    "records_loaded": 20,
+    "sources_registered": 11,
+    "registry_families": 108,
+    "registry_licence": {
+      "to_verify": 71,
+      "verified": 37
+    },
+    "unchecked_sources_listed": 12,
+    "deep_countries": [
+      "IN",
+      "PK"
+    ],
+    "nulls": {
+      "sectors_with_zero_records": [
+        "technology_ai_space",
+        "health",
+        "education"
+      ],
+      "universes_with_zero_records": [
+        "fresh_this_month",
+        "forecast_futures",
+        "counterfactual_what_if"
+      ],
+      "signal_types_with_zero_decisions": [
+        "sanctions_trade",
+        "budgets",
+        "central_bank_finance",
+        "energy_food_prices",
+        "climate_disasters",
+        "health",
+        "migration",
+        "technology_ai_space",
+        "elections_appointments",
+        "court_legal",
+        "infrastructure"
+      ],
+      "eras_with_zero_records": [
+        "future"
+      ]
+    }
+  },
+  "q2_counts": {
+    "by_claim_type": {
+      "fact": 1,
+      "official_claim": 5,
+      "report": 12,
+      "unknown": 2
+    },
+    "by_universe": {
+      "past_origins": 4,
+      "reality_now": 16
+    },
+    "by_era": {
+      "dense_live": 10,
+      "early_modern": 1,
+      "modern_core": 6,
+      "origins": 2,
+      "state_system": 1
+    },
+    "by_ledger_kind": {
+      "context": 2,
+      "decision": 11,
+      "event": 5,
+      "gap": 2
+    },
+    "by_signal_type": {
+      "None": 4,
+      "government_decisions": 6,
+      "military_posture": 4,
+      "summit_talks_announcements": 3,
+      "treaty_actions": 3
+    },
+    "by_sector": {
+      "climate_environment": 2,
+      "culture_language": 3,
+      "development_infrastructure": 2,
+      "diplomacy_treaties": 11,
+      "energy": 4,
+      "food_agriculture": 2,
+      "law_governance": 4,
+      "migration": 4,
+      "security_military": 13,
+      "trade_economy_finance": 3
+    },
+    "by_country": {
+      "IN": 18,
+      "PK": 16,
+      "US": 1
+    },
+    "fresh_items": 1
+  },
+  "q3_checker": {
+    "claim_lines": 16,
+    "orphan_claims": [],
+    "by_universe": {
+      "fresh_this_month": 1,
+      "reality_now": 15
+    },
+    "by_claim_type": {
+      "fact": 1,
+      "inference": 6,
+      "official_claim": 6,
+      "report": 2,
+      "unknown": 1
+    },
+    "all_have_reasoning_chain": true
+  },
+  "q4_storage_retrieval": {
+    "files": {
+      "data/records.json": {
+        "raw_bytes": 103123,
+        "gzip9_bytes": 21070,
+        "gzip9_ratio": 4.894,
+        "brotli11_bytes": 16644,
+        "brotli11_ratio": 6.196,
+        "restore_hash_match": true
+      },
+      "data/countries.json": {
+        "raw_bytes": 115099,
+        "gzip9_bytes": 3615,
+        "gzip9_ratio": 31.839,
+        "brotli11_bytes": 2814,
+        "brotli11_ratio": 40.902,
+        "restore_hash_match": true
+      },
+      "data/source_registry.json": {
+        "raw_bytes": 56449,
+        "gzip9_bytes": 7838,
+        "gzip9_ratio": 7.202,
+        "brotli11_bytes": 6503,
+        "brotli11_ratio": 8.68,
+        "restore_hash_match": true
+      },
+      "data/indicators.json": {
+        "raw_bytes": 21171,
+        "gzip9_bytes": 5310,
+        "gzip9_ratio": 3.987,
+        "brotli11_bytes": 3773,
+        "brotli11_ratio": 5.611,
+        "restore_hash_match": true
+      },
+      "app/data.js": {
+        "raw_bytes": 248012,
+        "gzip9_bytes": 39745,
+        "gzip9_ratio": 6.24,
+        "brotli11_bytes": 31328,
+        "brotli11_ratio": 7.917,
+        "restore_hash_match": true
+      },
+      "index.html": {
+        "raw_bytes": 10521,
+        "gzip9_bytes": 3416,
+        "gzip9_ratio": 3.08,
+        "brotli11_bytes": 2649,
+        "brotli11_ratio": 3.972,
+        "restore_hash_match": true
+      }
+    },
+    "stored_avg_decision_bytes": 752.45,
+    "country_lookup_median_microseconds": 0.15,
+    "note": "Local machine timing; phone not tested."
+  },
+  "q5_forecast_dry_run": {
+    "months": [
+      3,
+      6,
+      12,
+      24,
+      36,
+      48,
+      60
+    ],
+    "probabilities_issued": 0,
+    "all_have_falsifier": true,
+    "fast_effect_months": [
+      3,
+      6
+    ]
+  },
+  "q6_known_answer_gates": {
+    "real_data_valid": true,
+    "registry_valid": true,
+    "indicators_valid": true,
+    "unlabelled_refused": true,
+    "unsourced_refused": true,
+    "demo_probability_refused": true,
+    "universe_mixing_refused": true,
+    "causal_correlation_label_refused": true,
+    "third_party_series_refused": true
+  },
+  "q7_ingestion": {
+    "loaded": true,
+    "retrieved_date": "2026-12-28",
+    "series": [
+      "NY.GDP.PCAP.CD",
+      "NY.GDP.MKTP.KD.ZG",
+      "NE.TRD.GNFS.ZS",
+      "EG.ELC.ACCS.ZS"
+    ],
+    "entities": [
+      "IND",
+      "PAK",
+      "WLD"
+    ],
+    "values_total": 300,
+    "missing_total": 0,
+    "correlations": [
+      {
+        "entity": "IND",
+        "series_a": "NY.GDP.PCAP.CD",
+        "series_b": "EG.ELC.ACCS.ZS",
+        "pearson_r": 0.9853,
+        "n_years": 25,
+        "period": [
+          2000,
+          2024
+        ],
+        "label": "correlation_not_causation",
+        "note": "Annual time-series correlation; shared trends can inflate r. No causal claim. Era split and confounders not modelled in this exploratory batch."
+      },
+      {
+        "entity": "IND",
+        "series_a": "NE.TRD.GNFS.ZS",
+        "series_b": "NY.GDP.MKTP.KD.ZG",
+        "pearson_r": 0.2187,
+        "n_years": 25,
+        "period": [
+          2000,
+          2024
+        ],
+        "label": "correlation_not_causation",
+        "note": "Annual time-series correlation; shared trends can inflate r. No causal claim. Era split and confounders not modelled in this exploratory batch."
+      },
+      {
+        "entity": "IND",
+        "series_a": "NY.GDP.PCAP.CD",
+        "series_b": "NE.TRD.GNFS.ZS",
+        "pearson_r": 0.4648,
+        "n_years": 25,
+        "period": [
+          2000,
+          2024
+        ],
+        "label": "correlation_not_causation",
+        "note": "Annual time-series correlation; shared trends can inflate r. No causal claim. Era split and confounders not modelled in this exploratory batch."
+      },
+      {
+        "entity": "PAK",
+        "series_a": "NY.GDP.PCAP.CD",
+        "series_b": "EG.ELC.ACCS.ZS",
+        "pearson_r": 0.9601,
+        "n_years": 25,
+        "period": [
+          2000,
+          2024
+        ],
+        "label": "correlation_not_causation",
+        "note": "Annual time-series correlation; shared trends can inflate r. No causal claim. Era split and confounders not modelled in this exploratory batch."
+      },
+      {
+        "entity": "PAK",
+        "series_a": "NE.TRD.GNFS.ZS",
+        "series_b": "NY.GDP.MKTP.KD.ZG",
+        "pearson_r": -0.156,
+        "n_years": 25,
+        "period": [
+          2000,
+          2024
+        ],
+        "label": "correlation_not_causation",
+        "note": "Annual time-series correlation; shared trends can inflate r. No causal claim. Era split and confounders not modelled in this exploratory batch."
+      },
+      {
+        "entity": "PAK",
+        "series_a": "NY.GDP.PCAP.CD",
+        "series_b": "NE.TRD.GNFS.ZS",
+        "pearson_r": 0.2463,
+        "n_years": 25,
+        "period": [
+          2000,
+          2024
+        ],
+        "label": "correlation_not_causation",
+        "note": "Annual time-series correlation; shared trends can inflate r. No causal claim. Era split and confounders not modelled in this exploratory batch."
+      },
+      {
+        "entity": "WLD",
+        "series_a": "NY.GDP.PCAP.CD",
+        "series_b": "EG.ELC.ACCS.ZS",
+        "pearson_r": 0.9507,
+        "n_years": 25,
+        "period": [
+          2000,
+          2024
+        ],
+        "label": "correlation_not_causation",
+        "note": "Annual time-series correlation; shared trends can inflate r. No causal claim. Era split and confounders not modelled in this exploratory batch."
+      },
+      {
+        "entity": "WLD",
+        "series_a": "NE.TRD.GNFS.ZS",
+        "series_b": "NY.GDP.MKTP.KD.ZG",
+        "pearson_r": 0.3234,
+        "n_years": 25,
+        "period": [
+          2000,
+          2024
+        ],
+        "label": "correlation_not_causation",
+        "note": "Annual time-series correlation; shared trends can inflate r. No causal claim. Era split and confounders not modelled in this exploratory batch."
+      },
+      {
+        "entity": "WLD",
+        "series_a": "NY.GDP.PCAP.CD",
+        "series_b": "NE.TRD.GNFS.ZS",
+        "pearson_r": 0.6522,
+        "n_years": 25,
+        "period": [
+          2000,
+          2024
+        ],
+        "label": "correlation_not_causation",
+        "note": "Annual time-series correlation; shared trends can inflate r. No causal claim. Era split and confounders not modelled in this exploratory batch."
+      }
+    ]
+  },
+  "failures": [],
+  "deviations": [
+    "First World Bank API fetch timed out once; tool gained polite retry (4 attempts, backoff) and succeeded. No data fabricated.",
+    "Storage re-measurement here is gzip/brotli on current files; full storage.json regeneration is tools/measure_storage.py."
+  ]
+}

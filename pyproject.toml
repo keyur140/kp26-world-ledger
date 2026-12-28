@@ -1,0 +1,32 @@
+# KP26 World Ledger package metadata.
+# Author: KEYUR SHAILESHKUMAR PATEL. Local and private; not published.
+# No project URLs and no DOI exist yet, so none are claimed here.
+# Dual licence (same as AI AUDIT ACT KP26): code AGPL-3.0-only or
+# commercial (LICENSE, COMMERCIAL.md); documents CC BY 4.0
+# (LICENSE-DOCS.md). SPDX field below names the open licence.
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kp26-world-ledger"
+version = "0.1.0"
+description = "KP26 World Ledger: validate, ingest, seal, chunk, pack, query and score a checkable world-decision ledger"
+requires-python = ">=3.10"
+license = { text = "AGPL-3.0-only" }
+authors = [
+    { name = "KEYUR SHAILESHKUMAR PATEL" },
+]
+keywords = ["forecasting", "provenance", "sha256", "ledger", "kp26"]
+dependencies = []
+
+[project.optional-dependencies]
+# Optional only: storage falls back to gzip when brotli is absent.
+brotli = ["brotli>=1.0"]
+
+[project.scripts]
+world-ledger = "world_ledger.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

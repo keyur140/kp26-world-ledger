@@ -1,0 +1,53 @@
+{
+  "pack": "KP26 World Ledger whole-world snapshot evidence pack",
+  "snapshot": "world-2026-12-28",
+  "author": "KEYUR SHAILESHKUMAR PATEL",
+  "status": "local_private_not_published",
+  "retrieved_date": "2026-12-28",
+  "source_ids": [
+    "world_bank_wdi"
+  ],
+  "series_codes": [
+    "NY.GDP.PCAP.CD",
+    "NY.GDP.MKTP.KD.ZG",
+    "NY.GNP.PCAP.CD",
+    "NE.TRD.GNFS.ZS",
+    "NE.EXP.GNFS.ZS",
+    "NE.IMP.GNFS.ZS",
+    "NV.AGR.TOTL.ZS",
+    "NV.IND.MANF.ZS",
+    "NV.SRV.TOTL.ZS",
+    "EG.ELC.ACCS.ZS",
+    "SI.POV.DDAY",
+    "SI.POV.GINI"
+  ],
+  "refused_series_codes": [
+    "SP.DYN.LE00.IN",
+    "SE.PRM.ENRR",
+    "IT.NET.USER.ZS",
+    "EN.ATM.CO2E.PC",
+    "MS.MIL.XPND.GD.ZS",
+    "SP.POP.TOTL"
+  ],
+  "coverage_summary": {
+    "entities": 296,
+    "economies_non_aggregate": 217,
+    "aggregates": 79,
+    "series": 12,
+    "years_per_series": 65,
+    "possible_cells": 230880,
+    "values_present": 120593,
+    "values_missing": 110287,
+    "missing_pct": 47.77
+  },
+  "snapshot_manifest_sha256": "2074c482649d9a633198920829a44515b653fdcf984837b1c5df1a2a239f8199",
+  "merkle_root_sha256": "a0e89d8a264e5d2446cba7bf00d002cc3749a730a8ee5a91a4823a65df3d74fa",
+  "restore_hash_identical": true,
+  "files": {
+    "data/world_snapshot.json": "431170e62e20d67be6a5e99bc71a001e76baa8b3edd847157a7988dfa282f063",
+    "snapshots/world-2026-12-28/world_snapshot.json.kp26": "f18d574cc0fd987c3d3a390e66adfada1b0a1b8e467c4f91a3738ce0465f9553",
+    "docs/WORLD_SNAPSHOT.md": "2674ca28df99c98ad0ac0864d0e783d36c338a45a4696946fec7b92663d7e52d",
+    "tools/ingest_world_snapshot.py": "ef691d4d4f1c3f4ec3637de1733a72c872a99a985410e163d3680d83ce1cd8c5"
+  },
+  "pack_sha256": "d592e385af55744c5d211114671e05a20fd078a53d09e7e5ffd7c8cad611715d"
+}

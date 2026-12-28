@@ -1,0 +1,24 @@
+# KP26 World Ledger citation metadata.
+# No DOI has been issued, so no DOI field appears here.
+# Dual licence: code AGPL-3.0-only or commercial; documents CC BY 4.0.
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "KP26 World Ledger"
+type: software
+version: 0.1.0
+license: AGPL-3.0-only
+authors:
+  - given-names: "Keyur Shaileshkumar"
+    family-names: "Patel"
+    orcid: "https://orcid.org/0009-0008-5261-043X"
+abstract: >-
+  A checkable world-decision ledger: labelled records, licence-gated
+  ingestion, SHA-256 sealed monthly snapshots, content-addressed
+  chunks, exact pack/restore, and forecast scoring against a baseline.
+  Local and unreleased; no DOI yet.
+keywords:
+  - forecasting
+  - provenance
+  - sha256
+  - ledger
+  - kp26

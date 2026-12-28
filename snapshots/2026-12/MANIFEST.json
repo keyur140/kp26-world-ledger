@@ -1,0 +1,26 @@
+{
+  "month": "2026-12",
+  "project": "KP26 World Ledger",
+  "author": "KEYUR SHAILESHKUMAR PATEL",
+  "files": {
+    "data/records.json": "098ed6eaef9e9e16ab1760d29877d946b38c5821734c1a55ad9b8b342db16e97",
+    "data/countries.json": "3e4019fd6bc277f8397cc6df8617bc41e126b6d01c21d38811ff6ebc546acecf",
+    "docs/DATA_CATALOGUE.md": "f5b0d5ca6d54d8692a30a5d274af2c936aa41b261cee0570f6050f46b458efde",
+    "docs/SCHEMA.md": "eb6ece95d15a7ace56659ac94efa2382e59e8cfcb1428effccd141f56502b3e1",
+    "docs/SIGNALS.md": "c0015ca5c90fd2e57aa931d9858505af915c0d3df3ff571dc1ae342b9a1a6d68",
+    "docs/CHECKER_LANGUAGE.md": "22611ad6cdfe80c846c4d418a7f59026dff02f1b1eecedde43b1f46adb55bd50",
+    "docs/KP26_TECH.md": "6c455eb700980d0bce6ead8f124ef54edfade00927db4f7ad7696a427bd2746e",
+    "docs/COMPLETENESS.md": "a963dcb4680e68af63b95dbbb42267536aafe10a3b6fb57d88af4d7ad5837cf9",
+    "docs/SOURCE_REGISTRY.md": "2c4fd5fefb51fcb5d2684c77589d045ebd602f1bf408f94e82c98ff725196a15",
+    "docs/STORAGE_SHRINK.md": "694ac9953956cc49f8ac8ae6ef0534151e0a6f9158935112fc70ab4bdb127730",
+    "docs/MULTIVERSE.md": "f5e130d5e58575e3e238f32dbdaf246ff5b622ebe869438f54388eaa0e64f046",
+    "data/source_registry.json": "eb212ff668d6d473ebca7c2bc9462a4f581a8d56457b60d670e63acaaebb246f",
+    "data/storage.json": "2a675b880dca7d3ee1592eaab375764c4611c922f08981558dbf118666ea42c6",
+    "data/indicators.json": "bbef8abbd3051068bd9bf50b48600baeda0c1045f48acd355a765fa8455117c1",
+    "exploratory/PROTOCOL.md": "a155b3c105bc44c367fe0f0a78cd969307100728e8e0b99bcc6426b13012d5bb",
+    "README.md": "9e80c10997aeafc3c45ffd7a6a536adf4f54b0a4341c76acbca9e31ad6b24ab9",
+    "manifest.webmanifest": "7c9b2b88914f07f8829729e9ac53d84d5f54c0301a76817bf94d5eed595cc0dc"
+  },
+  "forecast_demo_sha256": "ad1b661a763ec1e29418854a5b53e79662784584753e65575303e3f4170b4e9f",
+  "manifest_sha256": "eec5ecb711b705fc1e5ab90b54a10292d8c4aff5e6e0b9e2d1d79d69c4f756af"
+}

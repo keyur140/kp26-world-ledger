@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KP26 World Ledger — Global Uncertainty, Decisions and Forecasts</title>
+<meta name="description" content="Private local prototype by KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab. Origins to 2026, labelled evidence, sealed forecast format.">
+<link rel="stylesheet" href="app/styles.css">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0f766e">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+</head>
+<body>
+<header class="hero">
+  <p class="kicker">KP26 Research Lab · private first example · not published</p>
+  <h1>KP26 World Ledger</h1>
+  <p class="sub"><strong>Global Uncertainty, Decisions and Forecasts</strong></p>
+  <p class="sub">How the world is moving — every decision in the checked record,
+  connections and checked forecasts, with every claim labelled. Simple on top, evidence underneath.</p>
+  <p class="author">Author: KEYUR SHAILESHKUMAR PATEL ·
+  <a href="https://orcid.org/0009-0008-5261-043X">ORCID 0009-0008-5261-043X</a> ·
+  Independent research, not an official Brunel University London project.</p>
+  <div class="badges" id="heroBadges"></div>
+</header>
+
+<main>
+  <section aria-labelledby="freshH" class="fresh-panel">
+    <h2 id="freshH">1 · Fresh this month</h2>
+    <p class="note">This month's sourced announcements and decisions from summits,
+    talks, governments and global bodies — newest first, labelled, with source
+    and checked date. Harsh decisions carry a fast-effect flag.</p>
+    <p class="warn" id="freshCoverage"></p>
+    <div id="freshItems"></div>
+    <h3>All signals mix we watch</h3>
+    <p class="note">Every signal type below is in scope up to the level public
+    sources allow. A type with no item this month means none checked yet,
+    not that nothing happened.</p>
+    <div class="grid" id="signalGrid"></div>
+  </section>
+
+  <section aria-labelledby="ledgerH" class="ledger-panel">
+    <h2 id="ledgerH">2 · Everything view — decision ledger</h2>
+    <p class="note"><strong>Everything, not only the biggest stuff.</strong>
+    Each and every decision made or taken within the stated coverage is
+    listed here, with events, context and gaps kept visible beside them.
+    Ranking and filters may sort or narrow what you look at; they never hide
+    records from the ledger, and the count always shows how many of how many
+    are on screen. There is no top-N cut.</p>
+    <p class="warn" id="ledgerCoverage"></p>
+    <div id="ledgerCounts"></div>
+    <div class="filters">
+      <label>Country <select id="ledgerCountry"><option value="">All countries in ledger</option></select></label>
+      <label>Continent <select id="ledgerContinent"><option value="">All continents</option></select></label>
+      <label>Sector <select id="ledgerSector"><option value="">All sectors</option></select></label>
+      <label>Signal type <select id="ledgerSignal"><option value="">All signal types</option></select></label>
+      <label>Label <select id="ledgerLabel"><option value="">All labels</option></select></label>
+      <label>Kind <select id="ledgerKind"><option value="">Decisions + events + context + gaps</option></select></label>
+      <label>From year <input id="ledgerFrom" type="number" placeholder="1947"></label>
+      <label>To year <input id="ledgerTo" type="number" placeholder="2026"></label>
+      <label>Sort <select id="ledgerSort">
+        <option value="oldest" selected>Oldest first (origins to now)</option>
+        <option value="newest">Newest first</option>
+        <option value="title">Title A–Z</option></select></label>
+    </div>
+    <p class="note" id="ledgerShowing" role="status"></p>
+    <div id="ledgerItems"></div>
+    <h3>Completeness audit</h3>
+    <div id="ledgerAudit"></div>
+  </section>
+
+  <section aria-labelledby="checkerH" class="checker-panel">
+    <h2 id="checkerH">3 · Open checker — every line proves itself</h2>
+    <p class="note">Every answer, change and effect line carries a claim ID.
+    Open a line to see its label, records, sources, date, checked date,
+    reasoning chain and snapshot hash. No line without a claim ID is allowed.</p>
+    <p class="note">Simple and standard are shown together by default, so a
+    normal human and a technical reader both get the full line. Deep adds the
+    evidence wording.</p>
+    <div class="filters"><label>Reading level
+      <select id="levelSel"><option value="both" selected>Simple + Standard (default)</option>
+      <option value="simple">Simple only</option>
+      <option value="standard">Standard only</option>
+      <option value="deep">Deep</option></select></label></div>
+    <div id="claimLines"></div>
+  </section>
+
+  <section aria-labelledby="languageH">
+    <h2 id="languageH">4 · Language engine (Vidya Open layer)</h2>
+    <p class="note" id="languageNote"></p>
+    <h3>Explain the words</h3>
+    <div class="grid" id="glossary"></div>
+    <h3>Language map</h3>
+    <div id="languageMap"></div>
+  </section>
+
+  <section aria-labelledby="techH">
+    <h2 id="techH">5 · KP26 lab tech inside (mixed advanced)</h2>
+    <p class="note">Every KP26 Research Lab technology that genuinely fits,
+    with honest status: <strong>integrated</strong> means built and run here,
+    <strong>designed</strong> means built in this prototype in that style but
+    the original engine not yet imported/tested, <strong>candidate</strong>
+    means audited or planned only. Nothing is claimed integrated before it
+    is tested.</p>
+    <div class="grid" id="techGrid"></div>
+    <p class="note" id="pwaNote"></p>
+  </section>
+
+  <section aria-labelledby="worldH">
+    <h2 id="worldH">6 · Central world view</h2>
+    <div class="grid" id="worldGrid"></div>
+    <p class="note" id="correlationPolicy"></p>
+  </section>
+
+  <section aria-labelledby="continentH">
+    <h2 id="continentH">7 · Seven continents</h2>
+    <div class="grid continents" id="continentGrid"></div>
+  </section>
+
+  <section aria-labelledby="selectH">
+    <h2 id="selectH">8 · Select 1–3 countries</h2>
+    <div class="selectors">
+      <label>Country 1 <select id="sel1"></select></label>
+      <label>Country 2 <select id="sel2"></select></label>
+      <label>Country 3 <select id="sel3"></select></label>
+    </div>
+    <div id="selectionOut"></div>
+  </section>
+
+  <section aria-labelledby="deepH" id="deepSection">
+    <h2 id="deepH">9 · Deep example: India + Pakistan, origins to 2026</h2>
+    <div class="card answer">
+      <h3>Clear answer first</h3>
+      <p id="clearAnswer"></p>
+      <p class="meta" id="clearAnswerMeta"></p>
+    </div>
+    <h3>What changed (latest checked first)</h3>
+    <div id="whatChanged"></div>
+    <h3>Each side, in its own words (kept separate)</h3>
+    <div class="grid two" id="sides"></div>
+    <h3>Connections</h3>
+    <div class="grid" id="connections"></div>
+    <h3>Timeline by era layer</h3>
+    <div class="filters">
+      <label>Era <select id="eraFilter"><option value="">All eras</option></select></label>
+      <label>Sector <select id="sectorFilter"><option value="">All sectors</option></select></label>
+      <label>Search <input id="searchBox" type="search" placeholder="treaty, ceasefire, river…"></label>
+    </div>
+    <div id="timeline"></div>
+    <h3>Sectors: what is sourced, what is unknown</h3>
+    <div class="grid" id="sectors"></div>
+    <h3>Decision → effect chains</h3>
+    <div id="chains"></div>
+    <h3>Promise tracker</h3>
+    <div id="promises"></div>
+    <h3>Disagreements and unknowns</h3>
+    <div class="grid two">
+      <div class="card"><h4>Disagreements kept visible</h4><ul id="disagreements"></ul></div>
+      <div class="card"><h4>Unknowns board</h4><ul id="unknowns"></ul></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="forecastH">
+    <h2 id="forecastH">10 · Forecasts 3 months to 5 years (format demo)</h2>
+    <p class="warn" id="forecastLabel"></p>
+    <div class="grid" id="forecasts"></div>
+    <p class="note" id="scoringNote"></p>
+  </section>
+
+  <section aria-labelledby="trustH">
+    <h2 id="trustH">11 · Trust, freshness and coverage</h2>
+    <div class="card" id="trustPanel"></div>
+    <h3>Sources used in this example</h3>
+    <div id="sources"></div>
+  </section>
+
+  <section aria-labelledby="registryH">
+    <h2 id="registryH">12 · Source registry — double-checked, counted honestly</h2>
+    <p class="note" id="registryHonesty"></p>
+    <div id="registryCounts"></div>
+    <h3>Monthly living architecture</h3>
+    <div id="registryPipeline"></div>
+    <h3>Seed source families (all listed, nothing hidden)</h3>
+    <div id="registryEntries"></div>
+  </section>
+
+  <section aria-labelledby="universeH">
+    <h2 id="universeH">13 · Decision universe — every single decision</h2>
+    <p class="note" id="universePrinciple"></p>
+    <div id="universeTiers"></div>
+    <h3>Known denominators only</h3>
+    <div id="universeKnown"></div>
+  </section>
+
+  <section aria-labelledby="storageH">
+    <h2 id="storageH">14 · Storage &amp; KP26 Shrink — measured, not promised</h2>
+    <p class="note" id="storageMethod"></p>
+    <div id="storageFiles"></div>
+    <h3>Per decision record and projections</h3>
+    <div id="storageProjections"></div>
+    <h3>Text classes tested separately</h3>
+    <div id="storageClasses"></div>
+    <div id="storageShrink"></div>
+    <h3>Content-addressed chunk store (Vidya mechanism, designed)</h3>
+    <div id="storageChunks"></div>
+  </section>
+
+  <section aria-labelledby="multiverseH">
+    <h2 id="multiverseH">15 · Information multiverse — five universes, one big multiverse</h2>
+    <p class="warn" id="multiverseNote"></p>
+    <div id="multiverseCards"></div>
+    <h3>Empirical sub-universes (labelled views, no decoration)</h3>
+    <div id="empiricalViews"></div>
+    <h3>Forecasts use all KP26 engines by role</h3>
+    <div id="multiverseRoles"></div>
+    <div id="retrievalTiming"></div>
+  </section>
+  <section aria-labelledby="indicatorsH">
+    <h2 id="indicatorsH">16 · First numeric indicators — World Bank, licence-checked</h2>
+    <p class="note" id="indicatorsNote"></p>
+    <div id="indicatorCards"></div>
+    <h3>Correlations — correlation, never causation</h3>
+    <div id="correlationCards"></div>
+  </section>
+  <section aria-labelledby="worldSnapH">
+    <h2 id="worldSnapH">17 · Whole-world snapshot — every economy, sealed</h2>
+    <p class="note" id="worldSnapNote"></p>
+    <div id="worldSnapCoverage"></div>
+    <h3>Continent coverage (simple + standard)</h3>
+    <div id="worldSnapContinents"></div>
+    <h3>Pick a country — latest values</h3>
+    <label>Country <select id="worldCountry"></select></label>
+    <div id="worldCountryCards"></div>
+    <h3>Strongest 2024 correlations — correlation, never causation</h3>
+    <div id="worldCorr"></div>
+  </section>
+  <section aria-labelledby="everyCountryH">
+    <h2 id="everyCountryH">18 · Every country by name — India special</h2>
+    <p class="note" id="everyCountryNote"></p>
+    <div id="indiaSpecial"></div>
+    <div class="filters">
+      <label>Search by name or code <input id="countrySearch" type="search" placeholder="India, Kenya, BR…"></label>
+      <label>Continent <select id="countryContinent"><option value="">All seven continents</option></select></label>
+    </div>
+    <p class="note" id="countryShowing" role="status"></p>
+    <div id="everyCountry"></div>
+  </section>
+</main>
+
+<footer>
+  <p>KP26 World Ledger — Global Uncertainty, Decisions and Forecasts · private local prototype · checked 2026-12-28.
+  Nothing here is a live feed. Unknown means unknown.</p>
+</footer>
+<script src="app/data.js"></script>
+<script src="app/app.js"></script>
+</body>
+</html>

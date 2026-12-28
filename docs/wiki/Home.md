@@ -1,0 +1,16 @@
+# KP26 World Ledger — Wiki
+
+Author: KEYUR SHAILESHKUMAR PATEL · KP26 Research Lab (independent) · Documents CC BY 4.0, code AGPL-3.0-only or commercial.
+
+Every country by name (249), India special focus, checkable decision-and-forecast ledger.
+
+- [Getting Started](Getting-Started.md)
+- [Countries and India Special](Countries-and-India-Special.md)
+- [Data and Snapshot](Data-and-Snapshot.md)
+- [Exploratory Runs](Exploratory-Runs.md)
+- [Forecasts and Scoring](Forecasts-and-Scoring.md)
+- [Monthly Living Ledger](Monthly-Living-Ledger.md)
+- [Licence and Author](Licence-and-Author.md)
+- [Limits and Honesty](Limits-and-Honesty.md)
+
+Full docs index: [../README.md](../README.md) · Project: [../../README.md](../../README.md)

@@ -1,0 +1,309 @@
+{
+  "measured_date": "2026-12-28",
+  "method": "Exact byte counts; gzip level 9 (mtime 0) and brotli quality 11 measured locally; restore = brotli decompress + SHA-256 hash gate.",
+  "files": {
+    "data/countries.json": {
+      "raw_bytes": 115099,
+      "gzip9_bytes": 3615,
+      "gzip9_ratio": 31.839,
+      "brotli11_bytes": 2814,
+      "brotli11_ratio": 40.902,
+      "sha256": "3e4019fd6bc277f8397cc6df8617bc41e126b6d01c21d38811ff6ebc546acecf",
+      "restore_hash_match": true
+    },
+    "data/records.json": {
+      "raw_bytes": 103178,
+      "gzip9_bytes": 21088,
+      "gzip9_ratio": 4.893,
+      "brotli11_bytes": 16681,
+      "brotli11_ratio": 6.185,
+      "sha256": "098ed6eaef9e9e16ab1760d29877d946b38c5821734c1a55ad9b8b342db16e97",
+      "restore_hash_match": true
+    },
+    "data/source_registry.json": {
+      "raw_bytes": 56449,
+      "gzip9_bytes": 7838,
+      "gzip9_ratio": 7.202,
+      "brotli11_bytes": 6503,
+      "brotli11_ratio": 8.68,
+      "sha256": "eb212ff668d6d473ebca7c2bc9462a4f581a8d56457b60d670e63acaaebb246f",
+      "restore_hash_match": true
+    },
+    "data/indicators.json": {
+      "raw_bytes": 21171,
+      "gzip9_bytes": 5310,
+      "gzip9_ratio": 3.987,
+      "brotli11_bytes": 3773,
+      "brotli11_ratio": 5.611,
+      "sha256": "bbef8abbd3051068bd9bf50b48600baeda0c1045f48acd355a765fa8455117c1",
+      "restore_hash_match": true
+    },
+    "data/storage.json": {
+      "raw_bytes": 12198,
+      "gzip9_bytes": null,
+      "gzip9_ratio": null,
+      "brotli11_bytes": null,
+      "brotli11_ratio": null,
+      "sha256": null,
+      "restore_hash_match": true,
+      "self_referential": true,
+      "sha_note": "Hash-chain file: contains/embeds hashes affected by this measurement; Sizes measured at fixed point."
+    },
+    "app/data.js": {
+      "raw_bytes": 689411,
+      "gzip9_bytes": null,
+      "gzip9_ratio": null,
+      "brotli11_bytes": null,
+      "brotli11_ratio": null,
+      "sha256": null,
+      "restore_hash_match": true,
+      "self_referential": true,
+      "sha_note": "Hash-chain file: contains/embeds hashes affected by this measurement; Sizes measured at fixed point."
+    },
+    "index.html": {
+      "raw_bytes": 11802,
+      "gzip9_bytes": 3665,
+      "gzip9_ratio": 3.22,
+      "brotli11_bytes": 2873,
+      "brotli11_ratio": 4.108,
+      "sha256": "1460fd51d4f1be098d0f427792e96b8a5528ec56230960672a669987f3616e90",
+      "restore_hash_match": true
+    },
+    "app/app.js": {
+      "raw_bytes": 34401,
+      "gzip9_bytes": 10387,
+      "gzip9_ratio": 3.312,
+      "brotli11_bytes": 9001,
+      "brotli11_ratio": 3.822,
+      "sha256": "83e2d3754606823c31b0ddc754055cb55a1be7c5310aeefb9e0167b60759e131",
+      "restore_hash_match": true
+    },
+    "app/styles.css": {
+      "raw_bytes": 3519,
+      "gzip9_bytes": 1397,
+      "gzip9_ratio": 2.519,
+      "brotli11_bytes": 1167,
+      "brotli11_ratio": 3.015,
+      "sha256": "168dd0d99fc0d4dfc91b0c6e4e9aa01d453d4530884c17722815bb9284d76649",
+      "restore_hash_match": true
+    },
+    "snapshots/2026-12/MANIFEST.json": {
+      "raw_bytes": 1917,
+      "gzip9_bytes": null,
+      "gzip9_ratio": null,
+      "brotli11_bytes": null,
+      "brotli11_ratio": null,
+      "sha256": null,
+      "restore_hash_match": true,
+      "self_referential": true,
+      "sha_note": "Hash-chain file: contains/embeds hashes affected by this measurement; Sizes measured at fixed point."
+    },
+    "snapshots/2026-12/EVIDENCE_PACK.json": {
+      "raw_bytes": 2919,
+      "gzip9_bytes": null,
+      "gzip9_ratio": null,
+      "brotli11_bytes": null,
+      "brotli11_ratio": null,
+      "sha256": null,
+      "restore_hash_match": true,
+      "self_referential": true,
+      "sha_note": "Hash-chain file: contains/embeds hashes affected by this measurement; Sizes measured at fixed point."
+    },
+    "snapshots/2026-12/records.json.kp26": {
+      "raw_bytes": 20175,
+      "gzip9_bytes": 18247,
+      "gzip9_ratio": 1.106,
+      "brotli11_bytes": 17721,
+      "brotli11_ratio": 1.138,
+      "sha256": "445209329a8ebc9d5ffadea629c143322758a1759f2cac4d500138ccdb2238dd",
+      "restore_hash_match": true
+    }
+  },
+  "per_record": {
+    "decision_records": 11,
+    "compact_total_bytes": 8277,
+    "compact_avg_bytes": 752.45,
+    "compact_min_bytes": 649,
+    "compact_max_bytes": 908,
+    "structured_array": {
+      "raw_bytes": 8289,
+      "gzip9_bytes": 2083,
+      "gzip9_ratio": 3.979,
+      "brotli11_bytes": 1671,
+      "brotli11_ratio": 4.961,
+      "sha256": "6ee4e6e35b964aa8a68427a40cdc4738818403ec035fbef6dfabd55bd65765f3",
+      "brotli_restore_seconds": 0.0001,
+      "restore_hash_match": true
+    },
+    "columnar_recipe_residual": {
+      "raw_bytes": 5530,
+      "gzip9_bytes": 2138,
+      "gzip9_ratio": 2.587,
+      "brotli11_bytes": 1691,
+      "brotli11_ratio": 3.27,
+      "sha256": "3741ee31a4c28101fd429ad713b73c509b085c0a25b2631d5f6ac641cc8c408b",
+      "brotli_restore_seconds": 7.4e-05,
+      "restore_hash_match": true
+    },
+    "columnar_restore_exact": true
+  },
+  "projections": [
+    {
+      "decision_records": 1000,
+      "raw_compact_bytes": 752450,
+      "brotli_bytes": 151909,
+      "columnar_brotli_bytes": 153727
+    },
+    {
+      "decision_records": 10000,
+      "raw_compact_bytes": 7524500,
+      "brotli_bytes": 1519091,
+      "columnar_brotli_bytes": 1537273
+    },
+    {
+      "decision_records": 100000,
+      "raw_compact_bytes": 75245000,
+      "brotli_bytes": 15190909,
+      "columnar_brotli_bytes": 15372727
+    },
+    {
+      "decision_records": 1000000,
+      "raw_compact_bytes": 752450000,
+      "brotli_bytes": 151909091,
+      "columnar_brotli_bytes": 153727273
+    }
+  ],
+  "projection_assumptions": "Projection, not measurement: assumes future decision records match the measured average compact size and compressibility of the 11 loaded decisions. Excludes sources, claim lines, indexes, evidence files and container manifest overhead. Larger corpora usually compress somewhat better per record (shared dictionary); richer real records may be larger. Re-measure every month.",
+  "text_classes": [
+    {
+      "raw_bytes": 2277780,
+      "gzip9_bytes": 249977,
+      "gzip9_ratio": 9.112,
+      "brotli11_bytes": 66363,
+      "brotli11_ratio": 34.323,
+      "sha256": "791ede5dad95f140398136448bcf8a06f83c3a8bf31a24c86224993e57d3325a",
+      "brotli_restore_seconds": 0.006545,
+      "restore_hash_match": true,
+      "id": "repetitive_templated",
+      "label": "Repetitive / templated text (synthetic, generated for this test)",
+      "kind": "synthetic",
+      "note": "50,000 templated lines differing only by number. Extreme repetition; not real decision text."
+    },
+    {
+      "raw_bytes": 8289,
+      "gzip9_bytes": 2083,
+      "gzip9_ratio": 3.979,
+      "brotli11_bytes": 1671,
+      "brotli11_ratio": 4.961,
+      "sha256": "6ee4e6e35b964aa8a68427a40cdc4738818403ec035fbef6dfabd55bd65765f3",
+      "brotli_restore_seconds": 0.0001,
+      "restore_hash_match": true,
+      "id": "structured_decision_records",
+      "label": "Structured decision records (real, this prototype)",
+      "kind": "real",
+      "note": "11 decision records as compact JSON."
+    },
+    {
+      "raw_bytes": 4363,
+      "gzip9_bytes": 2007,
+      "gzip9_ratio": 2.174,
+      "brotli11_bytes": 1522,
+      "brotli11_ratio": 2.867,
+      "sha256": "93a5075908380e4a9e0419c3f42c65f2e6ed6fd34ff582872d80e4091b487cc8",
+      "brotli_restore_seconds": 8.8e-05,
+      "restore_hash_match": true,
+      "id": "prose_decision_text",
+      "label": "Prose-like decision text (real titles/summaries/unknowns)",
+      "kind": "real",
+      "note": "Human prose from the loaded records; entropy wall applies."
+    },
+    {
+      "id": "synthetic_recipe_regeneration",
+      "label": "Synthetic recipe regeneration (recipe vs generated)",
+      "kind": "synthetic",
+      "note": "Recipe regenerates the templated corpus exactly. Only possible because the corpus is synthetic and templated; real decisions cannot be regenerated from a recipe.",
+      "raw_bytes": 2277780,
+      "recipe_bytes": 111,
+      "recipe_ratio": 20520.5,
+      "sha256": "791ede5dad95f140398136448bcf8a06f83c3a8bf31a24c86224993e57d3325a",
+      "restore_hash_match": true
+    }
+  ],
+  "prior_lab_results": {
+    "repetitive_text_ratio": 1549,
+    "prose_like_ratio": 7.6,
+    "synthetic_recipe_ratio": 66818,
+    "note": "Prior KP26 Shrink lab results supplied by Keyur's record; synthetic recipe ratio only because synthetic. Not re-measured in this run."
+  },
+  "ten_thousand_x": "10,000x-class shrink is measured only for synthetic/templated recipe regeneration. Real structured decision records and prose measure single-digit ratios here. Never claim 10,000x for real records unless measured on them.",
+  "shrink_local_test": {
+    "status": "tested_local_copy_not_installed_package",
+    "tool": "local ~/workspace/kp26-shrink-repo/kp26shrink.py (tool_version 0.5.0-intelligent; old local copy, PyPI package not tested)",
+    "mode": "exact",
+    "strategy": "brotli-11",
+    "original_bytes": 103178,
+    "payload_bytes": 16681,
+    "container_bytes": 20175,
+    "container_ratio": 5.114,
+    "container_path": "snapshots/2026-12/records.json.kp26",
+    "container_sha256": "445209329a8ebc9d5ffadea629c143322758a1759f2cac4d500138ccdb2238dd",
+    "pack_seconds": 1.06,
+    "restore_seconds": 0.16,
+    "restore_hash_match": true,
+    "original_sha256": "098ed6eaef9e9e16ab1760d29877d946b38c5821734c1a55ad9b8b342db16e97"
+  },
+  "content_addressed": {
+    "status": "designed_vidya_not_run",
+    "design": [
+      "Chunk records, claim lines, glossary lessons, countries and registry entries; SHA-256 address per chunk.",
+      "Hash is address + proof, not storage itself: the chunk bytes still live once in the chunk store.",
+      "Dedupe identical chunks across countries, months and languages (same text stored once, referenced by hash).",
+      "Merkle root per monthly snapshot over sorted chunk hashes, as Vidya Open v0.2.0 already uses a Merkle root (prior lab record).",
+      "Shrink-compress the unique-chunk store exact; restore reassembles by hash and must pass the hash gate."
+    ],
+    "string_chunks": {
+      "total_chunks": 5409,
+      "unique_chunks": 1793,
+      "duplicate_chunks": 3616,
+      "total_bytes": 123720,
+      "unique_bytes": 59153,
+      "dedupe_saving_pct": 52.19,
+      "unique_blob_brotli11_bytes": 18721,
+      "hash_index_binary_bytes": 57376,
+      "merkle_root": "9b7d303a601ca476e72475e225b98d935c97db2f819b54fd050a6468bffd3a61"
+    },
+    "record_chunks": {
+      "total_chunks": 377,
+      "unique_chunks": 377,
+      "total_bytes": 140226,
+      "unique_bytes": 140226,
+      "merkle_root": "c3e3a87a6622568d9c129e02ca5161bf526f96431eb93a0749faf444f5f52210"
+    },
+    "cross_month_language_note": "Dedupe measured within current prototype data only (one month, one language). Cross-month and cross-language dedupe is designed, not yet measured."
+  },
+  "retrieval": {
+    "status": "candidate_fs_ai_not_run",
+    "note": "Local in-memory index timing measured on this machine; FS-AI code not imported or run. Five universes approved by Keyur 2026-12-28.",
+    "index_sizes": {
+      "countries": 249,
+      "records": 20,
+      "claims": 16,
+      "chunks": 1793
+    },
+    "median_microseconds_per_query": {
+      "country_lookup": 0.06,
+      "record_lookup": 0.06,
+      "claim_lookup": 0.06,
+      "universe_filter": 0.09,
+      "chunk_hash_lookup": 0.06,
+      "ledger_decision_filter": 0.9
+    }
+  },
+  "architecture": [
+    "Structured decision records stored columnar recipe+residual: keys once, repeated values dictionary-coded across months, residual rows kept exact.",
+    "Delta snapshots: each month stores new/changed records plus hashes of unchanged shards; full snapshot hash sealed.",
+    "Sealed evidence packs (.kp26 exact containers) per month; restore must pass SHA-256 hash gate or refuse.",
+    "Dictionary/dedupe across months for actors, sectors, source IDs and boilerplate; prose summaries remain residual text.",
+    "Entropy wall: synthetic/templated content regenerates from recipes; real noisy evidence compresses far less. KB/MB scale comes from structured records + deltas, not magic."
+  ]
+}
