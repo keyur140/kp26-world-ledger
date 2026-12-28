@@ -1,0 +1,37 @@
+# Notice
+
+KP26 World Ledger — Global Uncertainty, Decisions and Forecasts.
+Private first example. Renamed 2026-12-28 (formerly KP26 Global
+Uncertainty); historical sealed records keep the old name.
+Author and copyright holder: KEYUR SHAILESHKUMAR PATEL.
+ORCID: https://orcid.org/0009-0008-5261-043X
+Contact: kp26.research.lab@gmail.com
+
+KP26 Research Lab is the author's personal research name. It is not a
+registered company. This project is conducted independently and is not an
+official Brunel University London project.
+
+AI assistance disclosure: AI tools helped draft text and code and run tests.
+AI tools are not authors. Research idea, questions and decisions are the
+author's.
+
+## Licences (same dual licence as AI AUDIT ACT KP26)
+
+- **Code:** GNU AGPL-3.0-only (`LICENSE`, full text) **or** a separate
+  commercial licence from KP26 Research Lab (`COMMERCIAL.md`).
+  Code files carry `SPDX-License-Identifier: AGPL-3.0-only` headers.
+- **Documents:** Creative Commons Attribution 4.0 International
+  (CC BY 4.0), see `LICENSE-DOCS.md`.
+- **Third-party source data:** each source keeps its own licence and
+  terms, recorded per source in `data/source_registry.json` and
+  `docs/DATA_CATALOGUE.md`; ingestion is licence-gated. Government
+  statements are linked and summarised only.
+
+No release or public distribution exists yet; the licences above apply
+to this private build and to any future release unless Keyur states
+otherwise in writing.
+
+How to cite (private draft, do not cite publicly yet):
+Patel, K. S. (2026). KP26 World Ledger: Global Uncertainty, Decisions
+and Forecasts (private first example).
+KP26 Research Lab.
