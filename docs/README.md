@@ -94,3 +94,5 @@ All documentation is made in the code repository itself. Every doc:
 - [RELEASE_CHECKLIST_AND_QA.md](RELEASE_CHECKLIST_AND_QA.md) — product polish, QA breakpoints, release gate (private)
 - [QA_SWEEP_2026-12-29.md](QA_SWEEP_2026-12-29.md) — unlimited compare, every-page filters, full QA sweep checklist
 - [MULTIVERSE_AUDIT_2026-12-29.md](MULTIVERSE_AUDIT_2026-12-29.md) — V16 screenshot audit: stuck chrome, RTL mirroring, tofu fonts, full 16-language packs, multiverse views
+
+- [FINAL_EXPLORATORY_RUN_2026-12-29.md](FINAL_EXPLORATORY_RUN_2026-12-29.md) — final live-data exploratory run till Dec 2026, protocol sealed, probabilities 0

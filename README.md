@@ -26,6 +26,7 @@ what is not, no unverified world-first claim.
 | 🗄️ Whole-world snapshot | **296 entities · 12 series · 120,593 values** (47.77% missing, honest) |
 | 🧪 Exploratory Run A (till 2022) | No-change baseline **54/60** vs drift 5 — honest null |
 | 🔭 Exploratory Run B (till 2026) | Indicators 2024 · ledger Dec 2026 · probabilities **0** |
+| 🏁 Final live-data run (2026-12-29) | 152 files · 24/24 sectors · 249 countries · probabilities **0** · [results](docs/FINAL_EXPLORATORY_RUN_2026-12-29.md) |
 | ✅ Tests | **205/205** · validator VALID · independent verifier `tools/verify_ledger.py` (24/24 sectors non-empty) |
 | 📅 Monthly | Snapshot + fresh signals + forecast scoring, 1st monthly |
 | 🔒 Status | Private, unreleased · **OSF HELD, not submitted** |
@@ -62,7 +63,7 @@ Blueprint fixes: [docs/WAVE2_BLUEPRINT.md](docs/WAVE2_BLUEPRINT.md).
 Report system: `report/` (index + 7 continents + 249 countries).
 PWA: Earth timeline, sector/country/region/world select + compare,
 download builder; grounded Ask five checks.
-**OSF HELD - not submitted. No final exploratory run yet.**
+**OSF HELD - not submitted. Final live-data exploratory run done 2026-12-29** (protocol sealed `f96e83b5…`, [results](docs/FINAL_EXPLORATORY_RUN_2026-12-29.md), probabilities 0).
 
 ## Results (exploratory, never confirmatory)
 
@@ -70,6 +71,7 @@ download builder; grounded Ask five checks.
 |---|---|---|---|
 | Run A till 2022 | 92,951 values, 43.34% missing | No-change 54/60, drift 5, log-drift 1 | Naive drift does **not** beat no-change — the bar live forecasts must beat |
 | Run B till 2026 | 96,946 values, indicators 2024 | 45 correlation pairs (2024), null sectors listed | Correlation never causation; no probability issued |
+| Final live till Dec 2026 | 152 files, 224,872,684 B, 38 sources, 24/24 sectors, 249 countries | Gate NOT ISSUED all horizons, probabilities 0 | Exploratory pre-OSF; honest null, gaps named |
 
 
 ## Benchmarks (measured, honest)

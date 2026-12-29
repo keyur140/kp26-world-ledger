@@ -1,0 +1,141 @@
+{
+  "label": "EXPLORATORY final live-data run till Dec 2026, pre-OSF, not confirmatory",
+  "protocol_sha256": "f96e83b571e2f63d47372e2f123f4460c870e7ab4f5ace316053d0f920d082d8",
+  "date": "2026-12-29",
+  "author": "KEYUR SHAILESHKUMAR PATEL",
+  "bulk_files": 152,
+  "bulk_bytes": 224872684,
+  "buckets": {
+    "bulk": {
+      "files": 128,
+      "bytes": 205997055
+    },
+    "bulk_sa": {
+      "files": 5,
+      "bytes": 18685897
+    },
+    "quarantine_nc": {
+      "files": 19,
+      "bytes": 189732
+    }
+  },
+  "sources_inside": 38,
+  "sectors_nonempty": 24,
+  "sectors": [
+    "economy",
+    "trade",
+    "energy",
+    "health",
+    "education",
+    "military",
+    "conflict",
+    "migration",
+    "climate",
+    "food",
+    "water",
+    "technology",
+    "law",
+    "treaties",
+    "elections",
+    "budgets",
+    "infrastructure",
+    "demographics",
+    "culture",
+    "religion",
+    "sport",
+    "disasters",
+    "space",
+    "cyber"
+  ],
+  "frame_countries": 249,
+  "by_continent": {
+    "Asia": 52,
+    "Europe": 51,
+    "Africa": 58,
+    "North America": 41,
+    "Antarctica": 4,
+    "South America": 14,
+    "Oceania": 29
+  },
+  "by_tier": {
+    "1": 247,
+    "3": 2
+  },
+  "joined_latest": 215,
+  "unknown_latest": 34,
+  "records_loaded": 20,
+  "fresh_items": 1,
+  "promises": 3,
+  "deep_decision_countries": [
+    "India",
+    "Pakistan"
+  ],
+  "sealed_forecasts": 0,
+  "probabilities_issued": 0,
+  "scored_outcomes": 0,
+  "horizons_months": [
+    3,
+    6,
+    12,
+    24,
+    36,
+    48,
+    60
+  ],
+  "gate_verdict": "NOT ISSUED at every horizon: no named outcome/falsifier/probability passes readiness gate yet; probabilities 0, honest null",
+  "baseline_bar": "no-change; Run A no-change best 54/60 vs drift 5, log-drift 1 (honest null, the bar live forecasts must beat)",
+  "registry": {
+    "to_verify": 71,
+    "verified": 37
+  },
+  "top_sources_by_files": [
+    [
+      "ucdp",
+      15
+    ],
+    [
+      "fao_faostat",
+      13
+    ],
+    [
+      "noaa",
+      9
+    ],
+    [
+      "gdelt",
+      6
+    ],
+    [
+      "wfp_food_prices",
+      6
+    ],
+    [
+      "ilo_ilostat",
+      5
+    ],
+    [
+      "space_gcat",
+      5
+    ],
+    [
+      "world_bank",
+      5
+    ],
+    [
+      "catalogues_eurostat_oecd_eu",
+      4
+    ],
+    [
+      "cyber_cisa_kev",
+      4
+    ]
+  ],
+  "dec2026_gaps": [
+    "UNGA Oct-Dec 2026 votes missing/prohibited",
+    "UCDP Dec 2026 not released",
+    "Ember Dec 2026 absent (Nov partial)",
+    "WDI zero 2026 observations",
+    "company-level data unknown"
+  ],
+  "deviations": "none"
+}

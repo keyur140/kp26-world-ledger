@@ -91,6 +91,14 @@ docs/KP26_METHOD_CREDIT.md in the project repository.
   In particular Run A baseline results set the bar H2 must beat on
   future sealed forecasts; they are not themselves skill evidence.
 
+- Final live-data exploratory run (2026-12-29, pre-OSF): protocol sealed
+  before analysis (SHA-256 f96e83b571e2f63d47372e2f123f4460c870e7ab4f5ace316053d0f920d082d8);
+  all inside data: 152 files / 224,872,684 bytes / 38 sources / 24/24 sectors /
+  249 countries, joined 215 unknown 34, records 20 fresh 1 promises 3;
+  forecast gate NOT ISSUED at 3/6/12/24/36/48/60 months, probabilities 0,
+  scored 0. Results: study/final_live_till_2026-12/RESULTS.md +
+  docs/FINAL_EXPLORATORY_RUN_2026-12-29.md/.pdf. Exploratory only.
+
 ## Confirmatory hypotheses (future data only)
 
 H1 (coverage reporting commitment, not a skill claim): every monthly
