@@ -14,3 +14,5 @@ Every country by name (249), India special focus, checkable decision-and-forecas
 - [Limits and Honesty](Limits-and-Honesty.md)
 
 All sources and licences: [../SOURCES_AND_LICENCES.md](../SOURCES_AND_LICENCES.md) · Full docs index: [../README.md](../README.md) · Project: [../../README.md](../../README.md)
+
+OSF preregistration: [10.17605/OSF.IO/EJZV4](https://doi.org/10.17605/OSF.IO/EJZV4) ([OSF page](https://osf.io/ejzv4/overview)).
