@@ -351,7 +351,8 @@ summarised, not republished.
 - **Actual code package** `src/world_ledger/` (CLI `world-ledger`:
   validate, ingest-world-bank, snapshot, seal, chunk, shrink-pack,
   restore, query/index, countries/country, forecast-score, study-check), `pyproject.toml`
-  0.1.0 unreleased, `CITATION.cff` (OSF DOI 10.17605/OSF.IO/EJZV4), `CONTRIBUTING.md`,
+  0.1.0 (public, v0.1.0 released 2026-12-29; Zenodo DOI 10.5281/zenodo.25768573),
+  `CITATION.cff` (Zenodo DOI 10.5281/zenodo.25768573; OSF DOI 10.17605/OSF.IO/EJZV4), `CONTRIBUTING.md`,
   `CHANGELOG.md`, CI workflow (read-only permissions), dual licence
   (below).
 - **Whole-world snapshot** `data/world_snapshot.json`: World Bank WDI,

@@ -109,7 +109,7 @@ class TestGlobalUncertainty(unittest.TestCase):
                     body, sort_keys=True).encode()).hexdigest(),
                 m["manifest_sha256"], str(mp))
         latest = [m for m in manifests
-                  if m.parent.name == "2026-12-decision-coverage"] or manifests[-1:]
+                  if m.parent.name == "2026-12-all-green-fix"] or manifests[-1:]
         manifest = load_json(latest[-1])
         for rel, digest in manifest["files"].items():
             actual = hashlib.sha256((ROOT / rel).read_bytes()).hexdigest()

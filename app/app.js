@@ -450,7 +450,7 @@ function kp26AboutBody() {
     `Brunel University London project. ORCID https://orcid.org/` +
     `${KP26_ABOUT.orcid}. GitHub: github.com/${KP26_ABOUT.github} ` +
     `(this repo is public, v0.1.0 released; OSF preregistered ` +
-    `10.17605/OSF.IO/EJZV4; not a live feed). ` +
+    `10.17605/OSF.IO/EJZV4; Zenodo 10.5281/zenodo.25768573; not a live feed). ` +
     `Licences: code AGPL-3.0-only or commercial; documents CC BY 4.0; ` +
     `third-party data keeps its own terms (ShareAlike stays ShareAlike, ` +
     `NonCommercial quarantine is not for commercial redistribution). ` +
@@ -492,7 +492,8 @@ function kp26AboutBody() {
       `<a href="https://github.com/${esc(KP26_ABOUT.github)}" ` +
       `rel="noopener">github.com/${esc(KP26_ABOUT.github)}</a> ` +
       `(this World Ledger repo is public, v0.1.0 released; OSF ` +
-      `preregistered 10.17605/OSF.IO/EJZV4).`) +
+      `preregistered 10.17605/OSF.IO/EJZV4; Zenodo ` +
+      `10.5281/zenodo.25768573).`) +
     card("Assistant credit — transparency",
       `<strong>KP26 (Muse assistant)</strong> helped build and test ` +
       `this project. It is the <strong>only AI assistant</strong> used ` +
@@ -551,7 +552,8 @@ function kp26AboutAnswer(q, level) {
     [/contact|email|reach|correction/,
      `Email ${A.email}. Corrections welcome — please include a source.`,
      `ORCID https://orcid.org/${A.orcid} · GitHub github.com/` +
-     `${A.github}. This repo is public, v0.1.0 released.`],
+     `${A.github}. This repo is public, v0.1.0 released; Zenodo ` +
+     `10.5281/zenodo.25768573.`],
     [/orcid|github/,
      `ORCID ${A.orcid}; GitHub github.com/${A.github}.`,
      `Author ${A.author}. The World Ledger repo is public and ` +
@@ -573,7 +575,8 @@ function kp26AboutAnswer(q, level) {
      `endorsement is claimed. KP26 Research Lab is the author's ` +
      `personal research name, not a registered company.`],
     [/publish|public|osf|live|released/,
-     `Public, v0.1.0 released, OSF preregistered — not a live feed, ` +
+     `Public, v0.1.0 released, OSF preregistered, Zenodo ` +
+     `10.5281/zenodo.25768573 — not a live feed, ` +
      `checked ${R.checked_date}.`,
      `Status inside: ${R.status} Release steps each need ` +
      `the author's exact approval; nothing here claims otherwise.`],
