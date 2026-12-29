@@ -94,6 +94,25 @@ flowchart LR
     F --> G[Scored vs baselines<br/>misses stay visible]
 ```
 
+## Built with the KP26 Method
+
+KP26 World Ledger was built with, and is a working application and
+proof-of-use of, the **KP26 Method** by KEYUR SHAILESHKUMAR PATEL,
+KP26 Research Lab — repository
+[github.com/keyur140/kp26-method](https://github.com/keyur140/kp26-method),
+package `kp26kit` 1.2.6 on PyPI
+([pypi.org/project/kp26kit](https://pypi.org/project/kp26kit/)).
+The Method came first; this project applies its way of working to
+global decisions, uncertainty and forecasts: seal before analysis,
+known-answer/readiness gates before any claim, scoring against a
+no-change baseline, null results published (Run A 54/60 honest null),
+every claim labelled, licence-gated ingestion, hash-verified exact
+restore. Honest status: the Method's principles are implemented and
+tested here (98/98); the `kp26kit` package itself is not imported yet
+— sealing is a local SHA-256 manifest, and kp26kit integration is the
+named next test. Full credit and principle-by-principle mapping:
+[docs/KP26_METHOD_CREDIT.md](docs/KP26_METHOD_CREDIT.md).
+
 ## Quickstart
 
 ```bash

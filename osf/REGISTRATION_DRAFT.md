@@ -29,6 +29,19 @@ sources; third-party series are refused until their own terms are
 verified. Unknown means unknown: missing, stale, disputed and secret
 material is labelled, never filled in.
 
+Method credit: KP26 World Ledger was built with, and is a working
+application and proof-of-use of, the KP26 Method by KEYUR
+SHAILESHKUMAR PATEL, KP26 Research Lab (repository
+https://github.com/keyur140/kp26-method; package kp26kit 1.2.6,
+https://pypi.org/project/kp26kit/). The Method's principles —
+seal before analysis, known-answer/readiness gates, scoring against
+a no-change baseline, null results published, labelled claims,
+licence-gated ingestion, hash-verified exact restore — are
+implemented and tested in this project. Honest status: the kp26kit
+package itself is not imported yet; sealing is a local SHA-256
+manifest, and kp26kit integration is a named next test. Full credit:
+docs/KP26_METHOD_CREDIT.md in the project repository.
+
 ## What is exploratory (already done, not confirmatory)
 
 - Private prototype: 249-entry frame, every country by name grouped by

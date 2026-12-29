@@ -5,6 +5,14 @@ Dated entries are records of what happened; they are not rewritten.
 
 ## Unreleased
 
+- KP26 Method credit (2026-12-29): README "Built with the KP26
+  Method" section, `docs/KP26_METHOD_CREDIT.md` (kp26-method repo,
+  kp26kit 1.2.6, principle-by-principle mapping, World Ledger as
+  application/proof-of-use, honest not-imported-yet status),
+  `CITATION.cff` reference entry, OSF draft Method-credit paragraph
+  (draft text changed; exact-text approval needed again before
+  submission). Private, unreleased.
+
 - Visual perfection + usual repo files (2026-12-29): colourful
   exact-data charts in `assets/` (data-art banner, continent counts,
   snapshot coverage, Run A 54/5/1, registry 37/71 by category,
