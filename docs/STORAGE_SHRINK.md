@@ -15,11 +15,11 @@ Keyur's direction: each and every single decision across the whole globe, stored
 | `data/records.json` | 103,195 | 21,099 | 4.891 | 16,691 | 6.183 |
 | `data/source_registry.json` | 56,449 | 7,838 | 7.202 | 6,503 | 8.68 |
 | `data/indicators.json` | 21,171 | 5,310 | 3.987 | 3,773 | 5.611 |
-| `data/storage.json` | 12,240 | self-referential | – | self-referential | – |
-| `app/data.js` | 1,046,614 | self-referential | – | self-referential | – |
+| `data/storage.json` | 12,243 | self-referential | – | self-referential | – |
+| `app/data.js` | 1,046,617 | self-referential | – | self-referential | – |
 | `index.html` | 25,633 | 6,862 | 3.735 | 5,643 | 4.542 |
 | `app/app.js` | 169,537 | 53,034 | 3.197 | 43,617 | 3.887 |
-| `app/styles.css` | 19,728 | 5,317 | 3.71 | 4,629 | 4.262 |
+| `app/styles.css` | 20,105 | 5,368 | 3.745 | 4,680 | 4.296 |
 | `snapshots/2026-12/MANIFEST.json` | 1,917 | self-referential | – | self-referential | – |
 | `snapshots/2026-12/EVIDENCE_PACK.json` | 2,919 | self-referential | – | self-referential | – |
 | `snapshots/2026-12/records.json.kp26` | 20,186 | 18,256 | 1.106 | 17,726 | 1.139 |
@@ -44,9 +44,9 @@ Projection, not measurement: assumes future decision records match the measured 
 
 ## Text classes (measured separately)
 
-- **Repetitive / templated text (synthetic, generated for this test)**: 2,277,780 B, gzip-9 249,977 B (x9.112), brotli-11 66,363 B (x34.323), restore 0.006389s, hash match True. 50,000 templated lines differing only by number. Extreme repetition; not real decision text.
-- **Structured decision records (real, this prototype)**: 8,289 B, gzip-9 2,083 B (x3.979), brotli-11 1,671 B (x4.961), restore 9.4e-05s, hash match True. 11 decision records as compact JSON.
-- **Prose-like decision text (real titles/summaries/unknowns)**: 4,363 B, gzip-9 2,007 B (x2.174), brotli-11 1,522 B (x2.867), restore 8.4e-05s, hash match True. Human prose from the loaded records; entropy wall applies.
+- **Repetitive / templated text (synthetic, generated for this test)**: 2,277,780 B, gzip-9 249,977 B (x9.112), brotli-11 66,363 B (x34.323), restore 0.006397s, hash match True. 50,000 templated lines differing only by number. Extreme repetition; not real decision text.
+- **Structured decision records (real, this prototype)**: 8,289 B, gzip-9 2,083 B (x3.979), brotli-11 1,671 B (x4.961), restore 0.000112s, hash match True. 11 decision records as compact JSON.
+- **Prose-like decision text (real titles/summaries/unknowns)**: 4,363 B, gzip-9 2,007 B (x2.174), brotli-11 1,522 B (x2.867), restore 9.1e-05s, hash match True. Human prose from the loaded records; entropy wall applies.
 - **Synthetic recipe regeneration (recipe vs generated)**: 2,277,780 B regenerated from 111 B recipe (x20,520.5). Recipe regenerates the templated corpus exactly. Only possible because the corpus is synthetic and templated; real decisions cannot be regenerated from a recipe.
 
 Prior lab results (supplied record, not re-measured here): repetitive text x1,549, prose-like x7.6, synthetic recipe x66,818 only because synthetic.

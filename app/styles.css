@@ -237,6 +237,11 @@ input::placeholder{unicode-bidi:plaintext}
 
 /* PWA audit max fix 2026-12-29: dark contrast, nav wrap, tray overlap */
 :root[data-theme="dark"] .hero{background:linear-gradient(160deg,#241d10,#0d2b27);color:var(--ink)}
+:root[data-theme="dark"] .hero h1{color:#ffffff}
+:root[data-theme="dark"] .hero .sub,:root[data-theme="dark"] .hero .author,:root[data-theme="dark"] .hero .app-status{color:#e8dfc8}
+:root[data-theme="dark"] .hero .kicker{color:#f0c75e}
+:root[data-theme="dark"] .hero a{color:#5eead4}
+:root[data-theme="dark"] .hero .badge{background:#1e262d;color:#f2ead8;border-color:#5b6b7a}
 :root[data-theme="dark"] .fresh-panel,:root[data-theme="dark"] .ask-panel,:root[data-theme="dark"] .level-simple{background:#122b27}
 :root[data-theme="dark"] .checker-panel,:root[data-theme="dark"] .level-deep{background:#2b2110}
 :root[data-theme="dark"] .warn{background:#3a1712;color:#ffb4a8}
