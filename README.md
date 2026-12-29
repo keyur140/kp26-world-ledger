@@ -1,8 +1,8 @@
 # 🌍 KP26 World Ledger — Global Uncertainty, Decisions and Forecasts
 
-![KP26 World Ledger data-art banner: 249 countries, India special focus, 120,593 snapshot values, 108 source families, 205/205 tests, 152 bulk files, with dot columns showing country counts by continent](assets/banner.png)
+![KP26 World Ledger data-art banner: 249 countries, India special focus, 120,593 snapshot values, 108 source families, 210/210 tests, 152 bulk files, with dot columns showing country counts by continent](assets/banner.png)
 
-[![Tests](https://img.shields.io/badge/tests-205%2F205-brightgreen)](#rebuild-validate-seal-test)
+[![Tests](https://img.shields.io/badge/tests-210%2F210-brightgreen)](#rebuild-validate-seal-test)
 [![Countries](https://img.shields.io/badge/countries-249_by_name-blue)](docs/COUNTRIES.md)
 [![Snapshot](https://img.shields.io/badge/snapshot-296_entities-orange)](docs/WORLD_SNAPSHOT.md)
 [![Licence](https://img.shields.io/badge/code-AGPL--3.0--only_or_commercial-purple)](LICENSE)
@@ -29,7 +29,7 @@ what is not, no unverified world-first claim.
 | 🧪 Exploratory Run A (till 2022) | No-change baseline **54/60** vs drift 5 — honest null |
 | 🔭 Exploratory Run B (till 2026) | Indicators 2024 · ledger Dec 2026 · probabilities **0** |
 | 🏁 Final live-data run (2026-12-29) | 152 files · 24/24 sectors · 249 countries · probabilities **0** · [results](docs/FINAL_EXPLORATORY_RUN_2026-12-29.md) · [full PDF 20pp, all 249 countries](docs/FINAL_EXPLORATORY_RUN_2026-12-29.pdf) |
-| ✅ Tests | **205/205** · validator VALID · independent verifier `tools/verify_ledger.py` (24/24 sectors non-empty) |
+| ✅ Tests | **210/210** · validator VALID · independent verifier `tools/verify_ledger.py` (24/24 sectors non-empty) |
 | 📅 Monthly | Snapshot + fresh signals + forecast scoring, 1st monthly |
 | 🔒 Status | Public, **v0.1.0 released** · **OSF preregistered** [10.17605/OSF.IO/EJZV4](https://doi.org/10.17605/OSF.IO/EJZV4) ([OSF](https://osf.io/ejzv4/overview)) · **Zenodo** [10.5281/zenodo.25768573](https://doi.org/10.5281/zenodo.25768573) · PyPI `pip install kp26-world-ledger` |
 | 🗂️ All-data waves 1+2 final | **152 files · 224,872,684 bytes** licence-sorted (bulk 128/205,997,055 B, SA 5/18,685,897 B, NC-quarantine 19/189,732 B) · [gap closing](docs/GAP_CLOSING_2026-12-29.md) · **24/24 sectors non-empty** · [sector matrix](docs/SECTOR_COMPLETENESS.md) · [refusals](docs/REFUSALS.md) · [wave 3 + freeze gate](docs/WAVE3_AND_FREEZE_GATE.md) |
@@ -75,6 +75,7 @@ download builder; grounded Ask five checks.
 | Run B till 2026 | 96,946 values, indicators 2024 | 45 correlation pairs (2024), null sectors listed | Correlation never causation; no probability issued |
 | Final live till Dec 2026 | 152 files, 224,872,684 B, 38 sources, 24/24 sectors, 249 countries | Gate NOT ISSUED all horizons, probabilities 0 | Exploratory, declared in OSF preregistration; honest null, gaps named |
 | Decision-coverage till Dec 2026 | UNGA 954,382 + UNSC 41,559 vote rows, WB 22,525 projects, IPU 278 elections, CR-UNSC 2,815 resolutions | **195/249** ≥1 bulk decision-like inside, **54 UNKNOWN**; deep checked India+Pakistan only — [results](docs/DECISION_COVERAGE_2026-12-29.md) · [full PDF 12pp, all 249](docs/DECISION_COVERAGE_2026-12-29.pdf) |
+| Decision-coverage expansion (54 unknown) | Factbook gov profiles (CC0) + Wikidata elections 90,790 items (CC0) + ReliefWeb (CC BY) + Natural Earth (public domain) | **195 A + 49 B + 4 C = 248/249** any record inside, tiers separate; **1 UNKNOWN** (US minor outlying islands); deep checked India+Pakistan only — [results](docs/DECISION_COVERAGE_EXPANSION_2026-12-29.md) · [full PDF 12pp, all 249](docs/DECISION_COVERAGE_EXPANSION_2026-12-29.pdf) |
 
 
 ### 🏁 Last results — final live-data exploratory run (2026-12-29)
@@ -90,7 +91,7 @@ download builder; grounded Ask five checks.
 | 🗂️ Data inside | **152 files · 224,872,684 bytes** licence-sorted |
 | 🔭 Forecast gate | **NOT ISSUED** at 3/6/12/24/36/48/60 months — sealed **0**, probabilities **0**, scored **0** (honest null; no probability until the gate passes) |
 | 📏 Baseline bar | No-change **54/60** vs drift 5, log-drift 1 (Run A) — the bar live forecasts must beat |
-| ✅ Checks | Tests **205/205** · validator VALID · independent verifier VERIFIED |
+| ✅ Checks | Tests **210/210** · validator VALID · independent verifier VERIFIED |
 | ⚠️ Gaps named | UNGA Oct–Dec 2026 missing · UCDP/Ember Dec absent · WDI zero 2026 · company data unknown — never filled in |
 
 ## Benchmarks (measured, honest)
@@ -183,7 +184,7 @@ known-answer/readiness gates before any claim, scoring against a
 no-change baseline, null results published (Run A 54/60 honest null),
 every claim labelled, licence-gated ingestion, hash-verified exact
 restore. Honest status: the Method's principles are implemented and
-tested here (205/205); the `kp26kit` package itself is not imported yet
+tested here (210/210); the `kp26kit` package itself is not imported yet
 — sealing is a local SHA-256 manifest, and kp26kit integration is the
 named next test. Full credit and principle-by-principle mapping:
 [docs/KP26_METHOD_CREDIT.md](docs/KP26_METHOD_CREDIT.md).

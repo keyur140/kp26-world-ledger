@@ -5,6 +5,8 @@ Dated entries are records of what happened; they are not rewritten.
 
 ## Unreleased
 
+- Decision-coverage expansion (2026-12-29): licence-clear sources for the 54 unknown, protocol sealed `52d52895…`; Factbook Government profiles (CC0, 240/249 matched, 3,904 fields) + Wikidata elections (CC0, 90,790 items, 226 codes) + ReliefWeb (CC BY) + Natural Earth (public domain); tiers separate 195 A + 49 B + 4 C = 248/249 any record inside, 1 UNKNOWN (US minor outlying islands); full PDF 12pp verified 249/249 names.
+
 - All-green fix (2026-12-29): docs index links DECISION_COVERAGE_2026-12-29.md; PWA/README stale unreleased wording removed, Zenodo DOI 10.5281/zenodo.25768573 added to remaining About/Ask lines; service-worker cache v10.
 
 - Decision-coverage run origins–Dec 2026 (2026-12-29): protocol sealed `82dee828…`; UNGA 954,382 / UNSC 41,559 vote rows (NC), WB 22,525 projects, IPU 278 elections (NC-SA), CR-UNSC 2,815 resolutions; 195/249 ≥1 bulk decision-like inside, 54 UNKNOWN, deep India+Pakistan separate; full PDF 12pp verified 249/249 names. History baseline before live monthly from 1 Jan 2027.

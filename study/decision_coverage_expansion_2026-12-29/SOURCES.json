@@ -1,0 +1,28 @@
+{
+ "factbook_government": {
+  "licence": "CC0 1.0 (repo LICENSE.md) over US public-domain Factbook; final edition Jan 2026, upstream closed Feb 2026",
+  "retrieved": "2026-12-29",
+  "source": "CIA World Factbook Government profiles via factbook/factbook.json",
+  "stored_input": "factbook_government_fields.csv (262 entities, Government field names only, no profile text redistributed)",
+  "tarball_bytes": 2692433,
+  "tarball_sha256": "a7c6d997b3b40adb5c113627d0d35bc22e59498d7412f411ae29277c9447fcd7",
+  "url": "https://github.com/factbook/factbook.json/"
+ },
+ "natural_earth": {
+  "licence": "Public domain (no permission/credit required)",
+  "path": "data/bulk/natural_earth/ne_50m_admin_0_countries.zip",
+  "source": "Natural Earth 50m admin-0 countries v5.1.1, already inside bulk"
+ },
+ "reliefweb": {
+  "licence": "CC BY (HDX license_id cc-by)",
+  "path": "data/bulk/disasters_reliefweb/disasters_reliefweb_affected_country_year_type.csv.gz",
+  "source": "UN OCHA ReliefWeb Disasters List via HDX, already inside bulk"
+ },
+ "wikidata_elections": {
+  "licence": "CC0 1.0 structured data (Wikidata:Licensing)",
+  "retrieved": "2026-12-29",
+  "source": "Wikidata CC0 structured data via QLever Wikidata mirror SPARQL (all-code P17 count; cross-checked exact vs official WDQS on 60 codes) + located-in (P276/P131*) union for the 54 via QLever/WDQS; distinct election items P31/P279* Q40231",
+  "stored_input": "wikidata_elections_by_alpha2.csv (counts only)",
+  "url": "https://qlever.dev/api/wikidata + https://query.wikidata.org/sparql"
+ }
+}
