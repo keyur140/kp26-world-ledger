@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security report (email, not public issue)
+    url: mailto:kp26.research.lab@gmail.com
+    about: See SECURITY.md before reporting.
+  - name: Documentation index
+    url: https://github.com/keyur140/kp26-world-ledger/blob/main/docs/README.md
+    about: Check the docs first; the repo is private until Keyur says public.

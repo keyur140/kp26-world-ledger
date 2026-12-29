@@ -4,7 +4,7 @@
   "author": "KEYUR SHAILESHKUMAR PATEL",
   "status": "designed_not_integrated",
   "shrink_note": "Manifest plus a locally tested exact .kp26 container of records.json (old local kp26shrink.py, restore hash matched; see docs/STORAGE_SHRINK.md). Installed PyPI kp26-shrink package not tested.",
-  "snapshot_manifest_sha256": "c96a1b7cfcd96189b7366a6696ca51d00c78e455d515de63c8e497130a6b101b",
+  "snapshot_manifest_sha256": "45327525838ce1f160cd0dd981b4ac6a6ee1e39d10d110cd71bcb94813a029b5",
   "claim_ids": [
     "claim_roots_1947",
     "claim_wars_treaties",
@@ -39,7 +39,7 @@
   "files": {
     "data/records.json": "098ed6eaef9e9e16ab1760d29877d946b38c5821734c1a55ad9b8b342db16e97",
     "data/countries.json": "3e4019fd6bc277f8397cc6df8617bc41e126b6d01c21d38811ff6ebc546acecf",
-    "README.md": "dfadad26b0e74c81eb5fb7527f4fee4194454e9886c41bac7a469379834f54d8",
+    "README.md": "248ad487791cf858bd35acf306bc11b0d3891d5a344ae227146507c2fdd3ff2e",
     "docs/DATA_CATALOGUE.md": "f5b0d5ca6d54d8692a30a5d274af2c936aa41b261cee0570f6050f46b458efde",
     "docs/SIGNALS.md": "c0015ca5c90fd2e57aa931d9858505af915c0d3df3ff571dc1ae342b9a1a6d68",
     "docs/CHECKER_LANGUAGE.md": "22611ad6cdfe80c846c4d418a7f59026dff02f1b1eecedde43b1f46adb55bd50",
@@ -54,5 +54,5 @@
     "data/indicators.json": "bbef8abbd3051068bd9bf50b48600baeda0c1045f48acd355a765fa8455117c1",
     "exploratory/PROTOCOL.md": "a155b3c105bc44c367fe0f0a78cd969307100728e8e0b99bcc6426b13012d5bb"
   },
-  "pack_sha256": "b11e125a2d597ff0ddbc6bfdc24e33c9226c8702637804094abfd954c8620ebe"
+  "pack_sha256": "d751520bbb67d3323d26415d2a3eb9c18c91f84852172c756c95e6d7da9e43e7"
 }
