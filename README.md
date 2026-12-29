@@ -212,10 +212,14 @@ to draft, build and test this prototype; no other assistant. The
 author, KEYUR SHAILESHKUMAR PATEL, takes responsibility for decisions. Contact: kp26.research.lab@gmail.com
 
 > **Public repo. Not a live feed.**
-> GitHub repo `keyur140/kp26-world-ledger` is public (2026-12-29);
+> GitHub repo `keyur140/kp26-world-ledger` is public (2026-12-29) and
+> released as [v0.1.0](https://github.com/keyur140/kp26-world-ledger/releases/tag/v0.1.0),
+> archived on Zenodo ([10.5281/zenodo.25768573](https://doi.org/10.5281/zenodo.25768573))
+> and published on PyPI ([`kp26-world-ledger` 0.1.0](https://pypi.org/project/kp26-world-ledger/0.1.0/)).
 > OSF preregistration is connected ([10.17605/OSF.IO/EJZV4](https://doi.org/10.17605/OSF.IO/EJZV4)).
-> Release, Zenodo, Hugging Face and LinkedIn each still need
-> Keyur's separate yes for that exact step.
+> Live PWA: https://keyur140.github.io/kp26-world-ledger/
+> Hugging Face and LinkedIn are still pending Keyur's separate yes
+> for each exact step.
 
 ## In easy words
 
