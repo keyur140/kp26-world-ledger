@@ -5,6 +5,15 @@ Dated entries are records of what happened; they are not rewritten.
 
 ## Unreleased
 
+- State of the Art (SOTA) comparison report (2026-12-29, Keyur's
+  direction): `docs/NOVELTY_AND_STATE.md`, latest dated edition,
+  linked prominently in README + docs index + OSF attach list.
+  Today's exact state, referenced comparison vs World Bank WDI,
+  Our World in Data, GDELT, ACLED, Metaculus and Google News from
+  official pages accessed 2026-12-29, novel combination, what is
+  not novel, no unverified world-first claim, rating/path.
+  Private, unreleased.
+
 - OSF draft bulletproof revision (2026-12-29, pre-OSF audit 6 must-fix):
   H2 falsifiable (N>=30 resolved, first 12 monthly cohorts, else NOT
   TESTED; readiness gate defined), H1 reporting commitment, H3 audit

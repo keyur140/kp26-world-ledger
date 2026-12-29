@@ -20,6 +20,7 @@ All documentation is made in the code repository itself. Every doc:
 - [wiki/Limits-and-Honesty.md](wiki/Limits-and-Honesty.md)
 
 ## Design and method
+- [NOVELTY_AND_STATE.md](NOVELTY_AND_STATE.md) — **State of the Art (SOTA) Comparison, latest edition 2026-12-29**: today's exact state, referenced comparison vs WDI/OWID/GDELT/ACLED/Metaculus/Google News (official pages, accessed date), novel combination, what is not novel, no unverified world-first claim, rating/path
 - [KP26_METHOD_CREDIT.md](KP26_METHOD_CREDIT.md) — Built with the KP26 Method: credit/reference (kp26-method repo, kp26kit 1.2.6), principle-by-principle mapping, honest integration status
 - [SCHEMA.md](SCHEMA.md) — entities, decisions, claims, connections, indicators, forecasts
 - [MULTIVERSE.md](MULTIVERSE.md) — five universes + FS-AI speed layer

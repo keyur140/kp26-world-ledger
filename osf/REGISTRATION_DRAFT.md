@@ -211,6 +211,7 @@ no Zenodo DOI is ever put in registration text.
   study/run_b_till_2026/PROTOCOL.md + PROTOCOL.sha256 + RESULTS.md;
   data snapshot manifest (snapshots/world-2026-12-28/MANIFEST.json);
   README; source registry summary; docs/FORECAST_REPORT.md;
+  docs/NOVELTY_AND_STATE.md (SOTA comparison, latest edition);
   docs/KP26_METHOD_CREDIT.md; LICENSE; COMMERCIAL.md;
   LICENSE-DOCS.md; SHA256SUMS. No DOI is claimed until OSF
   issues one.

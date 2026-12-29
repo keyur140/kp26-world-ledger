@@ -13,6 +13,12 @@
 **Every country by name. Every decision in the checked record. Every claim
 labelled, sourced and checkable. India special focus — never India only.**
 
+📊 **[State of the Art (SOTA) Comparison — Novelty and State, latest
+edition 2026-12-29](docs/NOVELTY_AND_STATE.md)** — today's exact state,
+referenced comparison vs World Bank WDI, Our World in Data, GDELT,
+ACLED, Metaculus and Google News, what is novel (the combination),
+what is not, no unverified world-first claim.
+
 | At a glance | Value |
 |---|---|
 | 🌐 Countries by name | **249** across 7 continents ([full list](docs/COUNTRIES.md)) |
