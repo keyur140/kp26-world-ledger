@@ -87,3 +87,5 @@ All documentation is made in the code repository itself. Every doc:
 - OSF pack (draft, not submitted): [../osf/REGISTRATION_DRAFT.md](../osf/REGISTRATION_DRAFT.md),
   [../osf/SUBMISSION_CHECKLIST.md](../osf/SUBMISSION_CHECKLIST.md),
   [../osf/REPO_METADATA.md](../osf/REPO_METADATA.md)
+
+- [LICENCE_CLEARANCE_GAP_B.md](LICENCE_CLEARANCE_GAP_B.md)
