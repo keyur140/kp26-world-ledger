@@ -1,5 +1,7 @@
 # KP26 World Ledger citation metadata.
 # No DOI has been issued, so no DOI field appears here.
+# Assistant used: KP26 (Muse assistant), the only AI assistant;
+# not an author. Author: KEYUR SHAILESHKUMAR PATEL.
 # Dual licence: code AGPL-3.0-only or commercial; documents CC BY 4.0.
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
@@ -15,7 +17,8 @@ abstract: >-
   A checkable world-decision ledger: labelled records, licence-gated
   ingestion, SHA-256 sealed monthly snapshots, content-addressed
   chunks, exact pack/restore, and forecast scoring against a baseline.
-  Local and unreleased; no DOI yet.
+  Local and unreleased; no DOI yet. Assistant used: KP26 (Muse
+  assistant), the only AI assistant; not an author.
 keywords:
   - forecasting
   - provenance

@@ -69,11 +69,11 @@ class Wave1(unittest.TestCase):
         text = (ROOT / "docs/SECTOR_COMPLETENESS.md").read_text()
         for s in mod.SECTORS:
             self.assertIn(f"| {s} |", text)
-        for s in ("religion", "sport", "space", "cyber"):
+        for s in mod.SECTORS:  # 24/24 non-empty after final integration
             row = [r for r in mod.sector_rows(self.index)
                    if r["sector"] == s][0]
-            self.assertEqual(row["sources"], [], s)
-            self.assertIn("unknown", row["gap"].lower())
+            self.assertTrue(row["sources"], s)
+            self.assertTrue(row["gap"], s)
 
     def test_report_system(self):
         self.assertEqual(len(list((ROOT / "report/countries").glob("*.md"))), 249)

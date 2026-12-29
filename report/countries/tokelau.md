@@ -9,9 +9,9 @@ Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab. OSF HELD. Unknown means un
 
 - No checked decision record yet for this country (deep coverage: India + Pakistan only). Decisions here are **unknown**, never guessed. Use `../decision_template.md` when a source is checked.
 
-## Data (bulk wave 1)
+## Data (bulk waves 1+2)
 
-- Bulk index: 86 files, 150,160,492 bytes, sources: catalogues_eurostat_oecd_eu, cr_unsc, ember, gdelt, ilo_ilostat, ipu_parline, nasa_power, natural_earth, noaa, opensanctions, owid, ucdp, un_sdg, un_wpp, undp_hdi, unesco_uis, unga, unhcr, unsc, vdem, wfp_food_prices, who_gho, world_bank. Per-country extraction from bulk files is via `tools/build_offline_packs.py` and the query API spec; values are not copied here without a join check.
+- Bulk index: 144 files, 224,473,051 bytes, sources: catalogues_eurostat_oecd_eu, chirps, cr_unsc, cyber_cisa_kev, cyber_eurepoc, dec2026_records, dec2026_records_nc, disasters_reliefweb, eia_intl, ember, fao_faostat, gdelt, ilo_ilostat, ipu_parline, nasa_power, natural_earth, noaa, opensanctions, owid, religion_cia_factbook, space_gcat, sport_olympic, ucdp, un_sdg, un_wpp, undp_hdi, unesco_uis, unga, unhcr, unsc, vdem, wfp_food_prices, who_gho, world_bank. Per-country extraction from bulk files is via `tools/build_offline_packs.py` and the query API spec; values are not copied here without a join check.
 
 ## Promise vs evidence (labelled)
 

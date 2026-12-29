@@ -5,6 +5,51 @@ Dated entries are records of what happened; they are not rewritten.
 
 ## Unreleased
 
+- FINAL integration + wave 3 (2026-12-29, private): wave2A
+  (religion CC0, sport CC BY, disasters CC BY, space CC-BY, cyber
+  CISA CC0 clear + EuRepoC CC BY-NC quarantine), wave2C (WHO
+  both-sex 32 replaces wave-1, UNESCO UIS both-sex 20 replaces
+  wave-1 in SA layer, ILO missing-4 added 15/15), wave2D
+  (licence clearance CONDITIONAL verdicts + Dec-2026 aggregates)
+  integrated licence-segregated. Totals **144 files /
+  224,473,051 bytes** (bulk 121/205,597,910, SA 5/18,685,897, NC
+  quarantine 18/189,244), 34 sources, **24/24 sectors non-empty**.
+  Wave 3 integrity + final five implemented/tested
+  (`src/world_ledger/wave3.py`, `docs/WAVE3_AND_FREEZE_GATE.md`):
+  adversarial mutations, evidence independence, comparability
+  refusals, replay as-of, claim robustness, no-grand-score
+  integrity report, tournament, uncertainty decomposition,
+  canaries, denominator registry, heartbeat, licence recheck,
+  anomaly queue, country audit; protocol lock+amendments,
+  statistical known-answers, negative controls/BH, clean-env
+  verifier, PROV/FAIR/RO-Crate. **Freeze gate verdict NOT READY**
+  (Dec-2026 gaps + conditional licences, failures not hidden).
+  Expansion stops - no wave 4. Assistant used: KP26 (Muse
+  assistant), the only AI assistant; author KEYUR SHAILESHKUMAR
+  PATEL. Tests 136/136. **OSF HELD - not submitted. No push by
+  agent; local commit only. No final exploratory run.**
+
+- All-data integration wave 2 (2026-12-29, private): wave2B staging
+  integrated licence-segregated - FAO FAOSTAT CC BY 67/69 domains
+  (10 core retained + summary, GT/EM refused NC-SA), WFP CC BY-IGO
+  aggregate complete 1990-2026, GDELT 48-day sample aggregate, EIA
+  INTL public domain, CHIRPS CC0 sampled. Totals 109 files /
+  224,112,603 bytes (bulk 93/206,556,626, SA 4/17,431,128, NC
+  quarantine 12/124,849), 26 sources, 19/24 sectors non-empty.
+  Wave2A/C/D staging was NOT present at integration time:
+  religion/sport/disasters/space/cyber remain empty/unknown,
+  WHO/UNESCO/ILO remain wave-1 files, fetching not finished.
+  Blueprint fixes + improvements implemented/tested (seal hash-binds
+  bulk_index + bulk manifests, forecast-seal recompute, snapshot
+  immutability, diff, source health, completeness, revision impact,
+  anomaly, aliases, temporal/uncertainty labels, independent
+  verifier CLI, repro export, restore drill, hash-chained manifest
+  unsigned by default) - `docs/WAVE2_BLUEPRINT.md`. Assistant used:
+  KP26 (Muse assistant), the only AI assistant; author remains
+  KEYUR SHAILESHKUMAR PATEL. Tests 129/129. **OSF HELD - not
+  submitted. No push by agent; local commit only. No final
+  exploratory run.**
+
 - All-data integration wave 1 (2026-12-29, Keyur approved, private):
   staging waves A-F integrated licence-sorted - 86 files,
   150,160,492 bytes (bulk 70/

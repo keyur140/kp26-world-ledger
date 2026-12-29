@@ -37,12 +37,15 @@ All documentation is made in the code repository itself. Every doc:
 - [SIGNALS.md](SIGNALS.md) — all-signals mix + Fresh this month
 - [COMPLETENESS.md](COMPLETENESS.md) — everything, not only the biggest stuff
 
-## All-data wave 1 (2026-12-29, OSF HELD)
+## All-data waves 1+2 final + wave 3 (2026-12-29, OSF HELD) — 144 files, 224,473,051 bytes, 24/24 sectors non-empty; freeze gate NOT READY (named gaps)
+- [WAVE3_AND_FREEZE_GATE.md](WAVE3_AND_FREEZE_GATE.md) — wave-3 integrity + final five, implemented vs designed, freeze gate table with failures
+- [LICENCE_CLEARANCE.md](LICENCE_CLEARANCE.md) — SDG / World Bank tier-2 / WHO conditional verdicts
 - [SECTOR_COMPLETENESS.md](SECTOR_COMPLETENESS.md) — 24-sector matrix: source/licence/exact coverage/denominator/gap
 - [REFUSALS.md](REFUSALS.md) — IMF/ACLED/SIPRI/Treaty/ICJ/ICC/WTO/IDEA + more, link-only
 - [COLUMNAR_AND_QUERY_API.md](COLUMNAR_AND_QUERY_API.md) — csv.gz canonical, parquet spec (pyarrow absent), query API, offline packs/download builder
 - [CORRECTION_WORKFLOW.md](CORRECTION_WORKFLOW.md) — never overwrite, hash-chained revision history
 - [ADVERSARIAL_AUDIT.md](ADVERSARIAL_AUDIT.md) — attacking our own wave-1 claims
+- [WAVE2_BLUEPRINT.md](WAVE2_BLUEPRINT.md) — wave-2 blueprint fixes + improvements, implemented vs designed; assistant credit (KP26, Muse assistant, only assistant; author KEYUR SHAILESHKUMAR PATEL)
 - `../report/` — report system: index + 7 continents + 249 countries + decision template + 2016 labelled template (`../tools/build_report_system.py`)
 - `../data/bulk_index.json` — provenance graph; `../data/bulk/`, `../data/bulk_sa/` (SA), `../data/quarantine_nc/` (NC, not commercial)
 

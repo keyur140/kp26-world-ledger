@@ -32,7 +32,10 @@ def main() -> None:
         errors += validate_indicators(indicators)
     if errors:
         raise SystemExit("REFUSED TO BUILD:\n" + "\n".join(errors))
-    manifest_path = ROOT / "snapshots" / "2026-12" / "MANIFEST.json"
+    _manifests = sorted((ROOT / "snapshots").glob("*/MANIFEST.json"))
+    _wave2 = [m for m in _manifests if m.parent.name == "2026-12-final"]
+    manifest_path = (_wave2 or _manifests or
+                     [ROOT / "snapshots/2026-12/MANIFEST.json"])[-1]
     snapshot_hash = (load_json(manifest_path)["manifest_sha256"]
                      if manifest_path.exists() else "not sealed yet")
     ci_path = ROOT / "data" / "country_index.json"

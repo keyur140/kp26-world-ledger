@@ -3,7 +3,7 @@
 Author: KEYUR SHAILESHKUMAR PATEL · ORCID https://orcid.org/0009-0008-5261-043X
 Documents: CC BY 4.0. Code: AGPL-3.0-only or commercial.
 
-Measured 2026-12-28T21:30:11.452631+00:00 on Linux-7.0.0-58-generic-x86_64-with-glibc2.39, Python 3.12.3, 4 logical CPUs. Recompute: `python3 tools/run_benchmarks.py` (writes `benchmarks/results.json` and this file).
+Measured 2026-12-29T15:44:50.426335+00:00 on Linux-7.0.0-58-generic-x86_64-with-glibc2.39, Python 3.12.3, 4 logical CPUs. Recompute: `python3 tools/run_benchmarks.py` (writes `benchmarks/results.json` and this file).
 
 **Method.** Median of repeated runs on this machine only; repeat counts recorded per row. Warm filesystem cache (files already read in this session). No competitor system was run on matched inputs, so no comparative claim is made.
 
@@ -11,13 +11,13 @@ Measured 2026-12-28T21:30:11.452631+00:00 on Linux-7.0.0-58-generic-x86_64-with-
 
 | Benchmark | Measured result | Repeats |
 |---|---|---|
-| Validator wall time | median 0.640248 s (min 0.635446, max 0.668448) | 5 |
-| Test cases discovered | 89 | — |
-| Country search (249 entries) | India: 63.0 µs/2 hits, Pakistan: 61.0 µs/1 hits, United: 62.0 µs/2 hits, IN: 60.0 µs/35 hits, germany: 61.0 µs/1 hits, zz-no-match: 60.0 µs/0 hits | 200 each |
+| Validator wall time | median 0.677793 s (min 0.66844, max 0.697579) | 5 |
+| Test cases discovered | 136 | — |
+| Country search (249 entries) | India: 61.0 µs/2 hits, Pakistan: 60.0 µs/1 hits, United: 60.0 µs/2 hits, IN: 59.0 µs/35 hits, germany: 60.0 µs/1 hits, zz-no-match: 59.0 µs/0 hits | 200 each |
 | Find India | 61.0 µs | 200 |
-| Snapshot load (2,729,886 B, 296 entities, 12 series) | median 0.065158 s | 5 |
+| Snapshot load (2,729,886 B, 296 entities, 12 series) | median 0.066941 s | 5 |
 | Chunk store | 42 chunks, 42 unique, 0 duplicates in file, 0 new on identical re-put, restore hash match: True | 1 |
-| UI data payload | 689,411 B (gzip 108,386 B) | — |
+| UI data payload | 1,042,219 B (gzip 136,414 B) | — |
 | Coverage | 120,593 values of 230,880 cells, 47.77% missing; 215/249 entries with latest values, 34 unknown | — |
 
 ## Storage ratios (exact files, restore hash gated)
@@ -27,7 +27,7 @@ Measured 2026-12-28T21:30:11.452631+00:00 on Linux-7.0.0-58-generic-x86_64-with-
 | data/world_snapshot.json | 2,729,886 | ×1.902 | ×2.618 | True |
 | data/records.json | 103,178 | ×3.641 | ×4.592 | True |
 | data/country_index.json | 372,791 | ×8.648 | ×12.111 | True |
-| app/data.js | 689,411 | ×4.763 | ×7.36 | True |
+| app/data.js | 1,042,219 | ×5.723 | ×8.767 | True |
 
 Ratios are original ÷ packed-envelope bytes for these exact files. Real records compress only as far as their entropy allows; no extreme ratio is claimed for real data.
 

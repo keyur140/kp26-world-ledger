@@ -28,19 +28,24 @@ SECTOR_GAPS = {
                 "conflict deaths are not military expenditure/capability.",
     "treaties": "UN Treaty Collection link-only (no bulk licence); "
                 "UNGA/UNSC votes are NC quarantine, not treaty actions.",
-    "religion": "No licence-clear source ingested in wave 1 - unknown.",
-    "sport": "No licence-clear source ingested in wave 1 - unknown.",
-    "space": "No licence-clear source ingested in wave 1 - unknown "
-             "(NASA POWER is Earth climate, not space activity).",
-    "cyber": "No licence-clear source ingested in wave 1 - unknown.",
-    "disasters": "GDACS/OCHA identified CC BY but not downloaded in "
-                 "wave 1; NOAA inventory is stations, not disaster events.",
+    "religion": "CIA Factbook CC0 estimates only; Pew/ARDA refused "
+                "(no open licence) - see docs/REFUSALS.md.",
+    "sport": "Olympic medal table only (CC BY); no athlete microdata, "
+             "zero-medal participants absent.",
+    "space": "GCAT CC-BY aggregates only; UNOOSA index refused "
+             "(non-commercial, no redistribution).",
+    "cyber": "CISA KEV CC0 in clear bulk; EuRepoC CC BY-NC in NC "
+             "quarantine only, never commercial.",
+    "disasters": "ReliefWeb via HDX CC BY register only; EM-DAT refused "
+                 "(registration, NC, no redistribution).",
     "culture": "Only GDELT norm counts + V-Dem (SA) proxies; no direct "
                "licence-clear culture series ingested.",
     "budgets": "WB government-finance series inside WDI bulk + OECD/"
                "Eurostat catalogues only; no budget values beyond WDI.",
-    "food": "FAO FAOSTAT not downloaded (69 domains); WFP price "
-            "aggregate incomplete - reference files only.",
+    "food": "FAO 67/69 domains streamed (10 core retained, GT/EM "
+            "refused NC-SA third-party); WFP aggregate complete "
+            "1990-2026 for monitored countries only - see per-source "
+            "gaps in bulk_index.",
     "water": "WHO WASH indicators + UN SDG series only; no dedicated "
              "water bulk source ingested.",
     "technology": "UNESCO UIS (SA) science + UN SDG series only; ITU "
@@ -91,8 +96,16 @@ def sector_rows(index):
                                      for e in files})) or "none ingested"
         denom = "; ".join(sorted({f"{e['source']}: {e['denominator']}"
                                   for e in files})) or "unknown"
-        gap = SECTOR_GAPS.get(sector, "") or "; ".join(
+        per_source_gap = "; ".join(
             sorted({f"{e['source']}: {e['gap']}" for e in files}))
+        if not files:
+            gap = SECTOR_GAPS.get(sector, "unknown - no source ingested")
+        elif sector in ("military", "treaties", "culture", "budgets",
+                        "water", "technology", "food", "religion",
+                        "sport", "space", "cyber", "disasters"):
+            gap = SECTOR_GAPS.get(sector, "") + " " + per_source_gap
+        else:
+            gap = per_source_gap
         rows.append({"sector": sector, "sources": sources,
                      "licences": licences, "coverage": coverage,
                      "denominator": denom, "gap": gap,
@@ -104,7 +117,7 @@ def sector_rows(index):
 def sector_matrix_md(index):
     rows = sector_rows(index)
     lines = [
-        "# Sector completeness matrix - wave 1 (2026-12-29)", "",
+        "# Sector completeness matrix - waves 1+2 (2026-12-29)", "",
         "Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab "
         "(independent; not an official Brunel project).",
         "OSF: **HELD - not submitted.** Coverage is exact per staging "
@@ -154,7 +167,7 @@ def country_page(c, fr, records, index):
                      "(deep coverage: India + Pakistan only). Decisions "
                      "here are **unknown**, never guessed. Use "
                      "`../decision_template.md` when a source is checked.")
-    lines += ["", "## Data (bulk wave 1)", "",
+    lines += ["", "## Data (bulk waves 1+2)", "",
               f"- Bulk index: {index['total_files']} files, "
               f"{index['total_bytes']:,} bytes, sources: "
               f"{', '.join(index['sources'])}. Per-country extraction "
@@ -217,7 +230,7 @@ def main():
     (report / "example_2016.md").write_text(title + "\n\n" + body + "\n")
     promises = rec.get("promise_tracker", [])
     lines = [
-        "# KP26 World Ledger report system - wave 1", "",
+        "# KP26 World Ledger report system - waves 1+2", "",
         "Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab "
         "(independent). OSF: **HELD - not submitted.** Private, unreleased.",
         "", f"- Countries: {len(ci['countries'])} pages in `countries/`; "

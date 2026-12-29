@@ -721,7 +721,7 @@ window.addEventListener("appinstalled", () => {
   $("installStatus").textContent = "Installed app mode"; $("installBtn").hidden = true;
 });
 
-// ---- All-data wave 1: Earth view, select/compare, download builder ------
+// ---- All-data waves 1+2: Earth view, select/compare, download builder ------
 // Grounded Ask five checks (retrieval, citation, hash, unknown-if-absent,
 // no-invent) are enforced in src/world_ledger/ask.py and mirrored here:
 // bulk answers cite path + SHA-256; no hit renders explicit unknown.
@@ -736,7 +736,7 @@ if ($("bulkNote")) {
       `${BULK.total_bytes.toLocaleString()} bytes, sources ${BULK.sources.join(", ")}. ` +
       `OSF ${BULK.osf}. NC quarantine is not for commercial redistribution; ` +
       `SA layer stays ShareAlike; refused sources are link-only. Unknowns stay visible.`
-    : "Bulk wave 1 not loaded — unknown, not zero.";
+    : "Bulk waves 1+2 not loaded — unknown, not zero.";
   $("bulkSector").innerHTML = SECTORS24.map(x =>
     `<option value="${x}">${x}</option>`).join("");
   const countryOpts = (CI.countries || []).map(c =>

@@ -24,6 +24,22 @@
    "supersedes": null,
    "prev_hash": "4e28841305becb4a1fa271665ae749934cbe71118bc6b1de6fa535ed151a8ecd",
    "hash": "0d3da7e1b5ee8e921bb5b842e29c3e8f6cdab5d9950a9f39019cbd417be1fd4a"
+  },
+  {
+   "seq": 4,
+   "date": "2026-12-29",
+   "change": "Wave 2 integration (group B present; A/C/D staging absent, fetching not finished): FAO/WFP/GDELT-sample/EIA/CHIRPS, 109 files/224,112,603 bytes, 19/24 sectors non-empty; blueprint fixes; OSF HELD",
+   "supersedes": null,
+   "prev_hash": "0d3da7e1b5ee8e921bb5b842e29c3e8f6cdab5d9950a9f39019cbd417be1fd4a",
+   "hash": "6a9974cb8bdcf09f3613faa3a959119a58702ba841494b14ba09f9b9c8dda744"
+  },
+  {
+   "seq": 5,
+   "date": "2026-12-29",
+   "change": "FINAL integration wave2A/C/D + wave3: 144 files/224,473,051 bytes, 24/24 sectors, EuRepoC NC quarantine, WHO/UNESCO replaced, ILO 15/15, freeze gate NOT READY; OSF HELD, no final exploratory",
+   "supersedes": null,
+   "prev_hash": "6a9974cb8bdcf09f3613faa3a959119a58702ba841494b14ba09f9b9c8dda744",
+   "hash": "2c0b6a77813b2f360cae51f7195cab9000f0c11749a60703449a37010f7b60a0"
   }
  ]
 }

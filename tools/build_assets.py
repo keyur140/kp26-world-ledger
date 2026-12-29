@@ -80,15 +80,15 @@ def banner(countries, coverage, registry):
     chips = [f"{sum(counts)} countries", "India special focus",
              f"{coverage['values_present']:,} snapshot values",
              f"{registry['seed_count']} source families",
-             "107/107 tests"]
+             "136/136 tests", "144 bulk files"]
     x = 0.37
     for chip in chips:
-        w = 0.32 + len(chip) * 0.105
+        w = 0.26 + len(chip) * 0.088
         ax.add_patch(FancyBboxPatch((x, 0.45), w, 0.52,
                                     boxstyle="round,pad=0.06,rounding_size=0.18",
                                     fc="#24344D", ec=SAFFRON, lw=1.2))
         ax.text(x + w / 2, 0.71, chip, ha="center", va="center",
-                fontsize=10.5, color="white")
+                fontsize=9.5, color="white")
         x += w + 0.22
     ax.text(8.6, 3.05, "dots = countries by continent (÷4)",
             fontsize=9, color="#9FB0C4")
@@ -190,7 +190,7 @@ def storage_chart(bench):
     rows = [(s["file"], s["brotli"]["ratio_original_over_packed"])
             for s in bench["storage"]]
     rows.sort(key=lambda r: r[1])
-    assert [r[1] for r in rows] == [2.618, 4.592, 7.36, 12.111], rows
+    assert [r[1] for r in rows] == [2.618, 4.592, 8.767, 12.111], rows
     fig, ax = plt.subplots(figsize=(9.5, 4.6))
     bars = ax.barh([r[0] for r in rows], [r[1] for r in rows],
                    color=COLOURS[2:6], height=0.55)
@@ -206,6 +206,31 @@ def storage_chart(bench):
     save(fig, "benchmark-storage.png")
 
 
+def bulk_chart():
+    idx = load("data/bulk_index.json")
+    assert idx["total_files"] == 144, idx["total_files"]
+    assert idx["total_bytes"] == 224473051, idx["total_bytes"]
+    buckets = idx["totals_by_bucket"]
+    labels = ["bulk\n(licence-clear)", "bulk_sa\n(CC BY-SA)",
+              "quarantine_nc\n(non-commercial)"]
+    vals = [buckets[k]["bytes"] / 1e6
+            for k in ("bulk", "bulk_sa", "quarantine_nc")]
+    files = [buckets[k]["files"]
+             for k in ("bulk", "bulk_sa", "quarantine_nc")]
+    fig, ax = plt.subplots(figsize=(9.5, 4.6))
+    bars = ax.bar(labels, vals, color=[TEAL, SAFFRON, "#C0392B"],
+                  width=0.52)
+    for bar, v, f in zip(bars, vals, files):
+        ax.text(bar.get_x() + bar.get_width() / 2, v + 4,
+                f"{f} files\n{v:.1f} MB", ha="center", fontsize=12,
+                fontweight="bold", color=INK)
+    ax.set_ylim(0, max(vals) * 1.22)
+    ax.set_ylabel("Megabytes (decimal)")
+    style(fig, ax, "All-data waves 1+2 — licence-segregated bulk",
+          "144 files · 224,473,051 bytes · 24/24 sectors non-empty · "
+          "freeze gate NOT READY (named gaps)")
+    save(fig, "bulk-buckets.png")
+
 def main():
     country = load("data/country_index.json")
     summary = load("data/world_summary.json")
@@ -217,7 +242,10 @@ def main():
     run_a_chart(bench)
     registry_chart(registry)
     storage_chart(bench)
+    bulk_chart()
 
 
 if __name__ == "__main__":
     main()
+
+

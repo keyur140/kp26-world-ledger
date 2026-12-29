@@ -40,6 +40,14 @@ SEAL_FILES = [
     "data/storage.json", "data/indicators.json",
     "exploratory/PROTOCOL.md", "README.md",
     "manifest.webmanifest",
+    # Wave-2 blueprint fix: bulk provenance is hash-bound into the
+    # seal, not just referenced. Bulk manifest files themselves are
+    # bound via manifest["bulk_manifests"] in seal() (hashes taken
+    # from data/bulk_index.json and recomputed from disk).
+    "data/bulk_index.json", "data/revision_history.json",
+    "docs/SECTOR_COMPLETENESS.md", "docs/REFUSALS.md",
+    "docs/WAVE3_AND_FREEZE_GATE.md", "docs/LICENCE_CLEARANCE.md",
+    "data/country_index.json", "data/forecast_report.json",
 ]
 TECH_IDS = {
     "kp26_method", "vidya_open", "early_act", "mews", "regional",
@@ -742,13 +750,43 @@ def seal(month: str) -> Path:
         path = ROOT / rel
         manifest["files"][rel] = sha256_bytes(path.read_bytes())
     manifest["forecast_demo_sha256"] = demo_seal(records)
+    # Forecast seal recompute-verify (never trust the stored string).
+    if demo_seal(load_json(ROOT / "data" / "records.json")) != \
+            manifest["forecast_demo_sha256"]:
+        raise SystemExit("REFUSED TO SEAL: forecast seal does not recompute")
+    # Hash-bind every bulk staging manifest via bulk_index, verified
+    # against the file on disk.
+    bulk_index = load_json(ROOT / "data" / "bulk_index.json")
+    manifest["bulk_manifests"] = {}
+    for e in bulk_index.get("entries", []):
+        if "manifest" in e["path"]:
+            actual = sha256_bytes((ROOT / e["path"]).read_bytes())
+            if actual != e["sha256"]:
+                raise SystemExit(
+                    f"REFUSED TO SEAL: bulk manifest hash mismatch {e['path']}")
+            manifest["bulk_manifests"][e["path"]] = actual
+    manifest["bulk_index_total_files"] = bulk_index.get("total_files")
+    manifest["bulk_index_total_bytes"] = bulk_index.get("total_bytes")
+    # Hash-chain to the previous release manifest, if any (unsigned
+    # unless the author supplies a key out-of-band; see ledger_ops).
+    prev = sorted((ROOT / "snapshots").glob("*/MANIFEST.json"))
+    prev = [p for p in prev if p.parent.name != month]
+    manifest["previous_manifest_sha256"] = (
+        load_json(prev[-1]).get("manifest_sha256") if prev else None)
+    manifest["signature_status"] = "unsigned_hash_chained_only"
     manifest["manifest_sha256"] = sha256_bytes(json.dumps(
         {k: v for k, v in manifest.items() if k != "manifest_sha256"},
         sort_keys=True).encode("utf-8"))
     out_dir = ROOT / "snapshots" / month
     out_dir.mkdir(parents=True, exist_ok=True)
     out = out_dir / "MANIFEST.json"
-    out.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
+    text = json.dumps(manifest, indent=2) + "\n"
+    if out.exists() and out.read_text(encoding="utf-8") != text:
+        raise SystemExit(
+            f"REFUSED TO SEAL: {out} already sealed with different "
+            "contents (snapshot immutability; seal a new month or "
+            "record a superseding revision, never overwrite)")
+    out.write_text(text, encoding="utf-8")
     return out
 
 

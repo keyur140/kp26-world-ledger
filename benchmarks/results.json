@@ -1,7 +1,7 @@
 {
   "author": "KEYUR SHAILESHKUMAR PATEL",
   "label": "measured_benchmarks_exploratory_build",
-  "measured_at_utc": "2026-12-28T21:30:11.452631+00:00",
+  "measured_at_utc": "2026-12-29T15:44:50.426335+00:00",
   "machine": {
     "platform": "Linux-7.0.0-58-generic-x86_64-with-glibc2.39",
     "python": "3.12.3",
@@ -19,12 +19,12 @@
     "command": "python3 tools/monthly_update.py --validate",
     "output": "VALID records=20 countries=249 sources=11 signals=15 fresh=1 claims=16 decisions=11 registry_families=108 licence_verified=37 to_verify=71 storage_files=12 avg_decision_bytes=752.45 indicators=4 correlations=9 country_index=249 special_focus=India",
     "repeats": 5,
-    "median_seconds": 0.640248,
-    "min_seconds": 0.635446,
-    "max_seconds": 0.668448
+    "median_seconds": 0.677793,
+    "min_seconds": 0.66844,
+    "max_seconds": 0.697579
   },
   "tests": {
-    "discovered_test_cases": 89,
+    "discovered_test_cases": 136,
     "note": "Count only here; pass/fail from the suite run."
   },
   "country_search": {
@@ -32,27 +32,27 @@
     "search_per_query": {
       "India": {
         "hits": 2,
-        "median_microseconds": 63.0
+        "median_microseconds": 61.0
       },
       "Pakistan": {
         "hits": 1,
-        "median_microseconds": 61.0
+        "median_microseconds": 60.0
       },
       "United": {
         "hits": 2,
-        "median_microseconds": 62.0
+        "median_microseconds": 60.0
       },
       "IN": {
         "hits": 35,
-        "median_microseconds": 60.0
+        "median_microseconds": 59.0
       },
       "germany": {
         "hits": 1,
-        "median_microseconds": 61.0
+        "median_microseconds": 60.0
       },
       "zz-no-match": {
         "hits": 0,
-        "median_microseconds": 60.0
+        "median_microseconds": 59.0
       }
     },
     "find_india": {
@@ -67,9 +67,9 @@
     "entities": 296,
     "series": 12,
     "repeats": 5,
-    "median_seconds": 0.065158,
-    "min_seconds": 0.064507,
-    "max_seconds": 0.068072
+    "median_seconds": 0.066941,
+    "min_seconds": 0.062816,
+    "max_seconds": 0.06855
   },
   "chunk_store": {
     "file": "data/world_snapshot.json",
@@ -80,7 +80,7 @@
     "new_chunks_on_identical_reput": 0,
     "merkle_root": "a7cd30bf6525eefb0d527b93bd7f45d4ade1d3af5e31c03b2079d7b3affb4f43",
     "restore_sha256_match": true,
-    "chunk_median_seconds": 0.013048,
+    "chunk_median_seconds": 0.011384,
     "note": "Dedupe saving depends on repeated content; this file is measured as-is, not extrapolated."
   },
   "storage": [
@@ -91,15 +91,15 @@
       "gzip": {
         "packed_envelope_bytes": 1435345,
         "ratio_original_over_packed": 1.902,
-        "pack_median_seconds": 0.684811,
-        "restore_median_seconds": 0.025369,
+        "pack_median_seconds": 0.687972,
+        "restore_median_seconds": 0.025216,
         "restore_sha256_match": true
       },
       "brotli": {
         "packed_envelope_bytes": 1042807,
         "ratio_original_over_packed": 2.618,
-        "pack_median_seconds": 7.821425,
-        "restore_median_seconds": 0.030054,
+        "pack_median_seconds": 7.93051,
+        "restore_median_seconds": 0.028304,
         "restore_sha256_match": true
       }
     },
@@ -110,15 +110,15 @@
       "gzip": {
         "packed_envelope_bytes": 28341,
         "ratio_original_over_packed": 3.641,
-        "pack_median_seconds": 0.007293,
-        "restore_median_seconds": 0.000743,
+        "pack_median_seconds": 0.007178,
+        "restore_median_seconds": 0.000645,
         "restore_sha256_match": true
       },
       "brotli": {
         "packed_envelope_bytes": 22467,
         "ratio_original_over_packed": 4.592,
-        "pack_median_seconds": 0.188815,
-        "restore_median_seconds": 0.000591,
+        "pack_median_seconds": 0.190293,
+        "restore_median_seconds": 0.000692,
         "restore_sha256_match": true
       }
     },
@@ -129,42 +129,42 @@
       "gzip": {
         "packed_envelope_bytes": 43107,
         "ratio_original_over_packed": 8.648,
-        "pack_median_seconds": 0.016711,
-        "restore_median_seconds": 0.001302,
+        "pack_median_seconds": 0.016713,
+        "restore_median_seconds": 0.001333,
         "restore_sha256_match": true
       },
       "brotli": {
         "packed_envelope_bytes": 30781,
         "ratio_original_over_packed": 12.111,
-        "pack_median_seconds": 0.879158,
-        "restore_median_seconds": 0.001186,
+        "pack_median_seconds": 0.848754,
+        "restore_median_seconds": 0.001248,
         "restore_sha256_match": true
       }
     },
     {
       "file": "app/data.js",
-      "bytes": 689411,
-      "sha256": "841f8c5ff3e71dddf809d2b968f74d566fc3a4d0d53be0cf4e8824cc11fb5e53",
+      "bytes": 1042219,
+      "sha256": "9cb0f5082d8b193bc483753f160d40cf59caab6d9b6f69fe1ca620045c27aada",
       "gzip": {
-        "packed_envelope_bytes": 144731,
-        "ratio_original_over_packed": 4.763,
-        "pack_median_seconds": 0.051702,
-        "restore_median_seconds": 0.003399,
+        "packed_envelope_bytes": 182104,
+        "ratio_original_over_packed": 5.723,
+        "pack_median_seconds": 0.06056,
+        "restore_median_seconds": 0.004428,
         "restore_sha256_match": true
       },
       "brotli": {
-        "packed_envelope_bytes": 93673,
-        "ratio_original_over_packed": 7.36,
-        "pack_median_seconds": 1.34893,
-        "restore_median_seconds": 0.002772,
+        "packed_envelope_bytes": 118878,
+        "ratio_original_over_packed": 8.767,
+        "pack_median_seconds": 1.603289,
+        "restore_median_seconds": 0.003765,
         "restore_sha256_match": true
       }
     }
   ],
   "ui_data": {
     "file": "app/data.js",
-    "bytes": 689411,
-    "gzip_bytes": 108386,
+    "bytes": 1042219,
+    "gzip_bytes": 136414,
     "note": "Offline UI payload as shipped in this build; browser parse/render time not measured here."
   },
   "coverage": {

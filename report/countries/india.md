@@ -26,9 +26,9 @@ Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab. OSF HELD. Unknown means un
 - India marks one year since Operation Sindoor (7 May 2026, official_claim): MEA page quotes PM on 7 May 2026 restating resolve to defeat terrorism and destroy its enabling ecosystem. Unknowns: none recorded
 - Pakistan raises treaty dispute with the US (10 Dec 2026, official_claim): Pakistan MOFA: appreciation for facilitation of the May 2025 ceasefire; India's Indus Waters Treaty measures called unilateral and illegal. Latest primary statement checked for v1. Unknowns: Anything after 10 Dec 2026 not verified from primary sources in v1
 
-## Data (bulk wave 1)
+## Data (bulk waves 1+2)
 
-- Bulk index: 86 files, 150,160,492 bytes, sources: catalogues_eurostat_oecd_eu, cr_unsc, ember, gdelt, ilo_ilostat, ipu_parline, nasa_power, natural_earth, noaa, opensanctions, owid, ucdp, un_sdg, un_wpp, undp_hdi, unesco_uis, unga, unhcr, unsc, vdem, wfp_food_prices, who_gho, world_bank. Per-country extraction from bulk files is via `tools/build_offline_packs.py` and the query API spec; values are not copied here without a join check.
+- Bulk index: 144 files, 224,473,051 bytes, sources: catalogues_eurostat_oecd_eu, chirps, cr_unsc, cyber_cisa_kev, cyber_eurepoc, dec2026_records, dec2026_records_nc, disasters_reliefweb, eia_intl, ember, fao_faostat, gdelt, ilo_ilostat, ipu_parline, nasa_power, natural_earth, noaa, opensanctions, owid, religion_cia_factbook, space_gcat, sport_olympic, ucdp, un_sdg, un_wpp, undp_hdi, unesco_uis, unga, unhcr, unsc, vdem, wfp_food_prices, who_gho, world_bank. Per-country extraction from bulk files is via `tools/build_offline_packs.py` and the query API spec; values are not copied here without a join check.
 
 ## Promise vs evidence (labelled)
 

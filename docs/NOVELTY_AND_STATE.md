@@ -33,7 +33,7 @@ re-run for this edition. Nothing is rounded up.
 | Exploratory Run B (till 2026) | Indicators through 2024: 96,946 values, 42.72% missing; ledger through Dec 2026; **probabilities issued 0, scored outcomes 0** |
 | Forecast report | All **249 by name** (`docs/FORECAST_REPORT.md`): tier, decisions inside, latest values or unknown, horizons 3/6/12/24/36/48/60 months all **not issued** until readiness gate passes, no-change baseline stated |
 | Code | Package `src/world_ledger/`, CLI `world-ledger` (validate, ingest, snapshot, seal, chunk, shrink-pack, restore, query, index, countries, country, forecast-score, study-check); fresh-copy install verified |
-| Tests / validator | **107/107 tests OK**; validator **VALID** (records=20, countries=249, registry_families=108, licence_verified=37, licence_to_verify=71) |
+| Tests / validator | **136/136 tests OK (final integration + wave 3; 129/129 wave-2, 107/107 first edition today)**; bulk **144 files / 224,473,051 bytes, 24/24 sectors**, freeze gate NOT READY (`docs/WAVE3_AND_FREEZE_GATE.md`); validator **VALID** (records=20, countries=249, registry_families=108, licence_verified=37, licence_to_verify=71) |
 | PWA | Manifest + service worker + 192/512 icons, Ask the Ledger panel, forecast-249 section, install/offline handling; **real-phone install not tested yet** |
 | Benchmarks (measured) | Validator median 0.640 s; country search ~61 µs; snapshot load 0.065 s; chunk dedupe 0 new on identical re-put, restore hash match; brotli ×2.618–×12.111 exact files |
 | Licence | **Dual licence, whole project:** code AGPL-3.0-only or commercial; documents CC BY 4.0; third-party data keep their own terms |

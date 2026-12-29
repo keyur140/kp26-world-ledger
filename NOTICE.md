@@ -11,9 +11,10 @@ KP26 Research Lab is the author's personal research name. It is not a
 registered company. This project is conducted independently and is not an
 official Brunel University London project.
 
-AI assistance disclosure: AI tools helped draft text and code and run tests.
-AI tools are not authors. Research idea, questions and decisions are the
-author's.
+AI assistance disclosure: KP26 (Muse assistant) is the only AI
+assistant used to draft text and code and run tests; no other
+assistant. The assistant is not an author. Research idea, questions
+and decisions are the author's, KEYUR SHAILESHKUMAR PATEL.
 
 ## Licences (same dual licence as AI AUDIT ACT KP26)
 

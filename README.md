@@ -1,8 +1,8 @@
 # 🌍 KP26 World Ledger — Global Uncertainty, Decisions and Forecasts
 
-![KP26 World Ledger data-art banner: 249 countries, India special focus, 120,593 snapshot values, 108 source families, 107/107 tests, with dot columns showing country counts by continent](assets/banner.png)
+![KP26 World Ledger data-art banner: 249 countries, India special focus, 120,593 snapshot values, 108 source families, 136/136 tests, 144 bulk files, with dot columns showing country counts by continent](assets/banner.png)
 
-[![Tests](https://img.shields.io/badge/tests-120%2F120-brightgreen)](#rebuild-validate-seal-test)
+[![Tests](https://img.shields.io/badge/tests-136%2F136-brightgreen)](#rebuild-validate-seal-test)
 [![Countries](https://img.shields.io/badge/countries-249_by_name-blue)](docs/COUNTRIES.md)
 [![Snapshot](https://img.shields.io/badge/snapshot-296_entities-orange)](docs/WORLD_SNAPSHOT.md)
 [![Licence](https://img.shields.io/badge/code-AGPL--3.0--only_or_commercial-purple)](LICENSE)
@@ -26,32 +26,43 @@ what is not, no unverified world-first claim.
 | 🗄️ Whole-world snapshot | **296 entities · 12 series · 120,593 values** (47.77% missing, honest) |
 | 🧪 Exploratory Run A (till 2022) | No-change baseline **54/60** vs drift 5 — honest null |
 | 🔭 Exploratory Run B (till 2026) | Indicators 2024 · ledger Dec 2026 · probabilities **0** |
-| ✅ Tests | **120/120** · validator VALID |
+| ✅ Tests | **136/136** · validator VALID · independent verifier `tools/verify_ledger.py` (24/24 sectors non-empty) |
 | 📅 Monthly | Snapshot + fresh signals + forecast scoring, 1st monthly |
 | 🔒 Status | Private, unreleased · **OSF HELD, not submitted** |
-| 🗂️ All-data wave 1 | **86 files · 150,160,492 bytes** licence-sorted (bulk/SA/NC-quarantine) · [sector matrix](docs/SECTOR_COMPLETENESS.md) · [refusals](docs/REFUSALS.md) |
+| 🗂️ All-data waves 1+2 final | **144 files · 224,473,051 bytes** licence-sorted (bulk 121/205,597,910 B, SA 5/18,685,897 B, NC-quarantine 18/189,244 B) · **24/24 sectors non-empty** · [sector matrix](docs/SECTOR_COMPLETENESS.md) · [refusals](docs/REFUSALS.md) · [wave 3 + freeze gate](docs/WAVE3_AND_FREEZE_GATE.md) |
 
-## All-data wave 1 (2026-12-29, private, OSF HELD)
+## All-data waves 1+2 final + wave 3 (2026-12-29, private, OSF HELD)
 
-Licence-sorted bulk integration of staging waves A-F: `data/bulk/`
-(licence-clear), `data/bulk_sa/` (V-Dem, UNESCO UIS - CC BY-SA, separate),
-`data/quarantine_nc/` (UNGA, UNSC, IPU, OpenSanctions - non-commercial
-only, **not for commercial redistribution**). Provenance graph:
-`data/bulk_index.json` (file -> source, licence, SHA-256, retrieved).
-24-sector completeness matrix with exact coverage/denominator/gap:
-[docs/SECTOR_COMPLETENESS.md](docs/SECTOR_COMPLETENESS.md); refused
-link-only sources (IMF/ACLED/SIPRI/Treaty/ICJ/ICC/WTO/IDEA...):
-[docs/REFUSALS.md](docs/REFUSALS.md). Report system: `report/`
-(index + 7 continents + 249 countries, decision template, labelled
-2016 template - no 2016 record yet). PWA section 20: Earth timeline
-origins-2026, sector/country/region/world select + compare, download
-builder; grounded Ask five checks. Also: revision history never
-overwrite, contradiction detector, promise-vs-evidence, early-warning
-(labelled), correction workflow, offline packs, query API spec,
-calibration vs baselines + Wilson intervals, entity aliases,
-adversarial audit. **Not complete:** UNGA to 17 Sep 2026, UNSC to
-29 Sep 2026, WDI zero 2026 values, FAO/EIA absent, religion/sport/
-space/cyber unknown - exact gaps in the sector matrix. OSF HELD.
+Licence-sorted bulk integration: `data/bulk/` (licence-clear,
+121 files / 205,597,910 bytes), `data/bulk_sa/` (V-Dem, UNESCO UIS -
+CC BY-SA, separate, 5 / 18,685,897), `data/quarantine_nc/` (UNGA,
+UNSC, IPU, OpenSanctions, EuRepoC, Dec-2026 UN aggregates -
+non-commercial only, **not for commercial redistribution**,
+18 / 189,244). Total **144 files, 224,473,051 bytes, 34 sources,
+24/24 sectors non-empty**. Provenance graph: `data/bulk_index.json`
+(file -> source, licence, SHA-256, retrieved). Final integration:
+religion CIA Factbook CC0, sport Olympic CC BY, disasters
+ReliefWeb/HDX CC BY, space GCAT CC-BY, cyber CISA KEV CC0 + EuRepoC
+CC BY-NC quarantine; WHO both-sex headline 32 and UNESCO UIS
+both-sex 20 replace wave-1 files (SA layer for UIS); ILO missing-4
+added (15/15); Dec-2026 aggregates + licence clearance (SDG / World
+Bank tier-2 / WHO all CONDITIONAL). Wave 3 integrity layer
+(adversarial mutation tests, evidence independence, comparability
+refusals, historical replay, claim robustness, no-grand-score
+integrity report, forecast tournament, canary/denominator/
+heartbeat/licence-recheck/anomaly queue, protocol lock, statistical
+known-answers, negative controls, clean-env verifier, RO-Crate):
+[docs/WAVE3_AND_FREEZE_GATE.md](docs/WAVE3_AND_FREEZE_GATE.md) -
+**freeze gate verdict NOT READY** (Dec-2026 UN/UCDP/Ember gaps and
+conditional licences named there; failures not hidden). Expansion
+stops here - no wave 4. Refused link-only sources:
+[docs/REFUSALS.md](docs/REFUSALS.md). Sector matrix:
+[docs/SECTOR_COMPLETENESS.md](docs/SECTOR_COMPLETENESS.md).
+Blueprint fixes: [docs/WAVE2_BLUEPRINT.md](docs/WAVE2_BLUEPRINT.md).
+Report system: `report/` (index + 7 continents + 249 countries).
+PWA: Earth timeline, sector/country/region/world select + compare,
+download builder; grounded Ask five checks.
+**OSF HELD - not submitted. No final exploratory run yet.**
 
 ## Results (exploratory, never confirmatory)
 
@@ -65,9 +76,9 @@ space/cyber unknown - exact gaps in the sector matrix. OSF HELD.
 
 | Benchmark | Measured |
 |---|---|
-| Validator wall time | median 0.640248 s (5 runs) |
-| Country search, 249 entries | ~61.0 µs median |
-| Snapshot load | median 0.065158 s (2,729,886 B) |
+| Validator wall time | median 0.701709 s (5 runs) |
+| Country search, 249 entries | ~60.0 µs median (find India) |
+| Snapshot load | median 0.064467 s (2,729,886 B) |
 | Chunk dedupe | 42 unique chunks, 0 new on identical re-put, restore hash match |
 | Storage | world snapshot brotli ×2.618, records ×4.592 (exact files only) |
 | Forecast baselines (Run A) | no-change best 54/60 — honest null, the bar live forecasts must beat |
@@ -105,11 +116,18 @@ That 54/60 is the bar live sealed forecasts must beat.*
 to-verify families are link-and-summarise. Master table:
 [docs/SOURCES_AND_LICENCES.md](docs/SOURCES_AND_LICENCES.md).*
 
-![Bar chart of measured brotli storage ratios: country index x12.111, UI data x7.36, records x4.592, world snapshot x2.618](assets/benchmark-storage.png)
+![Bar chart of measured brotli storage ratios: country index x12.111, UI data x8.767, records x4.592, world snapshot x2.618](assets/benchmark-storage.png)
 
 *Benchmark storage, exact files only, restore SHA-256 match on every
 file. Real data hits the entropy wall; no headline-ratio claim.
 Method and limits: [docs/BENCHMARKS.md](docs/BENCHMARKS.md).*
+
+![Bar chart of licence-segregated bulk by bucket: bulk 121 files 205.6 MB, bulk_sa 5 files 18.7 MB, quarantine_nc 18 files 0.2 MB, totalling 144 files and 224,473,051 bytes](assets/bulk-buckets.png)
+
+*All-data waves 1+2 final, licence-segregated. NC quarantine is
+never commercial; SA stays ShareAlike. 24/24 sectors non-empty;
+Dec-2026 and conditional-licence gaps remain - freeze gate verdict
+NOT READY in [docs/WAVE3_AND_FREEZE_GATE.md](docs/WAVE3_AND_FREEZE_GATE.md).*
 
 ## How it works
 
@@ -137,7 +155,7 @@ known-answer/readiness gates before any claim, scoring against a
 no-change baseline, null results published (Run A 54/60 honest null),
 every claim labelled, licence-gated ingestion, hash-verified exact
 restore. Honest status: the Method's principles are implemented and
-tested here (107/107); the `kp26kit` package itself is not imported yet
+tested here (136/136); the `kp26kit` package itself is not imported yet
 — sealing is a local SHA-256 manifest, and kp26kit integration is the
 named next test. Full credit and principle-by-principle mapping:
 [docs/KP26_METHOD_CREDIT.md](docs/KP26_METHOD_CREDIT.md).
@@ -161,8 +179,9 @@ so the seal stays valid).*
 Computer Science, Brunel University London, UK; (2) Independent researcher.
 *Conducted independently; not an official Brunel University London project.*
 KP26 Research Lab is the author's personal research name, not a registered
-company. AI assistance was used to draft and test this prototype; the author
-takes responsibility for decisions. Contact: kp26.research.lab@gmail.com
+company. Assistant used: KP26 (Muse assistant) — the only AI assistant used
+to draft, build and test this prototype; no other assistant. The
+author, KEYUR SHAILESHKUMAR PATEL, takes responsibility for decisions. Contact: kp26.research.lab@gmail.com
 
 > **Private build. Not published. Not a live feed.**
 > Private GitHub repo `keyur140/kp26-world-ledger` was created empty

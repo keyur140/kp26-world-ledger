@@ -93,10 +93,23 @@ class TestGlobalUncertainty(unittest.TestCase):
             self.assertIn("required", schema)
 
     def test_snapshot_manifest_hashes_match(self):
-        manifest_path = ROOT / "snapshots" / "2026-12" / "MANIFEST.json"
-        if not manifest_path.exists():
+        # Latest seal must match current files; older seals are
+        # immutable history (digest recomputes, files may have moved
+        # on under a superseding seal - never overwritten).
+        manifests = sorted((ROOT / "snapshots").glob("*/MANIFEST.json"))
+        if not manifests:
             self.skipTest("snapshot not sealed yet")
-        manifest = load_json(manifest_path)
+        for mp in manifests:
+            m = load_json(mp)
+            body = {k: v for k, v in m.items()
+                    if k != "manifest_sha256"}
+            self.assertEqual(
+                hashlib.sha256(json.dumps(
+                    body, sort_keys=True).encode()).hexdigest(),
+                m["manifest_sha256"], str(mp))
+        latest = [m for m in manifests
+                  if m.parent.name == "2026-12-final"] or manifests[-1:]
+        manifest = load_json(latest[-1])
         for rel, digest in manifest["files"].items():
             actual = hashlib.sha256((ROOT / rel).read_bytes()).hexdigest()
             self.assertEqual(actual, digest, rel)

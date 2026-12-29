@@ -1,10 +1,10 @@
-# KP26 World Ledger report system - wave 1
+# KP26 World Ledger report system - waves 1+2
 
 Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab (independent). OSF: **HELD - not submitted.** Private, unreleased.
 
 - Countries: 249 pages in `countries/`; continents: 7 pages in `continents/`.
-- Bulk: 86 files, 150,160,492 bytes; buckets {'bulk': {'files': 70, 'bytes': 132604515}, 'bulk_sa': {'files': 4, 'bytes': 17431128}, 'quarantine_nc': {'files': 12, 'bytes': 124849}}.
-- Provenance graph: 152 nodes, 494 edges (file -> source -> licence).
+- Bulk: 144 files, 224,473,051 bytes; buckets {'bulk': {'files': 121, 'bytes': 205597910}, 'bulk_sa': {'files': 5, 'bytes': 18685897}, 'quarantine_nc': {'files': 18, 'bytes': 189244}}.
+- Provenance graph: 243 nodes, 821 edges (file -> source -> licence).
 - Contradictions detected: 0.
 - Calibration: Run A drift 5/60 vs no-change 54/60 (Wilson95 [0.0361, 0.1807]); sealed forecasts 0, probabilities 0.
 
@@ -28,7 +28,7 @@ Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab (independent). OSF: **HELD 
 
 ## Sector completeness
 
-See `../docs/SECTOR_COMPLETENESS.md` (24 sectors, exact source/licence/coverage/denominator/gap). Sectors with no licence-clear bulk source: religion, sport, disasters, space, cyber.
+See `../docs/SECTOR_COMPLETENESS.md` (24 sectors, exact source/licence/coverage/denominator/gap). Sectors with no licence-clear bulk source: .
 
 ## Pages
 

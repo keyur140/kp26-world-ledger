@@ -1,7 +1,7 @@
 # OSF Registration Draft — KP26 World Ledger
 
 
-> **OSF HELD (2026-12-29, wave 1): NOT submitted.** Gaps exact: UNGA votes to 17 Sep 2026, UNSC to 29 Sep 2026, UCDP 2026 preliminary Jan-Nov, WDI zero 2026 observations, FAO/EIA absent, IMF/ACLED/SIPRI/Treaty/ICJ/ICC/WTO/IDEA link-only, religion/sport/space/cyber unknown. Draft text changed by wave 1 status - exact-text approval needed again before any submission.
+> **OSF HELD (2026-12-29, final integration + wave 3): NOT submitted.** 144 bulk files / 224,473,051 bytes, 24/24 sectors non-empty, tests 136/136. Gaps exact: UNGA/UNSC Oct-Dec 2026 votes missing, UCDP Dec 2026 absent, Ember Dec month absent, WDI zero 2026 observations, SDG/WB tier-2/WHO licences CONDITIONAL, WHO female-only headline excluded by both-sex rule, IMF/ACLED/SIPRI/Treaty/ICJ/ICC/WTO/IDEA/Pew/ARDA/EM-DAT/UNOOSA link-only/refused. Freeze gate verdict NOT READY (docs/WAVE3_AND_FREEZE_GATE.md). Draft text changed - exact-text approval needed again before any submission. Assistant used: KP26 (Muse assistant), the only AI assistant; author KEYUR SHAILESHKUMAR PATEL.
 
 **Status: DRAFT for Keyur's exact approval. Nothing submitted.**
 Author: KEYUR SHAILESHKUMAR PATEL · ORCID https://orcid.org/0009-0008-5261-043X
@@ -84,7 +84,7 @@ docs/KP26_METHOD_CREDIT.md in the project repository.
   (manifest/service worker/icons; phone install not tested),
   security/contributing/code-of-conduct/support and issue/PR templates,
   colourful exact-data charts, benchmarks, KP26 Method credit doc;
-  tests 107/107, validator VALID, private GitHub repo with CI green.
+  tests 136/136 (final+wave3; 129/129 wave-2), validator VALID, private GitHub repo with CI green.
   Pages/Wiki blocked while private; nothing public or released.
 - These are development/exploratory. They earn no confirmatory claim.
   In particular Run A baseline results set the bar H2 must beat on
