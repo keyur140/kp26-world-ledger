@@ -5,6 +5,8 @@ Dated entries are records of what happened; they are not rewritten.
 
 ## Unreleased
 
+- Decision-coverage run origins–Dec 2026 (2026-12-29): protocol sealed `82dee828…`; UNGA 954,382 / UNSC 41,559 vote rows (NC), WB 22,525 projects, IPU 278 elections (NC-SA), CR-UNSC 2,815 resolutions; 195/249 ≥1 bulk decision-like inside, 54 UNKNOWN, deep India+Pakistan separate; full PDF 12pp verified 249/249 names. History baseline before live monthly from 1 Jan 2027.
+
 - v0.1.0 released (2026-12-29): repo public, GitHub release v0.1.0,
   PyPI `kp26-world-ledger` 0.1.0, Zenodo DOI [10.5281/zenodo.25768573](https://doi.org/10.5281/zenodo.25768573);
   OSF preregistration DOI 10.17605/OSF.IO/EJZV4. Wiki (9 pages) and

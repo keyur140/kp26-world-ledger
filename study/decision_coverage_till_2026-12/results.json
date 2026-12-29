@@ -1,0 +1,6137 @@
+{
+ "run": "decision_coverage_till_2026-12",
+ "date": "2026-12-29",
+ "exploratory": true,
+ "protocol_sha256": "82dee828e8ea51796d332cf9c158d5fdaa3637b5e0d4f32e1869e39c65098f06",
+ "frame_entries": 249,
+ "totals": {
+  "unga_votes": 954382,
+  "unsc_votes": 41559,
+  "unsc_q4_2026_votes": 315,
+  "wb_project_country_links": 19785,
+  "wb_projects_stored": 22525,
+  "ipu_elections": 278,
+  "cr_unsc_resolutions": 2815
+ },
+ "ranges": {
+  "unga_votes": [
+   1946,
+   2026
+  ],
+  "unsc_votes": [
+   1946,
+   2026
+  ],
+  "wb_projects": [
+   1947,
+   2024
+  ],
+  "cr_unsc": [
+   1946,
+   2026
+  ]
+ },
+ "countries_with_any_bulk_decision_like": 195,
+ "countries_unknown_none_inside": 54,
+ "deep_records_total": 20,
+ "deep_countries": [
+  "IN",
+  "PK",
+  "US"
+ ],
+ "unmapped_top": [
+  [
+   "('unga_votes', 'YUG')",
+   3674
+  ],
+  [
+   "('unga_votes', 'CSK')",
+   2967
+  ],
+  [
+   "('unga_votes', 'SUN')",
+   2892
+  ],
+  [
+   "('wb_no_country', '')",
+   2740
+  ],
+  [
+   "('unga_votes', 'YMD')",
+   2334
+  ],
+  [
+   "('unga_votes', 'DDR')",
+   2060
+  ],
+  [
+   "('unga_votes', 'GER')",
+   2060
+  ],
+  [
+   "('unsc_votes', 'SUN')",
+   725
+  ],
+  [
+   "('unga_votes', 'SCG')",
+   227
+  ],
+  [
+   "('wb', 'RY')",
+   218
+  ],
+  [
+   "('wb', 'ZR')",
+   180
+  ],
+  [
+   "('wb', '3A')",
+   158
+  ],
+  [
+   "('wb', '3W')",
+   150
+  ],
+  [
+   "('wb', 'GZ')",
+   143
+  ],
+  [
+   "('wb', '3E')",
+   119
+  ],
+  [
+   "('wb', '1W')",
+   119
+  ],
+  [
+   "('unsc_votes', 'YUG')",
+   106
+  ],
+  [
+   "('wb', 'YU')",
+   90
+  ],
+  [
+   "('wb', 'YF')",
+   88
+  ],
+  [
+   "('unsc_votes', 'GER')",
+   74
+  ],
+  [
+   "('wb', 'XK')",
+   72
+  ],
+  [
+   "('unga_votes', 'EAT')",
+   53
+  ],
+  [
+   "('unsc_votes', 'CSK')",
+   53
+  ],
+  [
+   "('wb', 'TP')",
+   50
+  ],
+  [
+   "('unsc_votes', 'DDR')",
+   38
+  ],
+  [
+   "('wb', '6R')",
+   32
+  ],
+  [
+   "('wb', '7C')",
+   26
+  ],
+  [
+   "('wb', '6O')",
+   22
+  ],
+  [
+   "('wb', '4P')",
+   22
+  ],
+  [
+   "('unsc_q4', 'Democratic Republic of the Congo')",
+   21
+  ]
+ ],
+ "honesty": "Counts are records inside named sources only. Zero = unknown real-world decisions, never none happened. NC quarantine counts are coverage evidence, not commercial redistribution. Deep India/Pakistan separate. No probability/forecast in this run.",
+ "countries": [
+  {
+   "name": "Algeria",
+   "code_alpha2": "DZ",
+   "iso3": "DZA",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 5434,
+   "unsc_votes": 291,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 87,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1962,
+    2026
+   ],
+   "unsc_years": [
+    1968,
+    2025
+   ],
+   "wb_years": [
+    1955,
+    2003
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Angola",
+   "code_alpha2": "AO",
+   "iso3": "AGO",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 4832,
+   "unsc_votes": 267,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 71,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1976,
+    2026
+   ],
+   "unsc_years": [
+    2003,
+    2016
+   ],
+   "wb_years": [
+    1991,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Benin",
+   "code_alpha2": "BJ",
+   "iso3": "BEN",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 5494,
+   "unsc_votes": 168,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 139,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1960,
+    2026
+   ],
+   "unsc_years": [
+    1976,
+    2005
+   ],
+   "wb_years": [
+    1969,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Botswana",
+   "code_alpha2": "BW",
+   "iso3": "BWA",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 5371,
+   "unsc_votes": 123,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 42,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1966,
+    2026
+   ],
+   "unsc_years": [
+    1995,
+    1996
+   ],
+   "wb_years": [
+    1964,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Burkina Faso",
+   "code_alpha2": "BF",
+   "iso3": "BFA",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 5494,
+   "unsc_votes": 148,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 163,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1960,
+    2026
+   ],
+   "unsc_years": [
+    1984,
+    2009
+   ],
+   "wb_years": [
+    1954,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Burundi",
+   "code_alpha2": "BI",
+   "iso3": "BDI",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 5435,
+   "unsc_votes": 32,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 120,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1962,
+    2026
+   ],
+   "unsc_years": [
+    1970,
+    1971
+   ],
+   "wb_years": [
+    1957,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Cameroon",
+   "code_alpha2": "CM",
+   "iso3": "CMR",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 5494,
+   "unsc_votes": 175,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 157,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1960,
+    2026
+   ],
+   "unsc_years": [
+    1974,
+    2003
+   ],
+   "wb_years": [
+    1967,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Cape Verde",
+   "code_alpha2": "CV",
+   "iso3": "CPV",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 4928,
+   "unsc_votes": 167,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 61,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1975,
+    2026
+   ],
+   "unsc_years": [
+    1992,
+    1993
+   ],
+   "wb_years": [
+    1983,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Central African Rep.",
+   "code_alpha2": "CF",
+   "iso3": "CAF",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 5494,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 84,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1960,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    1969,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Chad",
+   "code_alpha2": "TD",
+   "iso3": "TCD",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 5494,
+   "unsc_votes": 127,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 100,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1960,
+    2026
+   ],
+   "unsc_years": [
+    2014,
+    2015
+   ],
+   "wb_years": [
+    1968,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Comoros",
+   "code_alpha2": "KM",
+   "iso3": "COM",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 4922,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 55,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1975,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    1978,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Congo (Dem. Rep.)",
+   "code_alpha2": "CD",
+   "iso3": "COD",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 5494,
+   "unsc_votes": 143,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1960,
+    2026
+   ],
+   "unsc_years": [
+    1982,
+    2026
+   ],
+   "wb_years": null,
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Congo (Rep.)",
+   "code_alpha2": "CG",
+   "iso3": "COG",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 5494,
+   "unsc_votes": 169,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 80,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1960,
+    2026
+   ],
+   "unsc_years": [
+    1986,
+    2007
+   ],
+   "wb_years": [
+    1967,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Côte d’Ivoire",
+   "code_alpha2": "CI",
+   "iso3": "CIV",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 5494,
+   "unsc_votes": 219,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 192,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1960,
+    2026
+   ],
+   "unsc_years": [
+    1964,
+    2019
+   ],
+   "wb_years": [
+    1954,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Djibouti",
+   "code_alpha2": "DJ",
+   "iso3": "DJI",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 4766,
+   "unsc_votes": 170,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 83,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1977,
+    2026
+   ],
+   "unsc_years": [
+    1993,
+    1994
+   ],
+   "wb_years": [
+    1982,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Egypt",
+   "code_alpha2": "EG",
+   "iso3": "EGY",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 339,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 193,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    1946,
+    2017
+   ],
+   "wb_years": [
+    1959,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Equatorial Guinea",
+   "code_alpha2": "GQ",
+   "iso3": "GNQ",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 5315,
+   "unsc_votes": 106,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 15,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1968,
+    2026
+   ],
+   "unsc_years": [
+    2018,
+    2019
+   ],
+   "wb_years": [
+    1973,
+    2009
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Eritrea",
+   "code_alpha2": "ER",
+   "iso3": "ERI",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 2762,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 22,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1993,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    1993,
+    2008
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Eswatini (Swaziland)",
+   "code_alpha2": "SZ",
+   "iso3": "SWZ",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 5316,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 37,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1968,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    1962,
+    2022
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Ethiopia",
+   "code_alpha2": "ET",
+   "iso3": "ETH",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 202,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 260,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    1967,
+    2018
+   ],
+   "wb_years": [
+    1950,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Gabon",
+   "code_alpha2": "GA",
+   "iso3": "GAB",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 5494,
+   "unsc_votes": 406,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 39,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1960,
+    2026
+   ],
+   "unsc_years": [
+    1978,
+    2023
+   ],
+   "wb_years": [
+    1959,
+    2021
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Gambia",
+   "code_alpha2": "GM",
+   "iso3": "GMB",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 5399,
+   "unsc_votes": 138,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 77,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1965,
+    2026
+   ],
+   "unsc_years": [
+    1998,
+    1999
+   ],
+   "wb_years": [
+    1970,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Ghana",
+   "code_alpha2": "GH",
+   "iso3": "GHA",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 5545,
+   "unsc_votes": 288,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 235,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1957,
+    2026
+   ],
+   "unsc_years": [
+    1962,
+    2023
+   ],
+   "wb_years": [
+    1962,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Guinea",
+   "code_alpha2": "GN",
+   "iso3": "GIN",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 5515,
+   "unsc_votes": 172,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 123,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1958,
+    2026
+   ],
+   "unsc_years": [
+    1972,
+    2003
+   ],
+   "wb_years": [
+    1966,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Guinea-Bissau",
+   "code_alpha2": "GW",
+   "iso3": "GNB",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 4983,
+   "unsc_votes": 111,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 57,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1974,
+    2026
+   ],
+   "unsc_years": [
+    1996,
+    1997
+   ],
+   "wb_years": [
+    1979,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Kenya",
+   "code_alpha2": "KE",
+   "iso3": "KEN",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 5406,
+   "unsc_votes": 280,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 282,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1963,
+    2026
+   ],
+   "unsc_years": [
+    1973,
+    2022
+   ],
+   "wb_years": [
+    1960,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Lesotho",
+   "code_alpha2": "LS",
+   "iso3": "LSO",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 5371,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 77,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1966,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    1966,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Liberia",
+   "code_alpha2": "LR",
+   "iso3": "LBR",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 28,
+   "unsc_q4_2026_votes": 21,
+   "wb_projects": 142,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    1961,
+    2026
+   ],
+   "wb_years": [
+    1964,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Libya",
+   "code_alpha2": "LY",
+   "iso3": "LBY",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 5580,
+   "unsc_votes": 151,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 1,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1955,
+    2026
+   ],
+   "unsc_years": [
+    1976,
+    2009
+   ],
+   "wb_years": null,
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Madagascar",
+   "code_alpha2": "MG",
+   "iso3": "MDG",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 5494,
+   "unsc_votes": 34,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 191,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1960,
+    2026
+   ],
+   "unsc_years": [
+    1985,
+    1986
+   ],
+   "wb_years": [
+    1966,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Malawi",
+   "code_alpha2": "MW",
+   "iso3": "MWI",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 5399,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 193,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1965,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    1966,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Mali",
+   "code_alpha2": "ML",
+   "iso3": "MLI",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 5494,
+   "unsc_votes": 127,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 157,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1960,
+    2026
+   ],
+   "unsc_years": [
+    1966,
+    2001
+   ],
+   "wb_years": [
+    1954,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Mauritania",
+   "code_alpha2": "MR",
+   "iso3": "MRT",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 5460,
+   "unsc_votes": 40,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 109,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1961,
+    2026
+   ],
+   "unsc_years": [
+    1974,
+    1975
+   ],
+   "wb_years": [
+    1960,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Mauritius",
+   "code_alpha2": "MU",
+   "iso3": "MUS",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 5318,
+   "unsc_votes": 161,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 49,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1968,
+    2026
+   ],
+   "unsc_years": [
+    1977,
+    2002
+   ],
+   "wb_years": [
+    1963,
+    2023
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Mayotte",
+   "code_alpha2": "YT",
+   "iso3": null,
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Morocco",
+   "code_alpha2": "MA",
+   "iso3": "MAR",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 5566,
+   "unsc_votes": 289,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 257,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1956,
+    2026
+   ],
+   "unsc_years": [
+    1963,
+    2013
+   ],
+   "wb_years": [
+    1962,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Mozambique",
+   "code_alpha2": "MZ",
+   "iso3": "MOZ",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 4928,
+   "unsc_votes": 96,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 180,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1975,
+    2026
+   ],
+   "unsc_years": [
+    2023,
+    2024
+   ],
+   "wb_years": [
+    1985,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Namibia",
+   "code_alpha2": "NA",
+   "iso3": "NAM",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 2998,
+   "unsc_votes": 115,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 12,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1990,
+    2026
+   ],
+   "unsc_years": [
+    1999,
+    2000
+   ],
+   "wb_years": [
+    2007,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Niger",
+   "code_alpha2": "NE",
+   "iso3": "NER",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 5494,
+   "unsc_votes": 152,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 140,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1960,
+    2026
+   ],
+   "unsc_years": [
+    1980,
+    2021
+   ],
+   "wb_years": [
+    1964,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Nigeria",
+   "code_alpha2": "NG",
+   "iso3": "NGA",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 5494,
+   "unsc_votes": 459,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 267,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1960,
+    2026
+   ],
+   "unsc_years": [
+    1966,
+    2015
+   ],
+   "wb_years": [
+    1958,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Rwanda",
+   "code_alpha2": "RW",
+   "iso3": "RWA",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 5435,
+   "unsc_votes": 253,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 185,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1962,
+    2026
+   ],
+   "unsc_years": [
+    1994,
+    2014
+   ],
+   "wb_years": [
+    1970,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Réunion",
+   "code_alpha2": "RE",
+   "iso3": null,
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Sao Tome & Principe",
+   "code_alpha2": "ST",
+   "iso3": "STP",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 4928,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 42,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1975,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    1985,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Senegal",
+   "code_alpha2": "SN",
+   "iso3": "SEN",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 5494,
+   "unsc_votes": 209,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 215,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1960,
+    2026
+   ],
+   "unsc_years": [
+    1968,
+    2017
+   ],
+   "wb_years": [
+    1954,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Seychelles",
+   "code_alpha2": "SC",
+   "iso3": "SYC",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 4856,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 16,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1976,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    1985,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Sierra Leone",
+   "code_alpha2": "SL",
+   "iso3": "SLE",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 5462,
+   "unsc_votes": 122,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 126,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1961,
+    2026
+   ],
+   "unsc_years": [
+    1970,
+    2025
+   ],
+   "wb_years": [
+    1964,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Somalia",
+   "code_alpha2": "SO",
+   "iso3": "SOM",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 5494,
+   "unsc_votes": 95,
+   "unsc_q4_2026_votes": 21,
+   "wb_projects": 117,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1960,
+    2026
+   ],
+   "unsc_years": [
+    1971,
+    2026
+   ],
+   "wb_years": [
+    1965,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "South Africa",
+   "code_alpha2": "ZA",
+   "iso3": "ZAF",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 349,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 47,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    2007,
+    2020
+   ],
+   "wb_years": [
+    1951,
+    2023
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "South Sudan",
+   "code_alpha2": "SS",
+   "iso3": "SSD",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 1428,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 56,
+   "ipu_elections": 3,
+   "deep_records": 0,
+   "unga_years": [
+    2011,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    2005,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "St Helena",
+   "code_alpha2": "SH",
+   "iso3": null,
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Sudan",
+   "code_alpha2": "SD",
+   "iso3": "SDN",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 5567,
+   "unsc_votes": 37,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 114,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1956,
+    2026
+   ],
+   "unsc_years": [
+    1972,
+    1973
+   ],
+   "wb_years": [
+    1958,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Tanzania",
+   "code_alpha2": "TZ",
+   "iso3": "TZA",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 5399,
+   "unsc_votes": 194,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 299,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1965,
+    2026
+   ],
+   "unsc_years": [
+    1975,
+    2006
+   ],
+   "wb_years": [
+    1963,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Togo",
+   "code_alpha2": "TG",
+   "iso3": "TGO",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 5494,
+   "unsc_votes": 146,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 97,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1960,
+    2026
+   ],
+   "unsc_years": [
+    1982,
+    2013
+   ],
+   "wb_years": [
+    1968,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Tunisia",
+   "code_alpha2": "TN",
+   "iso3": "TUN",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 5565,
+   "unsc_votes": 283,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 204,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1956,
+    2026
+   ],
+   "unsc_years": [
+    1959,
+    2021
+   ],
+   "wb_years": [
+    1962,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Uganda",
+   "code_alpha2": "UG",
+   "iso3": "UGA",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 5433,
+   "unsc_votes": 164,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 220,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1962,
+    2026
+   ],
+   "unsc_years": [
+    1966,
+    2010
+   ],
+   "wb_years": [
+    1961,
+    2022
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Western Sahara",
+   "code_alpha2": "EH",
+   "iso3": null,
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Zambia",
+   "code_alpha2": "ZM",
+   "iso3": "ZMB",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 5399,
+   "unsc_votes": 103,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 167,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1965,
+    2026
+   ],
+   "unsc_years": [
+    1969,
+    1988
+   ],
+   "wb_years": [
+    1953,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Zimbabwe",
+   "code_alpha2": "ZW",
+   "iso3": "ZWE",
+   "continent": "Africa",
+   "tier": 1,
+   "unga_votes": 4418,
+   "unsc_votes": 147,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 71,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1980,
+    2026
+   ],
+   "unsc_years": [
+    1983,
+    1992
+   ],
+   "wb_years": [
+    1952,
+    2019
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Antarctica",
+   "code_alpha2": "AQ",
+   "iso3": null,
+   "continent": "Antarctica",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Bouvet Island",
+   "code_alpha2": "BV",
+   "iso3": null,
+   "continent": "Antarctica",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "French S. Terr.",
+   "code_alpha2": "TF",
+   "iso3": null,
+   "continent": "Antarctica",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "South Georgia & the South Sandwich Islands",
+   "code_alpha2": "GS",
+   "iso3": null,
+   "continent": "Antarctica",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Afghanistan",
+   "code_alpha2": "AF",
+   "iso3": "AFG",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 5723,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 195,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    1964,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Armenia",
+   "code_alpha2": "AM",
+   "iso3": "ARM",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 2838,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 124,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1992,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    1993,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Azerbaijan",
+   "code_alpha2": "AZ",
+   "iso3": "AZE",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 2838,
+   "unsc_votes": 100,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 79,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1992,
+    2026
+   ],
+   "unsc_years": [
+    2012,
+    2013
+   ],
+   "wb_years": [
+    1995,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Bahrain",
+   "code_alpha2": "BH",
+   "iso3": "BHR",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 5218,
+   "unsc_votes": 156,
+   "unsc_q4_2026_votes": 21,
+   "wb_projects": 0,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1971,
+    2026
+   ],
+   "unsc_years": [
+    1998,
+    2026
+   ],
+   "wb_years": null,
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Bangladesh",
+   "code_alpha2": "BD",
+   "iso3": "BGD",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 4983,
+   "unsc_votes": 143,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 407,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1974,
+    2026
+   ],
+   "unsc_years": [
+    1979,
+    2001
+   ],
+   "wb_years": [
+    1959,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Bhutan",
+   "code_alpha2": "BT",
+   "iso3": "BTN",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 5219,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 62,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1971,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    1983,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "British Indian Ocean Territory",
+   "code_alpha2": "IO",
+   "iso3": null,
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Brunei",
+   "code_alpha2": "BN",
+   "iso3": "BRN",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 3856,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1984,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Cambodia",
+   "code_alpha2": "KH",
+   "iso3": "KHM",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 5580,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 113,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1955,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    1994,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "China",
+   "code_alpha2": "CN",
+   "iso3": "CHN",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 2829,
+   "unsc_q4_2026_votes": 21,
+   "wb_projects": 540,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    1946,
+    2026
+   ],
+   "wb_years": [
+    1981,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Cyprus",
+   "code_alpha2": "CY",
+   "iso3": "CYP",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 5494,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 30,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1960,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    1963,
+    1991
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "East Timor",
+   "code_alpha2": "TL",
+   "iso3": "TLS",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 2128,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    2002,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Georgia",
+   "code_alpha2": "GE",
+   "iso3": "GEO",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 2838,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 103,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1992,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    1994,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Hong Kong",
+   "code_alpha2": "HK",
+   "iso3": "HKG",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "India",
+   "code_alpha2": "IN",
+   "iso3": "IND",
+   "continent": "Asia",
+   "tier": 3,
+   "unga_votes": 5730,
+   "unsc_votes": 507,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 876,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    1950,
+    2022
+   ],
+   "wb_years": [
+    1949,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Indonesia",
+   "code_alpha2": "ID",
+   "iso3": "IDN",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 5630,
+   "unsc_votes": 395,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 592,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1950,
+    2026
+   ],
+   "unsc_years": [
+    1973,
+    2020
+   ],
+   "wb_years": [
+    1968,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Iran",
+   "code_alpha2": "IR",
+   "iso3": "IRN",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 16,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 57,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    1955,
+    1956
+   ],
+   "wb_years": [
+    1957,
+    2021
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Iraq",
+   "code_alpha2": "IQ",
+   "iso3": "IRQ",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 50,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 65,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    1957,
+    1975
+   ],
+   "wb_years": [
+    1950,
+    2019
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Israel",
+   "code_alpha2": "IL",
+   "iso3": "ISR",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 5672,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 11,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1949,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    1960,
+    1975
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Japan",
+   "code_alpha2": "JP",
+   "iso3": "JPN",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 5562,
+   "unsc_votes": 970,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 31,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1956,
+    2026
+   ],
+   "unsc_years": [
+    1958,
+    2024
+   ],
+   "wb_years": [
+    1953,
+    1966
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Jordan",
+   "code_alpha2": "JO",
+   "iso3": "JOR",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 5580,
+   "unsc_votes": 206,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 152,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1955,
+    2026
+   ],
+   "unsc_years": [
+    1965,
+    2015
+   ],
+   "wb_years": [
+    1961,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Kazakhstan",
+   "code_alpha2": "KZ",
+   "iso3": "KAZ",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 2838,
+   "unsc_votes": 115,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 80,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1992,
+    2026
+   ],
+   "unsc_years": [
+    2017,
+    2018
+   ],
+   "wb_years": [
+    1993,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Korea (North)",
+   "code_alpha2": "KP",
+   "iso3": "PRK",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 2912,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1991,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Korea (South)",
+   "code_alpha2": "KR",
+   "iso3": "KOR",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 2912,
+   "unsc_votes": 311,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 117,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1991,
+    2026
+   ],
+   "unsc_years": [
+    1996,
+    2025
+   ],
+   "wb_years": [
+    1962,
+    2001
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Kuwait",
+   "code_alpha2": "KW",
+   "iso3": "KWT",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 5422,
+   "unsc_votes": 145,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1963,
+    2026
+   ],
+   "unsc_years": [
+    1978,
+    2019
+   ],
+   "wb_years": null,
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Kyrgyzstan",
+   "code_alpha2": "KG",
+   "iso3": "KGZ",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 2838,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 134,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1992,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    1993,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Laos",
+   "code_alpha2": "LA",
+   "iso3": "LAO",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 5580,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 141,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1955,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    1977,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Lebanon",
+   "code_alpha2": "LB",
+   "iso3": "LBN",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 132,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 100,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    1953,
+    2011
+   ],
+   "wb_years": [
+    1955,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Macau",
+   "code_alpha2": "MO",
+   "iso3": "MAC",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Malaysia",
+   "code_alpha2": "MY",
+   "iso3": "MYS",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 5543,
+   "unsc_votes": 333,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 91,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1957,
+    2026
+   ],
+   "unsc_years": [
+    1965,
+    2016
+   ],
+   "wb_years": [
+    1958,
+    2008
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Maldives",
+   "code_alpha2": "MV",
+   "iso3": "MDV",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 5399,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 43,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1965,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    1979,
+    2023
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Mongolia",
+   "code_alpha2": "MN",
+   "iso3": "MNG",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 5462,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 91,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1961,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    1991,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Myanmar (Burma)",
+   "code_alpha2": "MM",
+   "iso3": "MMR",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 5691,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 70,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1948,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    1956,
+    2020
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Nepal",
+   "code_alpha2": "NP",
+   "iso3": "NPL",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 5580,
+   "unsc_votes": 69,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 202,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1955,
+    2026
+   ],
+   "unsc_years": [
+    1969,
+    1989
+   ],
+   "wb_years": [
+    1969,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Oman",
+   "code_alpha2": "OM",
+   "iso3": "OMN",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 5217,
+   "unsc_votes": 143,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 11,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1971,
+    2026
+   ],
+   "unsc_years": [
+    1994,
+    1995
+   ],
+   "wb_years": [
+    1974,
+    1987
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Pakistan",
+   "code_alpha2": "PK",
+   "iso3": "PAK",
+   "continent": "Asia",
+   "tier": 3,
+   "unga_votes": 5702,
+   "unsc_votes": 565,
+   "unsc_q4_2026_votes": 21,
+   "wb_projects": 444,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1947,
+    2026
+   ],
+   "unsc_years": [
+    1952,
+    2026
+   ],
+   "wb_years": [
+    1952,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Palestine",
+   "code_alpha2": "PS",
+   "iso3": "PSE",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Philippines",
+   "code_alpha2": "PH",
+   "iso3": "PHL",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 181,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 339,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    1957,
+    2005
+   ],
+   "wb_years": [
+    1957,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Qatar",
+   "code_alpha2": "QA",
+   "iso3": "QAT",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 5217,
+   "unsc_votes": 143,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1971,
+    2026
+   ],
+   "unsc_years": [
+    2006,
+    2007
+   ],
+   "wb_years": null,
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Saudi Arabia",
+   "code_alpha2": "SA",
+   "iso3": "SAU",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Singapore",
+   "code_alpha2": "SG",
+   "iso3": "SGP",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 5399,
+   "unsc_votes": 120,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 14,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1965,
+    2026
+   ],
+   "unsc_years": [
+    2001,
+    2002
+   ],
+   "wb_years": [
+    1963,
+    1975
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Sri Lanka",
+   "code_alpha2": "LK",
+   "iso3": "LKA",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 5580,
+   "unsc_votes": 38,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 181,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1955,
+    2026
+   ],
+   "unsc_years": [
+    1960,
+    1961
+   ],
+   "wb_years": [
+    1954,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Syria",
+   "code_alpha2": "SY",
+   "iso3": "SYR",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 5665,
+   "unsc_votes": 218,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 27,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    1947,
+    2003
+   ],
+   "wb_years": [
+    1963,
+    2010
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Taiwan",
+   "code_alpha2": "TW",
+   "iso3": null,
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 18,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": [
+    1961,
+    1971
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Tajikistan",
+   "code_alpha2": "TJ",
+   "iso3": "TJK",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 2838,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 114,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1992,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    1996,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Thailand",
+   "code_alpha2": "TH",
+   "iso3": "THA",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 5704,
+   "unsc_votes": 34,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 179,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1947,
+    2026
+   ],
+   "unsc_years": [
+    1985,
+    1986
+   ],
+   "wb_years": [
+    1950,
+    2015
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Turkey",
+   "code_alpha2": "TR",
+   "iso3": "TUR",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 133,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 293,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    1951,
+    2010
+   ],
+   "wb_years": [
+    1950,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Turkmenistan",
+   "code_alpha2": "TM",
+   "iso3": "TKM",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 2838,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 11,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1992,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    1994,
+    1997
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "United Arab Emirates",
+   "code_alpha2": "AE",
+   "iso3": "ARE",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 5192,
+   "unsc_votes": 130,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1971,
+    2026
+   ],
+   "unsc_years": [
+    1986,
+    2023
+   ],
+   "wb_years": null,
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Uzbekistan",
+   "code_alpha2": "UZ",
+   "iso3": "UZB",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 2838,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 93,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1992,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    1993,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Vietnam",
+   "code_alpha2": "VN",
+   "iso3": "VNM",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 4766,
+   "unsc_votes": 227,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 262,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1977,
+    2026
+   ],
+   "unsc_years": [
+    2008,
+    2021
+   ],
+   "wb_years": [
+    1978,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Yemen",
+   "code_alpha2": "YE",
+   "iso3": "YEM",
+   "continent": "Asia",
+   "tier": 1,
+   "unga_votes": 5702,
+   "unsc_votes": 71,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1947,
+    2026
+   ],
+   "unsc_years": [
+    1990,
+    1991
+   ],
+   "wb_years": null,
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Albania",
+   "code_alpha2": "AL",
+   "iso3": "ALB",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 5580,
+   "unsc_votes": 104,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 118,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1955,
+    2026
+   ],
+   "unsc_years": [
+    2022,
+    2023
+   ],
+   "wb_years": [
+    1993,
+    2023
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Andorra",
+   "code_alpha2": "AD",
+   "iso3": "AND",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 2762,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1993,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Austria",
+   "code_alpha2": "AT",
+   "iso3": "AUT",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 5580,
+   "unsc_votes": 265,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 9,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1955,
+    2026
+   ],
+   "unsc_years": [
+    1973,
+    2010
+   ],
+   "wb_years": [
+    1954,
+    1962
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Belarus",
+   "code_alpha2": "BY",
+   "iso3": "BLR",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 40,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 35,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    1974,
+    1975
+   ],
+   "wb_years": [
+    1993,
+    2020
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Belgium",
+   "code_alpha2": "BE",
+   "iso3": "BEL",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 446,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 4,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    1947,
+    2020
+   ],
+   "wb_years": [
+    1949,
+    1957
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Bosnia & Herzegovina",
+   "code_alpha2": "BA",
+   "iso3": "BIH",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 2838,
+   "unsc_votes": 125,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 97,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1992,
+    2026
+   ],
+   "unsc_years": [
+    2010,
+    2011
+   ],
+   "wb_years": [
+    1983,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Britain (UK)",
+   "code_alpha2": "GB",
+   "iso3": "GBR",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 2829,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    1946,
+    2026
+   ],
+   "wb_years": null,
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Bulgaria",
+   "code_alpha2": "BG",
+   "iso3": "BGR",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 5580,
+   "unsc_votes": 186,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 56,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1955,
+    2026
+   ],
+   "unsc_years": [
+    1966,
+    2003
+   ],
+   "wb_years": [
+    1991,
+    2016
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Croatia",
+   "code_alpha2": "HR",
+   "iso3": "HRV",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 2838,
+   "unsc_votes": 113,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 79,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1992,
+    2026
+   ],
+   "unsc_years": [
+    2008,
+    2009
+   ],
+   "wb_years": [
+    1983,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Czech Republic",
+   "code_alpha2": "CZ",
+   "iso3": "CZE",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 2763,
+   "unsc_votes": 143,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 10,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1993,
+    2026
+   ],
+   "unsc_years": [
+    1994,
+    1995
+   ],
+   "wb_years": [
+    1991,
+    2011
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Denmark",
+   "code_alpha2": "DK",
+   "iso3": "DNK",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 291,
+   "unsc_q4_2026_votes": 21,
+   "wb_projects": 3,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    1953,
+    2026
+   ],
+   "wb_years": [
+    1947,
+    1963
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Estonia",
+   "code_alpha2": "EE",
+   "iso3": "EST",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 2912,
+   "unsc_votes": 114,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 11,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1991,
+    2026
+   ],
+   "unsc_years": [
+    2020,
+    2021
+   ],
+   "wb_years": [
+    1992,
+    2000
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Faroe Islands",
+   "code_alpha2": "FO",
+   "iso3": "FRO",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Finland",
+   "code_alpha2": "FI",
+   "iso3": "FIN",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 5580,
+   "unsc_votes": 86,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 18,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1955,
+    2026
+   ],
+   "unsc_years": [
+    1969,
+    1990
+   ],
+   "wb_years": [
+    1949,
+    1975
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "France",
+   "code_alpha2": "FR",
+   "iso3": "FRA",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 2829,
+   "unsc_q4_2026_votes": 21,
+   "wb_projects": 1,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    1946,
+    2026
+   ],
+   "wb_years": [
+    1947,
+    1947
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Germany",
+   "code_alpha2": "DE",
+   "iso3": "DEU",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 2998,
+   "unsc_votes": 477,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1990,
+    2026
+   ],
+   "unsc_years": [
+    1995,
+    2020
+   ],
+   "wb_years": null,
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Gibraltar",
+   "code_alpha2": "GI",
+   "iso3": "GIB",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Greece",
+   "code_alpha2": "GR",
+   "iso3": "GRC",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 227,
+   "unsc_q4_2026_votes": 21,
+   "wb_projects": 17,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    1952,
+    2026
+   ],
+   "wb_years": [
+    1968,
+    1979
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Guernsey",
+   "code_alpha2": "GG",
+   "iso3": null,
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Hungary",
+   "code_alpha2": "HU",
+   "iso3": "HUN",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 5580,
+   "unsc_votes": 198,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 44,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1955,
+    2026
+   ],
+   "unsc_years": [
+    1968,
+    1993
+   ],
+   "wb_years": [
+    1983,
+    2004
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Iceland",
+   "code_alpha2": "IS",
+   "iso3": "ISL",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 5723,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 10,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    1951,
+    1973
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Ireland",
+   "code_alpha2": "IE",
+   "iso3": "IRL",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 5580,
+   "unsc_votes": 282,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 8,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1955,
+    2026
+   ],
+   "unsc_years": [
+    1962,
+    2022
+   ],
+   "wb_years": [
+    1969,
+    1975
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Isle of Man",
+   "code_alpha2": "IM",
+   "iso3": "IMN",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Italy",
+   "code_alpha2": "IT",
+   "iso3": "ITA",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 5580,
+   "unsc_votes": 436,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 8,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1955,
+    2026
+   ],
+   "unsc_years": [
+    1959,
+    2017
+   ],
+   "wb_years": [
+    1951,
+    1965
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Jersey",
+   "code_alpha2": "JE",
+   "iso3": null,
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Latvia",
+   "code_alpha2": "LV",
+   "iso3": "LVA",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 2912,
+   "unsc_votes": 18,
+   "unsc_q4_2026_votes": 21,
+   "wb_projects": 25,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1991,
+    2026
+   ],
+   "unsc_years": [
+    2026,
+    2026
+   ],
+   "wb_years": [
+    1992,
+    2011
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Liechtenstein",
+   "code_alpha2": "LI",
+   "iso3": "LIE",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 2998,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1990,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Lithuania",
+   "code_alpha2": "LT",
+   "iso3": "LTU",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 2912,
+   "unsc_votes": 127,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 16,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1991,
+    2026
+   ],
+   "unsc_years": [
+    2014,
+    2015
+   ],
+   "wb_years": [
+    1994,
+    2002
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Luxembourg",
+   "code_alpha2": "LU",
+   "iso3": "LUX",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 110,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 1,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    2013,
+    2014
+   ],
+   "wb_years": [
+    1947,
+    1947
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Malta",
+   "code_alpha2": "MT",
+   "iso3": "MLT",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 5399,
+   "unsc_votes": 127,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 1,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1965,
+    2026
+   ],
+   "unsc_years": [
+    1983,
+    2024
+   ],
+   "wb_years": [
+    1963,
+    1963
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Moldova",
+   "code_alpha2": "MD",
+   "iso3": "MDA",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 2838,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 100,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1992,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    1996,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Monaco",
+   "code_alpha2": "MC",
+   "iso3": "MCO",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 2762,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1993,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Montenegro",
+   "code_alpha2": "ME",
+   "iso3": "MNE",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 1829,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 37,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    2006,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    2002,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Netherlands",
+   "code_alpha2": "NL",
+   "iso3": "NLD",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 257,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 8,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    1946,
+    2018
+   ],
+   "wb_years": [
+    1947,
+    1957
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "North Macedonia",
+   "code_alpha2": "MK",
+   "iso3": "MKD",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 2763,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 76,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1993,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    1983,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Norway",
+   "code_alpha2": "NO",
+   "iso3": "NOR",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 317,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 6,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    1949,
+    2022
+   ],
+   "wb_years": [
+    1954,
+    1963
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Poland",
+   "code_alpha2": "PL",
+   "iso3": "POL",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 360,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 51,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    1946,
+    2019
+   ],
+   "wb_years": [
+    1990,
+    2021
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Portugal",
+   "code_alpha2": "PT",
+   "iso3": "PRT",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 5580,
+   "unsc_votes": 287,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 32,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1955,
+    2026
+   ],
+   "unsc_years": [
+    1979,
+    2012
+   ],
+   "wb_years": [
+    1963,
+    1989
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Romania",
+   "code_alpha2": "RO",
+   "iso3": "ROU",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 5580,
+   "unsc_votes": 254,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 130,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1955,
+    2026
+   ],
+   "unsc_years": [
+    1962,
+    2005
+   ],
+   "wb_years": [
+    1974,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Russia",
+   "code_alpha2": "RU",
+   "iso3": "RUS",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 2838,
+   "unsc_votes": 2104,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 113,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1992,
+    2026
+   ],
+   "unsc_years": [
+    1992,
+    2026
+   ],
+   "wb_years": [
+    1994,
+    2013
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "San Marino",
+   "code_alpha2": "SM",
+   "iso3": "SMR",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 2838,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1992,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Serbia",
+   "code_alpha2": "RS",
+   "iso3": "SRB",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 1829,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    2006,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Slovakia",
+   "code_alpha2": "SK",
+   "iso3": "SVK",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 2763,
+   "unsc_votes": 143,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 18,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1993,
+    2026
+   ],
+   "unsc_years": [
+    2006,
+    2007
+   ],
+   "wb_years": [
+    2000,
+    2006
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Slovenia",
+   "code_alpha2": "SI",
+   "iso3": "SVN",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 2838,
+   "unsc_votes": 228,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 6,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1992,
+    2026
+   ],
+   "unsc_years": [
+    1998,
+    2025
+   ],
+   "wb_years": [
+    1983,
+    2000
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Spain",
+   "code_alpha2": "ES",
+   "iso3": "ESP",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 5580,
+   "unsc_votes": 510,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 12,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1955,
+    2026
+   ],
+   "unsc_years": [
+    1969,
+    2016
+   ],
+   "wb_years": [
+    1963,
+    1977
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Svalbard & Jan Mayen",
+   "code_alpha2": "SJ",
+   "iso3": null,
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Sweden",
+   "code_alpha2": "SE",
+   "iso3": "SWE",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 5723,
+   "unsc_votes": 288,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    1957,
+    2018
+   ],
+   "wb_years": null,
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Switzerland",
+   "code_alpha2": "CH",
+   "iso3": "CHE",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 2128,
+   "unsc_votes": 96,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    2002,
+    2026
+   ],
+   "unsc_years": [
+    2023,
+    2024
+   ],
+   "wb_years": null,
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Ukraine",
+   "code_alpha2": "UA",
+   "iso3": "UKR",
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 316,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 145,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    1948,
+    2017
+   ],
+   "wb_years": [
+    1993,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Vatican City",
+   "code_alpha2": "VA",
+   "iso3": null,
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Åland Islands",
+   "code_alpha2": "AX",
+   "iso3": null,
+   "continent": "Europe",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Anguilla",
+   "code_alpha2": "AI",
+   "iso3": null,
+   "continent": "North America",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Antigua & Barbuda",
+   "code_alpha2": "AG",
+   "iso3": "ATG",
+   "continent": "North America",
+   "tier": 1,
+   "unga_votes": 4290,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 1,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1981,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    2013,
+    2013
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Aruba",
+   "code_alpha2": "AW",
+   "iso3": "ABW",
+   "continent": "North America",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Bahamas",
+   "code_alpha2": "BS",
+   "iso3": "BHS",
+   "continent": "North America",
+   "tier": 1,
+   "unga_votes": 5058,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 7,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1973,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    1976,
+    2021
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Barbados",
+   "code_alpha2": "BB",
+   "iso3": "BRB",
+   "continent": "North America",
+   "tier": 1,
+   "unga_votes": 5366,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 21,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1966,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    1978,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Belize",
+   "code_alpha2": "BZ",
+   "iso3": "BLZ",
+   "continent": "North America",
+   "tier": 1,
+   "unga_votes": 4301,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 31,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1981,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    1983,
+    2022
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Bermuda",
+   "code_alpha2": "BM",
+   "iso3": "BMU",
+   "continent": "North America",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Canada",
+   "code_alpha2": "CA",
+   "iso3": "CAN",
+   "continent": "North America",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 290,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    1948,
+    2000
+   ],
+   "wb_years": null,
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Caribbean NL",
+   "code_alpha2": "BQ",
+   "iso3": null,
+   "continent": "North America",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Cayman Islands",
+   "code_alpha2": "KY",
+   "iso3": "CYM",
+   "continent": "North America",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Costa Rica",
+   "code_alpha2": "CR",
+   "iso3": "CRI",
+   "continent": "North America",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 280,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 72,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    1974,
+    2009
+   ],
+   "wb_years": [
+    1956,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Cuba",
+   "code_alpha2": "CU",
+   "iso3": "CUB",
+   "continent": "North America",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 118,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    1949,
+    1991
+   ],
+   "wb_years": null,
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Curaçao",
+   "code_alpha2": "CW",
+   "iso3": "CUW",
+   "continent": "North America",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Dominica",
+   "code_alpha2": "DM",
+   "iso3": "DMA",
+   "continent": "North America",
+   "tier": 1,
+   "unga_votes": 4612,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 23,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1978,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    1982,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Dominican Republic",
+   "code_alpha2": "DO",
+   "iso3": "DOM",
+   "continent": "North America",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 109,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 90,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    2019,
+    2020
+   ],
+   "wb_years": [
+    1969,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "El Salvador",
+   "code_alpha2": "SV",
+   "iso3": "SLV",
+   "continent": "North America",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 76,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    1949,
+    2023
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Greenland",
+   "code_alpha2": "GL",
+   "iso3": "GRL",
+   "continent": "North America",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Grenada",
+   "code_alpha2": "GD",
+   "iso3": "GRD",
+   "continent": "North America",
+   "tier": 1,
+   "unga_votes": 4983,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 24,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1974,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    1985,
+    2023
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Guadeloupe",
+   "code_alpha2": "GP",
+   "iso3": null,
+   "continent": "North America",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Guatemala",
+   "code_alpha2": "GT",
+   "iso3": "GTM",
+   "continent": "North America",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 100,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 87,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    2012,
+    2013
+   ],
+   "wb_years": [
+    1955,
+    2022
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Haiti",
+   "code_alpha2": "HT",
+   "iso3": "HTI",
+   "continent": "North America",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 129,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    1956,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Honduras",
+   "code_alpha2": "HN",
+   "iso3": "HND",
+   "continent": "North America",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 123,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 140,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    1995,
+    1996
+   ],
+   "wb_years": [
+    1955,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Jamaica",
+   "code_alpha2": "JM",
+   "iso3": "JAM",
+   "continent": "North America",
+   "tier": 1,
+   "unga_votes": 5435,
+   "unsc_votes": 143,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 104,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1962,
+    2026
+   ],
+   "unsc_years": [
+    1979,
+    2001
+   ],
+   "wb_years": [
+    1965,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Martinique",
+   "code_alpha2": "MQ",
+   "iso3": null,
+   "continent": "North America",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Mexico",
+   "code_alpha2": "MX",
+   "iso3": "MEX",
+   "continent": "North America",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 406,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 331,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    1946,
+    2022
+   ],
+   "wb_years": [
+    1949,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Montserrat",
+   "code_alpha2": "MS",
+   "iso3": null,
+   "continent": "North America",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Nicaragua",
+   "code_alpha2": "NI",
+   "iso3": "NIC",
+   "continent": "North America",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 63,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 121,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    1970,
+    1984
+   ],
+   "wb_years": [
+    1951,
+    2022
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Panama",
+   "code_alpha2": "PA",
+   "iso3": "PAN",
+   "continent": "North America",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 308,
+   "unsc_q4_2026_votes": 21,
+   "wb_projects": 96,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    1958,
+    2026
+   ],
+   "wb_years": [
+    1953,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Puerto Rico",
+   "code_alpha2": "PR",
+   "iso3": "PRI",
+   "continent": "North America",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "St Barthelemy",
+   "code_alpha2": "BL",
+   "iso3": null,
+   "continent": "North America",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "St Kitts & Nevis",
+   "code_alpha2": "KN",
+   "iso3": "KNA",
+   "continent": "North America",
+   "tier": 1,
+   "unga_votes": 4002,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 4,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1983,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    1998,
+    2003
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "St Lucia",
+   "code_alpha2": "LC",
+   "iso3": "LCA",
+   "continent": "North America",
+   "tier": 1,
+   "unga_votes": 4542,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 29,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1979,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    1990,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "St Maarten (Dutch)",
+   "code_alpha2": "SX",
+   "iso3": "SXM",
+   "continent": "North America",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 20,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "St Martin (French)",
+   "code_alpha2": "MF",
+   "iso3": "MAF",
+   "continent": "North America",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "St Pierre & Miquelon",
+   "code_alpha2": "PM",
+   "iso3": null,
+   "continent": "North America",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "St Vincent",
+   "code_alpha2": "VC",
+   "iso3": "VCT",
+   "continent": "North America",
+   "tier": 1,
+   "unga_votes": 4418,
+   "unsc_votes": 114,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 19,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1980,
+    2026
+   ],
+   "unsc_years": [
+    2020,
+    2021
+   ],
+   "wb_years": [
+    1984,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Trinidad & Tobago",
+   "code_alpha2": "TT",
+   "iso3": "TTO",
+   "continent": "North America",
+   "tier": 1,
+   "unga_votes": 5435,
+   "unsc_votes": 34,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 23,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1962,
+    2026
+   ],
+   "unsc_years": [
+    1985,
+    1986
+   ],
+   "wb_years": [
+    1961,
+    2009
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Turks & Caicos Is",
+   "code_alpha2": "TC",
+   "iso3": "TCA",
+   "continent": "North America",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "United States",
+   "code_alpha2": "US",
+   "iso3": "USA",
+   "continent": "North America",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 2829,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    1946,
+    2026
+   ],
+   "wb_years": null,
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Virgin Islands (UK)",
+   "code_alpha2": "VG",
+   "iso3": "VGB",
+   "continent": "North America",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Virgin Islands (US)",
+   "code_alpha2": "VI",
+   "iso3": "VIR",
+   "continent": "North America",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Australia",
+   "code_alpha2": "AU",
+   "iso3": "AUS",
+   "continent": "Oceania",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 239,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 7,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    1946,
+    2014
+   ],
+   "wb_years": [
+    1950,
+    1962
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Christmas Island",
+   "code_alpha2": "CX",
+   "iso3": null,
+   "continent": "Oceania",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Cocos (Keeling) Islands",
+   "code_alpha2": "CC",
+   "iso3": null,
+   "continent": "Oceania",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Cook Islands",
+   "code_alpha2": "CK",
+   "iso3": null,
+   "continent": "Oceania",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Fiji",
+   "code_alpha2": "FJ",
+   "iso3": "FJI",
+   "continent": "Oceania",
+   "tier": 1,
+   "unga_votes": 5257,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 30,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1970,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    1971,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "French Polynesia",
+   "code_alpha2": "PF",
+   "iso3": "PYF",
+   "continent": "Oceania",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Guam",
+   "code_alpha2": "GU",
+   "iso3": "GUM",
+   "continent": "Oceania",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Heard Island & McDonald Islands",
+   "code_alpha2": "HM",
+   "iso3": null,
+   "continent": "Oceania",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Kiribati",
+   "code_alpha2": "KI",
+   "iso3": "KIR",
+   "continent": "Oceania",
+   "tier": 1,
+   "unga_votes": 2336,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 30,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1999,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    2003,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Marshall Islands",
+   "code_alpha2": "MH",
+   "iso3": "MHL",
+   "continent": "Oceania",
+   "tier": 1,
+   "unga_votes": 2912,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 20,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1991,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    2013,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Micronesia",
+   "code_alpha2": "FM",
+   "iso3": "FSM",
+   "continent": "Oceania",
+   "tier": 1,
+   "unga_votes": 2912,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 16,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1991,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    2014,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Nauru",
+   "code_alpha2": "NR",
+   "iso3": "NRU",
+   "continent": "Oceania",
+   "tier": 1,
+   "unga_votes": 2336,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1999,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "New Caledonia",
+   "code_alpha2": "NC",
+   "iso3": "NCL",
+   "continent": "Oceania",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "New Zealand",
+   "code_alpha2": "NZ",
+   "iso3": "NZL",
+   "continent": "Oceania",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 331,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 6,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    1954,
+    2016
+   ],
+   "wb_years": [
+    1963,
+    1972
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Niue",
+   "code_alpha2": "NU",
+   "iso3": null,
+   "continent": "Oceania",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Norfolk Island",
+   "code_alpha2": "NF",
+   "iso3": null,
+   "continent": "Oceania",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Northern Mariana Islands",
+   "code_alpha2": "MP",
+   "iso3": "MNP",
+   "continent": "Oceania",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Palau",
+   "code_alpha2": "PW",
+   "iso3": "PLW",
+   "continent": "Oceania",
+   "tier": 1,
+   "unga_votes": 2671,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 3,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1994,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    2007,
+    2007
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Papua New Guinea",
+   "code_alpha2": "PG",
+   "iso3": "PNG",
+   "continent": "Oceania",
+   "tier": 1,
+   "unga_votes": 4928,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 90,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1975,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    1968,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Pitcairn",
+   "code_alpha2": "PN",
+   "iso3": null,
+   "continent": "Oceania",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Samoa (American)",
+   "code_alpha2": "AS",
+   "iso3": "ASM",
+   "continent": "Oceania",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Samoa (western)",
+   "code_alpha2": "WS",
+   "iso3": "WSM",
+   "continent": "Oceania",
+   "tier": 1,
+   "unga_votes": 4806,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 45,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1976,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    1975,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Solomon Islands",
+   "code_alpha2": "SB",
+   "iso3": "SLB",
+   "continent": "Oceania",
+   "tier": 1,
+   "unga_votes": 4670,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 49,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1978,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    1981,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Tokelau",
+   "code_alpha2": "TK",
+   "iso3": null,
+   "continent": "Oceania",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Tonga",
+   "code_alpha2": "TO",
+   "iso3": "TON",
+   "continent": "Oceania",
+   "tier": 1,
+   "unga_votes": 2336,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 42,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1999,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    1987,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Tuvalu",
+   "code_alpha2": "TV",
+   "iso3": "TUV",
+   "continent": "Oceania",
+   "tier": 1,
+   "unga_votes": 2267,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 21,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    2000,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    2013,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "US minor outlying islands",
+   "code_alpha2": "UM",
+   "iso3": null,
+   "continent": "Oceania",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Vanuatu",
+   "code_alpha2": "VU",
+   "iso3": "VUT",
+   "continent": "Oceania",
+   "tier": 1,
+   "unga_votes": 4301,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 20,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1981,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    1983,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Wallis & Futuna",
+   "code_alpha2": "WF",
+   "iso3": null,
+   "continent": "Oceania",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Argentina",
+   "code_alpha2": "AR",
+   "iso3": "ARG",
+   "continent": "South America",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 687,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 254,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    1948,
+    2014
+   ],
+   "wb_years": [
+    1961,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Bolivia",
+   "code_alpha2": "BO",
+   "iso3": "BOL",
+   "continent": "South America",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 188,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 140,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    1964,
+    2018
+   ],
+   "wb_years": [
+    1964,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Brazil",
+   "code_alpha2": "BR",
+   "iso3": "BRA",
+   "continent": "South America",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 812,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 563,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    1946,
+    2023
+   ],
+   "wb_years": [
+    1949,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Chile",
+   "code_alpha2": "CL",
+   "iso3": "CHL",
+   "continent": "South America",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 388,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 104,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    1952,
+    2015
+   ],
+   "wb_years": [
+    1948,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Colombia",
+   "code_alpha2": "CO",
+   "iso3": "COL",
+   "continent": "South America",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 411,
+   "unsc_q4_2026_votes": 21,
+   "wb_projects": 307,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    1947,
+    2026
+   ],
+   "wb_years": [
+    1949,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Ecuador",
+   "code_alpha2": "EC",
+   "iso3": "ECU",
+   "continent": "South America",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 268,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 142,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    1950,
+    2024
+   ],
+   "wb_years": [
+    1954,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Falkland Islands",
+   "code_alpha2": "FK",
+   "iso3": null,
+   "continent": "South America",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "French Guiana",
+   "code_alpha2": "GF",
+   "iso3": null,
+   "continent": "South America",
+   "tier": 1,
+   "unga_votes": 0,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 0,
+   "ipu_elections": 0,
+   "deep_records": 0,
+   "unga_years": null,
+   "unsc_years": null,
+   "wb_years": null,
+   "any_bulk_decision_like": false,
+   "status": "UNKNOWN - none inside these sources (not 'no decisions happened')"
+  },
+  {
+   "name": "Guyana",
+   "code_alpha2": "GY",
+   "iso3": "GUY",
+   "continent": "South America",
+   "tier": 1,
+   "unga_votes": 5371,
+   "unsc_votes": 172,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 72,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1966,
+    2026
+   ],
+   "unsc_years": [
+    1975,
+    2025
+   ],
+   "wb_years": [
+    1961,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Paraguay",
+   "code_alpha2": "PY",
+   "iso3": "PRY",
+   "continent": "South America",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 31,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 84,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    1968,
+    1969
+   ],
+   "wb_years": [
+    1951,
+    2023
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Peru",
+   "code_alpha2": "PE",
+   "iso3": "PER",
+   "continent": "South America",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 342,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 204,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    1955,
+    2019
+   ],
+   "wb_years": [
+    1952,
+    2024
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Suriname",
+   "code_alpha2": "SR",
+   "iso3": "SUR",
+   "continent": "South America",
+   "tier": 1,
+   "unga_votes": 4912,
+   "unsc_votes": 0,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 5,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1975,
+    2026
+   ],
+   "unsc_years": null,
+   "wb_years": [
+    2019,
+    2019
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Uruguay",
+   "code_alpha2": "UY",
+   "iso3": "URY",
+   "continent": "South America",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 171,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 89,
+   "ipu_elections": 2,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    1965,
+    2017
+   ],
+   "wb_years": [
+    1950,
+    2023
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  },
+  {
+   "name": "Venezuela",
+   "code_alpha2": "VE",
+   "iso3": "VEN",
+   "continent": "South America",
+   "tier": 1,
+   "unga_votes": 5730,
+   "unsc_votes": 390,
+   "unsc_q4_2026_votes": 0,
+   "wb_projects": 41,
+   "ipu_elections": 1,
+   "deep_records": 0,
+   "unga_years": [
+    1946,
+    2026
+   ],
+   "unsc_years": [
+    1962,
+    2016
+   ],
+   "wb_years": [
+    1961,
+    2005
+   ],
+   "any_bulk_decision_like": true,
+   "status": "bulk decision-like inside"
+  }
+ ]
+}

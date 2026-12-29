@@ -74,6 +74,7 @@ download builder; grounded Ask five checks.
 | Run A till 2022 | 92,951 values, 43.34% missing | No-change 54/60, drift 5, log-drift 1 | Naive drift does **not** beat no-change — the bar live forecasts must beat |
 | Run B till 2026 | 96,946 values, indicators 2024 | 45 correlation pairs (2024), null sectors listed | Correlation never causation; no probability issued |
 | Final live till Dec 2026 | 152 files, 224,872,684 B, 38 sources, 24/24 sectors, 249 countries | Gate NOT ISSUED all horizons, probabilities 0 | Exploratory, declared in OSF preregistration; honest null, gaps named |
+| Decision-coverage till Dec 2026 | UNGA 954,382 + UNSC 41,559 vote rows, WB 22,525 projects, IPU 278 elections, CR-UNSC 2,815 resolutions | **195/249** ≥1 bulk decision-like inside, **54 UNKNOWN**; deep checked India+Pakistan only — [results](docs/DECISION_COVERAGE_2026-12-29.md) · [full PDF 12pp, all 249](docs/DECISION_COVERAGE_2026-12-29.pdf) |
 
 
 ### 🏁 Last results — final live-data exploratory run (2026-12-29)
