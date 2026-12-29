@@ -2,8 +2,7 @@ name: tests
 
 on:
   push:
-    branches-ignore:
-      - main
+    branches: [main]
   pull_request:
 
 permissions:
@@ -17,7 +16,19 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Run tests
+      - name: Run unit tests
         run: PYTHONPATH=src python3 -m unittest discover -s tests -v
       - name: Validate ledger
         run: PYTHONPATH=src python3 -m world_ledger validate
+      - name: Validate monthly update
+        run: python3 tools/monthly_update.py --validate
+      - name: Check generated sources document
+        run: python3 tools/build_sources_doc.py --check
+      - name: Check generated country profiles
+        run: python3 tools/country_profile.py --check-all
+      - name: Check CLI help
+        run: |
+          PYTHONPATH=src python3 -m world_ledger --help
+          for cmd in validate ingest-world-bank snapshot seal chunk shrink-pack restore query countries country forecast-score study-check; do
+            PYTHONPATH=src python3 -m world_ledger "$cmd" --help
+          done
