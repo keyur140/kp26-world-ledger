@@ -988,14 +988,19 @@ function askLedger(raw) {
   let countryHits = FR.countries.filter(c =>
     q.includes(c.name.toLowerCase()) || tokens.includes(c.code_alpha2.toLowerCase()));
   if (!countryHits.length) countryHits = kp26FuzzyCountries(q);
-  if (!countryHits.length && kp26AskContext.country && /it|that|there|same|more|and|what about/.test(q))
+  // Unknown-entity guard: a leftover content word (e.g. "Atlantis")
+  // must answer unknown, never reuse context or loose-match fresh.
+  const stop=new Set(["what","about","show","tell","forecast","forecasts","decision","decisions","country","will","happen","fresh","month","latest","history","promise","treaty","sector","health","education","economy","trade","energy","climate","food","water","technology","law","elections","budgets","infrastructure","demographics","culture","religion","sport","disasters","space","cyber","migration","conflict","military","doing","known","unknown","inside","there","same","more","please","this","that","with","from","have","does","when","where","which","who","made","contact","assistant","helped","build","published","yet","indus"]);
+  const leftover=tokens.filter(t=>!stop.has(t)&&!/^\d+$/.test(t));
+  const unknownEntity=!countryHits.length&&leftover.length>0;
+  if (!countryHits.length && !unknownEntity && kp26AskContext.country && /\b(it|that|there|same|more)\b|what about it\b/.test(q))
     countryHits = FR.countries.filter(c => c.name === kp26AskContext.country);
   if (countryHits.length) kp26AskContext.country = countryHits[0].name;
   kp26AskContext.sector = parsed.sector; kp26AskContext.intent = parsed.intent;
   const recordHits = R.records.filter(r => tokens.length &&
     tokens.every(t => `${r.title} ${r.summary} ${r.countries.join(" ")}`.toLowerCase().includes(t)));
-  const freshHits = fresh.items.filter(f => tokens.length &&
-    tokens.some(t => `${f.title} ${f.summary} ${f.actor}`.toLowerCase().includes(t)));
+  const freshHits = unknownEntity ? [] : fresh.items.filter(f => tokens.length &&
+    tokens.every(t => stop.has(t) || `${f.title} ${f.summary} ${f.actor}`.toLowerCase().includes(t)));
   let html = "";
   const aboutHtml = kp26AboutAnswer(q, level);
   if (aboutHtml) html += aboutHtml;
@@ -1171,7 +1176,9 @@ if ($("bulkNote")) {
     .forEach(id => $(id).addEventListener("input", renderBulk));
   renderBulk();
   const renderEarth = () => {
-    const year = Number($("earthYear").value), sector = $("bulkSector").value;
+    const year = Number($("earthYear").value);
+    const sector = ($("earthSector") && $("earthSector").value) || $("bulkSector").value;
+    const earthCountry = ($("earthCountry") && $("earthCountry").value) || $("bulkCountry").value;
     $("earthYearOut").textContent = year < 0 ? `${-year} BCE` : year;
     const recs = R.records.filter(r => (r.year_start ?? 9999) <= year);
     // Direction arrows ONLY from data: indicator series with two points
@@ -1188,7 +1195,7 @@ if ($("bulkNote")) {
       !e.path.includes("manifest"));
     $("earthOut").innerHTML =
       `<p>Earth view ${year < 0 ? -year + " BCE" : year} · sector ${esc(sector)} · ` +
-      `country ${esc(countryLine($("bulkCountry").value))}</p>` +
+      `country ${esc(countryLine(earthCountry))}</p>` +
       `<p>Ledger records at/before this year: ${recs.length}/${R.records.length}` +
       (recs.length ? " — " + recs.map(r => esc(r.title)).join(" · ") : " — unknown") + `</p>` +
       `<p>Bulk files covering this sector (coverage years in section above): ${covering.length}` +
@@ -1197,8 +1204,19 @@ if ($("bulkNote")) {
       `<p class="meta">Unknowns visible: deep decisions India + Pakistan only; ` +
       `most sector/country/year cells are unknown, never zero.</p>`;
   };
-  ["earthYear","bulkSector","bulkCountry"]
-    .forEach(id => $(id).addEventListener("input", renderEarth));
+  if ($("earthSector")) { $("earthSector").innerHTML = $("bulkSector").innerHTML;
+    $("earthSector").value = $("bulkSector").value; }
+  if ($("earthCountry")) { $("earthCountry").innerHTML = countryOpts;
+    $("earthCountry").value = $("bulkCountry").value; }
+  const syncEarth = src => {
+    if (src === "earthSector") $("bulkSector").value = $("earthSector").value;
+    if (src === "bulkSector" && $("earthSector")) $("earthSector").value = $("bulkSector").value;
+    if (src === "earthCountry") $("bulkCountry").value = $("earthCountry").value;
+    if (src === "bulkCountry" && $("earthCountry")) $("earthCountry").value = $("bulkCountry").value;
+    renderEarth(); renderBulk();
+  };
+  ["earthYear","bulkSector","bulkCountry","earthSector","earthCountry"]
+    .forEach(id => { if ($(id)) $(id).addEventListener("input", () => syncEarth(id)); });
   renderEarth();
   const download = (name, text, type) => {
     const a = document.createElement("a");
@@ -2286,7 +2304,7 @@ function kp26FilterItems(page) {
   const els = [...document.querySelectorAll(
     `[data-page="${page}"] .card, [data-page="${page}"] .timeline-item, ` +
     `[data-page="${page}"] article, [data-page="${page}"] .country-card`)];
-  return els.filter(el => !el.closest(".filter-bar") && !el.classList.contains("page-card") && el.tagName !== "A" &&
+  return els.filter(el => !el.closest(".filter-bar") && !el.classList.contains("page-card") && !el.classList.contains("page-intro") && el.tagName !== "A" &&
     !els.some(other => other !== el && other.contains(el)));
 }
 function kp26ApplyFilters(page) {
@@ -2322,8 +2340,11 @@ function kp26ApplyFilters(page) {
       key(a) < key(b) ? -1 : key(a) > key(b) ? 1 : 0)
       .forEach(el => el.parentElement.appendChild(el)));
   }
-  bar.querySelector(".filter-count").textContent =
-    `Showing ${shown} of ${items.length} results`;
+  bar.querySelector(".filter-count").textContent = page === "countries"
+    ? `Showing ${document.querySelectorAll('[data-page="countries"] .country-card:not([hidden])').length} of ${countries.length} countries by name`
+    : page === "decisions"
+    ? `Showing ${shown} cards on this page · ${R.records.length} ledger records inside (${audit.counts.decisions_loaded} decisions)`
+    : `Showing ${shown} of ${items.length} cards on this page`;
   const active = Object.entries(f).filter(([, v]) => v);
   bar.querySelector(".filter-chips").innerHTML = active.map(([k, v]) =>
     `<button type="button" class="chip" data-chip="${esc(k)}" ` +
@@ -2557,14 +2578,14 @@ const KP26_RTL = new Set(["ar","ur","he","fa","ps"]);
 let kp26Lang = kp26Store.get("kp26-lang", "en");
 function kp26LangValidation(code) {
   return KP26_I18N[code] ? KP26_I18N[code].validation
-    : "machine/unchecked — no validated pack yet, English shown";
+    : "machine/unchecked — no validated pack yet, English shown (not translated)";
 }
 function kp26ApplyLang(code) {
   kp26Lang = code; kp26Store.set("kp26-lang", code);
   const pack = KP26_I18N[code] || KP26_I18N.en;
   document.documentElement.lang = code;
   document.documentElement.dir =
-    (KP26_RTL.has(code) && KP26_I18N[code]) ? "rtl" : "ltr";
+    (KP26_RTL.has(code) && KP26_I18N[code]) ? "rtl" : "ltr"; // unchecked RTL: English shown, stays LTR honestly
   document.querySelectorAll("[data-nav]").forEach(a => {
     const t = pack.nav[a.dataset.nav];
     if (t) a.childNodes[a.childNodes.length - 1].textContent = t;
