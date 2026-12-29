@@ -1,6 +1,6 @@
 {
  "author": "KEYUR SHAILESHKUMAR PATEL",
- "label": "KP26 World Ledger bulk provenance graph, waves 1+2 (value file -> source, licence, hash, retrieved)",
+ "label": "KP26 World Ledger bulk provenance graph, waves 1+2+gap-closing (value file -> source, licence, hash, retrieved)",
  "integrated": "2026-12-29",
  "osf": "HELD - not submitted",
  "buckets": {
@@ -10,20 +10,20 @@
  },
  "totals_by_bucket": {
   "bulk": {
-   "files": 121,
-   "bytes": 205597910
+   "files": 128,
+   "bytes": 205997055
   },
   "bulk_sa": {
    "files": 5,
    "bytes": 18685897
   },
   "quarantine_nc": {
-   "files": 18,
-   "bytes": 189244
+   "files": 19,
+   "bytes": 189732
   }
  },
- "total_files": 144,
- "total_bytes": 224473051,
+ "total_files": 152,
+ "total_bytes": 224872684,
  "sources": [
   "catalogues_eurostat_oecd_eu",
   "chirps",
@@ -36,6 +36,7 @@
   "eia_intl",
   "ember",
   "fao_faostat",
+  "gap_a_checks",
   "gdelt",
   "ilo_ilostat",
   "ipu_parline",
@@ -55,9 +56,12 @@
   "unga",
   "unhcr",
   "unsc",
+  "unsc_2830_nc",
+  "unsc_psdh",
   "vdem",
   "wfp_food_prices",
   "who_gho",
+  "who_gho_female",
   "world_bank"
  ],
  "entries": [
@@ -2684,7 +2688,7 @@
    "path": "data/quarantine_nc/cyber_eurepoc/cyber_eurepoc_ccbync.txt.gz",
    "source": "cyber_eurepoc",
    "bucket": "quarantine_nc",
-   "licence": "CC BY-NC 4.0 — NON-COMMERCIAL ONLY; segregated under out/cyber_nc/ - NON-COMMERCIAL only, NOT for commercial redistribution",
+   "licence": "CC BY-NC 4.0 \u2014 NON-COMMERCIAL ONLY; segregated under out/cyber_nc/ - NON-COMMERCIAL only, NOT for commercial redistribution",
    "sectors": [
     "cyber"
    ],
@@ -2703,7 +2707,7 @@
    "path": "data/quarantine_nc/cyber_eurepoc/cyber_eurepoc_nc_incidents_year_type.csv.gz",
    "source": "cyber_eurepoc",
    "bucket": "quarantine_nc",
-   "licence": "CC BY-NC 4.0 — NON-COMMERCIAL ONLY; segregated under out/cyber_nc/ - NON-COMMERCIAL only, NOT for commercial redistribution",
+   "licence": "CC BY-NC 4.0 \u2014 NON-COMMERCIAL ONLY; segregated under out/cyber_nc/ - NON-COMMERCIAL only, NOT for commercial redistribution",
    "sectors": [
     "cyber"
    ],
@@ -2722,7 +2726,7 @@
    "path": "data/quarantine_nc/cyber_eurepoc/cyber_eurepoc_nc_receiver_country_year_category.csv.gz",
    "source": "cyber_eurepoc",
    "bucket": "quarantine_nc",
-   "licence": "CC BY-NC 4.0 — NON-COMMERCIAL ONLY; segregated under out/cyber_nc/ - NON-COMMERCIAL only, NOT for commercial redistribution",
+   "licence": "CC BY-NC 4.0 \u2014 NON-COMMERCIAL ONLY; segregated under out/cyber_nc/ - NON-COMMERCIAL only, NOT for commercial redistribution",
    "sectors": [
     "cyber"
    ],
@@ -2741,7 +2745,7 @@
    "path": "data/quarantine_nc/cyber_eurepoc/manifest_wave2a.json.gz",
    "source": "cyber_eurepoc",
    "bucket": "quarantine_nc",
-   "licence": "CC BY-NC 4.0 — NON-COMMERCIAL ONLY; segregated under out/cyber_nc/ - NON-COMMERCIAL only, NOT for commercial redistribution",
+   "licence": "CC BY-NC 4.0 \u2014 NON-COMMERCIAL ONLY; segregated under out/cyber_nc/ - NON-COMMERCIAL only, NOT for commercial redistribution",
    "sectors": [
     "cyber"
    ],
@@ -3040,6 +3044,166 @@
    "sha256": "e10b8726ebf40b7373ae1724454643335e986aff5fbe795d663d4134189ea2ff",
    "retrieved": "2026-12-29",
    "staging_origin": "/tmp/wl-wave-e/processed/unsc_votes_counts.json",
+   "commercial_redistribution": false
+  },
+  {
+   "path": "data/bulk/unsc_psdh/unsc_psdh_dppa_scvotes_2026q4.csv.gz",
+   "source": "unsc_psdh",
+   "bucket": "bulk",
+   "licence": "CC BY-IGO (HDX listing; attribution; PSDH UN terms flag before commercial)",
+   "sectors": [
+    "law",
+    "conflict"
+   ],
+   "coverage": "21 draft rows Q4 2026, 17 adopted 2831-2847, 4 failed",
+   "denominator": "21 draft rows Q4 2026, 17 adopted 2831-2847, 4 failed",
+   "gap": "2830 in NC quarantine; amendment/procedural excluded",
+   "rows": 21,
+   "note": "gap-closing integration 2026-12-29",
+   "bytes": 1320,
+   "sha256": "085230154d73a67a31b62baffee50508f7e986d2ab0cebd71677a4703cccef82",
+   "retrieved": "2026-12-29",
+   "staging_origin": "kp26-gap-staging",
+   "commercial_redistribution": false
+  },
+  {
+   "path": "data/bulk/unsc_psdh/unsc_psdh_2026q4_member_votes_long.csv.gz",
+   "source": "unsc_psdh",
+   "bucket": "bulk",
+   "licence": "CC BY-IGO (HDX listing; attribution; PSDH UN terms flag before commercial)",
+   "sectors": [
+    "law",
+    "conflict"
+   ],
+   "coverage": "315 member votes 272 yes/4 no/39 abstain",
+   "denominator": "315 member votes 272 yes/4 no/39 abstain",
+   "gap": "2830 separate NC",
+   "rows": 315,
+   "note": "gap-closing integration 2026-12-29",
+   "bytes": 1733,
+   "sha256": "ab68baed3fb8ffb21a7eac8298d6976bf032f696ec64af6f1206a02cee6d7a5e",
+   "retrieved": "2026-12-29",
+   "staging_origin": "kp26-gap-staging",
+   "commercial_redistribution": false
+  },
+  {
+   "path": "data/bulk/dec2026_checks/ember_monthly_2026q4_area_month_rowcounts.csv.gz",
+   "source": "ember",
+   "bucket": "bulk",
+   "licence": "CC BY 4.0",
+   "sectors": [
+    "energy",
+    "climate"
+   ],
+   "coverage": "Q4 rowcounts; Dec 2026 rows=0, Nov partial",
+   "denominator": "Q4 rowcounts; Dec 2026 rows=0, Nov partial",
+   "gap": "Dec not published 2026-12-29",
+   "rows": null,
+   "note": "gap-closing integration 2026-12-29",
+   "bytes": 693,
+   "sha256": "4673f6da1c04ce20ff473dbd185467bfbf4ceb1eab2e7f67df62c7683bb32d06",
+   "retrieved": "2026-12-29",
+   "staging_origin": "kp26-gap-staging",
+   "commercial_redistribution": true
+  },
+  {
+   "path": "data/bulk/dec2026_checks/ucdp_candidate_26_0_11_country_month_counts.csv.gz",
+   "source": "ucdp",
+   "bucket": "bulk",
+   "licence": "CC BY 4.0",
+   "sectors": [
+    "conflict",
+    "military"
+   ],
+   "coverage": "2211 rows to 30 Nov 2026; Dec rows=0",
+   "denominator": "2211 rows to 30 Nov 2026; Dec rows=0",
+   "gap": "Dec candidate not released",
+   "rows": 2211,
+   "note": "gap-closing integration 2026-12-29",
+   "bytes": 585,
+   "sha256": "e543d3bd0f2c851331b93f9599da4f2b2ec91a92a3d5f9d621a0e3cb430063f3",
+   "retrieved": "2026-12-29",
+   "staging_origin": "kp26-gap-staging",
+   "commercial_redistribution": true
+  },
+  {
+   "path": "data/bulk/dec2026_checks/manifest_gap_a.json",
+   "source": "gap_a_checks",
+   "bucket": "bulk",
+   "licence": "Evidence manifest",
+   "sectors": [
+    "law",
+    "conflict",
+    "energy",
+    "economy"
+   ],
+   "coverage": "UNGA/UCDP/Ember/WDI impossible-today evidence",
+   "denominator": "UNGA/UCDP/Ember/WDI impossible-today evidence",
+   "gap": "UNGA Oct-Dec missing anti-scraping; WDI zero 2026 same vintage",
+   "rows": 1,
+   "note": "gap-closing integration 2026-12-29",
+   "bytes": 12303,
+   "sha256": "20ae7f2dbeae61a584e3fbf3746526bf04f67e5a4c4b976a8fc47369695a7efc",
+   "retrieved": "2026-12-29",
+   "staging_origin": "kp26-gap-staging",
+   "commercial_redistribution": true
+  },
+  {
+   "path": "data/bulk/who_gho_female/who_gho_female_only_headline3.csv.gz",
+   "source": "who_gho_female",
+   "bucket": "bulk",
+   "licence": "CC BY 4.0 + WHO additional terms, joint compilers attribution",
+   "sectors": [
+    "health"
+   ],
+   "coverage": "3 indicators 16593 rows, max year 2024",
+   "denominator": "3 indicators 16593 rows, max year 2024",
+   "gap": "Separate sex-specific layer; no 2025/2026",
+   "rows": 16593,
+   "note": "gap-closing integration 2026-12-29",
+   "bytes": 375242,
+   "sha256": "0e3b974277277e14a7dfea32235e0c91b6ad037a29f5adc3a7a30ce71f31001a",
+   "retrieved": "2026-12-29",
+   "staging_origin": "kp26-gap-staging",
+   "commercial_redistribution": true
+  },
+  {
+   "path": "data/bulk/who_gho_female/manifest.json",
+   "source": "who_gho_female",
+   "bucket": "bulk",
+   "licence": "Evidence manifest",
+   "sectors": [
+    "health"
+   ],
+   "coverage": "Per-indicator licence evidence",
+   "denominator": "Per-indicator licence evidence",
+   "gap": "Modelled estimates labelled",
+   "rows": 1,
+   "note": "gap-closing integration 2026-12-29",
+   "bytes": 7269,
+   "sha256": "86d2c576ea6ebdc653744d08dcbd61777881ee1cfc575acce1e9b88f6a1ea56c",
+   "retrieved": "2026-12-29",
+   "staging_origin": "kp26-gap-staging",
+   "commercial_redistribution": true
+  },
+  {
+   "path": "data/quarantine_nc/unsc_2830/unsc_2830_2026_supplement_nc.csv.gz",
+   "source": "unsc_2830_nc",
+   "bucket": "quarantine_nc",
+   "licence": "UN non-commercial with attribution, NOT commercial redistribution",
+   "sectors": [
+    "law",
+    "conflict"
+   ],
+   "coverage": "Resolution 2830 unanimous supplement",
+   "denominator": "Resolution 2830 unanimous supplement",
+   "gap": "NC only",
+   "rows": 1,
+   "note": "gap-closing integration 2026-12-29",
+   "bytes": 488,
+   "sha256": "56f799ce8a180b717b075171148ea2a273f4acec2ba9b4022e3f4252c4807f2c",
+   "retrieved": "2026-12-29",
+   "staging_origin": "kp26-gap-staging",
    "commercial_redistribution": false
   }
  ],

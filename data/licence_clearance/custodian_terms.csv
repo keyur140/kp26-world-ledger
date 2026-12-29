@@ -1,0 +1,24 @@
+family,verdict_commercial_frozen,evidence,url
+World Bank WDI tier-2 (206),clear/conditional,"CC BY 4.0 label on all 206 in official WDI bulk WDISeries.csv (downloaded 2026-12-29, zip sha256 f7354ba43bff804fcaf52592c6847b843501e6042cfdf7ae23f30dffd33a5ccb, 283702710 bytes, not retained); 14 source notes name third-party component -> conditional",https://databankfiles.worldbank.org/public/ddpext_download/WDI_CSV.zip ; https://www.worldbank.org/ext/en/legal/terms-conditions/datasets
+UNICEF / JMP / JME / WUENIC / IGME / MMEIG,refuse,CC BY-NC-SA 3.0 IGO; commercial needs permission,https://www.sdg6data.org/en/node/346
+UNAIDS,refuse,CC BY-NC-SA 3.0 IGO; website personal non-commercial,https://www.unaids.org/en/terms-of-use
+ITU DataHub,refuse,CC BY-NC-SA 3.0 IGO,https://datahub.itu.int/about/
+IEA,refuse,Paid/NC-licensed energy products; no free commercial grant,https://www.iea.org/data-and-statistics/data-product/iea-energy-and-carbon-tracker-2024
+UNEP/WESR/UNEP-WCMC/WDPA/KBA/IUCN/BirdLife,refuse,"Personal non-commercial, no redistribution/commercial without permission",https://www.sdg6data.org/en/node/346 ; https://nrl.iucnredlist.org/terms/summary-terms-of-use
+UNODC,refuse,"UN terms personal non-commercial, no resell/redistribute/derivatives; no open licence found",https://www.unodc.org/unodc/legal.html (via search evidence)
+UN-Habitat,refuse,CC BY-NC-SA 3.0 IGO,https://www.sdg6data.org/en/node/346
+UNDRR,refuse,CC BY-NC 3.0 IGO,https://www.undrr.org (annual report licence evidence)
+WTO tariff / ITC Market Access Map,refuse,Commercial use + redistribution prohibited without prior approval,https://ttd.wto.org/terms-of-use
+IMF,conditional,Distribution with attribution; commercial reuse needs permission,http://www.imf.org/external/terms.htm
+Eurostat,conditional,Commercial authorised with acknowledgement except non-EU/EFTA/candidate + third-party rows,https://ec.europa.eu/eurostat/help/copyright-notice
+OECD,conditional,"Most datasets commercial+non-commercial with credit/sub-licence acknowledgement; some other licences, verify dataset",https://www.oecd.org/termsandconditions/ (via SDG6 summary)
+IRENA,conditional,Freely use/share/copy with attribution + copyright notation; third-party data separate restrictions,IRENA statistics copyright notice (search evidence)
+FAO,conditional,Corporate statistical DBs CC BY 4.0 + additional terms; AQUASTAT stated CC BY-NC-SA on SDG6; third-party exceptions,http://www.fao.org/contact-us/terms/db-terms-of-use
+UNESCO UIS,conditional,CC BY-SA 4.0 Data Browser (commercial + ShareAlike); SDG6 older NC summary conflicts,https://databrowser.uis.unesco.org/terms-and-conditions
+UNSD/UNdata,conditional,Copy/duplicate/distribute with citation; silent on commercial,https://data.un.org/Host.aspx?Content=UNdataUse
+UNCTAD,clear,CC BY 3.0 IGO,https://unctadstat.unctad.org/EN/About.html
+UNDP HDR / UN DESA WPP,clear,CC BY 3.0 IGO incl commercial,https://hdr.undp.org/terms-use
+UNHCR,clear,"CC BY 4.0 + supplemental, third-party exceptions",https://www.unhcr.org/us/terms-use-datasets
+ILO,clear,"Databases/datasets from 2023-05-03 CC BY 4.0, restricted microdata excluded",https://www.ilo.org/rights-and-permissions
+WHO (WHO-credited),clear,CC BY 4.0 + additional terms; other-source-credited datasets excluded,https://data.who.int/about/data/terms-and-conditions
+Unknown/NA source,conditional,"Custodian unknown, cannot clear",stored row source column

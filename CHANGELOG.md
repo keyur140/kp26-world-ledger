@@ -5,6 +5,8 @@ Dated entries are records of what happened; they are not rewritten.
 
 ## Unreleased
 
+- Gap closing (2026-12-29, private): UNSC Q4 votes closed, WHO female layer added, per-series licence clearance lists; UNGA/UCDP/Ember/WDI Dec-2026 honestly impossible today with evidence. Totals 152 files / 224,872,684 bytes, 38 sources. See docs/GAP_CLOSING_2026-12-29.md. OSF HELD, no push, no exploratory.
+
 - FINAL integration + wave 3 (2026-12-29, private): wave2A
   (religion CC0, sport CC BY, disasters CC BY, space CC-BY, cyber
   CISA CC0 clear + EuRepoC CC BY-NC quarantine), wave2C (WHO

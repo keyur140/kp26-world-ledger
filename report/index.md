@@ -3,8 +3,8 @@
 Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab (independent). OSF: **HELD - not submitted.** Private, unreleased.
 
 - Countries: 249 pages in `countries/`; continents: 7 pages in `continents/`.
-- Bulk: 144 files, 224,473,051 bytes; buckets {'bulk': {'files': 121, 'bytes': 205597910}, 'bulk_sa': {'files': 5, 'bytes': 18685897}, 'quarantine_nc': {'files': 18, 'bytes': 189244}}.
-- Provenance graph: 243 nodes, 821 edges (file -> source -> licence).
+- Bulk: 152 files, 224,872,684 bytes; buckets {'bulk': {'files': 128, 'bytes': 205997055}, 'bulk_sa': {'files': 5, 'bytes': 18685897}, 'quarantine_nc': {'files': 19, 'bytes': 189732}}.
+- Provenance graph: 260 nodes, 861 edges (file -> source -> licence).
 - Contradictions detected: 0.
 - Calibration: Run A drift 5/60 vs no-change 54/60 (Wilson95 [0.0361, 0.1807]); sealed forecasts 0, probabilities 0.
 

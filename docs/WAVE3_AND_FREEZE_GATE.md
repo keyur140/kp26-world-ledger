@@ -105,3 +105,8 @@ the named Dec-2026 and conditional-licence gaps above. Freezing now
 would freeze those gaps in. Author decision needed: freeze with
 gaps declared, or close gaps first. Nothing is submitted, pushed or
 released by this document.
+
+
+## Gap-closing update 2026-12-29
+
+See `docs/GAP_CLOSING_2026-12-29.md`: UNSC Q4 and WHO female closed; licence per-series lists recorded; UNGA/UCDP/Ember/WDI Dec-2026 source-impossible today. Freeze decision remains author's.

@@ -33,7 +33,7 @@ def main() -> None:
     if errors:
         raise SystemExit("REFUSED TO BUILD:\n" + "\n".join(errors))
     _manifests = sorted((ROOT / "snapshots").glob("*/MANIFEST.json"))
-    _wave2 = [m for m in _manifests if m.parent.name == "2026-12-final"]
+    _wave2 = [m for m in _manifests if m.parent.name == "2026-12-gapclosing"]
     manifest_path = (_wave2 or _manifests or
                      [ROOT / "snapshots/2026-12/MANIFEST.json"])[-1]
     snapshot_hash = (load_json(manifest_path)["manifest_sha256"]

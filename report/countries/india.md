@@ -28,7 +28,7 @@ Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab. OSF HELD. Unknown means un
 
 ## Data (bulk waves 1+2)
 
-- Bulk index: 144 files, 224,473,051 bytes, sources: catalogues_eurostat_oecd_eu, chirps, cr_unsc, cyber_cisa_kev, cyber_eurepoc, dec2026_records, dec2026_records_nc, disasters_reliefweb, eia_intl, ember, fao_faostat, gdelt, ilo_ilostat, ipu_parline, nasa_power, natural_earth, noaa, opensanctions, owid, religion_cia_factbook, space_gcat, sport_olympic, ucdp, un_sdg, un_wpp, undp_hdi, unesco_uis, unga, unhcr, unsc, vdem, wfp_food_prices, who_gho, world_bank. Per-country extraction from bulk files is via `tools/build_offline_packs.py` and the query API spec; values are not copied here without a join check.
+- Bulk index: 152 files, 224,872,684 bytes, sources: catalogues_eurostat_oecd_eu, chirps, cr_unsc, cyber_cisa_kev, cyber_eurepoc, dec2026_records, dec2026_records_nc, disasters_reliefweb, eia_intl, ember, fao_faostat, gap_a_checks, gdelt, ilo_ilostat, ipu_parline, nasa_power, natural_earth, noaa, opensanctions, owid, religion_cia_factbook, space_gcat, sport_olympic, ucdp, un_sdg, un_wpp, undp_hdi, unesco_uis, unga, unhcr, unsc, unsc_2830_nc, unsc_psdh, vdem, wfp_food_prices, who_gho, who_gho_female, world_bank. Per-country extraction from bulk files is via `tools/build_offline_packs.py` and the query API spec; values are not copied here without a join check.
 
 ## Promise vs evidence (labelled)
 

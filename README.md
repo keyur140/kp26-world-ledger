@@ -1,6 +1,6 @@
 # 🌍 KP26 World Ledger — Global Uncertainty, Decisions and Forecasts
 
-![KP26 World Ledger data-art banner: 249 countries, India special focus, 120,593 snapshot values, 108 source families, 136/136 tests, 144 bulk files, with dot columns showing country counts by continent](assets/banner.png)
+![KP26 World Ledger data-art banner: 249 countries, India special focus, 120,593 snapshot values, 108 source families, 136/136 tests, 152 bulk files, with dot columns showing country counts by continent](assets/banner.png)
 
 [![Tests](https://img.shields.io/badge/tests-136%2F136-brightgreen)](#rebuild-validate-seal-test)
 [![Countries](https://img.shields.io/badge/countries-249_by_name-blue)](docs/COUNTRIES.md)
@@ -29,7 +29,7 @@ what is not, no unverified world-first claim.
 | ✅ Tests | **136/136** · validator VALID · independent verifier `tools/verify_ledger.py` (24/24 sectors non-empty) |
 | 📅 Monthly | Snapshot + fresh signals + forecast scoring, 1st monthly |
 | 🔒 Status | Private, unreleased · **OSF HELD, not submitted** |
-| 🗂️ All-data waves 1+2 final | **144 files · 224,473,051 bytes** licence-sorted (bulk 121/205,597,910 B, SA 5/18,685,897 B, NC-quarantine 18/189,244 B) · **24/24 sectors non-empty** · [sector matrix](docs/SECTOR_COMPLETENESS.md) · [refusals](docs/REFUSALS.md) · [wave 3 + freeze gate](docs/WAVE3_AND_FREEZE_GATE.md) |
+| 🗂️ All-data waves 1+2 final | **152 files · 224,872,684 bytes** licence-sorted (bulk 128/205,997,055 B, SA 5/18,685,897 B, NC-quarantine 19/189,732 B) · [gap closing](docs/GAP_CLOSING_2026-12-29.md) · **24/24 sectors non-empty** · [sector matrix](docs/SECTOR_COMPLETENESS.md) · [refusals](docs/REFUSALS.md) · [wave 3 + freeze gate](docs/WAVE3_AND_FREEZE_GATE.md) |
 
 ## All-data waves 1+2 final + wave 3 (2026-12-29, private, OSF HELD)
 

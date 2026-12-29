@@ -55,13 +55,13 @@ class Wave3(unittest.TestCase):
             lambda p: (ROOT / p).read_bytes()
             if (ROOT / p).is_file() else None)
         self.assertEqual(errs, [])
-        self.assertEqual(self.index["total_files"], 144)
-        self.assertEqual(self.index["total_bytes"], 224473051)
-        self.assertEqual(self.index["totals_by_bucket"]["bulk"]["files"], 121)
+        self.assertEqual(self.index["total_files"], 152)
+        self.assertEqual(self.index["total_bytes"], 224872684)
+        self.assertEqual(self.index["totals_by_bucket"]["bulk"]["files"], 128)
         self.assertEqual(
             self.index["totals_by_bucket"]["bulk_sa"]["files"], 5)
         self.assertEqual(
-            self.index["totals_by_bucket"]["quarantine_nc"]["files"], 18)
+            self.index["totals_by_bucket"]["quarantine_nc"]["files"], 19)
         sectors = {s for e in self.index["entries"] for s in e["sectors"]}
         for s in ("religion", "sport", "disasters", "space", "cyber"):
             self.assertIn(s, sectors)
@@ -158,7 +158,7 @@ class Wave3(unittest.TestCase):
         with tempfile.TemporaryDirectory() as td:
             out = Path(td) / "crate.zip"
             info = wave3.write_ro_crate_package(self.index, out)
-            self.assertEqual(info["entities"], 144 + 2)
+            self.assertEqual(info["entities"], 152 + 2)
             with zipfile.ZipFile(out) as z:
                 meta = json.loads(z.read("ro-crate-metadata.json"))
                 self.assertTrue(any(

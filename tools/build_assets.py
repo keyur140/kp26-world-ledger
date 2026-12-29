@@ -80,7 +80,7 @@ def banner(countries, coverage, registry):
     chips = [f"{sum(counts)} countries", "India special focus",
              f"{coverage['values_present']:,} snapshot values",
              f"{registry['seed_count']} source families",
-             "136/136 tests", "144 bulk files"]
+             "136/136 tests", "152 bulk files"]
     x = 0.37
     for chip in chips:
         w = 0.26 + len(chip) * 0.088
@@ -208,8 +208,8 @@ def storage_chart(bench):
 
 def bulk_chart():
     idx = load("data/bulk_index.json")
-    assert idx["total_files"] == 144, idx["total_files"]
-    assert idx["total_bytes"] == 224473051, idx["total_bytes"]
+    assert idx["total_files"] == 152, idx["total_files"]
+    assert idx["total_bytes"] == 224872684, idx["total_bytes"]
     buckets = idx["totals_by_bucket"]
     labels = ["bulk\n(licence-clear)", "bulk_sa\n(CC BY-SA)",
               "quarantine_nc\n(non-commercial)"]
@@ -227,7 +227,7 @@ def bulk_chart():
     ax.set_ylim(0, max(vals) * 1.22)
     ax.set_ylabel("Megabytes (decimal)")
     style(fig, ax, "All-data waves 1+2 — licence-segregated bulk",
-          "144 files · 224,473,051 bytes · 24/24 sectors non-empty · "
+          "152 files · 224,872,684 bytes · 24/24 sectors non-empty · "
           "freeze gate NOT READY (named gaps)")
     save(fig, "bulk-buckets.png")
 
