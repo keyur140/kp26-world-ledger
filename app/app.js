@@ -449,7 +449,8 @@ function kp26AboutBody() {
     `independent researcher. Conducted independently; not an official ` +
     `Brunel University London project. ORCID https://orcid.org/` +
     `${KP26_ABOUT.orcid}. GitHub: github.com/${KP26_ABOUT.github} ` +
-    `(this repo is private; not published, not a live feed). ` +
+    `(this repo is public and unreleased; OSF preregistered ` +
+    `10.17605/OSF.IO/EJZV4; not a live feed). ` +
     `Licences: code AGPL-3.0-only or commercial; documents CC BY 4.0; ` +
     `third-party data keeps its own terms (ShareAlike stays ShareAlike, ` +
     `NonCommercial quarantine is not for commercial redistribution). ` +
@@ -490,8 +491,8 @@ function kp26AboutBody() {
       `rel="noopener">${esc(KP26_ABOUT.orcid)}</a> · GitHub ` +
       `<a href="https://github.com/${esc(KP26_ABOUT.github)}" ` +
       `rel="noopener">github.com/${esc(KP26_ABOUT.github)}</a> ` +
-      `(this World Ledger repo is private today; public steps each need ` +
-      `the author's separate yes).`) +
+      `(this World Ledger repo is public and unreleased; OSF ` +
+      `preregistered 10.17605/OSF.IO/EJZV4).`) +
     card("Assistant credit — transparency",
       `<strong>KP26 (Muse assistant)</strong> helped build and test ` +
       `this project. It is the <strong>only AI assistant</strong> used ` +
@@ -550,11 +551,11 @@ function kp26AboutAnswer(q, level) {
     [/contact|email|reach|correction/,
      `Email ${A.email}. Corrections welcome — please include a source.`,
      `ORCID https://orcid.org/${A.orcid} · GitHub github.com/` +
-     `${A.github}. This repo is private today.`],
+     `${A.github}. This repo is public and unreleased.`],
     [/orcid|github/,
      `ORCID ${A.orcid}; GitHub github.com/${A.github}.`,
-     `Author ${A.author}. The World Ledger repo itself is private; ` +
-     `public steps each need the author's separate yes.`],
+     `Author ${A.author}. The World Ledger repo is public and ` +
+     `unreleased; OSF preregistered 10.17605/OSF.IO/EJZV4.`],
     [/assistant|muse|which ai|chatgpt|claude|helped build/,
      `KP26 (Muse assistant) — the only AI assistant used here. ` +
      `It is not an author.`,
@@ -572,9 +573,9 @@ function kp26AboutAnswer(q, level) {
      `endorsement is claimed. KP26 Research Lab is the author's ` +
      `personal research name, not a registered company.`],
     [/publish|public|osf|live|released/,
-     `Not published yet and not a live feed — private build, ` +
+     `Public and unreleased, OSF preregistered — not a live feed, ` +
      `checked ${R.checked_date}.`,
-     `Status inside: ${R.status} OSF/public/release steps each need ` +
+     `Status inside: ${R.status} Release steps each need ` +
      `the author's exact approval; nothing here claims otherwise.`],
     [/trust|believe|reliable|unknown|guess/,
      `Check it yourself: every fact shows source + date, missing ` +

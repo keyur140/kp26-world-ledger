@@ -82,7 +82,8 @@ class TestGlobalUncertainty(unittest.TestCase):
 
     def test_no_live_or_perfect_claim_in_app(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8").lower()
-        self.assertIn("not published", html)
+        self.assertIn("public, unreleased", html)
+        self.assertNotIn("private", html)
         self.assertNotIn("live feed</", html.replace("not a live feed", ""))
 
     def test_schema_files_parse(self):
@@ -108,7 +109,7 @@ class TestGlobalUncertainty(unittest.TestCase):
                     body, sort_keys=True).encode()).hexdigest(),
                 m["manifest_sha256"], str(mp))
         latest = [m for m in manifests
-                  if m.parent.name == "2026-12-readme-results"] or manifests[-1:]
+                  if m.parent.name == "2026-12-ci-public-fix"] or manifests[-1:]
         manifest = load_json(latest[-1])
         for rel, digest in manifest["files"].items():
             actual = hashlib.sha256((ROOT / rel).read_bytes()).hexdigest()

@@ -12,17 +12,17 @@ Keyur's direction: each and every single decision across the whole globe, stored
 | File | Raw B | gzip-9 B | gzip x | brotli-11 B | brotli x |
 |---|---:|---:|---:|---:|---:|
 | `data/countries.json` | 115,099 | 3,615 | 31.839 | 2,814 | 40.902 |
-| `data/records.json` | 103,178 | 21,088 | 4.893 | 16,681 | 6.185 |
+| `data/records.json` | 103,195 | 21,099 | 4.891 | 16,691 | 6.183 |
 | `data/source_registry.json` | 56,449 | 7,838 | 7.202 | 6,503 | 8.68 |
 | `data/indicators.json` | 21,171 | 5,310 | 3.987 | 3,773 | 5.611 |
 | `data/storage.json` | 12,207 | self-referential | – | self-referential | – |
-| `app/data.js` | 1,046,553 | self-referential | – | self-referential | – |
-| `index.html` | 25,277 | 6,773 | 3.732 | 5,558 | 4.548 |
-| `app/app.js` | 166,994 | 52,334 | 3.191 | 43,020 | 3.882 |
+| `app/data.js` | 1,046,570 | self-referential | – | self-referential | – |
+| `index.html` | 25,320 | 6,791 | 3.728 | 5,581 | 4.537 |
+| `app/app.js` | 167,042 | 52,350 | 3.191 | 43,061 | 3.879 |
 | `app/styles.css` | 18,113 | 5,040 | 3.594 | 4,378 | 4.137 |
 | `snapshots/2026-12/MANIFEST.json` | 1,917 | self-referential | – | self-referential | – |
 | `snapshots/2026-12/EVIDENCE_PACK.json` | 2,919 | self-referential | – | self-referential | – |
-| `snapshots/2026-12/records.json.kp26` | 20,175 | 18,247 | 1.106 | 17,721 | 1.138 |
+| `snapshots/2026-12/records.json.kp26` | 20,186 | 18,256 | 1.106 | 17,726 | 1.139 |
 
 ## Per decision record (measured)
 
@@ -44,9 +44,9 @@ Projection, not measurement: assumes future decision records match the measured 
 
 ## Text classes (measured separately)
 
-- **Repetitive / templated text (synthetic, generated for this test)**: 2,277,780 B, gzip-9 249,977 B (x9.112), brotli-11 66,363 B (x34.323), restore 0.00653s, hash match True. 50,000 templated lines differing only by number. Extreme repetition; not real decision text.
-- **Structured decision records (real, this prototype)**: 8,289 B, gzip-9 2,083 B (x3.979), brotli-11 1,671 B (x4.961), restore 0.000222s, hash match True. 11 decision records as compact JSON.
-- **Prose-like decision text (real titles/summaries/unknowns)**: 4,363 B, gzip-9 2,007 B (x2.174), brotli-11 1,522 B (x2.867), restore 8.8e-05s, hash match True. Human prose from the loaded records; entropy wall applies.
+- **Repetitive / templated text (synthetic, generated for this test)**: 2,277,780 B, gzip-9 249,977 B (x9.112), brotli-11 66,363 B (x34.323), restore 0.006371s, hash match True. 50,000 templated lines differing only by number. Extreme repetition; not real decision text.
+- **Structured decision records (real, this prototype)**: 8,289 B, gzip-9 2,083 B (x3.979), brotli-11 1,671 B (x4.961), restore 0.000104s, hash match True. 11 decision records as compact JSON.
+- **Prose-like decision text (real titles/summaries/unknowns)**: 4,363 B, gzip-9 2,007 B (x2.174), brotli-11 1,522 B (x2.867), restore 8e-05s, hash match True. Human prose from the loaded records; entropy wall applies.
 - **Synthetic recipe regeneration (recipe vs generated)**: 2,277,780 B regenerated from 111 B recipe (x20,520.5). Recipe regenerates the templated corpus exactly. Only possible because the corpus is synthetic and templated; real decisions cannot be regenerated from a recipe.
 
 Prior lab results (supplied record, not re-measured here): repetitive text x1,549, prose-like x7.6, synthetic recipe x66,818 only because synthetic.
@@ -55,7 +55,7 @@ Prior lab results (supplied record, not re-measured here): repetitive text x1,54
 
 ## KP26 Shrink local exact test
 
-- local ~/workspace/kp26-shrink-repo/kp26shrink.py (tool_version 0.5.0-intelligent; old local copy, PyPI package not tested); mode exact via brotli-11: 103,178 B -> payload 16,681 B, container 20,175 B (x5.114), pack 1.06s, restore 0.16s, restore hash match True. Container: `snapshots/2026-12/records.json.kp26`.
+- local ~/workspace/kp26-shrink-repo/kp26shrink.py (tool_version 0.5.0-intelligent; old local copy, PyPI package not tested); mode exact via brotli-11: 103,195 B -> payload 16,691 B, container 20,186 B (x5.112), pack 0.908s, restore 0.131s, restore hash match True. Container: `snapshots/2026-12/records.json.kp26`.
 
 ## Content-addressed chunk store (Vidya mechanism)
 
@@ -64,7 +64,7 @@ Prior lab results (supplied record, not re-measured here): repetitive text x1,54
 - Dedupe identical chunks across countries, months and languages (same text stored once, referenced by hash).
 - Merkle root per monthly snapshot over sorted chunk hashes, as Vidya Open v0.2.0 already uses a Merkle root (prior lab record).
 - Shrink-compress the unique-chunk store exact; restore reassembles by hash and must pass the hash gate.
-- String-value chunks measured: 5,409 total, 1,793 unique (3,616 duplicates); 123,720 B -> 59,153 B unique (52.19% dedupe saving); unique blob brotli-11 18,721 B; binary hash index 57,376 B; Merkle root `9b7d303a601ca476e72475e225b98d935c97db2f819b54fd050a6468bffd3a61`.
+- String-value chunks measured: 5,409 total, 1,793 unique (3,616 duplicates); 123,737 B -> 59,170 B unique (52.18% dedupe saving); unique blob brotli-11 18,737 B; binary hash index 57,376 B; Merkle root `5cad489bd6e3b301e5ad2d87681355a11ac2605771bf95293f9c5ac6b87dc48d`.
 - Record chunks measured: 377 total, 377 unique, 140,226 B; Merkle root `c3e3a87a6622568d9c129e02ca5161bf526f96431eb93a0749faf444f5f52210`.
 - Dedupe measured within current prototype data only (one month, one language). Cross-month and cross-language dedupe is designed, not yet measured. Vidya integration status: designed, engine not run here.
 

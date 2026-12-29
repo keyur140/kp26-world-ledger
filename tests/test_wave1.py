@@ -30,14 +30,30 @@ class Wave1(unittest.TestCase):
         cls.records = json.loads((ROOT / "data/records.json").read_text())
 
     def test_bulk_index_hashes_and_size_cap(self):
+        # Bulk binaries are declared not on GitHub (README), so a CI
+        # checkout has none of them; a local checkout has all. Partial
+        # presence is a failure either way. Index consistency is
+        # always checked; file hashes whenever the files are present.
         self.assertGreater(self.index["total_files"], 50)
+        self.assertEqual(self.index["total_files"],
+                         len(self.index["entries"]))
+        self.assertEqual(self.index["total_bytes"],
+                         sum(e["bytes"] for e in self.index["entries"]))
+        present = [e for e in self.index["entries"]
+                   if (ROOT / e["path"]).is_file()]
+        self.assertIn(len(present), (0, len(self.index["entries"])),
+                      "bulk partially present: neither the declared "
+                      "GitHub absence nor the full local set")
         for e in self.index["entries"]:
-            p = ROOT / e["path"]
-            self.assertTrue(p.is_file(), e["path"])
             self.assertLess(e["bytes"], 50_000_000, e["path"])
+            self.assertEqual(len(e["sha256"]), 64, e["path"])
+            int(e["sha256"], 16)
+            self.assertTrue(e["licence"] and e["retrieved"] and e["gap"])
+        for e in present:
+            p = ROOT / e["path"]
+            self.assertEqual(p.stat().st_size, e["bytes"], e["path"])
             self.assertEqual(hashlib.sha256(p.read_bytes()).hexdigest(),
                              e["sha256"], e["path"])
-            self.assertTrue(e["licence"] and e["retrieved"] and e["gap"])
 
     def test_buckets_nc_sa(self):
         by = {}

@@ -54,7 +54,14 @@ class Wave3(unittest.TestCase):
             self.index["entries"],
             lambda p: (ROOT / p).read_bytes()
             if (ROOT / p).is_file() else None)
-        self.assertEqual(errs, [])
+        # Bulk binaries are declared not on GitHub (README): in a CI
+        # checkout every bulk file is absent, locally none is. Only
+        # that all-or-none absence is acceptable; every other error
+        # (hash flip, licence segregation, duplicates) always fails.
+        missing = [e for e in errs if e.startswith("missing bulk file ")]
+        self.assertIn(len(missing), (0, len(self.index["entries"])),
+                      "bulk partially present")
+        self.assertEqual([e for e in errs if e not in missing], [])
         self.assertEqual(self.index["total_files"], 152)
         self.assertEqual(self.index["total_bytes"], 224872684)
         self.assertEqual(self.index["totals_by_bucket"]["bulk"]["files"], 128)

@@ -12,12 +12,12 @@
       "restore_hash_match": true
     },
     "data/records.json": {
-      "raw_bytes": 103178,
-      "gzip9_bytes": 21088,
-      "gzip9_ratio": 4.893,
-      "brotli11_bytes": 16681,
-      "brotli11_ratio": 6.185,
-      "sha256": "098ed6eaef9e9e16ab1760d29877d946b38c5821734c1a55ad9b8b342db16e97",
+      "raw_bytes": 103195,
+      "gzip9_bytes": 21099,
+      "gzip9_ratio": 4.891,
+      "brotli11_bytes": 16691,
+      "brotli11_ratio": 6.183,
+      "sha256": "203d352ad831101493f27dfd955687c9241b62527cc2d50c8f6d3890b4527a5f",
       "restore_hash_match": true
     },
     "data/source_registry.json": {
@@ -50,7 +50,7 @@
       "sha_note": "Hash-chain file: contains/embeds hashes affected by this measurement; Sizes measured at fixed point."
     },
     "app/data.js": {
-      "raw_bytes": 1046553,
+      "raw_bytes": 1046570,
       "gzip9_bytes": null,
       "gzip9_ratio": null,
       "brotli11_bytes": null,
@@ -61,21 +61,21 @@
       "sha_note": "Hash-chain file: contains/embeds hashes affected by this measurement; Sizes measured at fixed point."
     },
     "index.html": {
-      "raw_bytes": 25277,
-      "gzip9_bytes": 6773,
-      "gzip9_ratio": 3.732,
-      "brotli11_bytes": 5558,
-      "brotli11_ratio": 4.548,
-      "sha256": "664a08c19ee8b9b265b567874cd10a499c95a31c2a7bc02e34a4561679cbfbb6",
+      "raw_bytes": 25320,
+      "gzip9_bytes": 6791,
+      "gzip9_ratio": 3.728,
+      "brotli11_bytes": 5581,
+      "brotli11_ratio": 4.537,
+      "sha256": "40de023c235051a0f176ed3b8cdb35b9f7a0c925ce4407a20da1faff4c66fcd4",
       "restore_hash_match": true
     },
     "app/app.js": {
-      "raw_bytes": 166994,
-      "gzip9_bytes": 52334,
+      "raw_bytes": 167042,
+      "gzip9_bytes": 52350,
       "gzip9_ratio": 3.191,
-      "brotli11_bytes": 43020,
-      "brotli11_ratio": 3.882,
-      "sha256": "2365f8cd518c17922dd77b0ac2b8df525e8fa82a5c708a1e00a28a1fbb064500",
+      "brotli11_bytes": 43061,
+      "brotli11_ratio": 3.879,
+      "sha256": "c5794a555025a32c716d1437548c6c38c7cc9ac855282fb1d34a4ed66238c4e5",
       "restore_hash_match": true
     },
     "app/styles.css": {
@@ -110,12 +110,12 @@
       "sha_note": "Hash-chain file: contains/embeds hashes affected by this measurement; Sizes measured at fixed point."
     },
     "snapshots/2026-12/records.json.kp26": {
-      "raw_bytes": 20175,
-      "gzip9_bytes": 18247,
+      "raw_bytes": 20186,
+      "gzip9_bytes": 18256,
       "gzip9_ratio": 1.106,
-      "brotli11_bytes": 17721,
-      "brotli11_ratio": 1.138,
-      "sha256": "445209329a8ebc9d5ffadea629c143322758a1759f2cac4d500138ccdb2238dd",
+      "brotli11_bytes": 17726,
+      "brotli11_ratio": 1.139,
+      "sha256": "7b33096b0f048fc1055d1c61da8bef5519211ec3dee7d327a9b3ef476734d298",
       "restore_hash_match": true
     }
   },
@@ -132,7 +132,7 @@
       "brotli11_bytes": 1671,
       "brotli11_ratio": 4.961,
       "sha256": "6ee4e6e35b964aa8a68427a40cdc4738818403ec035fbef6dfabd55bd65765f3",
-      "brotli_restore_seconds": 0.000222,
+      "brotli_restore_seconds": 0.000104,
       "restore_hash_match": true
     },
     "columnar_recipe_residual": {
@@ -142,7 +142,7 @@
       "brotli11_bytes": 1691,
       "brotli11_ratio": 3.27,
       "sha256": "3741ee31a4c28101fd429ad713b73c509b085c0a25b2631d5f6ac641cc8c408b",
-      "brotli_restore_seconds": 0.000103,
+      "brotli_restore_seconds": 7.9e-05,
       "restore_hash_match": true
     },
     "columnar_restore_exact": true
@@ -182,7 +182,7 @@
       "brotli11_bytes": 66363,
       "brotli11_ratio": 34.323,
       "sha256": "791ede5dad95f140398136448bcf8a06f83c3a8bf31a24c86224993e57d3325a",
-      "brotli_restore_seconds": 0.00653,
+      "brotli_restore_seconds": 0.006371,
       "restore_hash_match": true,
       "id": "repetitive_templated",
       "label": "Repetitive / templated text (synthetic, generated for this test)",
@@ -196,7 +196,7 @@
       "brotli11_bytes": 1671,
       "brotli11_ratio": 4.961,
       "sha256": "6ee4e6e35b964aa8a68427a40cdc4738818403ec035fbef6dfabd55bd65765f3",
-      "brotli_restore_seconds": 0.000222,
+      "brotli_restore_seconds": 0.000104,
       "restore_hash_match": true,
       "id": "structured_decision_records",
       "label": "Structured decision records (real, this prototype)",
@@ -210,7 +210,7 @@
       "brotli11_bytes": 1522,
       "brotli11_ratio": 2.867,
       "sha256": "93a5075908380e4a9e0419c3f42c65f2e6ed6fd34ff582872d80e4091b487cc8",
-      "brotli_restore_seconds": 8.8e-05,
+      "brotli_restore_seconds": 8e-05,
       "restore_hash_match": true,
       "id": "prose_decision_text",
       "label": "Prose-like decision text (real titles/summaries/unknowns)",
@@ -241,16 +241,16 @@
     "tool": "local ~/workspace/kp26-shrink-repo/kp26shrink.py (tool_version 0.5.0-intelligent; old local copy, PyPI package not tested)",
     "mode": "exact",
     "strategy": "brotli-11",
-    "original_bytes": 103178,
-    "payload_bytes": 16681,
-    "container_bytes": 20175,
-    "container_ratio": 5.114,
+    "original_bytes": 103195,
+    "payload_bytes": 16691,
+    "container_bytes": 20186,
+    "container_ratio": 5.112,
     "container_path": "snapshots/2026-12/records.json.kp26",
-    "container_sha256": "445209329a8ebc9d5ffadea629c143322758a1759f2cac4d500138ccdb2238dd",
-    "pack_seconds": 1.06,
-    "restore_seconds": 0.16,
+    "container_sha256": "7b33096b0f048fc1055d1c61da8bef5519211ec3dee7d327a9b3ef476734d298",
+    "pack_seconds": 0.908,
+    "restore_seconds": 0.131,
     "restore_hash_match": true,
-    "original_sha256": "098ed6eaef9e9e16ab1760d29877d946b38c5821734c1a55ad9b8b342db16e97"
+    "original_sha256": "203d352ad831101493f27dfd955687c9241b62527cc2d50c8f6d3890b4527a5f"
   },
   "content_addressed": {
     "status": "designed_vidya_not_run",
@@ -265,12 +265,12 @@
       "total_chunks": 5409,
       "unique_chunks": 1793,
       "duplicate_chunks": 3616,
-      "total_bytes": 123720,
-      "unique_bytes": 59153,
-      "dedupe_saving_pct": 52.19,
-      "unique_blob_brotli11_bytes": 18721,
+      "total_bytes": 123737,
+      "unique_bytes": 59170,
+      "dedupe_saving_pct": 52.18,
+      "unique_blob_brotli11_bytes": 18737,
       "hash_index_binary_bytes": 57376,
-      "merkle_root": "9b7d303a601ca476e72475e225b98d935c97db2f819b54fd050a6468bffd3a61"
+      "merkle_root": "5cad489bd6e3b301e5ad2d87681355a11ac2605771bf95293f9c5ac6b87dc48d"
     },
     "record_chunks": {
       "total_chunks": 377,
