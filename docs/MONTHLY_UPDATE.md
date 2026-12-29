@@ -57,3 +57,13 @@ separate approved step.
 ## Live-run PDF rule (2026-12-29, author instruction)
 
 Every live-run PDF is **code-generated from inside data with full detail** — all 249 countries by name grouped by continent, all sectors, all sources, all checked decisions, forecast horizons and gaps, colourful charts/tables, simple + standard reading. Never a hand-written summary PDF. Generator: `tools/build_final_pdf.py`; verify page count and that extracted text contains all 249 country names before reporting done.
+
+## Six-month auto release (2026-12-29, author instruction)
+
+`.github/workflows/auto-release.yml` runs 1 Jan and 1 Jul: tests gate,
+patch bump (`tools/auto_release_bump.py`), new chained seal, SHA256SUMS
+renewed last, tests gate again, commit to main, tag, GitHub release
+(Zenodo archives it), then dispatches `publish.yml` for PyPI. A scheduled
+run skips itself when the latest release is under 150 days old. The new
+Zenodo DOI is connected in the repo after archiving; until then the
+previous DOI stays labelled with its own version.
