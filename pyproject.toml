@@ -11,7 +11,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "kp26-world-ledger"
-version = "0.1.0"
+version = "0.1.1"
 description = "KP26 World Ledger: validate, ingest, seal, chunk, pack, query and score a checkable world-decision ledger"
 requires-python = ">=3.10"
 license = { text = "AGPL-3.0-only" }

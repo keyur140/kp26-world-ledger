@@ -8,8 +8,7 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "KP26 World Ledger"
 type: software
-version: 0.1.0
-date-released: "2026-12-29"
+version: 0.1.1
 doi: "10.5281/zenodo.25768573"
 url: "https://doi.org/10.5281/zenodo.25768573"
 license: AGPL-3.0-only
@@ -21,7 +20,7 @@ abstract: >-
   A checkable world-decision ledger: labelled records, licence-gated
   ingestion, SHA-256 sealed monthly snapshots, content-addressed
   chunks, exact pack/restore, and forecast scoring against a baseline.
-  Released v0.1.0; Zenodo DOI 10.5281/zenodo.25768573; OSF preregistration DOI 10.17605/OSF.IO/EJZV4. Assistant used: KP26 (Muse
+  Released v0.1.1 snapshot; Zenodo DOI is v0.1.0; Zenodo DOI 10.5281/zenodo.25768573; OSF preregistration DOI 10.17605/OSF.IO/EJZV4. Assistant used: KP26 (Muse
   assistant), the only AI assistant; not an author.
 keywords:
   - forecasting

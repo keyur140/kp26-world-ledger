@@ -7,7 +7,7 @@
 [![Snapshot](https://img.shields.io/badge/snapshot-296_entities-orange)](docs/WORLD_SNAPSHOT.md)
 [![Licence](https://img.shields.io/badge/code-AGPL--3.0--only_or_commercial-purple)](LICENSE)
 [![Docs](https://img.shields.io/badge/docs-CC_BY_4.0-teal)](LICENSE-DOCS.md)
-[![Status](https://img.shields.io/badge/status-public_v0.1.0-brightgreen)](#limits-and-not-tested)
+[![Status](https://img.shields.io/badge/status-public_v0.1.1-brightgreen)](#limits-and-not-tested)
 [![OSF](https://img.shields.io/badge/OSF-10.17605%2FOSF.IO%2FEJZV4-blue)](https://doi.org/10.17605/OSF.IO/EJZV4)
 [![Zenodo](https://zenodo.org/badge/DOI/10.5281/zenodo.25768573.svg)](https://doi.org/10.5281/zenodo.25768573)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0008--5261--043X-green)](https://orcid.org/0009-0008-5261-043X)
@@ -31,7 +31,7 @@ what is not, no unverified world-first claim.
 | 🏁 Final live-data run (2026-12-29) | 152 files · 24/24 sectors · 249 countries · probabilities **0** · [results](docs/FINAL_EXPLORATORY_RUN_2026-12-29.md) · [full PDF 20pp, all 249 countries](docs/FINAL_EXPLORATORY_RUN_2026-12-29.pdf) |
 | ✅ Tests | **210/210** · validator VALID · independent verifier `tools/verify_ledger.py` (24/24 sectors non-empty) |
 | 📅 Monthly | Snapshot + fresh signals + forecast scoring, 1st monthly |
-| 🔒 Status | Public, **v0.1.0 released** · **OSF preregistered** [10.17605/OSF.IO/EJZV4](https://doi.org/10.17605/OSF.IO/EJZV4) ([OSF](https://osf.io/ejzv4/overview)) · **Zenodo** [10.5281/zenodo.25768573](https://doi.org/10.5281/zenodo.25768573) · PyPI `pip install kp26-world-ledger` |
+| 🔒 Status | Public, **v0.1.1 snapshot release** · **OSF preregistered** [10.17605/OSF.IO/EJZV4](https://doi.org/10.17605/OSF.IO/EJZV4) ([OSF](https://osf.io/ejzv4/overview)) · **Zenodo** [10.5281/zenodo.25768573](https://doi.org/10.5281/zenodo.25768573) · PyPI `pip install kp26-world-ledger` |
 | 🗂️ All-data waves 1+2 final | **152 files · 224,872,684 bytes** licence-sorted (bulk 128/205,997,055 B, SA 5/18,685,897 B, NC-quarantine 19/189,732 B) · [gap closing](docs/GAP_CLOSING_2026-12-29.md) · **24/24 sectors non-empty** · [sector matrix](docs/SECTOR_COMPLETENESS.md) · [refusals](docs/REFUSALS.md) · [wave 3 + freeze gate](docs/WAVE3_AND_FREEZE_GATE.md) |
 
 ## All-data waves 1+2 final + wave 3 (2026-12-29, public, OSF preregistered)
@@ -214,9 +214,9 @@ author, KEYUR SHAILESHKUMAR PATEL, takes responsibility for decisions. Contact: 
 
 > **Public repo. Not a live feed.**
 > GitHub repo `keyur140/kp26-world-ledger` is public (2026-12-29) and
-> released as [v0.1.0](https://github.com/keyur140/kp26-world-ledger/releases/tag/v0.1.0),
-> archived on Zenodo ([10.5281/zenodo.25768573](https://doi.org/10.5281/zenodo.25768573))
-> and published on PyPI ([`kp26-world-ledger` 0.1.0](https://pypi.org/project/kp26-world-ledger/0.1.0/)).
+> released as v0.1.1 snapshot (v0.1.0 archived on Zenodo
+> [10.5281/zenodo.25768573](https://doi.org/10.5281/zenodo.25768573)
+> and published on PyPI [`kp26-world-ledger`](https://pypi.org/project/kp26-world-ledger/)).
 > OSF preregistration is connected ([10.17605/OSF.IO/EJZV4](https://doi.org/10.17605/OSF.IO/EJZV4)).
 > Live PWA: https://keyur140.github.io/kp26-world-ledger/
 > Hugging Face and LinkedIn are still pending Keyur's separate yes
@@ -437,7 +437,7 @@ Schema: `docs/SCHEMA.md` and `schema/`. Brief: `PROJECT_BRIEF.md`.
 ## Your decision next
 
 Name chosen: KP26 World Ledger. Licence decided 2026-12-28 (below).
-OSF preregistration done (10.17605/OSF.IO/EJZV4); repo public; v0.1.0 released on GitHub/PyPI; Zenodo DOI [10.5281/zenodo.25768573](https://doi.org/10.5281/zenodo.25768573). Monthly live forecasts from 1 Jan 2027, gate permitting.
+OSF preregistration done (10.17605/OSF.IO/EJZV4); repo public; v0.1.1 snapshot release; v0.1.0 on PyPI; Zenodo DOI [10.5281/zenodo.25768573](https://doi.org/10.5281/zenodo.25768573). Monthly live forecasts from 1 Jan 2027, gate permitting.
 
 ## Licence (same dual licence as AI AUDIT ACT KP26)
 

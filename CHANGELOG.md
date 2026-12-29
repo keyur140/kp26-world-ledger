@@ -3,7 +3,9 @@
 KP26 World Ledger. Author: KEYUR SHAILESHKUMAR PATEL.
 Dated entries are records of what happened; they are not rewritten.
 
-## Unreleased
+## 0.1.1 - 2026-12-29
+
+- Second snapshot release v0.1.1 (2026-12-29): decision coverage complete 248/249, PWA audit fixes, all green; synced GitHub/PyPI/Zenodo on release.
 
 - Decision-coverage expansion (2026-12-29): licence-clear sources for the 54 unknown, protocol sealed `52d52895…`; Factbook Government profiles (CC0, 240/249 matched, 3,904 fields) + Wikidata elections (CC0, 90,790 items, 226 codes) + ReliefWeb (CC BY) + Natural Earth (public domain); tiers separate 195 A + 49 B + 4 C = 248/249 any record inside, 1 UNKNOWN (US minor outlying islands); full PDF 12pp verified 249/249 names.
 

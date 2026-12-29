@@ -1,7 +1,7 @@
 # Notice
 
 KP26 World Ledger — Global Uncertainty, Decisions and Forecasts.
-Public v0.1.0. Renamed 2026-12-28 (formerly KP26 Global
+Public v0.1.1. Renamed 2026-12-28 (formerly KP26 Global
 Uncertainty); historical sealed records keep the old name.
 Author and copyright holder: KEYUR SHAILESHKUMAR PATEL.
 ORCID: https://orcid.org/0009-0008-5261-043X

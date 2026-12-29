@@ -11,7 +11,7 @@ A hash seal proves files did not change after sealing; it does not
 prove the contents are true.
 """
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 __author__ = "KEYUR SHAILESHKUMAR PATEL"
 
 __all__ = ["__version__", "__author__"]
