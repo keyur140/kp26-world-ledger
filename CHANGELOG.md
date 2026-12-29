@@ -5,6 +5,15 @@ Dated entries are records of what happened; they are not rewritten.
 
 ## Unreleased
 
+- OSF draft bulletproof revision (2026-12-29, pre-OSF audit 6 must-fix):
+  H2 falsifiable (N>=30 resolved, first 12 monthly cohorts, else NOT
+  TESTED; readiness gate defined), H1 reporting commitment, H3 audit
+  denominator, H4 implemented seal/restore wording, tiered
+  gate-conditional description, forecast report/107 tests/PWA/security
+  updated, OSF form licence CC BY 4.0, checklist current, DOI
+  insertion map. Draft text changed — exact approval needed again.
+  Nothing submitted. Private, unreleased.
+
 - Advanced PWA app (2026-12-29, Keyur's direction): Ask the Ledger
   panel (search any country/decision/forecast; answers only from
   inside data with label/source/unknown, simple + standard),

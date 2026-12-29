@@ -15,19 +15,26 @@ open scoring
 
 ## Description (OSF form text)
 
-KP26 World Ledger is a public-record research system that records
-government decisions, stated reasons, connections and sector indicators
-for the whole world in labelled layers (origins to present), surfaces
-fresh decisions monthly, and issues sealed, scored forecasts at 3, 6,
-12, 24, 36, 48 and 60 months. Every claim line is labelled fact,
-official claim, independent report, inference, forecast or unknown,
-carries source and date, and can be expanded in an open checker to its
-evidence and snapshot hash. Five information universes (Past/Origins,
-Reality Now, Fresh This Month, Forecast Futures, Counterfactual
-What-If) are never mixed. Data come only from licence-verified public
-sources; third-party series are refused until their own terms are
-verified. Unknown means unknown: missing, stale, disputed and secret
-material is labelled, never filled in.
+KP26 World Ledger is a public-record research system with a frame of
+every country and territory by name (249 entries, grouped by continent;
+India special focus). Deep checked decision records are tiered: today
+India and Pakistan are Tier 3 deep, other entries are Tier 1 named and
+indexed with latest joined indicator values where available (215 joined,
+34 unknown) and no checked decision record yet — unknown, never guessed.
+It records government decisions, stated reasons, connections and sector
+indicators in labelled layers (origins to present) where checked records
+exist, surfaces fresh decisions monthly within stated coverage, and will
+issue sealed, scored forecasts at 3, 6, 12, 24, 36, 48 and 60 months
+only when the forecast readiness gate passes; none has been issued yet
+(probabilities issued 0, scored outcomes 0). Published open-checker
+claim lines (16 today, India-Pakistan) are labelled fact, official
+claim, independent report, inference, forecast or unknown, carry source
+and date, and expand to evidence and snapshot hash. Five information
+universes (Past/Origins, Reality Now, Fresh This Month, Forecast
+Futures, Counterfactual What-If) are never mixed. Data come only from
+licence-verified public sources; third-party series are refused until
+their own terms are verified. Unknown means unknown: missing, stale,
+disputed and secret material is labelled, never filled in.
 
 Method credit: KP26 World Ledger was built with, and is a working
 application and proof-of-use of, the KP26 Method by KEYUR
@@ -67,26 +74,56 @@ docs/KP26_METHOD_CREDIT.md in the project repository.
   pairs (2024) and 66 pairs (2000-2024 means), correlation not
   causation; forecast format dry-run at 3/6/12/24/36/48/60 months,
   probabilities issued 0, scored outcomes 0.
+- 29 Dec 2026 perfection layer (exploratory, private): every-country
+  forecast report (docs/FORECAST_REPORT.md; all 249 by name, deep
+  India+Pakistan only, sealed 0 at every horizon, no-change baseline
+  stated), advanced PWA with Ask search over inside data only
+  (manifest/service worker/icons; phone install not tested),
+  security/contributing/code-of-conduct/support and issue/PR templates,
+  colourful exact-data charts, benchmarks, KP26 Method credit doc;
+  tests 107/107, validator VALID, private GitHub repo with CI green.
+  Pages/Wiki blocked while private; nothing public or released.
 - These are development/exploratory. They earn no confirmatory claim.
   In particular Run A baseline results set the bar H2 must beat on
   future sealed forecasts; they are not themselves skill evidence.
 
 ## Confirmatory hypotheses (future data only)
 
-H1 (coverage): each monthly snapshot will report completeness against
-its stated denominator; the share of frame countries with at least one
-checked decision record in the trailing 12 months will be reported
-with its denominator, whatever the value. No target is promised.
-H2 (forecast skill): sealed 6- and 12-month directional sector
-forecasts, issued only when the method gate passes, will be scored by
-Brier score against no-change and base-rate baselines. Skill is
-claimed only if the preregistered score beats both baselines over the
-preregistered window; otherwise the null result is published.
-H3 (checker integrity): 100% of published answer lines carry a claim
-ID resolving to source, label, date and snapshot hash; any orphan line
-is a protocol deviation, logged publicly.
-H4 (storage): monthly delta snapshots restore byte-identically under
-SHA-256 gate; restore failure halts publication of that snapshot.
+H1 (coverage reporting commitment, not a skill claim): every monthly
+snapshot reports completeness against its stated denominator, and the
+share of the 249 frame entries with at least one checked decision record
+in the trailing 12 months, numerator and denominator shown, whatever the
+value. Falsified if any monthly snapshot omits either number or reports
+a share without its denominator. No coverage target is promised.
+
+H2 (forecast skill, falsifiable): directional sector forecasts at 6 and
+12 months, for a named country/sector outcome defined before issue with
+a stated falsifier and named resolution source, sealed only when the
+readiness gate passes (defined outcome/falsifier, probability and
+baseline probability strictly inside (0,1), resolution date after issue
+date, non-empty evidence record IDs, licence-verified inputs, stated
+unknowns, SHA-256 seal; demo entries never ready). Scoring window: the
+first 12 monthly cohorts after registration. H2 is scored only when at
+least N=30 sealed forecasts have resolved in that window; if fewer than
+30 resolve, H2 is reported NOT TESTED with the exact count, never as
+supported. If N>=30, skill is claimed only if mean Brier score beats
+both the no-change baseline and the base-rate baseline on the same
+resolved set; otherwise the null result is published. Log score and
+calibration are reported alongside, by horizon and sector.
+
+H3 (checker integrity): 100% of published open-checker answer lines in
+each monthly snapshot carry a claim ID resolving to source, label, date
+and snapshot hash. Audit method: automated validator check over every
+published checker line in the snapshot (denominator = all published
+checker lines that month, count stated); any orphan line is a protocol
+deviation, logged publicly in that month's report.
+
+H4 (storage integrity): each monthly snapshot seal (SHA-256 manifest +
+Merkle root) verifies, and the exact-restore pack for that snapshot
+restores byte-identically under SHA-256 check, tested at seal time on
+every monthly snapshot. Any verification or restore failure halts
+publication of that snapshot and is reported as a gap. (Delta packs are
+designed, not claimed as implemented until tested.)
 
 ## Methods
 
@@ -103,8 +140,9 @@ SHA-256 gate; restore failure halts publication of that snapshot.
 - Correlations labelled correlation-not-causation, n and period
   always shown, aggregates excluded from cross-country pairs.
 - Forecasts defined before outcome, sealed with hash and timestamp,
-  falsifier stated, scored when due, misses published. No probability
-  issued until the scoring gate in the analysis plan is met.
+  falsifier stated, scored when due, misses published. No probability issued unless the readiness gate above passes;
+  H2 scoring additionally requires N>=30 resolved in the first
+  12 monthly cohorts, else NOT TESTED.
 
 ## Analysis plan
 
@@ -125,11 +163,11 @@ reason; locked files never edited — corrections are new dated records.
   items roll into the dated timeline (never carried as fresh).
 - Day 9: forecasts due for scoring are scored (Brier/log vs
   no-change and base-rate baselines, by horizon and sector); new
-  sealed forecasts issued only if the method gate passes, each with
+  sealed forecasts issued only if the readiness gate passes, each with
   falsifier and horizon 3/6/12/24/36/48/60 months as applicable;
   harsh decisions create 3- and 6-month fast-effect checks.
 - Day 10: monthly snapshot sealed (SHA-256 manifest + Merkle root +
-  exact-restore pack); delta from previous month published with it.
+  exact-restore pack); change summary from previous month published with it.
 - Quarterly: coverage-tier review (which countries move Tier 1 -> 2
   -> 3), registry licence re-verification, deviation log review.
 - Annually: calibration report across all scored horizons, including
@@ -148,6 +186,23 @@ Gujarati/Hindi/English only; other languages labelled not
 native-validated. Single-author project; independent reproduction is
 invited via branch/pull request — only the author merges to main.
 
+## Licence on the OSF form
+
+Select CC BY 4.0 on the OSF registration form for this registration
+text and attached documents. Code remains AGPL-3.0-only or commercial
+in the repository (LICENSE, COMMERCIAL.md); documents CC BY 4.0
+(LICENSE-DOCS.md); attached third-party data keep their own per-source
+terms. Do not accept an OSF default licence that contradicts this.
+
+## DOI insertion map (after OSF issues a DOI; each surface separate yes)
+
+Read back the OSF DOI exactly as issued, never invent one. Then, each
+only with Keyur's exact approval: README badge + status line;
+CITATION.cff doi field; NOTICE cite line; docs index; repo About/
+website decision; ORCID work entry; KP26 Lab Dashboard. The OSF
+registration DOI stays distinct from any future Zenodo release DOI;
+no Zenodo DOI is ever put in registration text.
+
 ## Files to attach (when Keyur approves submission)
 
 - This registration text; study/PROTOCOL.md + PROTOCOL.sha256;
@@ -155,5 +210,7 @@ invited via branch/pull request — only the author merges to main.
   study/run_a_till_2022/PROTOCOL.md + PROTOCOL.sha256 + RESULTS.md;
   study/run_b_till_2026/PROTOCOL.md + PROTOCOL.sha256 + RESULTS.md;
   data snapshot manifest (snapshots/world-2026-12-28/MANIFEST.json);
-  README; source registry summary. No DOI is claimed until OSF
+  README; source registry summary; docs/FORECAST_REPORT.md;
+  docs/KP26_METHOD_CREDIT.md; LICENSE; COMMERCIAL.md;
+  LICENSE-DOCS.md; SHA256SUMS. No DOI is claimed until OSF
   issues one.
