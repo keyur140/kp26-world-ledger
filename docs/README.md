@@ -38,6 +38,7 @@ All documentation is made in the code repository itself. Every doc:
 - [COMPLETENESS.md](COMPLETENESS.md) — everything, not only the biggest stuff
 
 ## All-data waves 1+2 final + wave 3 (2026-12-29, OSF HELD) — 144 files, 224,473,051 bytes, 24/24 sectors non-empty; freeze gate NOT READY (named gaps)
+- [GAP_CLOSING_2026-12-29.md](GAP_CLOSING_2026-12-29.md) — gap closing: closed vs source-not-published
 - [WAVE3_AND_FREEZE_GATE.md](WAVE3_AND_FREEZE_GATE.md) — wave-3 integrity + final five, implemented vs designed, freeze gate table with failures
 - [LICENCE_CLEARANCE.md](LICENCE_CLEARANCE.md) — SDG / World Bank tier-2 / WHO conditional verdicts
 - [SECTOR_COMPLETENESS.md](SECTOR_COMPLETENESS.md) — 24-sector matrix: source/licence/exact coverage/denominator/gap
