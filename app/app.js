@@ -8,6 +8,16 @@
 const D = window.KP26_DATA;
 const R = D.records;
 const countries = D.countries;
+// Declared before first use (compare selectors use CI at section 8);
+// a later declaration crashed the whole script (router/language/Ask dead).
+const CI = D.country_index || {countries: [], continents: {}};
+// Declared before first use: compare tray reads it at section 8;
+// a later declaration crashed the whole script (nav/language/Ask dead).
+const kp26Store = (() => { const mem = {}; return {
+  get(k, d) { try { const v = JSON.parse(localStorage.getItem(k)); return v ?? (k in mem ? mem[k] : d); }
+              catch (e) { return k in mem ? mem[k] : d; } },
+  set(k, v) { mem[k] = v; try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* in-memory fallback */ } }
+}; })();
 const sources = Object.fromEntries(R.sources.map(s => [s.id, s]));
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -18,6 +28,13 @@ const sourceLink = id => {
   return s.url ? `<a href="${esc(s.url)}" rel="noopener">${esc(s.name)}</a>` : esc(s.name);
 };
 const list = items => `<ul>${items.map(i => `<li>${esc(i)}</li>`).join("")}</ul>`;
+
+// Connection status first, so it can never stay stuck on "Checking…".
+(function kp26EarlyNet(){const t=navigator.onLine
+  ?"Online — showing the checked snapshot (not a live feed)"
+  :"Offline — showing the checked snapshot from this device";
+  const a=$("netStatus"); if(a)a.textContent=t;
+  const b=$("topNet"); if(b)b.textContent=navigator.onLine?"Online · data inside, not live":"Offline · data inside still works";})();
 
 // Hero badges: counts computed from loaded data only.
 $("heroBadges").innerHTML = [
@@ -83,29 +100,64 @@ $("ledgerCounts").innerHTML = `<div class="card">
   <p class="meta"><strong>By label:</strong> ${countLine(audit.counts.by_label)}<br>
   <strong>By sector:</strong> ${countLine(audit.counts.by_sector)}</p></div>`;
 const countryName = code => (countries.find(c => c.code_alpha2 === code) || {}).name || code;
-const fillLedger = (id, values, labelFn) => {
-  $(id).innerHTML += [...new Set(values.filter(Boolean))].sort()
-    .map(v => `<option value="${esc(v)}">${esc(labelFn ? labelFn(v) : String(v).replaceAll("_", " "))}</option>`).join("");
+// Every value selectable, not only values present in loaded records
+// (author flaw 2026-12-29): all 249 countries, all 7 continents, every
+// sector (ledger + bulk vocabulary), all 15 signal types, all 6 labels,
+// all 4 kinds, any year origins-2026. Counts in each option are loaded
+// records only; 0 means unknown/not checked yet, never "nothing happened".
+const ledgerCount = pred => R.records.filter(pred).length;
+const fillLedger = (id, options) => {
+  $(id).innerHTML += options.map(([v, label]) =>
+    `<option value="${esc(v)}">${esc(label)}</option>`).join("");
 };
-fillLedger("ledgerCountry", R.records.flatMap(r => r.countries), c => `${countryName(c)} (${c})`);
-fillLedger("ledgerContinent", R.records.map(r => r.continent));
-fillLedger("ledgerSector", R.records.flatMap(r => r.sectors));
-fillLedger("ledgerSignal", R.records.map(r => r.signal_type));
-fillLedger("ledgerLabel", R.records.map(r => r.claim_type));
-fillLedger("ledgerKind", R.records.map(r => r.ledger_kind));
+const countSuffix = n => n ? ` — ${n} loaded record${n > 1 ? "s" : ""}`
+  : " — 0 loaded records (unknown)";
+fillLedger("ledgerCountry", [...countries]
+  .sort((a, b) => a.name.localeCompare(b.name))
+  .map(c => [c.code_alpha2, `${c.name} (${c.code_alpha2})` +
+    countSuffix(ledgerCount(r => r.countries.includes(c.code_alpha2)))]));
+fillLedger("ledgerContinent", Object.keys(CI.continents || {}).sort()
+  .map(name => [name, name + countSuffix(ledgerCount(r => r.continent === name))]));
+const ledgerSectors = [...new Set([...(R.sectors || []),
+  ...R.records.flatMap(r => r.sectors),
+  ...(D.bulk_summary.entries || []).flatMap(e => e.sectors || [])])].sort();
+fillLedger("ledgerSector", ledgerSectors.map(s =>
+  [s, s.replaceAll("_", " ") + countSuffix(ledgerCount(r => r.sectors.includes(s)))]));
+fillLedger("ledgerSignal", [...(R.signal_taxonomy || []).map(t =>
+  [t.id, t.label + countSuffix(ledgerCount(r => r.signal_type === t.id))]),
+  ["__none__", "No signal type (event / context / gap)" +
+    countSuffix(ledgerCount(r => !r.signal_type))]]);
+fillLedger("ledgerLabel",
+  ["fact", "official_claim", "report", "inference", "forecast", "unknown"]
+  .map(l => [l, l.replaceAll("_", " ") +
+    countSuffix(ledgerCount(r => r.claim_type === l))]));
+fillLedger("ledgerKind", ["decision", "event", "context", "gap"]
+  .map(k => [k, k + countSuffix(ledgerCount(r => r.ledger_kind === k))]));
+// Any year origins-2026: every year 2026 down to 1800, plus the earlier
+// years that carry loaded records (deep-history origins).
+const ledgerYears = [...new Set([...R.records.map(r => r.year_start)
+  .filter(y => y < 1800),
+  ...Array.from({length: 2026 - 1800 + 1}, (_, i) => 2026 - i)])]
+  .sort((a, b) => b - a);
+const yearLabel = y => y < 0 ? `${-y} BCE` : String(y);
+fillLedger("ledgerYear", ledgerYears.map(y =>
+  [String(y), yearLabel(y) + countSuffix(ledgerCount(r => r.year_start === y))]));
 function renderLedger() {
   const country = $("ledgerCountry").value, continent = $("ledgerContinent").value;
   const sector = $("ledgerSector").value, signal = $("ledgerSignal").value;
   const label = $("ledgerLabel").value, kind = $("ledgerKind").value;
   const from = $("ledgerFrom").value === "" ? null : Number($("ledgerFrom").value);
   const to = $("ledgerTo").value === "" ? null : Number($("ledgerTo").value);
+  const year = $("ledgerYear").value === "" ? null : Number($("ledgerYear").value);
   const rows = R.records.filter(r =>
     (!country || r.countries.includes(country)) &&
     (!continent || r.continent === continent) &&
     (!sector || r.sectors.includes(sector)) &&
-    (!signal || r.signal_type === signal) &&
+    (!signal || (signal === "__none__" ? !r.signal_type
+      : r.signal_type === signal)) &&
     (!label || r.claim_type === label) &&
     (!kind || r.ledger_kind === kind) &&
+    (year === null || r.year_start === year) &&
     (from === null || r.year_start >= from) &&
     (to === null || r.year_start <= to));
   const sort = $("ledgerSort").value;
@@ -117,8 +169,59 @@ function renderLedger() {
     `Showing ${rows.length} of ${R.records.length} loaded records ` +
     `(${shownDecisions} of ${audit.counts.decisions_loaded} decisions). ` +
     `Filters narrow the view only; every record stays in the ledger.`;
+  // Honest unknown panel: a selected country/year/type with no loaded
+  // record says exactly that, with what IS known inside. Never zero,
+  // never "nothing happened".
+  const notes = [];
+  if (country) {
+    const frame = countries.find(c => c.code_alpha2 === country) || {};
+    const ci = (CI.countries || []).find(c => c.code_alpha2 === country) || {};
+    const known = Object.values(ci.latest_values || {}).filter(Boolean).length;
+    const total = Object.keys(ci.latest_values || {}).length;
+    const n = ledgerCount(r => r.countries.includes(country));
+    notes.push(`<p><strong>${esc(frame.name || country)} (${esc(country)}):</strong> ` +
+      `${esc(frame.continent_primary || ci.continent_primary || "continent unknown")}, ` +
+      `coverage tier ${esc(frame.coverage_tier ?? ci.coverage_tier ?? "unknown")}. ` +
+      (n ? `${n} checked record(s) loaded for this country. `
+         : `No checked decision record loaded for this country yet — ` +
+           `its decisions are <strong>unknown here, never guessed</strong>. ` +
+           `Deep decision coverage today is India + Pakistan only. `) +
+      `Latest indicator series known inside: ${known}/${total}` +
+      `${known ? "" : " (unknown, never zero)"}. ` +
+      `<a href="#/country/${esc(country)}">Open ${esc(frame.name || country)} page</a></p>`);
+  }
+  if (year !== null) {
+    const inYear = R.records.filter(r => r.year_start === year);
+    const decInYear = inYear.filter(r => r.ledger_kind === "decision").length;
+    const upTo = ledgerCount(r => r.year_start <= year);
+    notes.push(`<p><strong>Year ${esc(yearLabel(year))}:</strong> ` +
+      `${inYear.length} loaded record(s) start in this year ` +
+      `(${decInYear} decision(s)); ${upTo} of ${R.records.length} loaded ` +
+      `records start in or before it. ` +
+      (inYear.length ? ""
+        : `No loaded decision record for ${esc(yearLabel(year))} — that is ` +
+          `<strong>unknown, not "nothing happened"</strong>: deep decision ` +
+          `coverage is India + Pakistan only today, and bulk sector data ` +
+          `for this year lives on the Sectors and Earth pages. `) +
+      `Origins to 2026: pick any year to see its loaded records or this ` +
+      `honest unknown count.</p>`);
+  }
+  if (!rows.length && (continent || sector || signal || label || kind)) {
+    const picked = [["continent", continent], ["sector", sector],
+      ["signal type", signal === "__none__" ? "no signal type" : signal],
+      ["label", label], ["kind", kind]]
+      .filter(([, v]) => v)
+      .map(([k, v]) => `${k}: ${String(v).replaceAll("_", " ")}`).join(" · ");
+    notes.push(`<p><strong>Unknown:</strong> no loaded record matches ` +
+      `${esc(picked)}. That type is selectable and counted above; ` +
+      `0 loaded means not checked/loaded yet, never that nothing ` +
+      `happened. Widen the filters to see the ${R.records.length} ` +
+      `loaded records.</p>`);
+  }
+  $("ledgerFilterNote").innerHTML = notes.length
+    ? `<div class="card">${notes.join("")}</div>` : "";
   $("ledgerItems").innerHTML = rows.length ? rows.map(r => `
-    <article class="timeline-item ledger-item" data-record-id="${esc(r.id)}">
+    <article class="timeline-item ledger-item" data-record-id="${esc(r.id)}" data-year="${esc(r.year_start)}">
       <span class="date">${esc(r.date_label)}</span>
       ${tag(r.claim_type)}<span class="tag">${esc(r.ledger_kind)}</span>
       ${r.signal_type ? `<span class="tag">${esc(r.signal_type.replaceAll("_", " "))}</span>` : ""}
@@ -130,10 +233,13 @@ function renderLedger() {
       Record: <code>${esc(r.id)}</code></p>
       ${r.unknowns.length ? `<p class="meta"><strong>Unknown:</strong> ${r.unknowns.map(esc).join("; ")}</p>` : ""}
     </article>`).join("")
-    : `<p class="note">No loaded record matches these filters. The ledger still holds all ${R.records.length} records; widen the filters to see them.</p>`;
+    : `<p class="note">No loaded record matches these filters — unknown, ` +
+      `not "nothing happened". The ledger still holds all ` +
+      `${R.records.length} records; widen the filters to see them.</p>`;
 }
 ["ledgerCountry", "ledgerContinent", "ledgerSector", "ledgerSignal",
- "ledgerLabel", "ledgerKind", "ledgerFrom", "ledgerTo", "ledgerSort"]
+ "ledgerLabel", "ledgerKind", "ledgerYear", "ledgerFrom", "ledgerTo",
+ "ledgerSort"]
   .forEach(id => $(id).addEventListener("input", renderLedger));
 renderLedger();
 $("ledgerAudit").innerHTML = `<div class="card">
@@ -223,24 +329,18 @@ function fillSelect(el, allowNone, selected) {
     countries.map(c => `<option value="${esc(c.code_alpha2)}" ${c.code_alpha2 === selected ? "selected" : ""}>${esc(c.name)} (${esc(c.code_alpha2)}) · ${esc(c.continent_primary)} · Tier ${c.coverage_tier}</option>`).join("");
 }
 fillSelect($("sel1"), false, "IN");
-fillSelect($("sel2"), true, "PK");
-fillSelect($("sel3"), true, "");
+$("selContinent").innerHTML = Object.keys(CI.continents || {})
+  .map(c => `<option value="${esc(c)}">${esc(c)} (${CI.continents[c]})</option>`).join("");
 function renderSelection() {
-  const codes = [$("sel1").value, $("sel2").value, $("sel3").value].filter(Boolean);
-  const picked = codes.map(code => countries.find(c => c.code_alpha2 === code)).filter(Boolean);
-  const isDeepPair = codes.includes("IN") && codes.includes("PK");
-  $("selectionOut").innerHTML = `<div class="grid">${picked.map(c => `
-    <div class="card"><h3>${esc(c.name)}</h3>
-    <p>${tag(c.claim_type)} Tier ${c.coverage_tier} · ${esc(c.continent_primary)} (primary frame)</p>
-    <p class="meta">Source: ${sourceLink(c.source_id)} · checked ${esc(c.checked_date)} · ${esc(c.freshness.replaceAll("_", " "))}</p>
-    ${c.unknowns.length ? `<p><strong>Unknowns:</strong></p>${list(c.unknowns)}` : "<p>Deep example loaded below.</p>"}
-    </div>`).join("")}</div>
-    <p class="note">${isDeepPair
-      ? "India + Pakistan is the deep example in section 9 below."
-      : "Deep decision record not built for this selection yet. The frame and unknowns above are the honest answer for v1; no summary is invented."}</p>`;
-  $("deepSection").style.opacity = isDeepPair ? "1" : "0.55";
+  // Unlimited selection lives in the compare tray (any countries +
+  // continents); this section is one entry point into it.
+  const el = $("selectionOut"); if (!el) return;
+  const items = (typeof kp26CompareItems === "function") ? kp26CompareItems() : [];
+  el.innerHTML = items.length
+    ? `<p class="note">Selected: ${items.length} — no limit. ` +
+      `<button type="button" onclick="kp26CompareToggle(true)">Open compare</button></p>`
+    : `<p class="note">Nothing selected yet. Add any country or continent above — 1, 2, 3 or all of them. Deep example: India + Pakistan in section 9.</p>`;
 }
-["sel1", "sel2", "sel3"].forEach(id => $(id).addEventListener("change", renderSelection));
 renderSelection();
 
 // Deep example.
@@ -325,6 +425,182 @@ $("trustPanel").innerHTML = `
 $("sources").innerHTML = R.sources.map(s => `
   <div class="timeline-item"><h4>${sourceLink(s.id)}</h4>
   <p class="meta">Licence: ${esc(s.licence)} · reuse: ${esc(s.reuse.replaceAll("_", " "))} · checked ${esc(s.checked_date)}</p></div>`).join("");
+
+
+// ---- About / Trust: who, contact, licences, assistant credit -----------
+// Facts only from README/NOTICE/CITATION inside this project. Simple first,
+// standard underneath, readable by technical and non-technical humans.
+const KP26_ABOUT = {
+  author: "KEYUR SHAILESHKUMAR PATEL",
+  orcid: "0009-0008-5261-043X",
+  email: "kp26.research.lab@gmail.com",
+  github: "keyur140",
+};
+function kp26AboutBody() {
+  return `## Simple\nKP26 World Ledger is a checkable library of world ` +
+    `decisions, data and forecasts — origins to 2026, every country by ` +
+    `name, unknowns labelled unknown. Made by ${KP26_ABOUT.author} ` +
+    `(KP26 Research Lab, his personal research name, not a registered ` +
+    `company). Contact: ${KP26_ABOUT.email}. Assistant used: KP26 ` +
+    `(Muse assistant), the only AI assistant; the author takes ` +
+    `responsibility for decisions.\n\n## Standard\nAuthor: ` +
+    `${KP26_ABOUT.author}, MSc Artificial Intelligence student, ` +
+    `Department of Computer Science, Brunel University London, UK; ` +
+    `independent researcher. Conducted independently; not an official ` +
+    `Brunel University London project. ORCID https://orcid.org/` +
+    `${KP26_ABOUT.orcid}. GitHub: github.com/${KP26_ABOUT.github} ` +
+    `(this repo is private; not published, not a live feed). ` +
+    `Licences: code AGPL-3.0-only or commercial; documents CC BY 4.0; ` +
+    `third-party data keeps its own terms (ShareAlike stays ShareAlike, ` +
+    `NonCommercial quarantine is not for commercial redistribution). ` +
+    `Status inside: ${R.status} Checked ${R.checked_date}; ` +
+    `${countries.length} country/territory frame entries, ` +
+    `${R.records.length} ledger records, deep decisions India + Pakistan ` +
+    `only today. Forecasts: sealed 0, probabilities 0 — nothing claimed ` +
+    `before it is earned and scored against baselines.`;
+}
+(function kp26RenderAbout() {
+  const el = $("aboutPanel"); if (!el) return;
+  const card = (title, simple, standard) =>
+    `<div class="card"><h3>${esc(title)}</h3>` +
+    `<p class="level level-simple"><strong>Simple:</strong> ${simple}</p>` +
+    `<p class="level level-standard"><strong>Standard:</strong> ${standard}</p></div>`;
+  el.innerHTML = `<div class="grid">` +
+    card("Who made this?",
+      `One person: <strong>${esc(KP26_ABOUT.author)}</strong>, running ` +
+      `<strong>KP26 Research Lab</strong> — his personal research name, ` +
+      `not a registered company.`,
+      `MSc Artificial Intelligence student, Department of Computer ` +
+      `Science, Brunel University London, UK, and independent researcher. ` +
+      `Conducted independently; <strong>not an official Brunel ` +
+      `University London project</strong>. The author takes ` +
+      `responsibility for decisions.`) +
+    card("What is KP26 World Ledger?",
+      `A checkable library for every human: past decisions, reality now, ` +
+      `fresh signals and future forecasts — with sources, dates and ` +
+      `unknowns shown, never hidden or guessed.`,
+      `${countries.length} country/territory frame entries by name, ` +
+      `${R.records.length} ledger records (deep: India + Pakistan only ` +
+      `today), licence-sorted bulk data across 24 sectors. Status: ` +
+      `${esc(R.status)} Checked ${esc(R.checked_date)}. Not a live feed.`) +
+    card("Contact",
+      `Email <a href="mailto:${esc(KP26_ABOUT.email)}">` +
+      `${esc(KP26_ABOUT.email)}</a> — corrections welcome, with a source.`,
+      `ORCID <a href="https://orcid.org/${esc(KP26_ABOUT.orcid)}" ` +
+      `rel="noopener">${esc(KP26_ABOUT.orcid)}</a> · GitHub ` +
+      `<a href="https://github.com/${esc(KP26_ABOUT.github)}" ` +
+      `rel="noopener">github.com/${esc(KP26_ABOUT.github)}</a> ` +
+      `(this World Ledger repo is private today; public steps each need ` +
+      `the author's separate yes).`) +
+    card("Assistant credit — transparency",
+      `<strong>KP26 (Muse assistant)</strong> helped build and test ` +
+      `this project. It is the <strong>only AI assistant</strong> used ` +
+      `here; it is not an author.`,
+      `KP26, the Muse personal assistant, was used to draft, build and ` +
+      `test this prototype, under the author's direction and checks. ` +
+      `No other assistant. Authorship and responsibility stay with ` +
+      `${esc(KP26_ABOUT.author)}.`) +
+    card("Licences — what you may reuse",
+      `Code: <strong>AGPL-3.0-only or commercial</strong>. Documents: ` +
+      `<strong>CC BY 4.0</strong> (credit KP26 Research Lab + author).`,
+      `Third-party data and government statements keep their own terms: ` +
+      `ShareAlike layers stay ShareAlike; the NonCommercial quarantine ` +
+      `is not for commercial redistribution; refused sources are ` +
+      `link-only. Every download carries marking, author, ORCID, ` +
+      `source, licence and SHA-256.`) +
+    card("Why trust it? Check it",
+      `Every fact carries its source and date. Missing is labelled ` +
+      `<strong>unknown</strong>, never zero. Forecasts are sealed ` +
+      `before outcomes and scored against baselines — misses stay visible.`,
+      `Sealed forecasts inside today: 0; probabilities issued: 0. ` +
+      `Nothing is claimed before it is earned. Source registry, ` +
+      `completeness audit, refusals and gaps are listed on this page ` +
+      `and the Decisions page — failures not hidden.`) +
+    `</div>`;
+  const chips = ["Who made this?", "Who is Keyur?", "How can I contact you?",
+    "What is KP26 Research Lab?", "Which assistant helped build this?",
+    "What licence is this?", "Is this a Brunel project?",
+    "Is it published yet?", "Why should I trust it?",
+    "What is your ORCID and GitHub?"];
+  $("aboutChips").innerHTML = chips.map(q =>
+    `<button type="button" class="chip" data-about-q="${esc(q)}">${esc(q)}</button>`)
+    .join(" ");
+  $("aboutChips").addEventListener("click", e => {
+    const q = e.target.dataset && e.target.dataset.aboutQ; if (!q) return;
+    location.hash = "#/ask";
+    $("askInput").value = q; askLedger(q);
+  });
+  $("aboutDownload").addEventListener("click", () =>
+    kp26ChooseDownload("kp26-world-ledger-about",
+      "About KP26 World Ledger and KP26 Research Lab", kp26AboutBody()));
+  $("aboutShare").addEventListener("click", () =>
+    kp26Share("About KP26 World Ledger",
+      kp26Brand("About", kp26AboutBody()).substring(0, 2000)));
+})();
+// Curiosity Q&A about project/author: grounded in KP26_ABOUT + inside
+// counts only; personal details not inside stay unknown.
+function kp26AboutAnswer(q, level) {
+  const A = KP26_ABOUT;
+  const qa = [
+    [/who (made|built|created|is behind)|author|who is keyur|keyur.*who/,
+     `${A.author} made this, through KP26 Research Lab.`,
+     `MSc Artificial Intelligence student at Brunel University London ` +
+     `and independent researcher; conducted independently, not an ` +
+     `official Brunel project. ORCID ${A.orcid}.`],
+    [/contact|email|reach|correction/,
+     `Email ${A.email}. Corrections welcome — please include a source.`,
+     `ORCID https://orcid.org/${A.orcid} · GitHub github.com/` +
+     `${A.github}. This repo is private today.`],
+    [/orcid|github/,
+     `ORCID ${A.orcid}; GitHub github.com/${A.github}.`,
+     `Author ${A.author}. The World Ledger repo itself is private; ` +
+     `public steps each need the author's separate yes.`],
+    [/assistant|muse|which ai|chatgpt|claude|helped build/,
+     `KP26 (Muse assistant) — the only AI assistant used here. ` +
+     `It is not an author.`,
+     `Used to draft, build and test under the author's direction and ` +
+     `checks. No other assistant. Responsibility: ${A.author}.`],
+    [/licen[cs]e|reuse|copyright|commercial/,
+     `Code AGPL-3.0-only or commercial; documents CC BY 4.0 with credit.`,
+     `Third-party data keeps its own terms; ShareAlike stays ` +
+     `ShareAlike; NonCommercial quarantine is not for commercial ` +
+     `redistribution; refused sources are link-only.`],
+    [/brunel|university|student/,
+     `The author studies MSc Artificial Intelligence at Brunel ` +
+     `University London, but this is independent research.`,
+     `Not an official Brunel University London project; no Brunel ` +
+     `endorsement is claimed. KP26 Research Lab is the author's ` +
+     `personal research name, not a registered company.`],
+    [/publish|public|osf|live|released/,
+     `Not published yet and not a live feed — private build, ` +
+     `checked ${R.checked_date}.`,
+     `Status inside: ${R.status} OSF/public/release steps each need ` +
+     `the author's exact approval; nothing here claims otherwise.`],
+    [/trust|believe|reliable|unknown|guess/,
+     `Check it yourself: every fact shows source + date, missing ` +
+     `is labelled unknown, never zero or guessed.`,
+     `${countries.length} frame entries, ${R.records.length} ledger ` +
+     `records, deep decisions India + Pakistan only; sealed ` +
+     `forecasts 0, probabilities 0 until earned and scored.`],
+    [/what is (kp26|world ledger|this|the lab)|about (the )?(project|lab)/,
+     `KP26 World Ledger: a checkable library of world decisions, ` +
+     `data and forecasts, origins to 2026, for every human.`,
+     `KP26 Research Lab is ${A.author}'s personal research name. ` +
+     `Contact ${A.email}; assistant KP26 (Muse assistant), only ` +
+     `assistant, not author.`],
+  ];
+  const hit = qa.find(([re]) => re.test(q));
+  if (!hit) return null;
+  const [, simple, standard] = hit;
+  return `<article class="timeline-item ask-answer">${tag("fact")}` +
+    `<h4>About the project / author</h4>` +
+    (level !== "standard"
+      ? `<p class="level level-simple"><strong>Simple:</strong> ${esc(simple)}</p>` : "") +
+    (level !== "simple"
+      ? `<p class="level level-standard"><strong>Standard:</strong> ${esc(standard)}</p>` : "") +
+    `<p class="meta">Source: About / Trust page inside this snapshot · ` +
+    `checked ${esc(R.checked_date)} · Contact ${esc(A.email)}</p></article>`;
+}
 
 // Source registry: families counted separately from endpoint estimates.
 const REG = D.source_registry;
@@ -495,7 +771,7 @@ if (WS.coverage) {
 }
 
 // Every country by name (249), grouped by continent, India special.
-const CI = D.country_index || {countries: [], continents: {}};
+// (CI is declared at the top, before its first use.)
 const india = CI.countries.find(c => c.special_focus);
 $("everyCountryNote").textContent = CI.countries.length
   ? `Simple: every country is here by name, not only India and Pakistan. ` +
@@ -534,7 +810,8 @@ function renderEveryCountry() {
         return `<div class="card country-card" data-country="${esc(c.name)}">
           <h4><a href="#/country/${esc(c.code_alpha2)}">${c.special_focus ? "★ " : ""}${esc(c.name)} (${esc(c.code_alpha2)})</a></h4>
           <p class="meta">Tier ${c.coverage_tier}${c.special_focus ? " · special focus" : ""} ·
-          latest snapshot: ${c.snapshot_iso3 ? `${known}/12 series` : "unknown"}</p></div>`;
+          latest snapshot: ${c.snapshot_iso3 ? `${known}/12 series` : "unknown"}</p>
+          <p><button type="button" onclick="kp26CompareAdd('${esc(c.code_alpha2)}')">Add to compare</button></p></div>`;
       }).join("") + "</div>";
   }).join("");
 }
@@ -569,28 +846,71 @@ function forecastReasons(c) {
   return reasons;
 }
 function countryAnswer(c, level) {
+  // Precise answer, not a dump (author flaw 2026-12-29: "How is India
+  // doing?" must read like a careful assistant): simple summary first,
+  // a short key-numbers table with year + source, decisions/fresh,
+  // unknowns named, forecast not issued with the reason, and tappable
+  // next questions. Grounded inside data only.
   const ci = ciByCode[c.code_alpha2] || {};
-  const known = Object.entries(ci.latest_values || {}).filter(([, v]) => v);
-  const simple = `${c.special_focus ? "★ " : ""}${c.name}: Tier ${c.coverage_tier}, ${c.continent}. ` +
-    (c.deep_decision_coverage
-      ? `${c.decision_records_inside.length} checked record(s) inside. `
-      : "No checked decision record yet — its decisions are unknown here, never guessed. ") +
-    `Forecast: not issued at any horizon (sealed ${FR.sealed_forecasts}, probabilities ${FR.probabilities_issued}).`;
-  const standard = `Latest snapshot values: ${known.length}/12 series` +
-    (known.length ? " (" + known.map(([code, v]) =>
-      `${(CI.series[code] || {}).name || code} ${v.year}: ${Number(v.value).toLocaleString(undefined, {maximumFractionDigits: 2})}`).join("; ") + ")" : " — unknown, never zero") +
-    `. Baseline: ${FR.baseline}. Not issued because: ${forecastReasons(c).join("; ")}. ` +
-    `Fresh this month: ${c.fresh_this_month.length}; promises: ${c.promises.length}. Checked ${FR.checked_date}.`;
+  const vals = Object.entries(ci.latest_values || {});
+  const known = vals.filter(([, v]) => v);
+  const unknownSeries = vals.filter(([, v]) => !v)
+    .map(([code]) => kp26IndicatorLabel(code));
+  const priority = ["NY.GDP.PCAP.CD", "NY.GDP.MKTP.KD.ZG", "NE.TRD.GNFS.ZS",
+    "EG.ELC.ACCS.ZS", "SI.POV.DDAY", "SI.POV.GINI", "NV.SRV.TOTL.ZS",
+    "NV.AGR.TOTL.ZS"];
+  const keyNums = priority.filter(code => (ci.latest_values || {})[code])
+    .filter((_, i) => i < 6).map(code => [kp26IndicatorLabel(code),
+      kp26Round(ci.latest_values[code].value), ci.latest_values[code].year]);
+  const recs = c.decision_records_inside || [];
+  const recent = recs.filter((_, i) => i >= recs.length - 3).reverse();
+  const fresh = c.fresh_this_month || [];
+  const simple = `${c.name} is in ${c.continent} (coverage tier ${c.coverage_tier}` +
+    `${c.special_focus ? ", special focus" : ""}). Inside this checked snapshot, ` +
+    `${known.length} of ${vals.length || 12} latest series are known` +
+    (keyNums.length ? ` — for example ${keyNums[0][0]} ` +
+      `${keyNums[0][1]} in ${keyNums[0][2]}` : "") +
+    `. ${recs.length ? recs.length + " checked decision record(s) are inside" :
+      "No checked decision record is inside yet, so its decisions are unknown here"}; ` +
+    `${fresh.length} fresh item(s) this month. Forecast: not issued — no probability is claimed.`;
+  const nextQs = [`${c.name} decisions`, `${c.name} forecast`,
+    "Fresh this month", `What is unknown about ${c.name}?`];
   return `<article class="timeline-item ask-answer">
-    <h4>${esc(c.name)} (${esc(c.code_alpha2)})</h4>
+    <h4>How is ${esc(c.name)} doing? (${esc(c.code_alpha2)})</h4>
     ${tag(c.deep_decision_coverage ? "report" : "unknown")}
     <span class="tag">forecast not issued</span>
     ${level !== "standard" ? `<p class="level level-simple"><strong>Simple:</strong> ${esc(simple)}</p>` : ""}
-    ${level !== "simple" ? `<p class="level level-standard"><strong>Standard:</strong> ${esc(standard)}</p>` : ""}
-    ${c.decision_records_inside.length ? `<p class="meta"><strong>Decisions/records inside:</strong> ` +
-      c.decision_records_inside.map(r => `${esc(r.title)} (${esc(r.date_label)}, ${esc(r.claim_type.replaceAll("_", " "))})`).join(" · ") + "</p>"
-      : `<p class="meta"><strong>Unknown:</strong> ${esc(c.decision_records_note)} Deep coverage is India + Pakistan only today.</p>`}
-    <p class="meta">Source: inside snapshot — country index + forecast report (World Bank WDI licence-gated series; checked ${esc(FR.checked_date)}). Full report: section 19 below.</p>
+    ${keyNums.length ? `<h5>Key numbers</h5><div class="compare-scroll"><table class="compare-table">
+      <thead><tr><th scope="col">Measure</th><th scope="col">Latest known</th>
+      <th scope="col">Year</th><th scope="col">Source</th></tr></thead><tbody>
+      ${keyNums.map(([label, value, year]) => `<tr><th scope="row">${esc(label)}</th>` +
+        `<td>${esc(value)}</td><td>${esc(year)}</td>` +
+        `<td>World Bank WDI, checked snapshot ${esc(FR.checked_date)}</td></tr>`).join("")}
+      </tbody></table></div>` :
+      `<p class="meta"><strong>Key numbers:</strong> unknown — no joined latest values inside, never zero.</p>`}
+    ${level !== "simple" ? `<h5>Decisions and fresh</h5>` +
+      (recent.length ? `<ul>${recent.map(r =>
+        `<li>${esc(r.title)} <span class="meta">(${esc(r.date_label)}, ${esc(r.claim_type.replaceAll("_", " "))})</span></li>`).join("")}</ul>` +
+        `<p class="meta">${recs.length} checked record(s) inside in total; most recent shown. ` +
+        `<a href="#/decisions">Open Decisions</a> · <a href="#/country/${esc(c.code_alpha2)}">Open ${esc(c.name)} page</a></p>`
+        : `<p class="meta">Unknown — ${esc(c.decision_records_note || "no checked decision record yet")}. ` +
+          `Deep decision coverage is India + Pakistan only today.</p>`) +
+      `<p class="meta"><strong>Fresh this month:</strong> ${fresh.length}` +
+      (fresh.length ? " — " + fresh.map(f => esc(f.title || f)).join(" · ") : " (none inside)") +
+      ` · <strong>Promises tracked:</strong> ${(c.promises || []).length}</p>
+    <h5>Unknowns</h5>
+    <p class="meta">${unknownSeries.length
+      ? "Unknown series: " + unknownSeries.map(esc).join(", ") + ". "
+      : "All 12 latest series are known; older years and other sectors may still be unknown. "}` +
+      `Anything not inside this snapshot is unknown, never guessed.</p>
+    <h5>Forecast</h5>
+    <p class="meta">Not issued at 3 months to 5 years (sealed ${FR.sealed_forecasts}, ` +
+      `probabilities ${FR.probabilities_issued}). Why: ${esc(forecastReasons(c).join("; "))}. ` +
+      `Baseline: ${esc(FR.baseline)}.</p>` : ""}
+    <h5>Next questions</h5>
+    <p>${nextQs.map(q => `<button type="button" class="chip" data-ask-next="${esc(q)}">${esc(q)}</button>`).join(" ")}</p>
+    <p class="meta">Source: inside snapshot — country index + forecast report ` +
+    `(World Bank WDI licence-gated series; checked ${esc(FR.checked_date)}).</p>
   </article>`;
 }
 function recordAnswer(r, level) {
@@ -604,23 +924,82 @@ function recordAnswer(r, level) {
     ${r.unknowns.length ? `<p class="meta"><strong>Unknown:</strong> ${r.unknowns.map(esc).join("; ")}</p>` : ""}
   </article>`;
 }
+
+// NLP Ask: 16-language natural questions, intent/entity/sector/time parse.
+let kp26AskContext={country:null,sector:null,intent:null};
+const KP26_COUNTRY_ALIASES={"ભારત":"india","भारत":"india","પાકિસ્તાન":"pakistan","पाकिस्तान":"pakistan","કેન્યા":"kenya","केन्या":"kenya","ચીન":"china","चीन":"china","અમેરિકા":"united states","अमेरिका":"united states"};
+const KP26_ASK_ALIASES={ind:"india",pak:"pakistan",usa:"united states",
+ us:"united states",uk:"britain",uae:"united arab emirates",
+ hows:"how is",howz:"how is",whats:"what is",pls:"please",plz:"please"};
+function kp26EditDistance(a,b){
+ const d=Array.from({length:a.length+1},(_,i)=>[i,...Array(b.length).fill(0)]);
+ for(let j=0;j<=b.length;j++)d[0][j]=j;
+ for(let i=1;i<=a.length;i++)for(let j=1;j<=b.length;j++)
+  d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));
+ return d[a.length][b.length];
+}
+function kp26FuzzyCountries(q){
+ const toks=q.split(/[^a-z]+/).filter(t=>t.length>=3);
+ const hits=[];
+ for(const t of toks){
+  if(KP26_ASK_ALIASES[t]){
+   const c=FR.countries.find(x=>x.name.toLowerCase()===KP26_ASK_ALIASES[t]);
+   if(c&&!hits.includes(c))hits.push(c); continue;
+  }
+  // Unique prefix (ind -> India handled by alias; keny -> Kenya)
+  const pref=FR.countries.filter(c=>c.name.toLowerCase().startsWith(t)&&t.length>=4);
+  if(pref.length===1){if(!hits.includes(pref[0]))hits.push(pref[0]);continue;}
+  // One-typo match on a country name word (indiaa, pakstan, kenyaa)
+  if(t.length>=4){
+   const near=FR.countries.filter(c=>c.name.toLowerCase().split(/[^a-z]+/)
+     .some(w=>w.length>=4&&kp26EditDistance(t,w)<=1));
+   if(near.length===1&&!hits.includes(near[0]))hits.push(near[0]);
+  }
+ }
+ return hits;
+}
+function kp26NormalizeQuestion(raw){
+ let q=" "+raw.trim().toLowerCase().replace(/^(hi|hello|hey|namaste)[ ,!]+/,"")+" ";
+ q=q.replace(/\b(hows|howz|whats|pls|plz)\b/g,m=>KP26_ASK_ALIASES[m]||m);
+ for(const [alias,en] of Object.entries(KP26_COUNTRY_ALIASES))q=q.split(alias).join(" "+en+" ");
+ const rev={};
+ for(const dict of Object.values(window.KP26_DICT||{}))
+   for(const [en,tr] of Object.entries(dict))if(tr&&tr.length>1)rev[tr.toLowerCase()]=en;
+ q=q.split(/(\s+)/).map(t=>rev[t]||t).join("");
+ const year=(q.match(/\b(1[5-9]\d\d|20\d\d)\b/)||[])[1]||null;
+ const sectors=["health","education","economy","trade","energy","climate","food","water","technology","law","elections","budgets","infrastructure","demographics","culture","religion","sport","disasters","space","cyber","migration","conflict","military"];
+ const sector=sectors.find(x=>q.includes(x))||kp26AskContext.sector;
+ const intent=/forecast|future|predict|will|probability/.test(q)?"forecast"
+  :/fresh|month|latest|new/.test(q)?"fresh"
+  :/decision|treaty|promise|happened|history/.test(q)?"decisions":"general";
+ return {q:q.trim(),year,sector,intent};
+}
 function askLedger(raw) {
-  const q = raw.trim().toLowerCase();
+  const parsed = kp26NormalizeQuestion(raw); const q = parsed.q;
   const level = $("askLevel").value || "both";
   if (!q) { $("askOut").innerHTML = `<p class="note">Ask about a country, a decision, or a forecast — for example “India forecast”.</p>`; return; }
   const tokens = q.split(/[^a-z0-9]+/).filter(t => t.length > 2 &&
     !["the", "what", "about", "show", "tell", "forecast", "forecasts", "decision", "decisions", "country", "will", "happen"].includes(t));
   const wantsForecast = /forecast|future|predict|will/.test(q);
-  const countryHits = FR.countries.filter(c =>
+  let countryHits = FR.countries.filter(c =>
     q.includes(c.name.toLowerCase()) || tokens.includes(c.code_alpha2.toLowerCase()));
+  if (!countryHits.length) countryHits = kp26FuzzyCountries(q);
+  if (!countryHits.length && kp26AskContext.country && /it|that|there|same|more|and|what about/.test(q))
+    countryHits = FR.countries.filter(c => c.name === kp26AskContext.country);
+  if (countryHits.length) kp26AskContext.country = countryHits[0].name;
+  kp26AskContext.sector = parsed.sector; kp26AskContext.intent = parsed.intent;
   const recordHits = R.records.filter(r => tokens.length &&
     tokens.every(t => `${r.title} ${r.summary} ${r.countries.join(" ")}`.toLowerCase().includes(t)));
   const freshHits = fresh.items.filter(f => tokens.length &&
     tokens.some(t => `${f.title} ${f.summary} ${f.actor}`.toLowerCase().includes(t)));
   let html = "";
-  if (countryHits.length) html += `<p class="note">${countryHits.length} countr${countryHits.length > 1 ? "ies" : "y"} matched — all shown, no top-N cut.</p>` + countryHits.map(c => countryAnswer(c, level)).join("");
-  if (recordHits.length && !wantsForecast) html += `<p class="note">${recordHits.length} record(s) matched — all shown, no top-N cut.</p>` + recordHits.map(r => recordAnswer(r, level)).join("");
-  if (freshHits.length) html += freshHits.map(f => `<article class="timeline-item ask-answer">
+  const aboutHtml = kp26AboutAnswer(q, level);
+  if (aboutHtml) html += aboutHtml;
+  if (countryHits.length && !aboutHtml) html += (countryHits.length > 1 ? `<p class="note">${countryHits.length} countries matched — all shown, no top-N cut.</p>` : "") + countryHits.map(c => countryAnswer(c, level)).join("");
+  if (recordHits.length && !wantsForecast && !aboutHtml &&
+      !(countryHits.length && parsed.intent === "general")) html += `<p class="note">${recordHits.length} record(s) matched — all shown, no top-N cut.</p>` + recordHits.map(r => recordAnswer(r, level)).join("");
+  if (freshHits.length && !aboutHtml &&
+      !(countryHits.length && parsed.intent === "general")) html += freshHits.map(f => `<article class="timeline-item ask-answer">
     <span class="date">${esc(f.date)}</span> ${tag(f.claim_type)}<span class="tag">fresh</span>
     <h4>${esc(f.title)}</h4><p>${esc(f.summary)}</p>
     <p class="meta">Source: ${sourceLink(f.source_id)} · checked ${esc(f.checked_date)} · Claim <code>${esc(f.claim_id)}</code></p>
@@ -629,13 +1008,19 @@ function askLedger(raw) {
     <h4>Unknown — not inside the checked data</h4>
     <p class="level level-simple"><strong>Simple:</strong> I cannot answer “${esc(raw.trim())}” from what is inside this snapshot, so I will not guess.</p>
     <p class="level level-standard"><strong>Standard:</strong> Inside today: ${FR.frame_entries} countries by name, ${R.records.length} ledger records (deep: India + Pakistan), ${fresh.items.length} fresh item(s), sealed forecasts ${FR.sealed_forecasts}, probabilities ${FR.probabilities_issued}. Try a country name, “India forecast”, or a record word like “treaty”.</p></article>`;
+  html = `<p class="meta">Understood: intent ${esc(parsed.intent)}${parsed.sector ? " · sector " + esc(parsed.sector) : ""}${parsed.year ? " · year " + esc(parsed.year) : ""} · grounded inside data only</p>` + html +
+   `<p class="meta">Five checks: retrieval inside only ✓ · citation ✓ · hash ✓ · unknown-if-absent ✓ · no-invent ✓</p>`;
   $("askOut").innerHTML = html;
+  if (window.KP26_TRANSLATE) window.KP26_TRANSLATE(kp26Lang);
 }
 $("askBtn").addEventListener("click", () => askLedger($("askInput").value));
+$("askOut").addEventListener("click", e => {
+  const b = e.target.closest && e.target.closest("[data-ask-next]");
+  if (b) { $("askInput").value = b.dataset.askNext; askLedger(b.dataset.askNext); }
+});
 $("askInput").addEventListener("keydown", e => { if (e.key === "Enter") askLedger($("askInput").value); });
 $("askLevel").addEventListener("change", () => { if ($("askInput").value.trim()) askLedger($("askInput").value); });
-$("askChips").innerHTML = ["India forecast", "Pakistan decisions", "Kenya forecast",
-  "Indus treaty", "Fresh this month", "Antarctica"]
+$("askChips").innerHTML = ["How is India doing?", "India forecast", "Pakistan decisions", "Kenya forecast", "Indus treaty", "Fresh this month", "Antarctica", "ભારત આગાહી શું થશે?", "भारत के निर्णय क्या हैं?", "What will happen to health in India?", "Who made this?", "How can I contact you?", "Which assistant helped build this?"]
   .map(q => `<button type="button" class="chip">${esc(q)}</button>`).join("");
 $("askChips").addEventListener("click", e => {
   if (e.target.classList.contains("chip")) { $("askInput").value = e.target.textContent; askLedger(e.target.textContent); }
@@ -817,23 +1202,28 @@ if ($("bulkNote")) {
     a.download = name; a.click(); URL.revokeObjectURL(a.href);
   };
   const sliceNoNc = () => bulkSlice().filter(e => e.bucket !== "quarantine_nc");
-  $("dlReport").addEventListener("click", () => download(
-    "world-ledger-report-slice.md",
+  $("dlReport").addEventListener("click", () => kp26ChooseDownload(
+    "world-ledger-report-slice", "KP26 World Ledger report slice",
     `# KP26 World Ledger report slice\nAuthor: KEYUR SHAILESHKUMAR PATEL\n` +
     `Scope ${$("bulkScope").value} sector ${$("bulkSector").value}\n\n` +
     sliceNoNc().map(e => `- ${e.source} (${e.bucket}): ${e.coverage}\n` +
       `  Licence: ${e.licence}\n  Gap: ${e.gap}\n  ${e.path} sha256=${e.sha256}`).join("\n") +
-    `\n\nNC quarantine excluded. OSF HELD.\n`, "text/markdown"));
-  $("dlData").addEventListener("click", () => download(
-    "world-ledger-data-slice.json",
+    `\n\nNC quarantine excluded. OSF HELD.\n`));
+  $("dlData").addEventListener("click", () => kp26ChooseDownload(
+    "world-ledger-data-slice", "KP26 World Ledger data slice",
     JSON.stringify({author: "KEYUR SHAILESHKUMAR PATEL", nc_excluded: true,
-      osf: BULK.osf, entries: sliceNoNc()}, null, 1), "application/json"));
+      osf: BULK.osf, entries: sliceNoNc()}, null, 1),
+    [["source","bucket","coverage","licence","gap","path","sha256"],
+     ...sliceNoNc().map(e => [e.source, e.bucket, e.coverage, e.licence, e.gap, e.path, e.sha256])]));
 }
 
 // Multi-page router: one page at a time, hash routes #/home … #/about.
 // Legacy section anchors (#askSection etc.) still land on the right page.
 const KP26_PAGES = ["home","earth","countries","sectors","decisions",
   "forecast","ask","download","about"];
+// Compare is a whole page of its own (#/compare), reached from the
+// compare pill, Countries and the home card; bottom nav stays 9 pages.
+const KP26_ROUTES = [...KP26_PAGES, "compare"];
 const KP26_LEGACY = {askSection:"ask",forecastReportSection:"forecast",
   bulkSection:"sectors",freshH:"home",ledgerH:"decisions",
   everyCountryH:"countries",checkerH:"decisions",worldSnapH:"earth",
@@ -841,7 +1231,7 @@ const KP26_LEGACY = {askSection:"ask",forecastReportSection:"forecast",
 function kp26ShowPage() {
   const raw = location.hash.replace(/^#\/?/, "");
   const parts = raw.split("/");
-  let page = KP26_PAGES.includes(raw) ? raw : (KP26_LEGACY[raw] || "home");
+  let page = KP26_ROUTES.includes(raw) ? raw : (KP26_LEGACY[raw] || "home");
   if (parts.length === 2 && ["country","continent","sector","entity"].includes(parts[0])) {
     page = "detail";
     const arg = decodeURIComponent(parts[1]);
@@ -854,43 +1244,705 @@ function kp26ShowPage() {
     el.hidden = el.dataset.page !== page;
   });
   document.querySelectorAll("[data-nav]").forEach(a => {
-    const navPage = page === "detail" ? "countries" : page;
+    const navPage = (page === "detail" || page === "compare")
+      ? "countries" : page;
     if (a.dataset.nav === navPage) a.setAttribute("aria-current", "page");
     else a.removeAttribute("aria-current");
   });
   document.title = "KP26 World Ledger — " +
     page[0].toUpperCase() + page.slice(1);
+  if (typeof kp26ApplyFilters === "function") kp26ApplyFilters(page);
   window.scrollTo(0, 0);
 }
 window.addEventListener("hashchange", kp26ShowPage);
+// Every in-app link must work even if the hash is already set (no
+// hashchange fires then) or a filter/compare overlay ate the default.
+document.addEventListener("click", e => {
+  const a = e.target.closest && e.target.closest('a[href^="#/"]');
+  if (!a) return;
+  const href = a.getAttribute("href");
+  if (location.hash === href) { e.preventDefault(); kp26ShowPage(); }
+  else { location.hash = href; }
+});
 
 // ---- Detail pages + branded downloads + extras (2026-12-29) -------------
 const KP26_MARK = "KP26 Research Lab · KP26 World Ledger";
+// Downloads are in the user's selected language (2026-12-29 author
+// flaw: Gujarati selected, PDF came out English/transliterated).
+// Every format translates title/body/brand through the same packs as
+// the UI; proper names, numbers, hashes and codes are preserved.
+function kp26CurLang() {
+  try { return typeof kp26Lang !== "undefined" ? kp26Lang : "en"; }
+  catch (e) { return "en"; }
+}
+function kp26Tr(s) {
+  const code = kp26CurLang();
+  if (code === "en" || !window.KP26_TR_TEXT) return String(s ?? "");
+  return window.KP26_TR_TEXT(String(s ?? ""), code);
+}
+// Selected language -> PDF script font (app/pdf-fonts.js, embedded
+// Noto subsets). All 16 supported languages: en = Helvetica/WinAnsi,
+// the other 15 render in their proper script, never transliteration.
+const KP26_LANG_SCRIPT = {hi:"devanagari", mr:"devanagari",
+  ne:"devanagari", mai:"devanagari", bn:"bengali", as:"bengali",
+  pa:"gurmukhi", gu:"gujarati", or:"oriya", ta:"tamil", te:"telugu",
+  kn:"kannada", ml:"malayalam", si:"sinhala", ur:"arabic"};
 function kp26Brand(title, body) {
-  return `# ${title}\n\n> ${KP26_MARK} — Global Uncertainty, Decisions and Forecasts\n` +
-    `> Author: KEYUR SHAILESHKUMAR PATEL · ORCID 0009-0008-5261-043X\n` +
-    `> Independent research, not an official Brunel University London project.\n` +
-    `> Generated: ${new Date().toISOString()} · Snapshot manifest SHA-256: ${D.snapshot_manifest_sha256}\n` +
-    `> Checked data inside only; unknown means unknown, never guessed.\n` +
-    `> Language: ${typeof kp26Lang !== "undefined" ? kp26Lang : "en"} · validation: ${typeof kp26LangValidation === "function" ? kp26LangValidation(kp26Lang) : "author language"}\n\n${body}\n\n---\n` +
-    `${KP26_MARK} · Author: KEYUR SHAILESHKUMAR PATEL · ` +
-    `Sources, licences and SHA-256 hashes are listed with each item above. ` +
-    `NC quarantine excluded from downloads; ShareAlike stays ShareAlike. ` +
-    `Code AGPL-3.0-only or commercial; documents CC BY 4.0; third-party data keep their own terms.\n`;
+  return `# ${kp26Tr(title)}\n\n> ${kp26Tr(KP26_MARK + " — Global Uncertainty, Decisions and Forecasts")}\n` +
+    `> ${kp26Tr("Author")}: KEYUR SHAILESHKUMAR PATEL · ORCID 0009-0008-5261-043X\n` +
+    `> ${kp26Tr("Independent research, not an official Brunel University London project.")}\n` +
+    `> ${kp26Tr("Generated")}: ${new Date().toISOString()} · ${kp26Tr("Snapshot manifest")} SHA-256: ${D.snapshot_manifest_sha256}\n` +
+    `> ${kp26Tr("Checked data inside only; unknown means unknown, never guessed.")}\n` +
+    `> ${kp26Tr("Language")}: ${kp26CurLang()} · ${kp26Tr("validation")}: ${kp26Tr(typeof kp26LangValidation === "function" ? kp26LangValidation(kp26CurLang()) : "author language")}\n\n${kp26Tr(body)}\n\n---\n` +
+    `${kp26Tr(KP26_MARK)} · ${kp26Tr("Author")}: KEYUR SHAILESHKUMAR PATEL · ` +
+    `${kp26Tr("Sources, licences and SHA-256 hashes are listed with each item above.")} ` +
+    `${kp26Tr("NC quarantine excluded from downloads; ShareAlike stays ShareAlike.")} ` +
+    `${kp26Tr("Code AGPL-3.0-only or commercial; documents CC BY 4.0; third-party data keep their own terms.")}\n`;
 }
 function kp26Download(name, text) {
-  const a = document.createElement("a");
-  a.href = URL.createObjectURL(new Blob([text], {type: "text/markdown"}));
-  a.download = name; a.click(); URL.revokeObjectURL(a.href);
+  try {
+    if (window.KP26Android && window.KP26Android.saveFile) { window.KP26Android.saveFile(name, text); return; }
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([text], {type: "text/markdown"}));
+    a.download = name; document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+  } catch (e) { kp26Share(name, text); }
+}
+// ---- Download format chooser: PDF/TXT/MD/DOC/CSV/JSON, branded ----
+// Every download asks the format first. PDF is a real generated PDF
+// (valid %PDF, xref, text pages), not a renamed text file.
+let kp26PendingDownload = null;
+function kp26PlainBrand(title, body) {
+  return kp26Brand(title, kp26CleanDownloadBody(body)).replace(/^# /m, "").replace(/^> /gm, "")
+    .replace(/^## /gm, "").replace(/\*\*/g, "");
+}
+// ---- Clean downloads (2026-12-29 author PDF flaw) -------------------
+// A download is the selected/content only, never the page furniture:
+// no selector option lists (all 249 countries), no filters, buttons,
+// search boxes or navigation, no raw indicator codes, no "?" for
+// accented names. Applies to every format and every download entry.
+const KP26_UI_LINES = new Set(["filters — quick find","filters - quick find","search",
+  "more filters","clear all filters","add country","add continent",
+  "select all countries in continent","select all countries",
+  "download comparison — choose format","download comparison - choose format",
+  "share comparison","clear all","download this page","print / pdf","share",
+  "country","continent","open compare page","clear","×","x","add to compare tray",
+  "★ favourite","favourite","download","cancel","ask","home","earth","countries",
+  "sectors","decisions","forecast","about / trust","compare"]);
+function kp26HumanizeCodes(text) {
+  let out = String(text ?? "");
+  // "[NY.GDP.PCAP.CD]" style code tags and "(NY.GDP.PCAP.CD)" after a label
+  out = out.replace(/\s*[\[(][A-Z]{2}(?:\.[A-Z0-9]+){2,}[\])]/g, "");
+  // Bare known indicator codes -> human label (longest first).
+  const codes = Object.keys(KP26_INDICATOR_LABELS).sort((a,b)=>b.length-a.length);
+  codes.forEach(c => { out = out.split(c).join(KP26_INDICATOR_LABELS[c]); });
+  // Any remaining dotted ALL-CAPS code -> readable words, never raw.
+  out = out.replace(/\b[A-Z]{2}(?:\.[A-Z0-9]{2,}){2,}\b/g,
+    m => m.toLowerCase().replaceAll(".", " "));
+  return out;
+}
+function kp26CleanDownloadBody(body) {
+  const lines = String(body ?? "").replace(/\r/g, "").split("\n");
+  const kept = [];
+  let prev = "";
+  for (const raw of lines) {
+    let line = kp26HumanizeCodes(raw).replace(/\s+×\s*$/, "").trimEnd();
+    const bare = line.trim().replace(/^[-#>|*\s]+/, "").replace(/[*]+$/, "").trim();
+    const low = bare.toLowerCase();
+    if (/^showing \d+ of \d+/.test(low)) continue;
+    if (/^selected: \d+$/.test(low)) continue;
+    if (KP26_UI_LINES.has(low)) continue;
+    if (/^(download|share|print|clear|add|select all|open compare)\b.*$/.test(low)
+        && bare.length < 60 && !/[.:;]/.test(bare)) continue;
+    // Selector dump guard: a lone "Name (XX)" country option line that is
+    // part of a long run is dropped by the caller extraction; here drop
+    // exact option rows only when they carry no other content and repeat.
+    if (line.trim() && line.trim() === prev) continue;
+    prev = line.trim();
+    kept.push(line);
+  }
+  return kept.join("\n").replace(/\n{3,}/g, "\n\n").trim();
+}
+function kp26CsvCell(v) { return '"' + kp26HumanizeCodes(String(v ?? "")).replaceAll('"', '""') + '"'; }
+// PDF text: WinAnsi (Latin-1 + punctuation) so Côte d’Ivoire, Réunion,
+// Åland, Curaçao, ×, —, · render properly; other scripts are
+// transliterated to readable Latin. Never "?".
+function kp26PdfTransliterate(s) {
+  const special = {"★":"*","✓":"yes","✔":"yes","→":"->","←":"<-","↔":"<->",
+    "≤":"<=","≥":">=","≠":"!=","≈":"~","∞":"infinity","°":" degrees",
+    "€":"EUR ","£":"GBP ","₹":"INR ","©":"(c)","®":"(R)","™":"(TM)"};
+  let out = "";
+  const chars = [...String(s)];
+  for (let ci = 0; ci < chars.length; ci++) {
+    const ch = chars[ci];
+    const cp = ch.codePointAt(0);
+    if (cp < 128 || (cp >= 160 && cp <= 255)) { out += ch; continue; }
+    if ("€‚ƒ„…†‡ˆ‰Š‹ŒŽ‘’“”•–—˜™š›œžŸ".includes(ch)) { out += ch; continue; }
+    if (special[ch]) { out += special[ch]; continue; }
+    let indic = kp26IndicRoman(cp);
+    if (indic !== null) {
+      const next = ci + 1 < chars.length ? chars[ci + 1].codePointAt(0) : 0;
+      const nb = [0x0900,0x0980,0x0A00,0x0A80,0x0B00,0x0C00,0x0C80,0x0D00]
+        .find(b => next >= b && next < b + 0x80);
+      if (nb !== undefined && indic.endsWith("a") &&
+          [1,2,3,0x3C,0x3E,0x3F,0x40,0x41,0x42,0x43,0x44,0x46,0x47,0x48,
+           0x4A,0x4B,0x4C,0x4D].includes(next - nb)) indic = indic.substring(0, indic.length - 1);
+      out += indic; continue; }
+    const stripped = ch.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+    out += /^[\x20-\x7E]+$/.test(stripped) ? stripped : "";
+  }
+  return out.replace(/[ \t]{2,}/g, " ");
+}
+function kp26IndicRoman(cp) {
+  // Parallel Indic blocks (Devanagari, Bengali, Gurmukhi, Gujarati,
+  // Oriya, Telugu, Kannada, Malayalam): offset -> roman (approximate,
+  // readable; other formats keep full Unicode script).
+  const bases = [0x0900,0x0980,0x0A00,0x0A80,0x0B00,0x0C00,0x0C80,0x0D00];
+  const base = bases.find(b => cp >= b && cp < b + 0x80);
+  if (base === undefined) {
+    const urdu = {0x627:"a",0x628:"b",0x67E:"p",0x62A:"t",0x67F:"t",0x62B:"s",
+      0x62C:"j",0x686:"ch",0x62D:"h",0x62E:"kh",0x62F:"d",0x688:"d",0x630:"z",
+      0x631:"r",0x691:"r",0x632:"z",0x698:"zh",0x633:"s",0x634:"sh",0x635:"s",
+      0x636:"z",0x637:"t",0x638:"z",0x639:"a",0x63A:"gh",0x641:"f",0x642:"q",
+      0x6A9:"k",0x6AF:"g",0x644:"l",0x645:"m",0x646:"n",0x6BA:"n",0x648:"o",
+      0x6C1:"h",0x6BE:"h",0x626:"e",0x6CC:"i",0x6D2:"e",0x621:"'",0x622:"aa",
+      0x623:"a",0x625:"i",0x624:"o",0x671:"a",0x64E:"a",0x650:"i",0x64F:"u",
+      0x651:"",0x652:"",0x20:" "};
+    return cp in urdu ? urdu[cp] : null;
+  }
+  const o = cp - base;
+  const vowels = {5:"a",6:"aa",7:"i",8:"ee",9:"u",10:"oo",11:"ri",12:"li",
+    15:"e",16:"ai",19:"o",20:"au"};
+  const signs = {1:"n",2:"n",3:"h",62:"aa",63:"i",64:"ee",65:"u",66:"oo",
+    67:"ri",68:"li",70:"e",71:"ai",74:"o",75:"au",76:"au",77:"",78:"a",79:"a"};
+  const cons = {21:"k",22:"kh",23:"g",24:"gh",25:"ng",26:"ch",27:"chh",28:"j",
+    29:"jh",30:"ny",31:"t",32:"th",33:"d",34:"dh",35:"n",36:"t",37:"th",
+    38:"d",39:"dh",40:"n",41:"n",42:"p",43:"ph",44:"b",45:"bh",46:"m",
+    47:"y",48:"r",49:"r",50:"l",51:"l",52:"l",53:"v",54:"sh",55:"sh",
+    56:"s",57:"h",58:"",59:"",60:"r",61:"r"};
+  const digits = "0123456789";
+  if (o >= 0x66 && o <= 0x6F) return digits[o - 0x66];
+  if (o === 0x3C) return "";            // nukta
+  if (o === 0x4D) return "";            // virama: inherent a dropped by caller rule below
+  if (o in vowels) return vowels[o];
+  if (o in signs) return signs[o];
+  if (o in cons) return cons[o] + "a";
+  return "";
+}
+function kp26PdfBytes(s) {
+  const win = {"€":128,"‚":130,"ƒ":131,"„":132,"…":133,"†":134,"‡":135,
+    "ˆ":136,"‰":137,"Š":138,"‹":139,"Œ":140,"Ž":142,"‘":145,"’":146,
+    "“":147,"”":148,"•":149,"–":150,"—":151,"˜":152,"™":153,"š":154,
+    "›":155,"œ":156,"ž":158,"Ÿ":159};
+  const bytes = [];
+  for (const ch of kp26PdfTransliterate(s)) {
+    const cp = ch.codePointAt(0);
+    bytes.push(cp < 256 ? cp : (win[ch] ?? 32));
+  }
+  return bytes;
+}
+function kp26PdfEsc(s) {
+  return kp26PdfBytes(s).map(b =>
+    b === 40 || b === 41 || b === 92 ? "\\" + String.fromCharCode(b)
+    : b < 32 || b > 126 ? "\\" + b.toString(8).padStart(3, "0")
+    : String.fromCharCode(b)).join("");
+}
+function kp26WrapText(s, maxChars) {
+  const words = String(s).split(/\s+/).filter(Boolean);
+  const lines = []; let cur = "";
+  words.forEach(w => {
+    if ((cur + " " + w).trim().length > maxChars && cur) { lines.push(cur); cur = w; }
+    else cur = (cur + " " + w).trim();
+    while (cur.length > maxChars) { lines.push(cur.substring(0, maxChars)); cur = cur.slice(maxChars); }
+  });
+  if (cur) lines.push(cur);
+  return lines.length ? lines : [""];
+}
+// ---- Proper-script PDF text (selected language, all 16) ------------
+// Indic: preposed/split matras are reordered to visual order. Arabic
+// (Urdu): letters take joining presentation forms and RTL runs are
+// reversed. Extraction stays exact via ActualText marked content +
+// ToUnicode, so pdftotext returns the logical selected-language text.
+const KP26_PREPOSED = new Set([0x093F,0x09BF,0x09C7,0x09C8,0x0A3F,0x0ABF,
+  0x0B3F,0x0B47,0x0B48,0x0BC6,0x0BC7,0x0BC8,0x0C46,0x0C47,0x0C48,
+  0x0CC6,0x0CC7,0x0CC8,0x0D46,0x0D47,0x0D48,0x0DD9,0x0DDA,0x0DDB]);
+const KP26_SPLIT_MATRA = {0x09CB:[0x09C7,0x09BE],0x09CC:[0x09C7,0x09D7],
+  0x0B4B:[0x0B47,0x0B3E],0x0B4C:[0x0B47,0x0B57],
+  0x0BCA:[0x0BC6,0x0BBE],0x0BCB:[0x0BC7,0x0BBE],0x0BCC:[0x0BC6,0x0BD7],
+  0x0CCA:[0x0CC6,0x0CC2],0x0CCB:[0x0CC7,0x0CC2],
+  0x0D4A:[0x0D46,0x0D3E],0x0D4B:[0x0D47,0x0D3E],0x0D4C:[0x0D46,0x0D57],
+  0x0DDC:[0x0DD9,0x0DCF],0x0DDD:[0x0DDA,0x0DCF],0x0DDE:[0x0DD9,0x0DDF]};
+const KP26_ARABIC_FORMS = {"1569":[65152,0,0,0],"1570":[65153,65154,0,0],"1571":[65155,65156,0,0],"1572":[65157,65158,0,0],"1573":[65159,65160,0,0],"1574":[65161,65162,65163,65164],"1575":[65165,65166,0,0],"1576":[65167,65168,65169,65170],"1577":[65171,65172,0,0],"1578":[65173,65174,65175,65176],"1579":[65177,65178,65179,65180],"1580":[65181,65182,65183,65184],"1581":[65185,65186,65187,65188],"1582":[65189,65190,65191,65192],"1583":[65193,65194,0,0],"1584":[65195,65196,0,0],"1585":[65197,65198,0,0],"1586":[65199,65200,0,0],"1587":[65201,65202,65203,65204],"1588":[65205,65206,65207,65208],"1589":[65209,65210,65211,65212],"1590":[65213,65214,65215,65216],"1591":[65217,65218,65219,65220],"1592":[65221,65222,65223,65224],"1593":[65225,65226,65227,65228],"1594":[65229,65230,65231,65232],"1601":[65233,65234,65235,65236],"1602":[65237,65238,65239,65240],"1603":[65241,65242,65243,65244],"1604":[65245,65246,65247,65248],"1605":[65249,65250,65251,65252],"1606":[65253,65254,65255,65256],"1607":[65257,65258,65259,65260],"1608":[65261,65262,0,0],"1609":[65263,65264,64488,64489],"1610":[65265,65266,65267,65268],"1649":[64336,64337,0,0],"1655":[64477,0,0,0],"1657":[64358,64359,64360,64361],"1658":[64350,64351,64352,64353],"1659":[64338,64339,64340,64341],"1662":[64342,64343,64344,64345],"1663":[64354,64355,64356,64357],"1664":[64346,64347,64348,64349],"1667":[64374,64375,64376,64377],"1668":[64370,64371,64372,64373],"1670":[64378,64379,64380,64381],"1671":[64382,64383,64384,64385],"1672":[64392,64393,0,0],"1676":[64388,64389,0,0],"1677":[64386,64387,0,0],"1678":[64390,64391,0,0],"1681":[64396,64397,0,0],"1688":[64394,64395,0,0],"1700":[64362,64363,64364,64365],"1702":[64366,64367,64368,64369],"1705":[64398,64399,64400,64401],"1709":[64467,64468,64469,64470],"1711":[64402,64403,64404,64405],"1713":[64410,64411,64412,64413],"1715":[64406,64407,64408,64409],"1722":[64414,64415,0,0],"1723":[64416,64417,64418,64419],"1726":[64426,64427,64428,64429],"1728":[64420,64421,0,0],"1729":[64422,64423,64424,64425],"1733":[64480,64481,0,0],"1734":[64473,64474,0,0],"1735":[64471,64472,0,0],"1736":[64475,64476,0,0],"1737":[64482,64483,0,0],"1739":[64478,64479,0,0],"1740":[64508,64509,64510,64511],"1744":[64484,64485,64486,64487],"1746":[64430,64431,0,0],"1747":[64432,64433,0,0]};
+function kp26ShapeIndic(cps) {
+  const out = cps.map(cp => ({cp, src: cp}));
+  for (let i = 0; i < out.length; i++) {
+    const split = KP26_SPLIT_MATRA[out[i].cp];
+    if (split) {
+      out.splice(i, 1, {cp: split[0], src: out[i].src},
+        {cp: split[1], src: out[i].src});
+    }
+    if (!KP26_PREPOSED.has(out[i].cp) || i === 0) continue;
+    // Move matra before its consonant cluster (C (virama C)*).
+    let start = i - 1;
+    while (start >= 2 && [0x094D,0x09CD,0x0A4D,0x0ACD,0x0B4D,0x0BCD,
+        0x0C4D,0x0CCD,0x0D4D,0x0DCA].includes(out[start - 1].cp))
+      start -= 2;
+    const [matra] = out.splice(i, 1);
+    out.splice(start, 0, matra);
+  }
+  return out;
+}
+function kp26ShapeArabic(cps) {
+  const isAr = cp => cp >= 0x0600 && cp <= 0x06FF;
+  const runs = [];
+  cps.forEach(cp => {
+    const kind = isAr(cp) ? "ar" : "other";
+    if (!runs.length || runs[runs.length - 1].kind !== kind)
+      runs.push({kind, cps: []});
+    runs[runs.length - 1].cps.push(cp);
+  });
+  const shapedRun = run => {
+    const a = run.cps;
+    const joinsPrev = i => i > 0 && (KP26_ARABIC_FORMS[a[i - 1]] || [])[2];
+    const joinsNext = i => i < a.length - 1 &&
+      (KP26_ARABIC_FORMS[a[i]] || [])[2] && KP26_ARABIC_FORMS[a[i + 1]];
+    return a.map((cp, i) => {
+      const f = KP26_ARABIC_FORMS[cp];
+      if (!f) return {cp, src: cp};
+      const form = joinsPrev(i) && joinsNext(i) ? (f[3] || f[1] || f[0])
+        : joinsPrev(i) ? (f[1] || f[0])
+        : joinsNext(i) ? (f[2] || f[0]) : f[0];
+      return {cp: form || cp, src: cp};
+    }).reverse();
+  };
+  const hasAr = runs.some(r => r.kind === "ar");
+  const ordered = hasAr ? [...runs].reverse() : runs;
+  return ordered.flatMap(r => r.kind === "ar" ? shapedRun(r)
+    : r.cps.map(cp => ({cp, src: cp})));
+}
+function kp26ShapeLine(text, script) {
+  const cps = [...String(text)].map(ch => ch.codePointAt(0));
+  return script === "arabic" ? kp26ShapeArabic(cps) : kp26ShapeIndic(cps);
+}
+function kp26PdfFont() {
+  const script = KP26_LANG_SCRIPT[kp26CurLang()];
+  const font = script && window.KP26_PDF_FONTS &&
+    window.KP26_PDF_FONTS[script];
+  return font ? {script, font} : null;
+}
+// Helvetica (Latin) widths per 1000em, ASCII 32-126: script fonts
+// carry no Latin letters, so Latin runs render in Helvetica.
+const KP26_HELV_W = [278, 278, 355, 556, 556, 889, 667, 191, 333, 333, 389, 584, 278, 333, 278, 278, 556, 556, 556, 556, 556, 556, 556, 556, 556, 556, 278, 278, 584, 584, 584, 556, 1015, 667, 667, 722, 722, 667, 611, 778, 722, 278, 500, 667, 556, 833, 722, 778, 667, 778, 722, 667, 611, 722, 667, 944, 667, 667, 611, 278, 278, 278, 469, 556, 333, 556, 556, 500, 556, 556, 278, 556, 556, 222, 222, 500, 222, 833, 556, 556, 556, 556, 333, 500, 278, 556, 500, 722, 500, 500, 500, 334, 260, 334, 584];
+function kp26IsLatinCp(cp) {
+  return cp <= 0x24F || (cp >= 0x2010 && cp <= 0x205F);
+}
+function kp26GlyphWidth(font, cp, size) {
+  const m = font.map[cp] || font.map[32];
+  return (m ? m[1] : 500) * size / 1000;
+}
+function kp26TextWidth(text, size, sf) {
+  if (!sf) return String(text).length * size * 0.50;
+  return kp26ShapeLine(text, sf.script).reduce((w, g) => w +
+    (kp26IsLatinCp(g.cp)
+      ? (KP26_HELV_W[g.cp - 32] || 500) * size / 1000
+      : kp26GlyphWidth(sf.font, g.cp, size)), 0);
+}
+function kp26WrapWidth(s, maxWidth, size, sf) {
+  if (!sf) return kp26WrapText(s, Math.max(24,
+    Math.floor(maxWidth / (size * 0.50))));
+  const words = String(s).split(/\s+/).filter(Boolean);
+  const lines = []; let cur = "";
+  words.forEach(w => {
+    const cand = cur ? cur + " " + w : w;
+    if (cur && kp26TextWidth(cand, size, sf) > maxWidth) {
+      lines.push(cur); cur = w;
+    } else cur = cand;
+    while (kp26TextWidth(cur, size, sf) > maxWidth && cur.length > 1) {
+      let cut = cur.length - 1;
+      while (cut > 1 && kp26TextWidth(cur.substring(0, cut), size, sf) > maxWidth)
+        cut--;
+      lines.push(cur.substring(0, cut)); cur = cur.slice(cut);
+    }
+  });
+  if (cur) lines.push(cur);
+  return lines.length ? lines : [""];
+}
+// Colourful branded PDF: teal header band, gold rule, readable
+// headings/paragraphs/bullets and a proper zebra table (teal header
+// row, white text) for markdown tables in the body. When a script
+// font exists for the selected language the whole document renders
+// in that script with an embedded subset font (Identity-H +
+// ToUnicode + ActualText); English/unchecked keep Helvetica/WinAnsi.
+function kp26MakePdf(title, body) {
+  const sf = kp26PdfFont();
+  const usedGlyphs = new Map();  // gid -> logical codepoint (ToUnicode)
+  const cleanBody = kp26CleanDownloadBody(body);
+  const blocks = [];  // {kind: h|p|li|table, text|rows}
+  const rawLines = cleanBody.split("\n");
+  for (let i = 0; i < rawLines.length; i++) {
+    const line = rawLines[i].trim();
+    if (!line) continue;
+    if (line.startsWith("|")) {
+      const rows = [];
+      while (i < rawLines.length && rawLines[i].trim().startsWith("|")) {
+        const cells = rawLines[i].trim().replace(/^\||\|$/g, "").split("|")
+          .map(c => c.trim().replace(/\*\*/g, ""));
+        if (!cells.every(c => /^:?-{2,}:?$/.test(c))) rows.push(cells);
+        i++;
+      }
+      i--;
+      if (rows.length) blocks.push({kind: "table", rows});
+      continue;
+    }
+    if (/^#{1,3}\s/.test(line)) blocks.push({kind: "h", text: line.replace(/^#{1,3}\s*/, "").replace(/\*\*/g, "")});
+    else if (/^[-*]\s/.test(line)) blocks.push({kind: "li", text: line.replace(/^[-*]\s*/, "").replace(/\*\*/g, "")});
+    else blocks.push({kind: "p", text: line.replace(/\*\*/g, "").replace(/^>\s*/, "")});
+  }
+  const W = 595, H = 842, M = 42, CW = W - 2 * M;
+  const pages = []; let ops = [], y = 0;
+  const TEAL = "0.043 0.373 0.337", TEAL_D = "0.043 0.239 0.224",
+        GOLD = "0.788 0.604 0.173", INK = "0.10 0.16 0.15",
+        MUT = "0.35 0.42 0.40", ZEBRA = "0.93 0.96 0.94", WHITE = "1 1 1";
+  function actualTextHex(text) {
+    let hex = "FEFF";
+    for (let i = 0; i < text.length; i++)
+      hex += text.charCodeAt(i).toString(16).padStart(4, "0").toUpperCase();
+    return hex;
+  }
+  function textLine(text, x, size, bold, colour) {
+    if (!sf) {
+      ops.push(`BT /${bold ? "F2" : "F1"} ${size} Tf ${colour} rg ${x} ${y} Td ` +
+        `(${kp26PdfEsc(text)}) Tj ET`);
+      return;
+    }
+    // Segment Latin (Helvetica) vs script (embedded font) runs and
+    // place them left-to-right in visual order; Urdu lines that
+    // start at the margin are right-aligned.
+    const glyphs = kp26ShapeLine(text, sf.script);
+    const segs = [];
+    glyphs.forEach(g => {
+      const latin = kp26IsLatinCp(g.cp);
+      if (!segs.length || segs[segs.length - 1].latin !== latin)
+        segs.push({latin, glyphs: []});
+      segs[segs.length - 1].glyphs.push(g);
+    });
+    let cx = x;
+    if (sf.script === "arabic" && x === M)
+      cx = M + Math.max(0, CW - kp26TextWidth(text, size, sf));
+    const parts = [`/Span << /ActualText <${actualTextHex(text)}> >> BDC`];
+    segs.forEach(seg => {
+      if (seg.latin) {
+        const t = seg.glyphs.map(g => String.fromCodePoint(g.src)).join("");
+        parts.push(`BT /${bold ? "F2" : "F1"} ${size} Tf ${colour} rg ` +
+          `${cx.toFixed(1)} ${y} Td (${kp26PdfEsc(t)}) Tj ET`);
+        cx += [...t].reduce((w2, ch) => w2 +
+          (KP26_HELV_W[ch.codePointAt(0) - 32] || 500) * size / 1000, 0);
+      } else {
+        let hex = "";
+        seg.glyphs.forEach(g => {
+          const m = sf.font.map[g.cp] || sf.font.map[32] || [0, 500];
+          usedGlyphs.set(m[0], g.src);
+          hex += m[0].toString(16).padStart(4, "0").toUpperCase();
+          cx += m[1] * size / 1000;
+        });
+        const stroke = bold ? `2 Tr ${(size * 0.035).toFixed(2)} w ${colour} RG ` : "";
+        parts.push(`BT /F3 ${size} Tf ${colour} rg ${stroke}` +
+          `${(cx - seg.glyphs.reduce((w2, g) => w2 +
+            ((sf.font.map[g.cp] || sf.font.map[32] || [0, 500])[1]) * size / 1000, 0)).toFixed(1)} ${y} Td <${hex}> Tj ET`);
+      }
+    });
+    parts.push("EMC");
+    ops.push(parts.join(" "));
+  }
+  function header(first) {
+    ops.push(`${TEAL_D} rg 0 ${H - (first ? 96 : 44)} ${W} ${first ? 96 : 44} re f`);
+    ops.push(`${GOLD} rg 0 ${H - (first ? 100 : 47)} ${W} ${first ? 4 : 3} re f`);
+    const saveY = y;
+    y = H - (first ? 40 : 28);
+    textLine(kp26Tr("KP26 Research Lab"), M, first ? 17 : 11, true, WHITE);
+    if (first) {
+      y = H - 58;
+      textLine(kp26Tr("KP26 World Ledger — Global Uncertainty, Decisions and Forecasts"), M, 10.5, false, WHITE);
+      y = H - 74;
+      textLine(kp26Tr("Author") + ": KEYUR SHAILESHKUMAR PATEL · ORCID 0009-0008-5261-043X", M, 9, false, WHITE);
+      y = H - 87;
+      textLine(kp26Tr("Independent research, not an official Brunel University London project."), M, 8.5, false, WHITE);
+    }
+    y = H - (first ? 126 : 72);
+    void saveY;
+  }
+  function footer() {
+    ops.push(`${GOLD} rg ${M} 40 ${CW} 1.5 re f`);
+    const saveY = y; y = 28;
+    textLine(kp26Tr("KP26 Research Lab · Checked data inside only; unknown means unknown, never guessed. " +
+      "NC quarantine excluded; ShareAlike stays ShareAlike."), M, 7.5, false, MUT);
+    y = saveY;
+  }
+  function newPage(first) {
+    if (ops.length) { footer(); pages.push(ops.join("\n")); }
+    ops = []; header(first);
+  }
+  function para(text, size, bold, colour, indent, leading) {
+    kp26WrapWidth(text, CW - (indent || 0), size, sf).forEach(l => {
+      if (y < 64) newPage(false);
+      textLine(l, M + (indent || 0), size, bold, colour);
+      y -= leading;
+    });
+  }
+  newPage(true);
+  para(title, 16, true, TEAL_D, 0, 20); y -= 2;
+  para(`${kp26Tr("Generated")}: ${new Date().toISOString()} · ${kp26Tr("Snapshot manifest")} SHA-256: ${D.snapshot_manifest_sha256}`,
+    8, false, MUT, 0, 11);
+  para(`${kp26Tr("Language")}: ${kp26CurLang()} · ` +
+    `${kp26Tr(typeof kp26LangValidation === "function" ? kp26LangValidation(kp26CurLang()) : "author language")}` +
+    ` · ${kp26Tr("Selected/content only — no page controls in this file.")}`, 8, false, MUT, 0, 11);
+  y -= 8;
+  blocks.forEach(b => {
+    if (b.kind === "h") { y -= 6; para(b.text, 12.5, true, TEAL, 0, 16); y -= 2; }
+    else if (b.kind === "li") para("•  " + b.text, 10, false, INK, 10, 14);
+    else if (b.kind === "p") { para(b.text, 10, false, INK, 0, 14); y -= 3; }
+    else if (b.kind === "table") {
+      const cols = Math.max(...b.rows.map(r => r.length));
+      const firstW = Math.min(190, Math.max(120, CW * 0.34));
+      const restW = cols > 1 ? (CW - firstW) / (cols - 1) : CW;
+      const widths = Array.from({length: cols}, (_, i) => i === 0 ? firstW : restW);
+      b.rows.forEach((row, ri) => {
+        const cellLines = widths.map((w, ci) =>
+          kp26WrapWidth(row[ci] ?? "", w - 10, 9, sf));
+        const rowH = Math.max(...cellLines.map(l => l.length)) * 12 + 7;
+        if (y - rowH < 56) newPage(false);
+        const top = y + 4;
+        ops.push(`${ri === 0 ? TEAL : (ri % 2 ? ZEBRA : WHITE)} rg ${M} ${top - rowH} ${CW} ${rowH} re f`);
+        let x = M;
+        cellLines.forEach((lines, ci) => {
+          lines.forEach((l, li) => {
+            const saveY = y; y = top - 13 - li * 12;
+            textLine(l, x + 5, 9, ri === 0 || ci === 0, ri === 0 ? WHITE : INK);
+            y = saveY;
+          });
+          x += widths[ci];
+        });
+        y = top - rowH;
+      });
+      y -= 10;
+    }
+  });
+  y -= 4;
+  para(kp26Tr("Sources, licences and SHA-256 hashes are listed with each item above where they apply. " +
+    "Code AGPL-3.0-only or commercial; documents CC BY 4.0; third-party data keep their own terms."),
+    8, false, MUT, 0, 11);
+  footer(); pages.push(ops.join("\n"));
+  // Object layout: 1 catalog, 2 pages, 3/4 Helvetica, [5 Type0 font,
+  // 6 CIDFont, 7 descriptor, 8 FontFile2, 9 ToUnicode] when script
+  // font, then page/content pairs.
+  const objs = {}; let nextId = 5;
+  objs[1] = "<< /Type /Catalog /Pages 2 0 R >>";
+  objs[3] = "<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>";
+  objs[4] = "<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>";
+  let fontRef = "";
+  if (sf) {
+    const type0 = nextId++, cid = nextId++, desc = nextId++,
+          file = nextId++, toUni = nextId++;
+    const fontBytes = Uint8Array.from(atob(sf.font.b64), c => c.charCodeAt(0));
+    const widths = [...usedGlyphs.keys()].sort((a, b) => a - b).map(gid => {
+      const entry = Object.values(sf.font.map).find(m => m[0] === gid);
+      return `${gid} [${entry ? entry[1] : 500}]`;
+    }).join(" ");
+    const bf = [...usedGlyphs.entries()].sort((a, b) => a[0] - b[0])
+      .map(([gid, cp]) => `<${gid.toString(16).padStart(4, "0").toUpperCase()}> ` +
+        `<${cp.toString(16).padStart(4, "0").toUpperCase()}>`);
+    const cmap = "/CIDInit /ProcSet findresource begin\n12 dict begin\n" +
+      "begincmap\n/CIDSystemInfo << /Registry (Adobe) /Ordering (UCS) " +
+      "/Supplement 0 >> def\n/CMapName /Adobe-Identity-UCS def\n" +
+      "/CMapType 2 def\n1 begincodespacerange\n<0000> <FFFF>\n" +
+      "endcodespacerange\n" +
+      `${bf.length} beginbfchar\n${bf.join("\n")}\nendbfchar\n` +
+      "endcmap\nCMapName currentdict /CMap defineresource pop\nend\nend\n";
+    objs[type0] = `<< /Type /Font /Subtype /Type0 /BaseFont /KP26${sf.script} ` +
+      `/Encoding /Identity-H /DescendantFonts [${cid} 0 R] /ToUnicode ${toUni} 0 R >>`;
+    objs[cid] = `<< /Type /Font /Subtype /CIDFontType2 /BaseFont /KP26${sf.script} ` +
+      `/CIDSystemInfo << /Registry (Adobe) /Ordering (Identity) /Supplement 0 >> ` +
+      `/FontDescriptor ${desc} 0 R /DW 500 /W [${widths}] >>`;
+    objs[desc] = `<< /Type /FontDescriptor /FontName /KP26${sf.script} /Flags 4 ` +
+      `/FontBBox [${sf.font.bbox.join(" ")}] /Ascent ${sf.font.ascent} ` +
+      `/Descent ${sf.font.descent} /CapHeight 700 /StemV 80 /FontFile2 ${file} 0 R >>`;
+    objs[file] = {dict: `<< /Length ${fontBytes.length} /Length1 ${fontBytes.length} >>`,
+      stream: fontBytes};
+    objs[toUni] = {dict: `<< /Length ${cmap.length} >>`, stream: cmap};
+    fontRef = ` /F3 ${type0} 0 R`;
+  }
+  const pageIds = [], contentIds = [];
+  pages.forEach(stream => {
+    const pid = nextId++, cid2 = nextId++;
+    pageIds.push(pid); contentIds.push(cid2);
+    objs[pid] = `<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] ` +
+      `/Resources << /Font << /F1 3 0 R /F2 4 0 R${fontRef} >> >> /Contents ${cid2} 0 R >>`;
+    objs[cid2] = {dict: `<< /Length ${stream.length} >>`, stream};
+  });
+  objs[2] = `<< /Type /Pages /Kids [${pageIds.map(id => id + " 0 R").join(" ")}] /Count ${pages.length} >>`;
+  // Byte-accurate assembly (embedded font stream is binary).
+  const enc = new TextEncoder();
+  const parts = []; let length = 0;
+  const push = data => {
+    const b = typeof data === "string" ? enc.encode(data) : data;
+    parts.push(b); length += b.length;
+  };
+  push("%PDF-1.4\n");
+  push(new Uint8Array([37, 226, 227, 207, 211, 10]));
+  const offsets = {};
+  const ids = Object.keys(objs).map(Number).sort((a, b) => a - b);
+  ids.forEach(id => {
+    offsets[id] = length;
+    const o = objs[id];
+    if (typeof o === "string") push(`${id} 0 obj\n${o}\nendobj\n`);
+    else {
+      push(`${id} 0 obj\n${o.dict}\nstream\n`);
+      push(o.stream);
+      push("\nendstream\nendobj\n");
+    }
+  });
+  const xref = length, n = Math.max(...ids) + 1;
+  let tail = `xref\n0 ${n}\n0000000000 65535 f \n`;
+  for (let id = 1; id < n; id++)
+    tail += String(offsets[id] || 0).padStart(10, "0") + " 00000 n \n";
+  tail += `trailer\n<< /Size ${n} /Root 1 0 R >>\nstartxref\n${xref}\n%%EOF\n`;
+  push(tail);
+  const bytes = new Uint8Array(length);
+  let pos = 0;
+  parts.forEach(b => { bytes.set(b, pos); pos += b.length; });
+  return bytes;
+}
+function kp26DocHtml(title, body, meta) {
+  const esc2 = esc;
+  let html = "", inTable = false;
+  kp26CleanDownloadBody(body).split("\n").forEach(raw => {
+    const line = raw.trim();
+    if (line.startsWith("|")) {
+      const cells = line.replace(/^\||\|$/g, "").split("|").map(c => c.trim());
+      if (cells.every(c => /^:?-{2,}:?$/.test(c))) return;
+      if (!inTable) { html += `<table border="1" cellspacing="0" cellpadding="6" ` +
+        `style="border-collapse:collapse;width:100%">`; inTable = true;
+        html += `<tr>${cells.map(c => `<th style="background:#0f766e;color:#fff;text-align:left">${esc2(c)}</th>`).join("")}</tr>`;
+      } else html += `<tr>${cells.map(c => `<td>${esc2(c)}</td>`).join("")}</tr>`;
+      return;
+    }
+    if (inTable) { html += "</table>"; inTable = false; }
+    if (!line) return;
+    if (/^#{1,3}\s/.test(line)) html += `<h2 style="color:#0f766e">${esc2(line.replace(/^#{1,3}\s*/, ""))}</h2>`;
+    else if (/^[-*]\s/.test(line)) html += `<p style="margin:2px 0 2px 18px">• ${esc2(line.replace(/^[-*]\s*/, ""))}</p>`;
+    else html += `<p>${esc2(line.replace(/\*\*/g, ""))}</p>`;
+  });
+  if (inTable) html += "</table>";
+  return `<html xmlns:o="urn:schemas-microsoft-com:office:office"><head><meta charset="utf-8">` +
+    `<title>${esc2(title)}</title></head><body style="font-family:Georgia,serif;color:#1a2926">` +
+    `<div style="background:#0b3d39;color:#fff;padding:14px"><strong style="font-size:18px">${esc2(kp26Tr("KP26 Research Lab"))}</strong><br>` +
+    `${esc2(kp26Tr(KP26_MARK + " — Global Uncertainty, Decisions and Forecasts"))}<br>` +
+    `${esc2(kp26Tr("Author"))}: KEYUR SHAILESHKUMAR PATEL · ORCID 0009-0008-5261-043X<br>` +
+    `${esc2(kp26Tr("Generated"))}: ${esc2(meta.generated)} · ${esc2(kp26Tr("Snapshot manifest"))} SHA-256: ${esc2(meta.snapshot_manifest_sha256)}</div>` +
+    `<h1>${esc2(title)}</h1>${html}` +
+    `<p>${esc2(kp26Tr(KP26_MARK))} · ${esc2(kp26Tr("NC quarantine excluded; ShareAlike stays ShareAlike."))}</p></body></html>`;
+}
+function kp26FormatFile(format, title, body, csvRows) {
+  // Selected language for every format: title, body and CSV cells
+  // translate through the same packs as the UI (proper names,
+  // numbers, hashes preserved). Already-translated page text passes
+  // through unchanged (non-Latin words are never re-translated).
+  body = kp26Tr(kp26CleanDownloadBody(body));
+  title = kp26Tr(kp26HumanizeCodes(title));
+  if (csvRows) csvRows = csvRows.map(r => r.map(c => kp26Tr(String(c ?? ""))));
+  const meta = {mark: KP26_MARK, author: "KEYUR SHAILESHKUMAR PATEL",
+    orcid: "0009-0008-5261-043X", title, generated: new Date().toISOString(),
+    snapshot_manifest_sha256: D.snapshot_manifest_sha256,
+    language: kp26CurLang(),
+    content_scope: "selected/content only; no page controls, filters or selector lists"};
+  if (format === "pdf") return {ext: "pdf", mime: "application/pdf",
+    bytes: kp26MakePdf(title, body)};
+  if (format === "txt") return {ext: "txt", mime: "text/plain",
+    text: kp26PlainBrand(title, body)};
+  if (format === "md") return {ext: "md", mime: "text/markdown",
+    text: kp26Brand(title, body)};
+  if (format === "doc") return {ext: "doc", mime: "application/msword",
+    text: kp26DocHtml(title, body, meta)};
+  if (format === "csv") {
+    const head = [["mark", meta.mark], ["author", meta.author], ["orcid", meta.orcid],
+      ["title", title], ["generated", meta.generated],
+      ["snapshot_manifest_sha256", meta.snapshot_manifest_sha256],
+      ["content_scope", meta.content_scope], []];
+    const rows = csvRows && csvRows.length
+      ? csvRows.map(r => r.map(c => kp26HumanizeCodes(String(c ?? ""))))
+      : [["line"], ...body.split("\n").filter(l => l.trim()).map(l => [l])];
+    return {ext: "csv", mime: "text/csv",
+      text: [...head, ...rows].map(r => r.map(kp26CsvCell).join(",")).join("\n") + "\n"};
+  }
+  return {ext: "json", mime: "application/json",
+    text: JSON.stringify({...meta, body,
+      lines: body.split("\n").filter(l => l.trim())}, null, 1)};
+}
+function kp26SaveFormatted(name, file) {
+  const bytes = file.bytes || new TextEncoder().encode(file.text);
+  try {
+    if (window.KP26Android && window.KP26Android.saveBase64) {
+      let bin = ""; bytes.forEach(b => { bin += String.fromCharCode(b); });
+      window.KP26Android.saveBase64(name, file.mime, btoa(bin)); return;
+    }
+    if (window.KP26Android && window.KP26Android.saveFile && !file.bytes) {
+      window.KP26Android.saveFile(name, file.text); return;
+    }
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([bytes], {type: file.mime}));
+    a.download = name; document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+  } catch (e) { kp26Share(name, file.text || name); }
+}
+function kp26ChooseDownload(base, title, body, csvRows) {
+  kp26PendingDownload = {base, title, body, csvRows};
+  const el = $("dlChooser"); if (!el) { kp26DoDownload("md"); return; }
+  $("dlChooserWhat").textContent = title;
+  el.hidden = false;
+  const first = el.querySelector("[data-dl-format]"); if (first) first.focus();
+}
+function kp26DoDownload(format) {
+  const p = kp26PendingDownload; if (!p) return;
+  kp26PendingDownload = null;
+  const el = $("dlChooser"); if (el) el.hidden = true;
+  const file = kp26FormatFile(format, p.title, p.body, p.csvRows);
+  kp26SaveFormatted(p.base + "." + file.ext, file);
+}
+document.querySelectorAll("[data-dl-format]").forEach(b =>
+  b.addEventListener("click", () => kp26DoDownload(b.dataset.dlFormat)));
+if ($("dlChooserCancel")) $("dlChooserCancel").addEventListener("click", () => {
+  kp26PendingDownload = null; $("dlChooser").hidden = true; });
+const KP26_INDICATOR_LABELS = {"NV.IND.MANF.ZS":"Manufacturing share of GDP (%)","NV.SRV.TOTL.ZS":"Services share of GDP (%)",
+   "EG.ELC.ACCS.ZS":"Access to electricity (% of population)","SI.POV.DDAY":"Poverty headcount (%)",
+   "SI.POV.GINI":"Income inequality (Gini index)","NY.GDP.PCAP.CD":"GDP per person (US$)",
+   "SP.POP.TOTL":"Total population","SP.DYN.LE00.IN":"Life expectancy (years)",
+   "EN.ATM.CO2E.PC":"CO2 emissions per person (tonnes)","AG.LND.AGRI.ZS":"Agricultural land (%)",
+   "SE.ADT.LITR.ZS":"Adult literacy (%)","SH.DYN.MORT":"Child mortality (per 1,000)",
+   "IT.NET.USER.ZS":"Internet users (%)","MS.MIL.XPND.GD.ZS":"Military spending (% of GDP)",
+   "NE.EXP.GNFS.ZS":"Exports (% of GDP)","NE.IMP.GNFS.ZS":"Imports (% of GDP)",
+   "NY.GDP.MKTP.KD.ZG":"GDP growth (annual %)","NY.GNP.PCAP.CD":"GNI per person (US$)",
+   "NE.TRD.GNFS.ZS":"Trade (% of GDP)","NV.AGR.TOTL.ZS":"Agriculture share of GDP (%)",
+   "NY.GDP.MKTP.CD":"GDP (current US$)","SP.POP.GROW":"Population growth (annual %)",
+   "FP.CPI.TOTL.ZG":"Inflation, consumer prices (annual %)",
+   "SL.UEM.TOTL.ZS":"Unemployment (% of labour force)",
+   "GC.DOD.TOTL.GD.ZS":"Government debt (% of GDP)",
+   "BX.KLT.DINV.WD.GD.ZS":"Foreign direct investment, net inflows (% of GDP)"};
+function kp26IndicatorLabel(code) {
+  return KP26_INDICATOR_LABELS[code] ||
+    String(code).toLowerCase().replaceAll(".", " ").replaceAll("_", " ");
+}
+function kp26Round(v) {
+  const n = Number(v); if (!Number.isFinite(n)) return String(v);
+  return n.toLocaleString(undefined, {maximumFractionDigits: Math.abs(n) >= 100 ? 0 : 2});
 }
 async function kp26Share(title, text) {
-  if (navigator.share) { try { await navigator.share({title, text}); return; } catch (e) { /* fall through */ } }
-  if (navigator.clipboard) await navigator.clipboard.writeText(text);
+  try {
+    if (window.KP26Android && window.KP26Android.shareText) { window.KP26Android.shareText(title, text); return; }
+    if (navigator.share) { await navigator.share({title, text}); return; }
+    if (navigator.clipboard) await navigator.clipboard.writeText(text);
+  } catch (e) { /* user cancelled share */ }
 }
-const kp26Store = {
-  get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch (e) { return d; } },
-  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* private mode */ } }
-};
+// (kp26Store is declared at the top, before its first use.)
 let kp26Detail = {title: "KP26 World Ledger", body: "", route: "#/home"};
 function kp26SetDetail(title, html, body, route) {
   kp26Detail = {title, body, route};
@@ -916,7 +1968,7 @@ function kp26CountryDetail(code) {
     `${known.length} of ${vals.length} latest snapshot series are known; the rest are unknown, never zero. ` +
     `${recs.length ? recs.length + " checked decision record(s) inside." : "No checked decision record yet — unknown, never guessed."} Forecast not issued (sealed 0, no probability).</p>` +
     `<div class="detail-grid"><div class="card"><h3>Latest values (standard)</h3>` +
-    (known.length ? `<ul>${known.map(([k, v]) => `<li>${esc(k)}: <strong>${esc(v.value)}</strong> (${esc(v.year)})</li>`).join("")}</ul>`
+    (known.length ? `<ul>${known.map(([k, v]) => `<li>${esc(kp26IndicatorLabel(k))}: <strong>${esc(kp26Round(v.value))}</strong> (${esc(v.year)}) <span class="meta">${esc(k)}</span></li>`).join("")}</ul>`
       : `<p>Unknown — no joined latest values.</p>`) +
     `<p class="meta">Unknown series: ${vals.filter(([, v]) => !v).map(([k]) => esc(k)).join(", ") || "none"}</p></div>` +
     `<div class="card"><h3>Decisions, fresh, promises</h3>` +
@@ -929,10 +1981,10 @@ function kp26CountryDetail(code) {
     `<p><button type="button" onclick="kp26CompareAdd('${esc(c.code_alpha2)}')">Add to compare tray</button> ` +
     `<button type="button" onclick="kp26Fav('${esc(c.name)}','#/country/${esc(c.code_alpha2)}')">★ Favourite</button></p></div></div>`;
   const body = `## Simple\n${c.name}, ${c.continent_primary}, tier ${c.coverage_tier}. ${known.length}/${vals.length} latest series known; rest unknown. Decisions inside: ${recs.length}. Forecast not issued.\n\n## Standard\n` +
-    known.map(([k, v]) => `- ${k}: ${v.value} (${v.year})`).join("\n") +
-    `\nUnknown series: ${vals.filter(([, v]) => !v).map(([k]) => k).join(", ") || "none"}\n` +
+    known.map(([k, v]) => `- ${kp26IndicatorLabel(k)}: ${kp26Round(v.value)} (${v.year})`).join("\n") +
+    `\nUnknown series: ${vals.filter(([, v]) => !v).map(([k]) => kp26IndicatorLabel(k)).join(", ") || "none"}\n` +
     recs.map(r => `- Decision/record: ${r.title} (${r.date_label})`).join("\n") +
-    `\nSource: country_index + forecast_report inside snapshot, checked ${D.country_index.checked_date}. Licence: see snapshot sources; values keep source terms.`;
+    `\nSource: country index + forecast report inside snapshot, checked ${D.country_index.checked_date}. Licence: see snapshot sources; values keep source terms.`;
   kp26SetDetail(`${c.name} (${c.code_alpha2})`, html, body, `#/country/${code}`);
 }
 function kp26ContinentDetail(name) {
@@ -940,6 +1992,8 @@ function kp26ContinentDetail(name) {
   if (!rows.length) { kp26SetDetail("Unknown continent/region", `<p class="warn">Unknown — ${esc(name)} not inside.</p>`, "Unknown.", "#/earth"); return; }
   const known = rows.filter(c => Object.values(c.latest_values || {}).some(Boolean)).length;
   const html = `<p class="level level-simple"><strong>Simple:</strong> ${esc(name)} has ${rows.length} country/territory entries by name; ${known} have joined latest values, ${rows.length - known} unknown.</p>` +
+    `<p><button type="button" onclick="kp26CompareAddContinent('${esc(name)}')">Add continent to compare</button> ` +
+    `<button type="button" onclick="kp26CompareAddAllContinent('${esc(name)}')">Select all countries in continent</button></p>` +
     `<div class="grid">${rows.map(c => `<div class="card"><h4><a href="#/country/${esc(c.code_alpha2)}">${esc(c.name)} (${esc(c.code_alpha2)})</a></h4><p class="meta">Tier ${c.coverage_tier}</p></div>`).join("")}</div>`;
   kp26SetDetail(`${name} — continent / region`, html,
     `## Simple\n${rows.length} entries; ${known} with latest values, ${rows.length - known} unknown.\n\n## Standard\n` +
@@ -983,19 +2037,313 @@ function kp26RenderHomeLocal() {
     rows.map(r => `<a class="chip" href="${esc(r.route)}">${esc(r.title)}</a>`).join(" ") + `</div>` : "";
   el.innerHTML = block("★ Favourites (this device only)", favs) + block("Recently viewed (this device only)", recent);
 }
+// ---- Unlimited compare: ANY countries + ANY continents (2026-12-29) ----
+// No cap: 1, 2, 3, ... all 249 countries and all 7 continents, mixed.
+// Stored on this device only; old tray format (array of codes) migrates.
+function kp26CompareItems() {
+  const raw = kp26Store.get("kp26-compare", []);
+  const items = [];
+  (Array.isArray(raw) ? raw : []).forEach(x => {
+    const it = typeof x === "string" ? {type: "country", id: x} : x;
+    if (it && (it.type === "country" || it.type === "continent") && it.id &&
+        !items.some(y => y.type === it.type && y.id === it.id)) items.push(it);
+  });
+  return items;
+}
+let kp26CompareClosed = false;
+function kp26CompareToggle(open) {
+  kp26CompareClosed = false; kp26RenderCompare();
+  if (open) location.hash = "#/compare";
+}
+function kp26CompareClose() { kp26CompareClosed = true; kp26RenderCompare(); }
+function kp26CompareSave(items) {
+  if (items.length) kp26CompareClosed = false;
+  kp26Store.set("kp26-compare", items); kp26RenderCompare();
+  if (typeof renderSelection === "function") renderSelection();
+}
 function kp26CompareAdd(code) {
-  const tray = kp26Store.get("kp26-compare", []).filter(c => c !== code);
-  tray.push(code); kp26Store.set("kp26-compare", tray.slice(-3)); kp26RenderCompare();
+  if (!code) return;
+  const items = kp26CompareItems().filter(x => !(x.type === "country" && x.id === code));
+  items.push({type: "country", id: code}); kp26CompareSave(items);
+}
+function kp26CompareAddContinent(name) {
+  if (!name) return;
+  const items = kp26CompareItems().filter(x => !(x.type === "continent" && x.id === name));
+  items.push({type: "continent", id: name}); kp26CompareSave(items);
+}
+function kp26CompareAddAllContinent(name) {
+  const items = kp26CompareItems();
+  (D.country_index.countries || []).filter(c => c.continent_primary === name)
+    .forEach(c => { if (!items.some(x => x.type === "country" && x.id === c.code_alpha2))
+      items.push({type: "country", id: c.code_alpha2}); });
+  kp26CompareSave(items);
+}
+function kp26CompareAddAllCountries() {
+  const items = kp26CompareItems();
+  (D.country_index.countries || []).forEach(c => {
+    if (!items.some(x => x.type === "country" && x.id === c.code_alpha2))
+      items.push({type: "country", id: c.code_alpha2}); });
+  kp26CompareSave(items);
+}
+function kp26CompareRemove(type, id) {
+  kp26CompareSave(kp26CompareItems().filter(x => !(x.type === type && x.id === id)));
+}
+function kp26CompareClear() { kp26CompareSave([]); }
+function kp26Median(nums) {
+  if (!nums.length) return null;
+  const s = [...nums].sort((a, b) => a - b), m = Math.floor(s.length / 2);
+  return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2;
+}
+function kp26CompareSummary(it) {
+  const all = D.country_index.countries || [];
+  if (it.type === "country") {
+    const c = all.find(x => x.code_alpha2 === it.id) || {name: it.id, latest_values: {}};
+    const fr = (D.forecast_report.countries || []).find(x => x.code_alpha2 === it.id) || {};
+    const vals = Object.entries(c.latest_values || {});
+    return {name: `${c.name} (${it.id})`, type: "Country",
+      continent: c.continent_primary || "unknown", entries: 1,
+      tier: c.coverage_tier ?? "unknown",
+      known: vals.filter(([, v]) => v).length, total: vals.length,
+      decisions: (fr.decision_records_inside || []).length,
+      fresh: (fr.fresh_this_month || []).length, countries: [c]};
+  }
+  const rows = all.filter(c => c.continent_primary === it.id);
+  const frs = (D.forecast_report.countries || []).filter(f => f.continent === it.id);
+  return {name: it.id, type: "Continent", continent: it.id, entries: rows.length,
+    tier: "1–3", known: rows.filter(c => Object.values(c.latest_values || {}).some(Boolean)).length,
+    total: rows.length,
+    decisions: frs.reduce((n, f) => n + (f.decision_records_inside || []).length, 0),
+    fresh: frs.reduce((n, f) => n + (f.fresh_this_month || []).length, 0),
+    countries: rows};
+}
+function kp26CompareCell(sum, key) {
+  if (sum.type === "Country") {
+    const v = (sum.countries[0].latest_values || {})[key];
+    return v ? `${kp26Round(v.value)} (${v.year})` : "unknown";
+  }
+  const pts = sum.countries.map(c => (c.latest_values || {})[key]).filter(Boolean);
+  if (!pts.length) return "unknown";
+  const years = pts.map(v => v.year);
+  return `median ${kp26Round(kp26Median(pts.map(v => Number(v.value))))} ` +
+    `(known ${pts.length}/${sum.entries}, ${Math.min(...years)}–${Math.max(...years)})`;
+}
+function kp26CompareRows(items) {
+  const sums = items.map(kp26CompareSummary);
+  const keys = [...new Set(sums.flatMap(s => s.countries.flatMap(c =>
+    Object.keys(c.latest_values || {}))))];
+  const rows = [
+    ["Type", sums.map(s => s.type)],
+    ["Continent", sums.map(s => s.continent)],
+    ["Entries", sums.map(s => String(s.entries))],
+    ["Tier", sums.map(s => String(s.tier))],
+    ["Known latest values", sums.map(s => s.type === "Country"
+      ? `${s.known}/${s.total} series` : `${s.known}/${s.total} entries with values`)],
+    ["Decisions inside", sums.map(s => String(s.decisions))],
+    ["Fresh this month", sums.map(s => String(s.fresh))],
+    ["Forecast", sums.map(() => "not issued — no probability")],
+    ...keys.map(k => [kp26IndicatorLabel(k),
+      sums.map(s => kp26CompareCell(s, k))])];
+  return {sums, rows};
+}
+function kp26CompareBody() {
+  const items = kp26CompareItems();
+  if (!items.length) return {title: "Comparison — nothing selected",
+    body: "## Simple\nNothing selected yet — unknown, never guessed. " +
+      "Add countries or continents on the Compare page, then download again.",
+    csvRows: [["Compare"], ["Nothing selected yet"]]};
+  const {sums, rows} = kp26CompareRows(items);
+  const head = "| Compare | " + sums.map(s => s.name.replaceAll("|", "/")).join(" | ") + " |";
+  const sep = "|---|" + sums.map(() => "---").join("|") + "|";
+  const body = `## Simple\nComparing ${items.length} selected ` +
+    `(${items.filter(i => i.type === "country").length} countries, ` +
+    `${items.filter(i => i.type === "continent").length} continents). ` +
+    `No limit was applied. Unknown means unknown, never zero. ` +
+    `Continent values are the median of known latest values, with the known count shown.\n\n` +
+    `## Standard\n${head}\n${sep}\n` +
+    rows.map(([label, cells]) => `| ${label} | ${cells.join(" | ")} |`).join("\n") +
+    `\n\nSource: country index + forecast report inside snapshot, checked ` +
+    `${D.country_index.checked_date}. Values keep their source terms; ` +
+    `NC quarantine excluded; ShareAlike stays ShareAlike.`;
+  return {title: "Comparison — " + sums.map(s => s.name).join(" vs "), body,
+    csvRows: [["Compare", ...sums.map(s => s.name)],
+      ...rows.map(([l, c]) => [l, ...c])]};
+}
+function kp26CompareDownload() {
+  if (!kp26CompareItems().length) return;
+  const c = kp26CompareBody();
+  kp26ChooseDownload("kp26-world-ledger-comparison", c.title, c.body, c.csvRows);
+}
+function kp26CompareShare() {
+  const items = kp26CompareItems(); if (!items.length) return;
+  const {sums, rows} = kp26CompareRows(items);
+  kp26Share("KP26 World Ledger comparison",
+    kp26Brand("Comparison", sums.map(s => s.name).join(" vs ") + "\n" +
+      rows.filter((_, i) => i < 8).map(([l, c]) => `${l}: ${c.join(" | ")}`).join("\n")).substring(0, 2000));
 }
 function kp26RenderCompare() {
-  const tray = kp26Store.get("kp26-compare", []), el = $("compareTray");
-  if (!el) return;
-  el.hidden = !tray.length;
-  el.innerHTML = `<strong>Compare tray</strong> ` + tray.map(code => {
-    const c = (D.country_index.countries || []).find(x => x.code_alpha2 === code) || {};
-    const known = Object.values(c.latest_values || {}).filter(Boolean).length;
-    return `<span class="badge"><a href="#/country/${esc(code)}">${esc(c.name || code)}</a> · ${known}/12 series</span>`;
-  }).join(" ") + ` <button type="button" onclick="kp26Store.set('kp26-compare',[]);kp26RenderCompare()">Clear</button>`;
+  const items = kp26CompareItems();
+  // Tray is only a compact pill now (author flaw 2026-12-29: the expanded
+  // overlay dumped over Decisions and hid the page). The full comparison
+  // lives on its own page, #/compare. Pill hidden with no selection or
+  // when closed; Open goes to the Compare page, never an overlay.
+  const el = $("compareTray");
+  if (el) {
+    if (!items.length || kp26CompareClosed) { el.hidden = true; el.innerHTML = ""; }
+    else {
+      const names = items.map(i => i.id).join(", ");
+      el.hidden = false; el.classList && el.classList.add("compare-pill");
+      el.innerHTML = `<strong>Compare (${items.length})</strong> ` +
+        `<span class="compare-pill-names">${esc(names)}</span> ` +
+        `<a class="compare-pill-open" href="#/compare">Open compare page</a> ` +
+        `<button type="button" onclick="kp26CompareClear()">Clear</button> ` +
+        `<button type="button" aria-label="Close compare tray" onclick="kp26CompareClose()">×</button>`;
+    }
+  }
+  const page = $("comparePage"); if (!page) return;
+  const countryOpts = (D.country_index.countries || []).map(c =>
+    `<option value="${esc(c.code_alpha2)}">${esc(c.name)} (${esc(c.code_alpha2)})</option>`).join("");
+  const contOpts = Object.keys(D.country_index.continents || {}).map(c =>
+    `<option value="${esc(c)}">${esc(c)} (${D.country_index.continents[c]})</option>`).join("");
+  const controls = `<div class="compare-controls">` +
+    `<label>Country <select id="cmpCountry">${countryOpts}</select></label>` +
+    `<button type="button" onclick="kp26CompareAdd(document.getElementById('cmpCountry').value)">Add country</button>` +
+    `<label>Continent <select id="cmpContinent">${contOpts}</select></label>` +
+    `<button type="button" onclick="kp26CompareAddContinent(document.getElementById('cmpContinent').value)">Add continent</button>` +
+    `<button type="button" onclick="kp26CompareAddAllContinent(document.getElementById('cmpContinent').value)">Select all countries in continent</button>` +
+    `<button type="button" onclick="kp26CompareAddAllCountries()">Select all countries</button>` +
+    (items.length
+      ? `<button type="button" onclick="kp26CompareDownload()">Download comparison — choose format</button>` +
+        `<button type="button" onclick="kp26CompareShare()">Share comparison</button>` +
+        `<button type="button" onclick="kp26CompareClear()">Clear all</button>` : "") +
+    `</div>`;
+  if (!items.length) {
+    page.innerHTML = controls +
+      `<p class="note">Nothing selected yet. Add 1, 2, 3 or all countries ` +
+      `and continents above — it is up to you, there is no limit. ` +
+      `Unknown values stay unknown, never zero.</p>`;
+    return;
+  }
+  const {sums, rows} = kp26CompareRows(items);
+  const chips = `<p class="compare-selected"><strong>Selected: ${items.length}</strong> ` +
+    sums.map((s2, i) => `<span class="chip">${esc(s2.name)} ` +
+      `<button type="button" aria-label="Remove ${esc(s2.name)}" ` +
+      `onclick="kp26CompareRemove('${items[i].type}','${esc(items[i].id)}')">×</button></span>`).join(" ") +
+    `</p>`;
+  const table = `<div class="compare-scroll" tabindex="0" ` +
+    `aria-label="Compare table, scroll sideways and down">` +
+    `<table class="compare-table"><caption>Comparing ${items.length} selected ` +
+    `(${items.filter(i => i.type === "country").length} countries, ` +
+    `${items.filter(i => i.type === "continent").length} continents). ` +
+    `Unknown means unknown, never zero.</caption><thead><tr><th scope="col">Compare</th>` +
+    sums.map(s2 => `<th scope="col">${esc(s2.name)}</th>`).join("") +
+    `</tr></thead><tbody>` +
+    rows.map(([label, cells]) => `<tr><th scope="row">${esc(label)}</th>` +
+      cells.map(c => `<td>${esc(c)}</td>`).join("") + `</tr>`).join("") +
+    `</tbody></table></div>`;
+  page.innerHTML = controls + chips + table +
+    `<p class="meta">Source: country index + forecast report inside the ` +
+    `checked snapshot (${esc(D.country_index.checked_date)}). Download asks ` +
+    `the format first: PDF / TXT / MD / DOC / CSV / JSON, KP26 Research ` +
+    `Lab branded each. NC quarantine excluded; ShareAlike stays ShareAlike.</p>`;
+}
+
+// ---- Quick filters on every page (2026-12-29) ----------------------------
+// Same simple bar on all 9 pages + detail: search, continent, sector,
+// year, known/unknown, tier, source, licence, fresh, sort, clear all,
+// result count, active chips. Filters only narrow what is shown on the
+// page; nothing is removed from the ledger. Unknown stays unknown.
+const KP26_FILTER_PAGES = ["home","earth","countries","sectors","decisions",
+  "forecast","ask","download","about","compare","detail"];
+function kp26FilterBar(page) {
+  const conts = Object.keys(D.country_index.continents || {});
+  const sectors = (typeof SECTORS24 !== "undefined") ? SECTORS24 : [];
+  const sources = [...new Set((D.bulk_summary.entries || []).map(e => e.source))].sort();
+  const licences = [...new Set((D.bulk_summary.entries || []).map(e => e.licence))].sort();
+  const opt = (v, label) => `<option value="${esc(v)}">${esc(label ?? v)}</option>`;
+  return `<form class="filter-bar" data-filter-page="${page}" aria-label="Filters — quick find">` +
+    `<strong>Filters — quick find</strong>` +
+    `<label>Search <input type="search" name="q" placeholder="word, country, source…"></label>` +
+    `<details><summary>More filters</summary><div class="filter-grid">` +
+    `<label>Continent <select name="continent">${opt("", "All continents")}${conts.map(c => opt(c)).join("")}</select></label>` +
+    `<label>Sector <select name="sector">${opt("", "All sectors")}${sectors.map(s => opt(s)).join("")}</select></label>` +
+    `<label>Year <input type="number" name="year" placeholder="2026" min="-7000" max="2026"></label>` +
+    `<label>Known / unknown <select name="known">${opt("", "Known + unknown")}${opt("known", "Known only")}${opt("unknown", "Unknown only")}</select></label>` +
+    `<label>Tier <select name="tier">${opt("", "All tiers")}${[1,2,3].map(n => opt(String(n), "Tier " + n)).join("")}</select></label>` +
+    `<label>Source <select name="source">${opt("", "All sources")}${sources.map(s => opt(s)).join("")}</select></label>` +
+    `<label>Licence <select name="licence">${opt("", "All licences")}${licences.map(s => opt(s)).join("")}</select></label>` +
+    `<label>Fresh <select name="fresh">${opt("", "Fresh + not fresh")}${opt("fresh", "Fresh only")}${opt("notfresh", "Not fresh")}</select></label>` +
+    `<label>Sort <select name="sort">${opt("", "Sort: as shown")}${opt("az", "Sort A–Z")}${opt("date", "Sort by date (newest)")}${opt("value", "Sort by value (biggest)")}</select></label>` +
+    `</div></details>` +
+    `<button type="button" data-filter-clear>Clear all filters</button>` +
+    `<span class="filter-count" role="status"></span>` +
+    `<span class="filter-chips"></span></form>`;
+}
+function kp26FilterItems(page) {
+  const els = [...document.querySelectorAll(
+    `[data-page="${page}"] .card, [data-page="${page}"] .timeline-item, ` +
+    `[data-page="${page}"] article, [data-page="${page}"] .country-card`)];
+  return els.filter(el => !el.closest(".filter-bar") && !el.classList.contains("page-card") && el.tagName !== "A" &&
+    !els.some(other => other !== el && other.contains(el)));
+}
+function kp26ApplyFilters(page) {
+  const bar = document.querySelector(`[data-filter-page="${page}"]`);
+  if (!bar) return;
+  const f = Object.fromEntries([...bar.querySelectorAll("[name]")]
+    .map(el => [el.name, el.value.trim()]));
+  const items = kp26FilterItems(page);
+  let shown = 0;
+  const has = (el, s) => !s || el.textContent.toLowerCase().includes(s.toLowerCase());
+  items.forEach(el => {
+    const text = el.textContent, low = text.toLowerCase();
+    let ok = has(el, f.q) && has(el, f.continent) && has(el, f.sector) &&
+      has(el, f.source) && has(el, f.licence);
+    if (ok && f.year) ok = low.includes(f.year) ||
+      el.dataset.year === f.year ||
+      !!el.querySelector(`[data-year="${CSS.escape(f.year)}"]`);
+    if (ok && f.known === "unknown") ok = low.includes("unknown");
+    if (ok && f.known === "known") ok = !low.includes("unknown");
+    if (ok && f.tier) ok = low.includes("tier " + f.tier);
+    if (ok && f.fresh === "fresh") ok = low.includes("fresh");
+    if (ok && f.fresh === "notfresh") ok = !low.includes("fresh");
+    el.hidden = !ok; if (ok) shown++;
+  });
+  if (f.sort) {
+    const byParent = new Map();
+    items.forEach(el => { const p = el.parentElement;
+      if (!byParent.has(p)) byParent.set(p, []); byParent.get(p).push(el); });
+    const key = el => f.sort === "az" ? el.textContent.trim().toLowerCase()
+      : f.sort === "date" ? -Math.max(0, ...[...el.textContent.matchAll(/\b(1[5-9]\d\d|20\d\d)\b/g)].map(m => +m[1]))
+      : -(parseFloat((el.textContent.match(/-?[\d,]+\.?\d*/) || ["0"])[0].replaceAll(",", "")) || 0);
+    byParent.forEach(group => group.sort((a, b) =>
+      key(a) < key(b) ? -1 : key(a) > key(b) ? 1 : 0)
+      .forEach(el => el.parentElement.appendChild(el)));
+  }
+  bar.querySelector(".filter-count").textContent =
+    `Showing ${shown} of ${items.length} results`;
+  const active = Object.entries(f).filter(([, v]) => v);
+  bar.querySelector(".filter-chips").innerHTML = active.map(([k, v]) =>
+    `<button type="button" class="chip" data-chip="${esc(k)}" ` +
+    `aria-label="Remove filter ${esc(k)}">${esc(k)}: ${esc(v)} ×</button>`).join(" ");
+  bar.querySelectorAll("[data-chip]").forEach(chip =>
+    chip.addEventListener("click", () => {
+      bar.querySelector(`[name="${chip.dataset.chip}"]`).value = "";
+      kp26ApplyFilters(page);
+    }));
+}
+function kp26InitFilters() {
+  KP26_FILTER_PAGES.forEach(page => {
+    const first = document.querySelector(`main [data-page="${page}"]`) || document.querySelector(`[data-page="${page}"]`);
+    if (!first || document.querySelector(`[data-filter-page="${page}"]`)) return;
+    first.insertAdjacentHTML("afterbegin", kp26FilterBar(page));
+    const bar = first.querySelector(".filter-bar");
+    bar.addEventListener("input", () => kp26ApplyFilters(page));
+    bar.addEventListener("submit", e => e.preventDefault());
+    bar.querySelector("[data-filter-clear]").addEventListener("click", () => {
+      bar.querySelectorAll("[name]").forEach(el => { el.value = ""; });
+      kp26ApplyFilters(page);
+    });
+    kp26ApplyFilters(page);
+  });
 }
 // Global search: pages, countries, continents, sectors, entities inside only.
 $("globalSearch").addEventListener("input", () => {
@@ -1029,17 +2377,80 @@ $("textBtn").addEventListener("click", () => {
 $("printBtn").addEventListener("click", () => window.print());
 const kp26Net = () => { $("topNet").textContent = navigator.onLine ? "Online · data inside, not live" : "Offline · data inside still works"; };
 window.addEventListener("online", kp26Net); window.addEventListener("offline", kp26Net); kp26Net();
-function kp26CurrentPageText() {
+function kp26CurrentPageDownload() {
   const vis = [...document.querySelectorAll("[data-page]")].filter(e => !e.hidden);
-  return vis.map(e => e.innerText || "").join("\n\n").trim();
+  const page = vis.length ? vis[0].dataset.page : "";
+  if (page === "compare") {
+    const c = kp26CompareBody();
+    return {base: "kp26-world-ledger-comparison", title: c.title,
+      body: c.body, csvRows: c.csvRows};
+  }
+  if (page === "detail" && kp26Detail && kp26Detail.body) {
+    return {base: "kp26-world-ledger-" + kp26Detail.title.replace(/[^\w]+/g, "-"),
+      title: kp26Detail.title, body: kp26Detail.body};
+  }
+  const parts = [];
+  vis.forEach(section => {
+    section.querySelectorAll("*").forEach(el => {
+      if (el.hidden || (el.style && el.style.display === "none"))
+        el.dataset.kp26DlHidden = "1"; else delete el.dataset.kp26DlHidden;
+    });
+    const clone = section.cloneNode(true);
+    // Drop every control/furniture node: forms, filters, selectors
+    // (the 249-country option list), buttons, inputs, nav, tray,
+    // collapsed long lists, hidden nodes.
+    clone.querySelectorAll(
+      "form, select, button, input, textarea, nav, details, script, style, " +
+      ".filter-bar, .compare-controls, .compare-pill, .compare-selected, " +
+      "[hidden], [data-kp26-dl-hidden]").forEach(el => el.remove());
+    clone.querySelectorAll("table").forEach(t => {
+      const rows = [...t.querySelectorAll("tr")].map(tr =>
+        "| " + [...tr.querySelectorAll("th,td")]
+          .map(c => (c.textContent || "").trim().replace(/\s+/g, " ")).join(" | ") + " |");
+      const pre = document.createElement("pre");
+      pre.textContent = rows.join("\n");
+      t.replaceWith(pre);
+    });
+    clone.querySelectorAll("h1,h2,h3,h4").forEach(h => {
+      h.textContent = "\n## " + (h.textContent || "").trim() + "\n";
+    });
+    clone.querySelectorAll("li").forEach(li => {
+      li.textContent = "- " + (li.textContent || "").trim().replace(/\s+/g, " ");
+    });
+    clone.querySelectorAll("p,article,section,div,pre").forEach(el => {
+      el.appendChild(document.createTextNode("\n"));
+    });
+    parts.push(clone.textContent || "");
+  });
+  let body = kp26CleanDownloadBody(parts.join("\n\n"));
+  // Selector-dump guard: drop long runs of lone "Name (XX)" option lines.
+  const lines = body.split("\n"); const kept = [];
+  for (let i = 0; i < lines.length; i++) {
+    if (/^[A-ZÀ-ÖØ-Þ][\wÀ-ÿ'’&.\- ]+ \([A-Z]{2}\)$/.test(lines[i].trim())) {
+      let j = i;
+      while (j < lines.length &&
+             /^[A-ZÀ-ÖØ-Þ][\wÀ-ÿ'’&.\- ]+ \([A-Z]{2}\)$/.test(lines[j].trim())) j++;
+      if (j - i >= 8) { i = j - 1; continue; }
+    }
+    kept.push(lines[i]);
+  }
+  body = kept.join("\n").replace(/\n{3,}/g, "\n\n").trim();
+  if (!body) body = "Unknown — no checked content on this page yet, never guessed.";
+  const title = document.title.replace(/\s+/g, " ").trim() || "KP26 World Ledger";
+  return {base: "kp26-world-ledger-page", title, body};
 }
-$("pageDownload").addEventListener("click", () =>
-  kp26Download("kp26-world-ledger-page.md", kp26Brand(document.title, kp26CurrentPageText())));
-$("pageShare").addEventListener("click", () =>
-  kp26Share(document.title, kp26Brand(document.title, kp26CurrentPageText()).substring(0, 2000)));
+function kp26CurrentPageText() { return kp26CurrentPageDownload().body; }
+$("pageDownload").addEventListener("click", () => {
+  const d = kp26CurrentPageDownload();
+  kp26ChooseDownload(d.base, d.title, d.body, d.csvRows);
+});
+$("pageShare").addEventListener("click", () => {
+  const d = kp26CurrentPageDownload();
+  kp26Share(d.title, kp26Brand(d.title, d.body).substring(0, 2000));
+});
 $("detailDownload").addEventListener("click", () =>
-  kp26Download("kp26-world-ledger-" + kp26Detail.title.replace(/[^\w]+/g, "-") + ".md",
-    kp26Brand(kp26Detail.title, kp26Detail.body)));
+  kp26ChooseDownload("kp26-world-ledger-" + kp26Detail.title.replace(/[^\w]+/g, "-"),
+    kp26Detail.title, kp26Detail.body));
 $("detailShare").addEventListener("click", () =>
   kp26Share(kp26Detail.title, kp26Brand(kp26Detail.title, kp26Detail.body).substring(0, 2000)));
 // Keyboard shortcuts (laptop): 1-9 pages, / search.
@@ -1049,7 +2460,58 @@ document.addEventListener("keydown", e => {
   const n = Number(e.key);
   if (n >= 1 && n <= 9) location.hash = "#/" + KP26_PAGES[n - 1];
 });
-kp26RenderHomeLocal(); kp26RenderCompare();
+
+// ---- Every page simple-first (2026-12-29 readability audit) ------------
+// One readable intro card at the top of each page: simple words first,
+// standard detail underneath, exact inside counts. Long lists collapse
+// into tap-to-open details so no page opens as a text dump.
+(function kp26PageIntros() {
+  const bulkFiles = (D.bulk_summary.entries || []).length;
+  const intros = {
+    home: ["Start here. Pick one page below — Earth, Countries, Decisions, Forecast, Ask, Download, Compare or About.",
+      `${countries.length} countries by name · ${R.records.length} ledger records · checked ${R.checked_date}, not live. Unknowns stay labelled.`],
+    earth: ["How the whole world is moving, origins to 2026. Pick a year and sector; direction comes only from data inside.",
+      `Bulk files inside: ${bulkFiles} across 24 sectors. Most country/sector/year cells are unknown, never zero.`],
+    countries: ["All 249 countries and territories by name. Tap one for its page, or add any of them to Compare — no limit.",
+      `India special focus; deep decision coverage India + Pakistan only today. Latest values known/unknown shown per country.`],
+    sectors: ["24 sectors — economy to cyber. Each shows its sources, licence, coverage and honest gap.",
+      `Licence-sorted bulk: ${bulkFiles} files. ShareAlike stays ShareAlike; NonCommercial quarantine excluded from downloads.`],
+    decisions: ["Checked decisions, events, context and gaps. Filter by any country, type or year — 2010, 2020, any year.",
+      `${R.records.length} loaded records, ${audit.counts.decisions_loaded} decisions. 0 loaded for a filter means unknown, not "nothing happened".`],
+    forecast: ["What may happen next, 3 months to 5 years, for every country. No probability is claimed until the method earns it.",
+      `Sealed forecasts ${FR.sealed_forecasts}, probabilities ${FR.probabilities_issued}; every horizon shows why it is not issued yet, with its falsifier.`],
+    ask: ["Ask in your own words and language. Answers come only from inside data — or an honest unknown.",
+      `Five checks per answer: retrieval inside only, citation, hash, unknown-if-absent, no-invent. Curiosity questions about the project/author work too.`],
+    download: ["Build your own report or data slice, then choose PDF, TXT, MD, DOC, CSV or JSON. Every file carries KP26 Research Lab marking.",
+      `NC quarantine excluded; ShareAlike stays ShareAlike; author, ORCID, source, licence and SHA-256 travel with the file.`],
+    compare: ["Any countries and continents side by side in one readable table. Scroll sideways; headings stay in place.",
+      `No selection limit. Continent values are medians of known values with known counts; unknown stays unknown.`],
+    about: ["Who made this, how to contact them, what you may reuse, and why you can check every line yourself.",
+      `Author ${KP26_ABOUT.author} · ORCID ${KP26_ABOUT.orcid} · assistant KP26 (Muse assistant), only assistant, not author.`],
+  };
+  Object.entries(intros).forEach(([page, [simple, standard]]) => {
+    const first = document.querySelector(`main [data-page="${page}"]`);
+    if (!first || first.querySelector(".page-intro")) return;
+    const h = first.querySelector("h2");
+    const html = `<div class="card page-intro">` +
+      `<p class="level level-simple"><strong>Simple:</strong> ${esc(simple)}</p>` +
+      `<p class="level level-standard"><strong>Standard:</strong> ${esc(standard)}</p></div>`;
+    if (h) h.insertAdjacentHTML("afterend", html);
+    else first.insertAdjacentHTML("afterbegin", html);
+  });
+  // Collapse long reference lists: tap to open, count in the summary.
+  [["registryEntries", "source families"], ["sources", "sources"],
+   ["languageMap", "language entries"], ["glossary", "glossary cards"],
+   ["registryPipeline", "pipeline lines"]].forEach(([id, noun]) => {
+    const el = $(id); if (!el || el.closest("details")) return;
+    const n = el.children.length; if (n < 8) return;
+    const det = document.createElement("details");
+    det.className = "collapse-list";
+    det.innerHTML = `<summary>Show all ${n} ${esc(noun)} (tap to open)</summary>`;
+    el.parentNode.insertBefore(det, el); det.appendChild(el);
+  });
+})();
+kp26RenderHomeLocal(); kp26RenderCompare(); kp26InitFilters();
 
 kp26ShowPage();
 
@@ -1097,7 +2559,8 @@ function kp26ApplyLang(code) {
   kp26Lang = code; kp26Store.set("kp26-lang", code);
   const pack = KP26_I18N[code] || KP26_I18N.en;
   document.documentElement.lang = code;
-  document.documentElement.dir = KP26_RTL.has(code) ? "rtl" : "ltr";
+  document.documentElement.dir =
+    (KP26_RTL.has(code) && KP26_I18N[code]) ? "rtl" : "ltr";
   document.querySelectorAll("[data-nav]").forEach(a => {
     const t = pack.nav[a.dataset.nav];
     if (t) a.childNodes[a.childNodes.length - 1].textContent = t;
@@ -1109,14 +2572,21 @@ function kp26ApplyLang(code) {
   try {
     $("localeDate").textContent = new Intl.DateTimeFormat(code,
       {dateStyle: "medium"}).format(new Date()) + " · " +
-      new Intl.NumberFormat(code).format(249) + " countries";
+      new Intl.NumberFormat(code).format(249) + " " + ((window.KP26_DICT||{})[code]?.countries || "countries");
   } catch (e) { $("localeDate").textContent = ""; }
 }
 $("langSel").innerHTML = KP26_LANGS.map(([code, name]) =>
   `<option value="${code}">${esc(name)}${KP26_I18N[code] ? "" : " (unchecked)"}</option>`).join("");
 $("langSel").value = KP26_LANGS.some(([c]) => c === kp26Lang) ? kp26Lang : "en";
-$("langSel").addEventListener("change", () => kp26ApplyLang($("langSel").value));
-kp26ApplyLang($("langSel").value);
+/* Switch order matters: generic DOM translation first, then
+   kp26ApplyLang last so bottom/top/side nav and all chrome labels
+   are set authoritatively from the pack on EVERY switch. */
+function kp26SetLang(code) {
+  if (window.KP26_TRANSLATE) window.KP26_TRANSLATE(code);
+  kp26ApplyLang(code);
+}
+$("langSel").addEventListener("change", () => kp26SetLang($("langSel").value));
+kp26SetLang($("langSel").value);
 
 // 16-language UI packs (Vidya-style start): UI chrome only, machine
 // translated and UNCHECKED except Gujarati/Hindi (author native,
@@ -1142,4 +2612,14 @@ if (!KP26_LANGS.some(([c]) => c === "mai")) KP26_LANGS.push(["mai","मैथि
 $("langSel").innerHTML = KP26_LANGS.map(([code, name]) =>
   `<option value="${code}">${esc(name)}${KP26_I18N[code] ? "" : " (unchecked)"}</option>`).join("");
 $("langSel").value = KP26_LANGS.some(([c]) => c === kp26Lang) ? kp26Lang : "en";
-kp26ApplyLang($("langSel").value);
+kp26SetLang($("langSel").value);
+
+// Compact topbar hide-on-scroll (phone QA fix) + global error state.
+(function(){let last=window.scrollY;const bar=document.getElementById("topbar");
+ window.addEventListener("scroll",()=>{const y=window.scrollY;
+  if(bar)bar.classList.toggle("topbar-hidden",y>140&&y>last+4);
+  if(bar&&y<last-4)bar.classList.remove("topbar-hidden");last=y;},{passive:true});
+ if(bar)bar.addEventListener("focusin",()=>bar.classList.remove("topbar-hidden"));
+ window.addEventListener("error",e=>{const el=document.getElementById("topNet");
+  if(el)el.textContent="Error — data inside still shown; reload if needed";});
+})();

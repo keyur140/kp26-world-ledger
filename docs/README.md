@@ -39,6 +39,7 @@ All documentation is made in the code repository itself. Every doc:
 
 ## All-data waves 1+2 final + wave 3 (2026-12-29, OSF HELD) — 144 files, 224,473,051 bytes, 24/24 sectors non-empty; freeze gate NOT READY (named gaps)
 - [GAP_CLOSING_2026-12-29.md](GAP_CLOSING_2026-12-29.md) — gap closing: closed vs source-not-published
+- [FONT_LICENCES.md](FONT_LICENCES.md) — embedded Noto subset fonts (OFL-1.1) for selected-language PDF downloads
 - [WAVE3_AND_FREEZE_GATE.md](WAVE3_AND_FREEZE_GATE.md) — wave-3 integrity + final five, implemented vs designed, freeze gate table with failures
 - [LICENCE_CLEARANCE.md](LICENCE_CLEARANCE.md) — SDG / World Bank tier-2 / WHO conditional verdicts
 - [SECTOR_COMPLETENESS.md](SECTOR_COMPLETENESS.md) — 24-sector matrix: source/licence/exact coverage/denominator/gap
@@ -89,3 +90,7 @@ All documentation is made in the code repository itself. Every doc:
   [../osf/REPO_METADATA.md](../osf/REPO_METADATA.md)
 
 - [LICENCE_CLEARANCE_GAP_B.md](LICENCE_CLEARANCE_GAP_B.md)
+
+- [RELEASE_CHECKLIST_AND_QA.md](RELEASE_CHECKLIST_AND_QA.md) — product polish, QA breakpoints, release gate (private)
+- [QA_SWEEP_2026-12-29.md](QA_SWEEP_2026-12-29.md) — unlimited compare, every-page filters, full QA sweep checklist
+- [MULTIVERSE_AUDIT_2026-12-29.md](MULTIVERSE_AUDIT_2026-12-29.md) — V16 screenshot audit: stuck chrome, RTL mirroring, tofu fonts, full 16-language packs, multiverse views

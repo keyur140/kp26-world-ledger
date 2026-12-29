@@ -231,6 +231,38 @@ def bulk_chart():
           "freeze gate NOT READY (named gaps)")
     save(fig, "bulk-buckets.png")
 
+def language_chart():
+    raw = open(os.path.join(ROOT, "app/i18n-dict.js"),
+               encoding="utf-8").read()
+    packs = json.loads(raw[raw.index("{"):
+                           raw.rstrip().rstrip(";").rindex("}") + 1])
+    order = ["gu", "hi", "bn", "ta", "te", "mr", "pa", "kn", "ml",
+             "or", "as", "ur", "ne", "si", "mai"]
+    names = {"gu": "Gujarati", "hi": "Hindi", "bn": "Bengali",
+             "ta": "Tamil", "te": "Telugu", "mr": "Marathi",
+             "pa": "Punjabi", "kn": "Kannada", "ml": "Malayalam",
+             "or": "Odia", "as": "Assamese", "ur": "Urdu",
+             "ne": "Nepali", "si": "Sinhala", "mai": "Maithili"}
+    vals = [len(packs[c]) for c in order]
+    assert min(vals) >= 600, vals
+    fig, ax = plt.subplots(figsize=(10.5, 4.8))
+    bars = ax.bar([names[c] for c in order], vals,
+                  color=[COLOURS[i % len(COLOURS)]
+                         for i in range(len(order))], width=0.62)
+    for bar, v in zip(bars, vals):
+        ax.text(bar.get_x() + bar.get_width() / 2, v + 12, str(v),
+                ha="center", fontsize=10.5, fontweight="bold",
+                color=INK)
+    ax.set_ylim(0, max(vals) * 1.18)
+    ax.set_ylabel("Translated UI entries")
+    plt.setp(ax.get_xticklabels(), rotation=32, ha="right")
+    style(fig, ax, "16 languages — UI translation packs",
+          "English + 15 packs, every page/download in the selected "
+          "language; Gujarati/Hindi author-native (verification "
+          "pending), others machine/unchecked, labelled honestly")
+    save(fig, "language-coverage.png")
+
+
 def main():
     country = load("data/country_index.json")
     summary = load("data/world_summary.json")
@@ -243,6 +275,7 @@ def main():
     registry_chart(registry)
     storage_chart(bench)
     bulk_chart()
+    language_chart()
 
 
 if __name__ == "__main__":

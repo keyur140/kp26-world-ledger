@@ -122,12 +122,19 @@ to-verify families are link-and-summarise. Master table:
 file. Real data hits the entropy wall; no headline-ratio claim.
 Method and limits: [docs/BENCHMARKS.md](docs/BENCHMARKS.md).*
 
-![Bar chart of licence-segregated bulk by bucket: bulk 121 files 205.6 MB, bulk_sa 5 files 18.7 MB, quarantine_nc 18 files 0.2 MB, totalling 144 files and 224,473,051 bytes](assets/bulk-buckets.png)
+![Bar chart of licence-segregated bulk by bucket: bulk 128 files 206.0 MB, bulk_sa 5 files 18.7 MB, quarantine_nc 19 files 0.2 MB, totalling 152 files and 224,872,684 bytes](assets/bulk-buckets.png)
 
 *All-data waves 1+2 final, licence-segregated. NC quarantine is
 never commercial; SA stays ShareAlike. 24/24 sectors non-empty;
 Dec-2026 and conditional-licence gaps remain - freeze gate verdict
 NOT READY in [docs/WAVE3_AND_FREEZE_GATE.md](docs/WAVE3_AND_FREEZE_GATE.md).*
+
+![Bar chart of translated UI entries per language pack: 15 non-English packs, 895 entries each except Urdu 811, Gujarati and Hindi author-native with verification pending, the other 13 machine/unchecked and labelled](assets/language-coverage.png)
+
+*16 languages like Vidya Open: every page, chrome label and
+download (PDF/TXT/MD/DOC/CSV/JSON) in the selected language and
+script, embedded fonts so no tofu boxes. Validation labels stay
+honest: only Gujarati/Hindi/English are author languages.*
 
 ## How it works
 

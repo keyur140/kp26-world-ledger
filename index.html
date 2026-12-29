@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KP26 World Ledger — Global Uncertainty, Decisions and Forecasts</title>
 <meta name="description" content="Private local prototype by KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab. Origins to 2026, labelled evidence, sealed forecast format.">
+<link rel="stylesheet" href="app/ui-fonts.css">
 <link rel="stylesheet" href="app/styles.css">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0f766e">
@@ -17,7 +18,7 @@
 <p class="brand">KP26<br>World Ledger</p><a class="nav-link" data-nav="home" href="#/home"><span aria-hidden="true">⌂</span>Home</a><a class="nav-link" data-nav="earth" href="#/earth"><span aria-hidden="true">◎</span>Earth</a><a class="nav-link" data-nav="countries" href="#/countries"><span aria-hidden="true">▦</span>Countries</a><a class="nav-link" data-nav="sectors" href="#/sectors"><span aria-hidden="true">▤</span>Sectors</a><a class="nav-link" data-nav="decisions" href="#/decisions"><span aria-hidden="true">§</span>Decisions</a><a class="nav-link" data-nav="forecast" href="#/forecast"><span aria-hidden="true">↗</span>Forecast</a><a class="nav-link" data-nav="ask" href="#/ask"><span aria-hidden="true">?</span>Ask</a><a class="nav-link" data-nav="download" href="#/download"><span aria-hidden="true">↓</span>Download</a><a class="nav-link" data-nav="about" href="#/about"><span aria-hidden="true">♥</span>About / Trust</a>
 <p class="nav-note">Simple on top.<br>Evidence underneath.<br>Unknown means unknown.</p></nav>
 <div class="content">
-<header class="topbar"><a class="top-title" href="#/home">KP26 World Ledger</a>
+<header class="topbar" id="topbar"><a class="top-title" href="#/home">KP26 World Ledger</a>
 <span class="top-sub">Global Uncertainty, Decisions and Forecasts</span><label class="search-box">Search <input id="globalSearch" type="search" placeholder="country, sector, entity, page…  ( / )" autocomplete="off"></label>
 <label>Language <select id="langSel" aria-label="Language"></select></label>
 <span id="langNote" class="meta"></span><span id="localeDate" class="meta"></span>
@@ -51,7 +52,7 @@
 navigation on phone, tablet and laptop. <strong>Standard:</strong> the same
 checked data, labels, sources and unknowns as before — nothing removed,
 only organised into pages.</p>
-<div id="homeLocal"></div><div class="grid page-cards"><a class="card page-card" href="#/earth"><span class="page-icon" aria-hidden="true">◎</span><strong>Earth</strong><span>How the whole world is moving, origins to 2026.</span></a><a class="card page-card" href="#/countries"><span class="page-icon" aria-hidden="true">▦</span><strong>Countries</strong><span>All 249 by name. India special focus.</span></a><a class="card page-card" href="#/sectors"><span class="page-icon" aria-hidden="true">▤</span><strong>Sectors</strong><span>24 sectors, compare scope, licence and gaps.</span></a><a class="card page-card" href="#/decisions"><span class="page-icon" aria-hidden="true">§</span><strong>Decisions</strong><span>Checked decision ledger, nothing hidden.</span></a><a class="card page-card" href="#/forecast"><span class="page-icon" aria-hidden="true">↗</span><strong>Forecast</strong><span>Every country, 3 months to 5 years, no guessing.</span></a><a class="card page-card" href="#/ask"><span class="page-icon" aria-hidden="true">?</span><strong>Ask</strong><span>Answers only from inside data, five checks.</span></a><a class="card page-card" href="#/download"><span class="page-icon" aria-hidden="true">↓</span><strong>Download</strong><span>Build your own report or data slice.</span></a><a class="card page-card" href="#/about"><span class="page-icon" aria-hidden="true">♥</span><strong>About / Trust</strong><span>Sources, licences, limits and honesty.</span></a></div></section>
+<div id="homeLocal"></div><div class="grid page-cards"><a class="card page-card" href="#/earth"><span class="page-icon" aria-hidden="true">◎</span><strong>Earth</strong><span>How the whole world is moving, origins to 2026.</span></a><a class="card page-card" href="#/countries"><span class="page-icon" aria-hidden="true">▦</span><strong>Countries</strong><span>All 249 by name. India special focus.</span></a><a class="card page-card" href="#/sectors"><span class="page-icon" aria-hidden="true">▤</span><strong>Sectors</strong><span>24 sectors, compare scope, licence and gaps.</span></a><a class="card page-card" href="#/decisions"><span class="page-icon" aria-hidden="true">§</span><strong>Decisions</strong><span>Checked decision ledger, nothing hidden.</span></a><a class="card page-card" href="#/compare"><span class="page-icon" aria-hidden="true">⇄</span><strong>Compare</strong><span>Any countries and continents, no limit, one readable table.</span></a><a class="card page-card" href="#/forecast"><span class="page-icon" aria-hidden="true">↗</span><strong>Forecast</strong><span>Every country, 3 months to 5 years, no guessing.</span></a><a class="card page-card" href="#/ask"><span class="page-icon" aria-hidden="true">?</span><strong>Ask</strong><span>Answers only from inside data, five checks.</span></a><a class="card page-card" href="#/download"><span class="page-icon" aria-hidden="true">↓</span><strong>Download</strong><span>Build your own report or data slice.</span></a><a class="card page-card" href="#/about"><span class="page-icon" aria-hidden="true">♥</span><strong>About / Trust</strong><span>Sources, licences, limits and honesty.</span></a></div></section>
   <section data-page="ask" aria-labelledby="askH" id="askSection" class="ask-panel">
     <h2 id="askH">Ask the Ledger</h2>
     <p class="note"><strong>Simple:</strong> ask about any country, decision or
@@ -98,12 +99,13 @@ only organised into pages.</p>
     <p class="warn" id="ledgerCoverage"></p>
     <div id="ledgerCounts"></div>
     <div class="filters">
-      <label>Country <select id="ledgerCountry"><option value="">All countries in ledger</option></select></label>
+      <label>Country <select id="ledgerCountry"><option value="">All 249 countries</option></select></label>
       <label>Continent <select id="ledgerContinent"><option value="">All continents</option></select></label>
       <label>Sector <select id="ledgerSector"><option value="">All sectors</option></select></label>
       <label>Signal type <select id="ledgerSignal"><option value="">All signal types</option></select></label>
       <label>Label <select id="ledgerLabel"><option value="">All labels</option></select></label>
       <label>Kind <select id="ledgerKind"><option value="">Decisions + events + context + gaps</option></select></label>
+      <label>Year (exact, origins–2026) <select id="ledgerYear"><option value="">All years</option></select></label>
       <label>From year <input id="ledgerFrom" type="number" placeholder="1947"></label>
       <label>To year <input id="ledgerTo" type="number" placeholder="2026"></label>
       <label>Sort <select id="ledgerSort">
@@ -112,6 +114,7 @@ only organised into pages.</p>
         <option value="title">Title A–Z</option></select></label>
     </div>
     <p class="note" id="ledgerShowing" role="status"></p>
+    <div id="ledgerFilterNote"></div>
     <div id="ledgerItems"></div>
     <h3>Completeness audit</h3>
     <div id="ledgerAudit"></div>
@@ -131,6 +134,18 @@ only organised into pages.</p>
       <option value="standard">Standard only</option>
       <option value="deep">Deep</option></select></label></div>
     <div id="claimLines"></div>
+  </section>
+
+  <section data-page="about" aria-labelledby="aboutH">
+    <h2 id="aboutH">About / Trust — who made this, and why you can check it</h2>
+    <div id="aboutPanel"></div>
+    <p><button id="aboutDownload" type="button">Download About — choose format</button>
+    <button id="aboutShare" type="button">Share About</button></p>
+    <h3>Curious? Ask about the project or the author</h3>
+    <p class="note">Tap a question, or type your own on the Ask page.
+    Answers come only from facts inside this project; anything not inside
+    is labelled unknown, never guessed.</p>
+    <div id="aboutChips"></div>
   </section>
 
   <section data-page="about" aria-labelledby="languageH">
@@ -166,12 +181,19 @@ only organised into pages.</p>
   </section>
 
   <section data-page="countries" aria-labelledby="selectH">
-    <h2 id="selectH">8 · Select 1–3 countries</h2>
+    <h2 id="selectH">8 · Select any countries and continents — compare all</h2>
+    <p class="note">Select 1, 2, 3 or all 249 countries, and any continents.
+      No limit. Add, remove, clear, or select all countries in a continent,
+      then compare side by side and download the comparison.</p>
     <div class="selectors">
-      <label>Country 1 <select id="sel1"></select></label>
-      <label>Country 2 <select id="sel2"></select></label>
-      <label>Country 3 <select id="sel3"></select></label>
+      <label>Country <select id="sel1"></select></label>
+      <button type="button" onclick="kp26CompareAdd(document.getElementById('sel1').value)">Add country</button>
+      <label>Continent <select id="selContinent"></select></label>
+      <button type="button" onclick="kp26CompareAddContinent(document.getElementById('selContinent').value)">Add continent</button>
+      <button type="button" onclick="kp26CompareAddAllContinent(document.getElementById('selContinent').value)">Select all countries in continent</button>
+      <button type="button" onclick="kp26CompareClear()">Clear all</button>
     </div>
+    <p><a class="chip" href="#/compare">Open compare page</a></p>
     <div id="selectionOut"></div>
   </section>
 
@@ -334,25 +356,48 @@ only organised into pages.</p>
     <p class="note">Builds a report/data slice in your browser. NC quarantine
       is excluded from downloads; SA stays ShareAlike; every file lists its
       licence and SHA-256. Nothing is uploaded.</p>
-    <button id="dlReport" type="button">Download report slice (.md)</button>
-    <button id="dlData" type="button">Download data slice (.json)</button>
+    <button id="dlReport" type="button">Download report slice</button>
+    <button id="dlData" type="button">Download data slice</button>
     <h3>Grounded Ask — five checks</h3>
     <p class="note" id="askChecks">Every Ask answer must pass: 1 retrieval
       (inside data only) · 2 citation · 3 hash · 4 unknown-if-absent ·
       5 no-invent. If a check fails, the answer is unknown.</p>
   </section>
+<section data-page="compare" aria-labelledby="compareH" id="compareSection" hidden>
+<h2 id="compareH">Compare — any countries and continents, no limit</h2>
+<p class="note"><strong>Simple:</strong> pick 1, 2, 3 or all 249 countries
+and any of the 7 continents. <strong>Standard:</strong> one readable table,
+scroll sideways and down; continent values are the median of known latest
+values with the known count shown. Unknown means unknown, never zero.
+Forecast not issued — no probability is claimed.</p>
+<div id="comparePage"></div>
+</section>
 <section data-page="detail" aria-labelledby="detailH" id="detailSection" hidden>
 <h2 id="detailH">Detail page</h2>
 <p class="note"><strong>Simple</strong> first, <strong>standard</strong>
 evidence underneath. Every value precise from inside data; missing is
 unknown, never zero or guessed.</p>
 <div id="detailOut"></div>
-<p><button id="detailDownload" type="button">↓ Download this page (.md)</button>
+<p><button id="detailDownload" type="button">↓ Download this page</button>
 <button id="detailShare" type="button">Share this page</button></p>
 <p class="meta">Every download carries KP26 Research Lab marking, author,
 source, licence, SHA-256 hashes and date. NC quarantine excluded from
 downloads; ShareAlike stays ShareAlike.</p></section>
 <div id="compareTray" class="compare-tray" hidden></div>
+<div id="dlChooser" class="dl-chooser" hidden role="dialog" aria-modal="true" aria-labelledby="dlChooserH">
+<div class="dl-chooser-card"><h3 id="dlChooserH">Download — choose format</h3>
+<p class="note" id="dlChooserWhat"></p>
+<div class="dl-formats">
+<button type="button" data-dl-format="pdf">PDF</button>
+<button type="button" data-dl-format="txt">TXT</button>
+<button type="button" data-dl-format="md">MD</button>
+<button type="button" data-dl-format="doc">DOC</button>
+<button type="button" data-dl-format="csv">CSV</button>
+<button type="button" data-dl-format="json">JSON</button>
+</div>
+<p class="note">Every format carries KP26 Research Lab marking, author and ORCID.</p>
+<button type="button" id="dlChooserCancel">Cancel</button></div></div>
+
 </main>
 
 <footer>
@@ -362,6 +407,9 @@ downloads; ShareAlike stays ShareAlike.</p></section>
 </div></div>
 <nav class="bottom-nav" aria-label="World Ledger pages"><a class="nav-link" data-nav="home" href="#/home"><span aria-hidden="true">⌂</span>Home</a><a class="nav-link" data-nav="earth" href="#/earth"><span aria-hidden="true">◎</span>Earth</a><a class="nav-link" data-nav="countries" href="#/countries"><span aria-hidden="true">▦</span>Countries</a><a class="nav-link" data-nav="sectors" href="#/sectors"><span aria-hidden="true">▤</span>Sectors</a><a class="nav-link" data-nav="decisions" href="#/decisions"><span aria-hidden="true">§</span>Decisions</a><a class="nav-link" data-nav="forecast" href="#/forecast"><span aria-hidden="true">↗</span>Forecast</a><a class="nav-link" data-nav="ask" href="#/ask"><span aria-hidden="true">?</span>Ask</a><a class="nav-link" data-nav="download" href="#/download"><span aria-hidden="true">↓</span>Download</a><a class="nav-link" data-nav="about" href="#/about"><span aria-hidden="true">♥</span>About / Trust</a></nav>
 <script src="app/data.js"></script>
+<script src="app/i18n-dict.js"></script>
+<script src="app/i18n.js"></script>
+<script src="app/pdf-fonts.js"></script>
 <script src="app/app.js"></script>
 </body>
 </html>

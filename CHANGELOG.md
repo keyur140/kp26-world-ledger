@@ -5,6 +5,124 @@ Dated entries are records of what happened; they are not rewritten.
 
 ## Unreleased
 
+- Nav/language/fonts multiverse audit, V17 (2026-12-29, private):
+  author V16 screenshots showed bottom nav/search placeholder stuck
+  in Gujarati after switching, unchecked RTL languages mirroring
+  English, Tamil tofu boxes, code `IN` translated as "in", `A+`
+  losing its `A`, mixed English. Root cause: translation walker
+  cached Gujarati chrome as "original". Managed chrome now excluded
+  and retranslated last every switch; RTL only for translated Urdu,
+  unchecked languages stay LTR English with honest label; bidi CSS;
+  full-sentence word-order phrases; all-caps codes preserved;
+  hyphen/underscore tokens split. Packs expanded to full page
+  vocabulary (895 entries x14, Urdu 811; remaining Latin only proper
+  names/technical terms). Embedded subset Noto UI fonts
+  (`app/ui-fonts.css`, `tools/build_ui_fonts.py`, OFL-1.1) cover
+  every used character. Language-coverage chart added; audit in
+  `docs/MULTIVERSE_AUDIT_2026-12-29.md`. Tests 205/205. New seal
+  `snapshots/2026-12-nav-lang-fonts/` (old seals untouched).
+
+- Language quality, final app edit (2026-12-29, private): author
+  evidence PDF was Gujarati script but Hindi words — packs were
+  Hindi transliterated into each script. Function words/common
+  terms are now real vocabulary in all 15 non-English languages
+  (Urdu pack expanded), English articles dropped instead of left
+  in English, download vocabulary translated, slash tokens split.
+  Tests 195/195. Zero-dependency toolkit verified locally: wheel
+  builds and installs in a clean venv, `world-ledger` CLI runs,
+  dependencies = [] (brotli optional only); not published.
+  New seal `snapshots/2026-12-lang-quality/` (old seals untouched).
+
+- Selected-language downloads, proper-script PDF (2026-12-29,
+  private): author evidence PDFs with Gujarati selected came out
+  English/transliterated. Now every format (PDF/TXT/MD/DOC/CSV/JSON)
+  translates title, body, CSV cells and brand lines through the
+  same 16-language packs as the UI, and the PDF embeds a subset
+  Noto font per script (Identity-H + ToUnicode + ActualText;
+  `app/pdf-fonts.js`, `tools/build_pdf_fonts.py`, OFL-1.1 in
+  `docs/FONT_LICENCES.md`) so all 15 non-English languages render
+  in proper script — Indic matras reordered, Urdu joined + RTL,
+  Latin runs in Helvetica — with exact extraction (pdftotext
+  returns Gujarati/Devanagari). Verified jsdom E2E 16 languages x
+  6 formats + full function audit 52/52. New seal
+  `snapshots/2026-12-lang-downloads/` (old seals untouched).
+- Fuzzy Ask (2026-12-29, private): author screenshot "Hi hows ind
+  doing" gave a Pakistan fresh item. Greetings/typos now understood
+  (ind = India, pak = Pakistan, hows = how is, one-typo country
+  names, unique prefixes) and the precise country summary answers
+  first. Full small-stuff audit of every page/flow in the
+  environment before the APK: 117/117.
+- Precise Ask answers (2026-12-29, private): "How is India doing?"
+  now answers like a careful assistant — simple summary, key-numbers
+  table (value, year, World Bank WDI source), decisions/fresh,
+  unknowns named, forecast not issued with reason, tappable next
+  questions; no record dump for a general country question.
+- Clean downloads, perfect PDF (2026-12-29, private): author PDF
+  flaw — "Download this page" on Compare dumped all 249 country
+  selector options, filters/buttons, "?" for Côte d’Ivoire/Réunion/
+  Åland/Curaçao, and raw indicator codes. Now every format
+  (PDF/TXT/MD/DOC/CSV/JSON) and every entry point carries
+  selected/content only: page download uses the structured
+  comparison/detail/cleaned page content, controls/filters/selector
+  lists/filtered-out cards removed, human indicator labels only.
+  PDF is a colourful branded A4 table (teal header band/table, gold
+  rule, zebra rows, footer), WinAnsi so accented names and × render
+  properly, other scripts transliterated to readable Latin in PDF
+  (full Unicode kept in other formats) — never "?". DOC renders a
+  styled table, not a text dump. OSF HELD.
+
+- Decisions filters all-values + Compare whole page + About/Trust +
+  readable pages (2026-12-29, private): author flaws — Decisions
+  country filter only India/Pakistan/US, signal types only those
+  present, year 2010/2020 nothing honest; compare expanded as overlay
+  dump over Decisions. Now all 249 countries, 7 continents, every
+  sector, all 15 signal types + none, all 6 labels, all 4 kinds, any
+  year origins-2026 selectable with loaded counts (0 = unknown, never
+  "nothing happened") and honest unknown panels. Compare is its own
+  page #/compare (pill only in tray): compact controls, readable
+  sticky scroll table, download format chooser. About/Trust first:
+  who Keyur/lab, contact ORCID/GitHub/lab email, KP26 (Muse
+  assistant) only-assistant credit, licences, simple+standard,
+  download/share; Ask answers curiosity questions about project/author
+  grounded, personal unknowns stay unknown. Every page simple-first
+  intro card; long lists collapse. Verified jsdom E2E Decisions 46/46,
+  Compare 51/51, About/readable 60/60. New seal
+  snapshots/2026-12-decisions-compare-about/. OSF HELD.
+
+- Compact compare tray + download format chooser (2026-12-29, private):
+  author phone flaw — compare tray floated full-width on every page,
+  poor visibility. Now hidden with no selection, a compact
+  high-contrast pill (count + names, Open/Clear/close) above the
+  bottom nav when minimized, expanded table/controls only on Open,
+  Minimize/Close, reopen from Countries. Every download (page,
+  detail, comparison, builder slices) asks the format first:
+  PDF/TXT/MD/DOC/CSV/JSON, KP26 Research Lab branded each; PDF is a
+  real generated A4 PDF (pdfinfo/pdftotext verified), Android saves
+  binary via base64 bridge with correct MIME. Verified in jsdom E2E
+  67/67 (all nav, tray states, each format content, share/print/Ask/
+  language). New seal snapshots/2026-12-compare-tray-download/. OSF HELD.
+
+- Phone navigation crash fix (2026-12-29, private): author screenshot
+  showed blank language dropdown, stuck "Checking connection…", dead
+  cards/bottom nav. Root cause: compare code used CI/kp26Store before
+  their declarations, crashing app.js before router/language/Ask ran.
+  Both declared at top now; store has in-memory fallback; topbar no
+  longer clips the language selector; link click fallback; filters
+  never hide page cards; connection status set first. Verified by
+  DOM click-through of all 9 bottom-nav pages, all home cards,
+  Gujarati/Hindi/English, Ask, forecast, compare, filters.
+
+- Unlimited compare + every-page quick filters + QA sweep (2026-12-29,
+  private): compare tray cap removed — any countries (all 249) and any
+  continents (all 7) mixed, add/remove/clear/select-all, scrollable
+  side-by-side table, continent medians with known counts, branded
+  comparison download/share. Same filter bar on all 9 pages + detail:
+  search, continent, sector, year, known/unknown, tier, source,
+  licence, fresh, sort A-Z/date/value, clear all, result count, chips.
+  QA sweep docs/QA_SWEEP_2026-12-29.md; service worker now caches the
+  language packs (cache v5); storage numbers regenerated; new seal
+  snapshots/2026-12-compare-filters/. Tests 153/153. OSF HELD.
+
 - Multi-page app redesign (2026-12-29, private): author phone check —
   installed APK worked and answered, but one single page was too
   complicated. Now 9 pages (Home, Earth, Countries, Sectors, Decisions,
