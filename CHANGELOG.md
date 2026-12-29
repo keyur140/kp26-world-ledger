@@ -5,6 +5,8 @@ Dated entries are records of what happened; they are not rewritten.
 
 ## Unreleased
 
+- Full final exploratory PDF rebuilt (2026-12-29, private): 20 pages, code-generated (`tools/build_final_pdf.py`) with all 249 countries by continent, 24 sectors, 38 sources, 20 records, fresh/promises, forecast horizons, gaps, charts; extracted text verified 249/249 names. Rule added to docs/MONTHLY_UPDATE.md: every live-run PDF code-generated full detail. OSF HELD, not submitted.
+
 - Nav/language/fonts multiverse audit, V17 (2026-12-29, private):
   author V16 screenshots showed bottom nav/search placeholder stuck
   in Gujarati after switching, unchecked RTL languages mirroring

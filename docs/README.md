@@ -95,4 +95,4 @@ All documentation is made in the code repository itself. Every doc:
 - [QA_SWEEP_2026-12-29.md](QA_SWEEP_2026-12-29.md) — unlimited compare, every-page filters, full QA sweep checklist
 - [MULTIVERSE_AUDIT_2026-12-29.md](MULTIVERSE_AUDIT_2026-12-29.md) — V16 screenshot audit: stuck chrome, RTL mirroring, tofu fonts, full 16-language packs, multiverse views
 
-- [FINAL_EXPLORATORY_RUN_2026-12-29.md](FINAL_EXPLORATORY_RUN_2026-12-29.md) — final live-data exploratory run till Dec 2026, protocol sealed, probabilities 0
+- [FINAL_EXPLORATORY_RUN_2026-12-29.md](FINAL_EXPLORATORY_RUN_2026-12-29.md) — final live-data exploratory run till Dec 2026, protocol sealed, probabilities 0; full code-generated PDF (20 pages, all 249 countries by continent, 24 sectors, 38 sources, 20 records, horizons, gaps): FINAL_EXPLORATORY_RUN_2026-12-29.pdf via tools/build_final_pdf.py

@@ -97,7 +97,7 @@ docs/KP26_METHOD_CREDIT.md in the project repository.
   249 countries, joined 215 unknown 34, records 20 fresh 1 promises 3;
   forecast gate NOT ISSUED at 3/6/12/24/36/48/60 months, probabilities 0,
   scored 0. Results: study/final_live_till_2026-12/RESULTS.md +
-  docs/FINAL_EXPLORATORY_RUN_2026-12-29.md/.pdf. Exploratory only.
+  docs/FINAL_EXPLORATORY_RUN_2026-12-29.md/.pdf (full code-generated PDF, 20 pages, all 249 countries by continent, 24 sectors, 38 sources, 20 records, forecast horizons, gaps; tools/build_final_pdf.py). Exploratory only.
 
 ## Confirmatory hypotheses (future data only)
 
