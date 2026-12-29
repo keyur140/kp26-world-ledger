@@ -2,7 +2,7 @@
  "author": "KEYUR SHAILESHKUMAR PATEL",
  "label": "KP26 World Ledger bulk provenance graph, waves 1+2+gap-closing (value file -> source, licence, hash, retrieved)",
  "integrated": "2026-12-29",
- "osf": "HELD - not submitted",
+ "osf": "preregistered 10.17605/OSF.IO/EJZV4",
  "buckets": {
   "bulk": "licence-clear processed data",
   "bulk_sa": "CC BY-SA 4.0 ShareAlike, separate layer",

@@ -15,8 +15,8 @@ Keyur's direction: each and every single decision across the whole globe, stored
 | `data/records.json` | 103,195 | 21,099 | 4.891 | 16,691 | 6.183 |
 | `data/source_registry.json` | 56,449 | 7,838 | 7.202 | 6,503 | 8.68 |
 | `data/indicators.json` | 21,171 | 5,310 | 3.987 | 3,773 | 5.611 |
-| `data/storage.json` | 12,207 | self-referential | – | self-referential | – |
-| `app/data.js` | 1,046,570 | self-referential | – | self-referential | – |
+| `data/storage.json` | 12,241 | self-referential | – | self-referential | – |
+| `app/data.js` | 1,046,615 | self-referential | – | self-referential | – |
 | `index.html` | 25,320 | 6,791 | 3.728 | 5,581 | 4.537 |
 | `app/app.js` | 167,042 | 52,350 | 3.191 | 43,061 | 3.879 |
 | `app/styles.css` | 18,113 | 5,040 | 3.594 | 4,378 | 4.137 |
@@ -44,9 +44,9 @@ Projection, not measurement: assumes future decision records match the measured 
 
 ## Text classes (measured separately)
 
-- **Repetitive / templated text (synthetic, generated for this test)**: 2,277,780 B, gzip-9 249,977 B (x9.112), brotli-11 66,363 B (x34.323), restore 0.006371s, hash match True. 50,000 templated lines differing only by number. Extreme repetition; not real decision text.
-- **Structured decision records (real, this prototype)**: 8,289 B, gzip-9 2,083 B (x3.979), brotli-11 1,671 B (x4.961), restore 0.000104s, hash match True. 11 decision records as compact JSON.
-- **Prose-like decision text (real titles/summaries/unknowns)**: 4,363 B, gzip-9 2,007 B (x2.174), brotli-11 1,522 B (x2.867), restore 8e-05s, hash match True. Human prose from the loaded records; entropy wall applies.
+- **Repetitive / templated text (synthetic, generated for this test)**: 2,277,780 B, gzip-9 249,977 B (x9.112), brotli-11 66,363 B (x34.323), restore 0.006308s, hash match True. 50,000 templated lines differing only by number. Extreme repetition; not real decision text.
+- **Structured decision records (real, this prototype)**: 8,289 B, gzip-9 2,083 B (x3.979), brotli-11 1,671 B (x4.961), restore 9.2e-05s, hash match True. 11 decision records as compact JSON.
+- **Prose-like decision text (real titles/summaries/unknowns)**: 4,363 B, gzip-9 2,007 B (x2.174), brotli-11 1,522 B (x2.867), restore 8.5e-05s, hash match True. Human prose from the loaded records; entropy wall applies.
 - **Synthetic recipe regeneration (recipe vs generated)**: 2,277,780 B regenerated from 111 B recipe (x20,520.5). Recipe regenerates the templated corpus exactly. Only possible because the corpus is synthetic and templated; real decisions cannot be regenerated from a recipe.
 
 Prior lab results (supplied record, not re-measured here): repetitive text x1,549, prose-like x7.6, synthetic recipe x66,818 only because synthetic.
@@ -55,7 +55,7 @@ Prior lab results (supplied record, not re-measured here): repetitive text x1,54
 
 ## KP26 Shrink local exact test
 
-- local ~/workspace/kp26-shrink-repo/kp26shrink.py (tool_version 0.5.0-intelligent; old local copy, PyPI package not tested); mode exact via brotli-11: 103,195 B -> payload 16,691 B, container 20,186 B (x5.112), pack 0.908s, restore 0.131s, restore hash match True. Container: `snapshots/2026-12/records.json.kp26`.
+- local ~/workspace/kp26-shrink-repo/kp26shrink.py (tool_version 0.5.0-intelligent; old local copy, PyPI package not tested); mode exact via brotli-11: 103,195 B -> payload 16,691 B, container 20,186 B (x5.112), pack 0.908s, restore 0.131s, restore hash match True. Container: `snapshots/2026-12/records.json.kp26` (binary, declared not on GitHub like bulk binaries; hash gate runs where present).
 
 ## Content-addressed chunk store (Vidya mechanism)
 

@@ -413,7 +413,7 @@ def main() -> None:
         "author": "KEYUR SHAILESHKUMAR PATEL",
         "label": "KP26 World Ledger bulk provenance graph, wave 1 "
                  "(value file -> source, licence, hash, retrieved)",
-        "integrated": RETRIEVED, "osf": "HELD - not submitted",
+        "integrated": RETRIEVED, "osf": "preregistered 10.17605/OSF.IO/EJZV4",
         "buckets": {
             "bulk": "licence-clear processed data",
             "bulk_sa": "CC BY-SA 4.0 ShareAlike, separate layer",

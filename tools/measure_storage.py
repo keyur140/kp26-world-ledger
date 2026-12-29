@@ -368,6 +368,8 @@ def shrink_local_test() -> dict:
                 encoding="utf-8")).get("shrink_local_test", {})
             if prev.get("original_sha256") == sha(src.read_bytes()) and \
                     prev.get("container_sha256") == sha(out.read_bytes()):
+                prev = dict(prev)
+                prev["container_on_github"] = False
                 return prev
         except Exception:
             pass
@@ -416,6 +418,7 @@ def shrink_local_test() -> dict:
         "container_bytes": len(container),
         "container_ratio": round(len(src.read_bytes()) / len(container), 3),
         "container_path": "snapshots/2026-12/records.json.kp26",
+        "container_on_github": False,
         "container_sha256": sha(container),
         "pack_seconds": round(pack_s, 3),
         "restore_seconds": round(unpack_s, 3),
@@ -638,7 +641,8 @@ def render_doc(p: dict) -> str:
             f"{s['container_bytes']:,} B (x{s['container_ratio']}), "
             f"pack {s['pack_seconds']}s, restore {s['restore_seconds']}s, "
             f"restore hash match {s['restore_hash_match']}. Container: "
-            f"`{s['container_path']}`.")
+            f"`{s['container_path']}` (binary, declared not on "
+            "GitHub like bulk binaries; hash gate runs where present).")
     else:
         lines.append(f"- {s['status']}: {s['note']}")
     ca = p.get("content_addressed", {})
