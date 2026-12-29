@@ -5,6 +5,11 @@ Dated entries are records of what happened; they are not rewritten.
 
 ## Unreleased
 
+- v0.1.0 released (2026-12-29): repo public, GitHub release v0.1.0,
+  PyPI `kp26-world-ledger` 0.1.0, Zenodo DOI [10.5281/zenodo.25768573](https://doi.org/10.5281/zenodo.25768573);
+  OSF preregistration DOI 10.17605/OSF.IO/EJZV4. Wiki (9 pages) and
+  PWA live. DOI connected in README/CITATION/NOTICE/docs/wiki.
+
 - OSF preregistration submitted and DOI approved (2026-12-29):
   [10.17605/OSF.IO/EJZV4](https://doi.org/10.17605/OSF.IO/EJZV4)
   ([OSF page](https://osf.io/ejzv4/overview)), CC BY 4.0 for

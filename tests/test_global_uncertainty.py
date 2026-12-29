@@ -82,7 +82,7 @@ class TestGlobalUncertainty(unittest.TestCase):
 
     def test_no_live_or_perfect_claim_in_app(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8").lower()
-        self.assertIn("public, unreleased", html)
+        self.assertIn("public v0.1.0", html)
         self.assertNotIn("private", html)
         self.assertNotIn("live feed</", html.replace("not a live feed", ""))
 
@@ -109,7 +109,7 @@ class TestGlobalUncertainty(unittest.TestCase):
                     body, sort_keys=True).encode()).hexdigest(),
                 m["manifest_sha256"], str(mp))
         latest = [m for m in manifests
-                  if m.parent.name == "2026-12-ci-storage-fix"] or manifests[-1:]
+                  if m.parent.name == "2026-12-zenodo-doi"] or manifests[-1:]
         manifest = load_json(latest[-1])
         for rel, digest in manifest["files"].items():
             actual = hashlib.sha256((ROOT / rel).read_bytes()).hexdigest()

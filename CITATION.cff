@@ -1,4 +1,5 @@
 # KP26 World Ledger citation metadata.
+# Zenodo DOI (v0.1.0): 10.5281/zenodo.25768573 (2026-12-29).
 # OSF preregistration DOI: 10.17605/OSF.IO/EJZV4 (2026-12-29).
 # Assistant used: KP26 (Muse assistant), the only AI assistant;
 # not an author. Author: KEYUR SHAILESHKUMAR PATEL.
@@ -8,8 +9,8 @@ message: "If you use this software, please cite it as below."
 title: "KP26 World Ledger"
 type: software
 version: 0.1.0
-doi: "10.17605/OSF.IO/EJZV4"
-url: "https://osf.io/ejzv4/overview"
+doi: "10.5281/zenodo.25768573"
+url: "https://doi.org/10.5281/zenodo.25768573"
 license: AGPL-3.0-only
 authors:
   - given-names: "Keyur Shaileshkumar"
@@ -19,7 +20,7 @@ abstract: >-
   A checkable world-decision ledger: labelled records, licence-gated
   ingestion, SHA-256 sealed monthly snapshots, content-addressed
   chunks, exact pack/restore, and forecast scoring against a baseline.
-  Local and unreleased; OSF preregistration DOI 10.17605/OSF.IO/EJZV4. Assistant used: KP26 (Muse
+  Released v0.1.0; Zenodo DOI 10.5281/zenodo.25768573; OSF preregistration DOI 10.17605/OSF.IO/EJZV4. Assistant used: KP26 (Muse
   assistant), the only AI assistant; not an author.
 keywords:
   - forecasting

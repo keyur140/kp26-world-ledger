@@ -39,7 +39,7 @@
       "restore_hash_match": true
     },
     "data/storage.json": {
-      "raw_bytes": 12241,
+      "raw_bytes": 12242,
       "gzip9_bytes": null,
       "gzip9_ratio": null,
       "brotli11_bytes": null,
@@ -50,7 +50,7 @@
       "sha_note": "Hash-chain file: contains/embeds hashes affected by this measurement; Sizes measured at fixed point."
     },
     "app/data.js": {
-      "raw_bytes": 1046615,
+      "raw_bytes": 1046616,
       "gzip9_bytes": null,
       "gzip9_ratio": null,
       "brotli11_bytes": null,
@@ -61,21 +61,21 @@
       "sha_note": "Hash-chain file: contains/embeds hashes affected by this measurement; Sizes measured at fixed point."
     },
     "index.html": {
-      "raw_bytes": 25320,
-      "gzip9_bytes": 6791,
-      "gzip9_ratio": 3.728,
-      "brotli11_bytes": 5581,
-      "brotli11_ratio": 4.537,
-      "sha256": "40de023c235051a0f176ed3b8cdb35b9f7a0c925ce4407a20da1faff4c66fcd4",
+      "raw_bytes": 25369,
+      "gzip9_bytes": 6809,
+      "gzip9_ratio": 3.726,
+      "brotli11_bytes": 5599,
+      "brotli11_ratio": 4.531,
+      "sha256": "6dc0e369b6ab22c1a30f91812e8bd416054828de2826ea55449f631453949d51",
       "restore_hash_match": true
     },
     "app/app.js": {
-      "raw_bytes": 167042,
-      "gzip9_bytes": 52350,
-      "gzip9_ratio": 3.191,
-      "brotli11_bytes": 43061,
-      "brotli11_ratio": 3.879,
-      "sha256": "c5794a555025a32c716d1437548c6c38c7cc9ac855282fb1d34a4ed66238c4e5",
+      "raw_bytes": 167073,
+      "gzip9_bytes": 52384,
+      "gzip9_ratio": 3.189,
+      "brotli11_bytes": 43092,
+      "brotli11_ratio": 3.877,
+      "sha256": "8c7c63f15ebdc3e1a06073c752b887f21f9f162422226dbcd8ba5211dc5d4a6a",
       "restore_hash_match": true
     },
     "app/styles.css": {
@@ -132,7 +132,7 @@
       "brotli11_bytes": 1671,
       "brotli11_ratio": 4.961,
       "sha256": "6ee4e6e35b964aa8a68427a40cdc4738818403ec035fbef6dfabd55bd65765f3",
-      "brotli_restore_seconds": 9.2e-05,
+      "brotli_restore_seconds": 0.000101,
       "restore_hash_match": true
     },
     "columnar_recipe_residual": {
@@ -142,7 +142,7 @@
       "brotli11_bytes": 1691,
       "brotli11_ratio": 3.27,
       "sha256": "3741ee31a4c28101fd429ad713b73c509b085c0a25b2631d5f6ac641cc8c408b",
-      "brotli_restore_seconds": 9.9e-05,
+      "brotli_restore_seconds": 7.7e-05,
       "restore_hash_match": true
     },
     "columnar_restore_exact": true
@@ -182,7 +182,7 @@
       "brotli11_bytes": 66363,
       "brotli11_ratio": 34.323,
       "sha256": "791ede5dad95f140398136448bcf8a06f83c3a8bf31a24c86224993e57d3325a",
-      "brotli_restore_seconds": 0.006308,
+      "brotli_restore_seconds": 0.00651,
       "restore_hash_match": true,
       "id": "repetitive_templated",
       "label": "Repetitive / templated text (synthetic, generated for this test)",
@@ -196,7 +196,7 @@
       "brotli11_bytes": 1671,
       "brotli11_ratio": 4.961,
       "sha256": "6ee4e6e35b964aa8a68427a40cdc4738818403ec035fbef6dfabd55bd65765f3",
-      "brotli_restore_seconds": 9.2e-05,
+      "brotli_restore_seconds": 0.000101,
       "restore_hash_match": true,
       "id": "structured_decision_records",
       "label": "Structured decision records (real, this prototype)",
@@ -210,7 +210,7 @@
       "brotli11_bytes": 1522,
       "brotli11_ratio": 2.867,
       "sha256": "93a5075908380e4a9e0419c3f42c65f2e6ed6fd34ff582872d80e4091b487cc8",
-      "brotli_restore_seconds": 8.5e-05,
+      "brotli_restore_seconds": 9.3e-05,
       "restore_hash_match": true,
       "id": "prose_decision_text",
       "label": "Prose-like decision text (real titles/summaries/unknowns)",
