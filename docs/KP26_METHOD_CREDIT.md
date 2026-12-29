@@ -35,7 +35,7 @@ that checkability is the Method working in public-record form.
 ## Honest status of the integration
 
 - **Principles implemented:** yes — the table above is running code and
-  sealed records in this repository, tested 98/98.
+  sealed records in this repository, tested 102/102.
 - **`kp26kit` code imported:** not yet. Sealing here is a local SHA-256
   manifest implemented in this project; the `kp26kit` 1.2.6 package
   itself has not been imported or run inside World Ledger. That

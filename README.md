@@ -1,8 +1,8 @@
 # 🌍 KP26 World Ledger — Global Uncertainty, Decisions and Forecasts
 
-![KP26 World Ledger data-art banner: 249 countries, India special focus, 120,593 snapshot values, 108 source families, 98/98 tests, with dot columns showing country counts by continent](assets/banner.png)
+![KP26 World Ledger data-art banner: 249 countries, India special focus, 120,593 snapshot values, 108 source families, 102/102 tests, with dot columns showing country counts by continent](assets/banner.png)
 
-[![Tests](https://img.shields.io/badge/tests-98%2F98-brightgreen)](#rebuild-validate-seal-test)
+[![Tests](https://img.shields.io/badge/tests-102%2F102-brightgreen)](#rebuild-validate-seal-test)
 [![Countries](https://img.shields.io/badge/countries-249_by_name-blue)](docs/COUNTRIES.md)
 [![Snapshot](https://img.shields.io/badge/snapshot-296_entities-orange)](docs/WORLD_SNAPSHOT.md)
 [![Licence](https://img.shields.io/badge/code-AGPL--3.0--only_or_commercial-purple)](LICENSE)
@@ -20,7 +20,7 @@ labelled, sourced and checkable. India special focus — never India only.**
 | 🗄️ Whole-world snapshot | **296 entities · 12 series · 120,593 values** (47.77% missing, honest) |
 | 🧪 Exploratory Run A (till 2022) | No-change baseline **54/60** vs drift 5 — honest null |
 | 🔭 Exploratory Run B (till 2026) | Indicators 2024 · ledger Dec 2026 · probabilities **0** |
-| ✅ Tests | **98/98** · validator VALID |
+| ✅ Tests | **102/102** · validator VALID |
 | 📅 Monthly | Snapshot + fresh signals + forecast scoring, 1st monthly |
 | 🔒 Status | Private, unreleased · OSF draft ready, not submitted |
 
@@ -43,7 +43,7 @@ labelled, sourced and checkable. India special focus — never India only.**
 | Storage | world snapshot brotli ×2.618, records ×4.592 (exact files only) |
 | Forecast baselines (Run A) | no-change best 54/60 — honest null, the bar live forecasts must beat |
 
-Advanced layer: [roadmap](docs/ROADMAP.md) · [security & ethics](docs/SECURITY_AND_ETHICS.md) · [accessibility](docs/ACCESSIBILITY.md) · [data-quality scorecard](docs/DATA_QUALITY_SCORECARD.md) · [India profile example](docs/examples/INDIA_PROFILE.md) (any of 249: `python3 tools/country_profile.py NAME`). Forecast readiness gate: `src/world_ledger/readiness.py` — no probability until every check passes.
+Advanced layer: [roadmap](docs/ROADMAP.md) · [security & ethics](docs/SECURITY_AND_ETHICS.md) · [accessibility](docs/ACCESSIBILITY.md) · [data-quality scorecard](docs/DATA_QUALITY_SCORECARD.md) · [India profile example](docs/examples/INDIA_PROFILE.md) (any of 249: `python3 tools/country_profile.py NAME`). Forecast readiness gate: `src/world_ledger/readiness.py` — no probability until every check passes. Every-country forecast report: [docs/FORECAST_REPORT.md](docs/FORECAST_REPORT.md) + `data/forecast_report.json` (all 249 by name, decisions inside, horizons 3/6/12/24/36/48/60m not issued until gate passes, no guessing; `python3 tools/build_forecast_report.py`).
 
 Full method, machine, repeats and limits: [docs/BENCHMARKS.md](docs/BENCHMARKS.md)
 · raw data `benchmarks/results.json` · recompute `python3 tools/run_benchmarks.py`.
@@ -108,7 +108,7 @@ known-answer/readiness gates before any claim, scoring against a
 no-change baseline, null results published (Run A 54/60 honest null),
 every claim labelled, licence-gated ingestion, hash-verified exact
 restore. Honest status: the Method's principles are implemented and
-tested here (98/98); the `kp26kit` package itself is not imported yet
+tested here (102/102); the `kp26kit` package itself is not imported yet
 — sealing is a local SHA-256 manifest, and kp26kit integration is the
 named next test. Full credit and principle-by-principle mapping:
 [docs/KP26_METHOD_CREDIT.md](docs/KP26_METHOD_CREDIT.md).
@@ -316,6 +316,7 @@ python3 tools/build_country_index.py  # every country by name + docs/COUNTRIES.m
 python3 tools/build_source_registry.py
 python3 tools/build_sources_doc.py  # docs/SOURCES_AND_LICENCES.md from registry
 python3 tools/build_assets.py  # assets/*.png charts from exact data
+python3 tools/build_forecast_report.py  # every-country forecast report
 python3 tools/ingest_world_bank.py  # licence-verified WDI batch (official API)
 python3 tools/ingest_world_snapshot.py  # whole-world snapshot, sealed
 python3 tools/run_study.py  # exploratory study vs sealed protocol

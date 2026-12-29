@@ -5,6 +5,18 @@ Dated entries are records of what happened; they are not rewritten.
 
 ## Unreleased
 
+- Every-country forecast report (2026-12-29, Keyur's direction):
+  `tools/build_forecast_report.py` generates
+  `docs/FORECAST_REPORT.md` + `data/forecast_report.json` covering
+  all 249 countries by name grouped by continent — tier, latest
+  joined values or unknown (215/34), decision records inside
+  (India + Pakistan deep, others honestly no checked decision
+  record yet), fresh, promises, forecast status at
+  3/6/12/24/36/48/60 months (sealed only if readiness gate
+  passes; today all not issued with reasons, probabilities 0),
+  no-change baseline, unknowns, simple + standard reading.
+  Tests 102/102. Private, unreleased.
+
 - KP26 Method credit (2026-12-29): README "Built with the KP26
   Method" section, `docs/KP26_METHOD_CREDIT.md` (kp26-method repo,
   kp26kit 1.2.6, principle-by-principle mapping, World Ledger as
