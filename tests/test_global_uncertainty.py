@@ -82,7 +82,11 @@ class TestGlobalUncertainty(unittest.TestCase):
 
     def test_no_live_or_perfect_claim_in_app(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8").lower()
-        self.assertIn("public v0.1.1", html)
+        import re
+        version = re.search(r'^version = "([^"]+)"',
+                            (ROOT / "pyproject.toml").read_text(
+                                encoding="utf-8"), re.M).group(1)
+        self.assertIn(f"public v{version}", html)
         self.assertNotIn("private", html)
         self.assertNotIn("live feed</", html.replace("not a live feed", ""))
 
@@ -108,8 +112,12 @@ class TestGlobalUncertainty(unittest.TestCase):
                 hashlib.sha256(json.dumps(
                     body, sort_keys=True).encode()).hexdigest(),
                 m["manifest_sha256"], str(mp))
-        latest = [m for m in manifests
-                  if m.parent.name == "2026-12-zenodo-v0.1.1"] or manifests[-1:]
+        pointer = ROOT / "snapshots" / "LATEST"
+        if pointer.is_file():
+            name = pointer.read_text(encoding="utf-8").strip()
+            latest = [ROOT / "snapshots" / name / "MANIFEST.json"]
+        else:
+            latest = manifests[-1:]
         manifest = load_json(latest[-1])
         for rel, digest in manifest["files"].items():
             actual = hashlib.sha256((ROOT / rel).read_bytes()).hexdigest()

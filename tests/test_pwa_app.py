@@ -44,8 +44,8 @@ class TestAdvancedPwa(unittest.TestCase):
         manifest = json.loads((ROOT / "manifest.webmanifest").read_text())
         self.assertEqual(manifest["display"], "standalone")
         self.assertEqual(len(manifest["shortcuts"]), 2)
-        self.assertIn("kp26-world-ledger-2026-12-v14",
-                      (ROOT / "sw.js").read_text(encoding="utf-8"))
+        self.assertRegex((ROOT / "sw.js").read_text(encoding="utf-8"),
+                         r"kp26-world-ledger-\d{4}-\d{2}-v\d+")
 
     def test_test_apk_not_public_release(self):
         self.assertIn("test-signed APK", self.app)
