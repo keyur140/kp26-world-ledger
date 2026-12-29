@@ -1,0 +1,105 @@
+# KP26 World Ledger: six-month auto patch release.
+# Author: KEYUR SHAILESHKUMAR PATEL
+# Author-approved 2026-12-29: every 1 Jan and 1 Jul, if tests are
+# green, bump the patch version, commit to main, tag, create the
+# GitHub release (Zenodo archives it) and dispatch the PyPI publish
+# workflow. Skips a scheduled run when the latest release is under
+# 150 days old, so cadence stays six-monthly. Manual runs need the
+# force input to bypass that guard.
+name: auto-release
+
+on:
+  schedule:
+    - cron: "0 11 1 1,7 *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Release even if latest release is under 150 days old"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: auto-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Six-month guard
+        id: guard
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FORCE: ${{ inputs.force }}
+        run: |
+          if [ "$FORCE" = "true" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          latest=$(gh release list --limit 1 --json publishedAt \
+            --jq '.[0].publishedAt // empty')
+          if [ -z "$latest" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          age_days=$(( ( $(date -u +%s) - \
+            $(date -u -d "$latest" +%s) ) / 86400 ))
+          echo "Latest release $latest, $age_days days old."
+          if [ "$age_days" -lt 150 ]; then
+            echo "Under 150 days; skipping to keep six-month cadence."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Tests gate (before bump)
+        if: steps.guard.outputs.run == 'true'
+        run: |
+          PYTHONPATH=src python3 -m unittest discover -s tests
+          PYTHONPATH=src python3 -m world_ledger validate
+          python3 tools/monthly_update.py --validate
+      - name: Bump patch, seal, renew SHA256SUMS
+        if: steps.guard.outputs.run == 'true'
+        id: bump
+        run: |
+          version=$(python3 tools/auto_release_bump.py)
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          echo "New version v$version"
+      - name: Tests gate (after bump)
+        if: steps.guard.outputs.run == 'true'
+        run: |
+          PYTHONPATH=src python3 -m unittest discover -s tests
+          PYTHONPATH=src python3 -m world_ledger validate
+          python3 tools/monthly_update.py --validate
+      - name: Commit, tag and release
+        if: steps.guard.outputs.run == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.bump.outputs.version }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email \
+            "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Auto snapshot release v$VERSION"
+          git tag "v$VERSION"
+          git push origin main "v$VERSION"
+          gh release create "v$VERSION" \
+            --title "v$VERSION World Ledger snapshot" \
+            --notes "Six-month auto snapshot release v$VERSION. Tests gate green before and after the patch bump; seal and SHA256SUMS renewed in the release commit. OSF preregistration DOI 10.17605/OSF.IO/EJZV4. Zenodo archives this release automatically; its DOI is connected in the repo after archiving. Monthly live forecasts continue from 1 Jan 2027, gate permitting; probabilities are issued only if the readiness gate passes."
+      - name: Dispatch PyPI publish
+        if: steps.guard.outputs.run == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.bump.outputs.version }}
+        run: gh workflow run publish.yml --ref "v$VERSION"
