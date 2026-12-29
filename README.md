@@ -14,6 +14,22 @@
 **Every country by name. Every decision in the checked record. Every claim
 labelled, sourced and checkable. India special focus — never India only.**
 
+## 🏁 Last results — final live-data exploratory run (2026-12-29)
+
+> 📄 **[Full results PDF — 20 pages, all 249 countries by name](docs/FINAL_EXPLORATORY_RUN_2026-12-29.pdf)**
+> · 📝 [Results in Markdown](docs/FINAL_EXPLORATORY_RUN_2026-12-29.md)
+> · 🔬 [Sealed study record](study/final_live_till_2026-12/RESULTS.md)
+> · 🔒 [OSF preregistration 10.17605/OSF.IO/EJZV4](https://doi.org/10.17605/OSF.IO/EJZV4)
+
+| Last run | Exact result |
+|---|---|
+| 🌍 Coverage | **249 countries** by name · **24/24 sectors** non-empty · **38 sources** |
+| 🗂️ Data inside | **152 files · 224,872,684 bytes** licence-sorted |
+| 🔭 Forecast gate | **NOT ISSUED** at 3/6/12/24/36/48/60 months — sealed **0**, probabilities **0**, scored **0** (honest null; no probability until the gate passes) |
+| 📏 Baseline bar | No-change **54/60** vs drift 5, log-drift 1 (Run A) — the bar live forecasts must beat |
+| ✅ Checks | Tests **205/205** · validator VALID · independent verifier VERIFIED |
+| ⚠️ Gaps named | UNGA Oct–Dec 2026 missing · UCDP/Ember Dec absent · WDI zero 2026 · company data unknown — never filled in |
+
 📊 **[State of the Art (SOTA) Comparison — Novelty and State, latest
 edition 2026-12-29](docs/NOVELTY_AND_STATE.md)** — today's exact state,
 referenced comparison vs World Bank WDI, Our World in Data, GDELT,
