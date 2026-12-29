@@ -26,6 +26,8 @@ jobs:
         run: python3 tools/build_sources_doc.py --check
       - name: Check generated country profiles
         run: python3 tools/country_profile.py --check-all
+      - name: Check generated forecast report
+        run: python3 tools/build_forecast_report.py --check
       - name: Check CLI help
         run: |
           PYTHONPATH=src python3 -m world_ledger --help
