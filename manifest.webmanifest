@@ -1,1 +1,61 @@
-{"background_color": "#f7f3ea", "description": "KP26 World Ledger — Global Uncertainty, Decisions and Forecasts. Advanced PWA by KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab: Ask the Ledger (inside data only), every-country forecast report, labelled evidence, sealed forecast format. Not a live feed. No APK yet.", "display": "standalone", "icons": [{"purpose": "any", "sizes": "192x192", "src": "icons/icon-192.png", "type": "image/png"}, {"purpose": "any", "sizes": "512x512", "src": "icons/icon-512.png", "type": "image/png"}, {"purpose": "maskable", "sizes": "512x512", "src": "icons/icon-512.png", "type": "image/png"}], "lang": "en", "name": "KP26 World Ledger", "scope": "./", "short_name": "World Ledger", "start_url": "./index.html", "theme_color": "#0f766e", "id": "./index.html", "categories": ["education", "news", "productivity"], "shortcuts": [{"name": "Ask the Ledger", "short_name": "Ask", "url": "./index.html#askSection", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]}, {"name": "Forecast report — every country", "short_name": "Forecast 249", "url": "./index.html#forecastReportSection", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]}]}
+{
+ "background_color": "#f7f3ea",
+ "description": "KP26 World Ledger \u2014 Global Uncertainty, Decisions and Forecasts. Advanced PWA by KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab: Ask the Ledger (inside data only), every-country forecast report, labelled evidence, sealed forecast format. Not a live feed. Test APK available for author phone check; not a public release.",
+ "display": "standalone",
+ "icons": [
+  {
+   "purpose": "any",
+   "sizes": "192x192",
+   "src": "icons/icon-192.png",
+   "type": "image/png"
+  },
+  {
+   "purpose": "any",
+   "sizes": "512x512",
+   "src": "icons/icon-512.png",
+   "type": "image/png"
+  },
+  {
+   "purpose": "maskable",
+   "sizes": "512x512",
+   "src": "icons/icon-512.png",
+   "type": "image/png"
+  }
+ ],
+ "lang": "en",
+ "name": "KP26 World Ledger",
+ "scope": "./",
+ "short_name": "World Ledger",
+ "start_url": "./index.html",
+ "theme_color": "#0f766e",
+ "id": "./index.html",
+ "categories": [
+  "education",
+  "news",
+  "productivity"
+ ],
+ "shortcuts": [
+  {
+   "name": "Ask the Ledger",
+   "short_name": "Ask",
+   "url": "./index.html#/ask",
+   "icons": [
+    {
+     "src": "icons/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "Forecast report \u2014 every country",
+   "short_name": "Forecast 249",
+   "url": "./index.html#/forecast",
+   "icons": [
+    {
+     "src": "icons/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  }
+ ]
+}

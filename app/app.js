@@ -193,7 +193,7 @@ $("pwaNote").textContent =
   "report (section 19), install prompt when the browser offers it, offline " +
   "status above. Served over http(s) it installs and opens offline from the " +
   "checked snapshot; file:// also works, service worker registers on http(s) " +
-  "only. No APK yet — an APK wrapper is a later step, not claimed. Install " +
+  "only. A test-signed APK exists for the author phone check; it is not a public release. Install " +
   "on a real phone is not tested yet.";
 
 // World view.
@@ -532,7 +532,7 @@ function renderEveryCountry() {
       inCont.map(c => {
         const known = Object.values(c.latest_values).filter(Boolean).length;
         return `<div class="card country-card" data-country="${esc(c.name)}">
-          <h4>${c.special_focus ? "★ " : ""}${esc(c.name)} (${esc(c.code_alpha2)})</h4>
+          <h4><a href="#/country/${esc(c.code_alpha2)}">${c.special_focus ? "★ " : ""}${esc(c.name)} (${esc(c.code_alpha2)})</a></h4>
           <p class="meta">Tier ${c.coverage_tier}${c.special_focus ? " · special focus" : ""} ·
           latest snapshot: ${c.snapshot_iso3 ? `${known}/12 series` : "unknown"}</p></div>`;
       }).join("") + "</div>";
@@ -829,3 +829,317 @@ if ($("bulkNote")) {
     JSON.stringify({author: "KEYUR SHAILESHKUMAR PATEL", nc_excluded: true,
       osf: BULK.osf, entries: sliceNoNc()}, null, 1), "application/json"));
 }
+
+// Multi-page router: one page at a time, hash routes #/home … #/about.
+// Legacy section anchors (#askSection etc.) still land on the right page.
+const KP26_PAGES = ["home","earth","countries","sectors","decisions",
+  "forecast","ask","download","about"];
+const KP26_LEGACY = {askSection:"ask",forecastReportSection:"forecast",
+  bulkSection:"sectors",freshH:"home",ledgerH:"decisions",
+  everyCountryH:"countries",checkerH:"decisions",worldSnapH:"earth",
+  trustH:"about"};
+function kp26ShowPage() {
+  const raw = location.hash.replace(/^#\/?/, "");
+  const parts = raw.split("/");
+  let page = KP26_PAGES.includes(raw) ? raw : (KP26_LEGACY[raw] || "home");
+  if (parts.length === 2 && ["country","continent","sector","entity"].includes(parts[0])) {
+    page = "detail";
+    const arg = decodeURIComponent(parts[1]);
+    if (parts[0] === "country") kp26CountryDetail(arg);
+    else if (parts[0] === "continent") kp26ContinentDetail(arg);
+    else if (parts[0] === "sector") kp26SectorDetail(arg);
+    else kp26EntityDetail(arg);
+  }
+  document.querySelectorAll("[data-page]").forEach(el => {
+    el.hidden = el.dataset.page !== page;
+  });
+  document.querySelectorAll("[data-nav]").forEach(a => {
+    const navPage = page === "detail" ? "countries" : page;
+    if (a.dataset.nav === navPage) a.setAttribute("aria-current", "page");
+    else a.removeAttribute("aria-current");
+  });
+  document.title = "KP26 World Ledger — " +
+    page[0].toUpperCase() + page.slice(1);
+  window.scrollTo(0, 0);
+}
+window.addEventListener("hashchange", kp26ShowPage);
+
+// ---- Detail pages + branded downloads + extras (2026-12-29) -------------
+const KP26_MARK = "KP26 Research Lab · KP26 World Ledger";
+function kp26Brand(title, body) {
+  return `# ${title}\n\n> ${KP26_MARK} — Global Uncertainty, Decisions and Forecasts\n` +
+    `> Author: KEYUR SHAILESHKUMAR PATEL · ORCID 0009-0008-5261-043X\n` +
+    `> Independent research, not an official Brunel University London project.\n` +
+    `> Generated: ${new Date().toISOString()} · Snapshot manifest SHA-256: ${D.snapshot_manifest_sha256}\n` +
+    `> Checked data inside only; unknown means unknown, never guessed.\n` +
+    `> Language: ${typeof kp26Lang !== "undefined" ? kp26Lang : "en"} · validation: ${typeof kp26LangValidation === "function" ? kp26LangValidation(kp26Lang) : "author language"}\n\n${body}\n\n---\n` +
+    `${KP26_MARK} · Author: KEYUR SHAILESHKUMAR PATEL · ` +
+    `Sources, licences and SHA-256 hashes are listed with each item above. ` +
+    `NC quarantine excluded from downloads; ShareAlike stays ShareAlike. ` +
+    `Code AGPL-3.0-only or commercial; documents CC BY 4.0; third-party data keep their own terms.\n`;
+}
+function kp26Download(name, text) {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([text], {type: "text/markdown"}));
+  a.download = name; a.click(); URL.revokeObjectURL(a.href);
+}
+async function kp26Share(title, text) {
+  if (navigator.share) { try { await navigator.share({title, text}); return; } catch (e) { /* fall through */ } }
+  if (navigator.clipboard) await navigator.clipboard.writeText(text);
+}
+const kp26Store = {
+  get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* private mode */ } }
+};
+let kp26Detail = {title: "KP26 World Ledger", body: "", route: "#/home"};
+function kp26SetDetail(title, html, body, route) {
+  kp26Detail = {title, body, route};
+  $("detailH").textContent = title;
+  $("detailOut").innerHTML = html;
+  const recent = kp26Store.get("kp26-recent", []).filter(r => r.route !== route);
+  recent.unshift({title, route}); kp26Store.set("kp26-recent", recent.filter((_, i) => i < 8));
+  kp26RenderHomeLocal();
+}
+function kp26EntryLines(entries) {
+  return entries.filter(e => e.bucket !== "quarantine_nc").map(e =>
+    `- ${e.source} (${e.bucket}): ${e.coverage}\n  Licence: ${e.licence}\n` +
+    `  Denominator: ${e.denominator} · Gap: ${e.gap}\n  File: ${e.path} · SHA-256: ${e.sha256} · retrieved ${e.retrieved}`).join("\n");
+}
+function kp26CountryDetail(code) {
+  const c = (D.country_index.countries || []).find(x => x.code_alpha2 === code);
+  const fr = (D.forecast_report.countries || []).find(x => x.code_alpha2 === code);
+  if (!c) { kp26SetDetail("Unknown country", `<p class="warn">Unknown — ${esc(code)} is not inside the checked frame.</p>`, "Unknown.", "#/countries"); return; }
+  const vals = Object.entries(c.latest_values || {});
+  const known = vals.filter(([, v]) => v);
+  const recs = (fr && fr.decision_records_inside) || [];
+  const html = `<p class="level level-simple"><strong>Simple:</strong> ${esc(c.name)} is in ${esc(c.continent_primary)}, coverage tier ${c.coverage_tier}${c.special_focus ? ", special focus" : ""}. ` +
+    `${known.length} of ${vals.length} latest snapshot series are known; the rest are unknown, never zero. ` +
+    `${recs.length ? recs.length + " checked decision record(s) inside." : "No checked decision record yet — unknown, never guessed."} Forecast not issued (sealed 0, no probability).</p>` +
+    `<div class="detail-grid"><div class="card"><h3>Latest values (standard)</h3>` +
+    (known.length ? `<ul>${known.map(([k, v]) => `<li>${esc(k)}: <strong>${esc(v.value)}</strong> (${esc(v.year)})</li>`).join("")}</ul>`
+      : `<p>Unknown — no joined latest values.</p>`) +
+    `<p class="meta">Unknown series: ${vals.filter(([, v]) => !v).map(([k]) => esc(k)).join(", ") || "none"}</p></div>` +
+    `<div class="card"><h3>Decisions, fresh, promises</h3>` +
+    (recs.length ? `<ul>${recs.map(r => `<li>${esc(r.title)} (${esc(r.date_label)})</li>`).join("")}</ul>` : `<p>Unknown — ${esc(fr ? fr.decision_records_note : "")}</p>`) +
+    `<p class="meta">Fresh this month: ${(fr && fr.fresh_this_month.length) || 0} · Promises: ${(fr && fr.promises.length) || 0}</p></div>` +
+    `<div class="card"><h3>Forecast horizons</h3><ul>${((fr && fr.forecast_horizons) || []).map(h =>
+      `<li>${h.months} months: ${esc(h.status.replaceAll("_", " "))} · probability ${h.probability === null ? "not issued" : h.probability}</li>`).join("")}</ul></div>` +
+    `<div class="card"><h3>Trust</h3><p class="meta">Continent: <a href="#/continent/${encodeURIComponent(c.continent_primary)}">${esc(c.continent_primary)}</a> · ` +
+    `Snapshot ISO3: ${esc(c.snapshot_iso3 || "unknown")} · Checked ${esc(D.country_index.checked_date)}</p>` +
+    `<p><button type="button" onclick="kp26CompareAdd('${esc(c.code_alpha2)}')">Add to compare tray</button> ` +
+    `<button type="button" onclick="kp26Fav('${esc(c.name)}','#/country/${esc(c.code_alpha2)}')">★ Favourite</button></p></div></div>`;
+  const body = `## Simple\n${c.name}, ${c.continent_primary}, tier ${c.coverage_tier}. ${known.length}/${vals.length} latest series known; rest unknown. Decisions inside: ${recs.length}. Forecast not issued.\n\n## Standard\n` +
+    known.map(([k, v]) => `- ${k}: ${v.value} (${v.year})`).join("\n") +
+    `\nUnknown series: ${vals.filter(([, v]) => !v).map(([k]) => k).join(", ") || "none"}\n` +
+    recs.map(r => `- Decision/record: ${r.title} (${r.date_label})`).join("\n") +
+    `\nSource: country_index + forecast_report inside snapshot, checked ${D.country_index.checked_date}. Licence: see snapshot sources; values keep source terms.`;
+  kp26SetDetail(`${c.name} (${c.code_alpha2})`, html, body, `#/country/${code}`);
+}
+function kp26ContinentDetail(name) {
+  const rows = (D.country_index.countries || []).filter(c => c.continent_primary === name);
+  if (!rows.length) { kp26SetDetail("Unknown continent/region", `<p class="warn">Unknown — ${esc(name)} not inside.</p>`, "Unknown.", "#/earth"); return; }
+  const known = rows.filter(c => Object.values(c.latest_values || {}).some(Boolean)).length;
+  const html = `<p class="level level-simple"><strong>Simple:</strong> ${esc(name)} has ${rows.length} country/territory entries by name; ${known} have joined latest values, ${rows.length - known} unknown.</p>` +
+    `<div class="grid">${rows.map(c => `<div class="card"><h4><a href="#/country/${esc(c.code_alpha2)}">${esc(c.name)} (${esc(c.code_alpha2)})</a></h4><p class="meta">Tier ${c.coverage_tier}</p></div>`).join("")}</div>`;
+  kp26SetDetail(`${name} — continent / region`, html,
+    `## Simple\n${rows.length} entries; ${known} with latest values, ${rows.length - known} unknown.\n\n## Standard\n` +
+    rows.map(c => `- ${c.name} (${c.code_alpha2}) tier ${c.coverage_tier}`).join("\n"),
+    `#/continent/${encodeURIComponent(name)}`);
+}
+function kp26SectorDetail(sector) {
+  const entries = D.bulk_summary.entries.filter(e => e.sectors.includes(sector) && !e.path.includes("manifest"));
+  const html = `<p class="level level-simple"><strong>Simple:</strong> sector ${esc(sector)} has ${entries.length} licence-segregated file(s) inside. ` +
+    `${entries.length ? "" : "Unknown — no licence-clear file yet."} Gaps are shown, never hidden.</p>` +
+    entries.map(e => `<article class="timeline-item"><h4><a href="#/entity/${encodeURIComponent(e.source)}">${esc(e.source)}</a> · ${esc(e.bucket)}</h4>` +
+      `<p>${esc(e.coverage)}</p><p class="meta">Licence: ${esc(e.licence)}<br>Denominator: ${esc(e.denominator)} · Gap: ${esc(e.gap)}<br>` +
+      `SHA-256 <code>${esc(e.sha256)}</code> · retrieved ${esc(e.retrieved)}</p></article>`).join("");
+  kp26SetDetail(`Sector: ${sector}`, html,
+    `## Simple\n${entries.length} file(s) inside for ${sector}.\n\n## Standard (source / licence / hash / date)\n` + kp26EntryLines(entries),
+    `#/sector/${encodeURIComponent(sector)}`);
+}
+function kp26EntityDetail(source) {
+  const entries = D.bulk_summary.entries.filter(e => e.source === source && !e.path.includes("manifest"));
+  const reg = (D.source_registry.entries || []).filter(e =>
+    JSON.stringify(e).toLowerCase().includes(source.toLowerCase().split("_")[0]));
+  const html = `<p class="level level-simple"><strong>Simple:</strong> entity/source <strong>${esc(source)}</strong> has ${entries.length} file(s) inside. ` +
+    `Company-level data is not inside this snapshot yet — that is unknown, never invented; entities shown are the checked sources/organisations inside.</p>` +
+    entries.map(e => `<article class="timeline-item"><h4>${esc(e.path)}</h4><p>${esc(e.coverage)}</p>` +
+      `<p class="meta">Sectors: ${e.sectors.map(s => `<a href="#/sector/${encodeURIComponent(s)}">${esc(s)}</a>`).join(", ")}<br>` +
+      `Licence: ${esc(e.licence)}<br>Gap: ${esc(e.gap)}<br>SHA-256 <code>${esc(e.sha256)}</code> · retrieved ${esc(e.retrieved)}</p></article>`).join("") +
+    (reg.length ? `<div class="card"><h3>Registry matches</h3><ul>${reg.filter((_, i) => i < 10).map(e => `<li>${esc(e.name || e.id || JSON.stringify(e).substring(0, 120))}</li>`).join("")}</ul></div>` : "");
+  kp26SetDetail(`Entity: ${source}`, html,
+    `## Simple\n${entries.length} file(s) inside. Company-level data not inside yet: unknown.\n\n## Standard\n` + kp26EntryLines(entries),
+    `#/entity/${encodeURIComponent(source)}`);
+}
+function kp26Fav(title, route) {
+  const favs = kp26Store.get("kp26-favs", []).filter(f => f.route !== route);
+  favs.unshift({title, route}); kp26Store.set("kp26-favs", favs.filter((_, i) => i < 12));
+  kp26RenderHomeLocal();
+}
+function kp26RenderHomeLocal() {
+  const el = $("homeLocal"); if (!el) return;
+  const favs = kp26Store.get("kp26-favs", []), recent = kp26Store.get("kp26-recent", []);
+  const block = (t, rows) => rows.length ? `<div class="card"><h3>${t}</h3>` +
+    rows.map(r => `<a class="chip" href="${esc(r.route)}">${esc(r.title)}</a>`).join(" ") + `</div>` : "";
+  el.innerHTML = block("★ Favourites (this device only)", favs) + block("Recently viewed (this device only)", recent);
+}
+function kp26CompareAdd(code) {
+  const tray = kp26Store.get("kp26-compare", []).filter(c => c !== code);
+  tray.push(code); kp26Store.set("kp26-compare", tray.slice(-3)); kp26RenderCompare();
+}
+function kp26RenderCompare() {
+  const tray = kp26Store.get("kp26-compare", []), el = $("compareTray");
+  if (!el) return;
+  el.hidden = !tray.length;
+  el.innerHTML = `<strong>Compare tray</strong> ` + tray.map(code => {
+    const c = (D.country_index.countries || []).find(x => x.code_alpha2 === code) || {};
+    const known = Object.values(c.latest_values || {}).filter(Boolean).length;
+    return `<span class="badge"><a href="#/country/${esc(code)}">${esc(c.name || code)}</a> · ${known}/12 series</span>`;
+  }).join(" ") + ` <button type="button" onclick="kp26Store.set('kp26-compare',[]);kp26RenderCompare()">Clear</button>`;
+}
+// Global search: pages, countries, continents, sectors, entities inside only.
+$("globalSearch").addEventListener("input", () => {
+  const q = $("globalSearch").value.trim().toLowerCase(), out = $("searchOut");
+  if (q.length < 2) { out.innerHTML = ""; return; }
+  const hits = [];
+  KP26_PAGES.filter(p => p.includes(q)).forEach(p => hits.push([`Page: ${p}`, `#/${p}`]));
+  (D.country_index.countries || []).filter(c => c.name.toLowerCase().includes(q))
+    .filter((_, i) => i < 8).forEach(c => hits.push([`${c.name} (${c.code_alpha2}) · ${c.continent_primary}`, `#/country/${c.code_alpha2}`]));
+  [...new Set(D.bulk_summary.entries.flatMap(e => e.sectors))].filter(s => s.includes(q))
+    .forEach(s => hits.push([`Sector: ${s}`, `#/sector/${encodeURIComponent(s)}`]));
+  [...new Set(D.bulk_summary.entries.map(e => e.source))].filter(s => s.toLowerCase().includes(q))
+    .filter((_, i) => i < 8).forEach(s => hits.push([`Entity/source: ${s}`, `#/entity/${encodeURIComponent(s)}`]));
+  out.innerHTML = hits.length ? hits.map(([t, h]) => `<a href="${esc(h)}">${esc(t)}</a>`).join("")
+    : `<p class="note">Unknown — nothing inside matches. Never guessed.</p>`;
+});
+$("searchOut").addEventListener("click", () => { $("searchOut").innerHTML = ""; });
+// Theme, text size, print, offline status, page download/share.
+if (kp26Store.get("kp26-theme", "") === "dark") document.documentElement.dataset.theme = "dark";
+if (kp26Store.get("kp26-text", "") === "large") document.documentElement.dataset.text = "large";
+$("themeBtn").addEventListener("click", () => {
+  const dark = document.documentElement.dataset.theme !== "dark";
+  document.documentElement.dataset.theme = dark ? "dark" : "light";
+  kp26Store.set("kp26-theme", dark ? "dark" : "light");
+});
+$("textBtn").addEventListener("click", () => {
+  const large = document.documentElement.dataset.text !== "large";
+  document.documentElement.dataset.text = large ? "large" : "normal";
+  kp26Store.set("kp26-text", large ? "large" : "normal");
+});
+$("printBtn").addEventListener("click", () => window.print());
+const kp26Net = () => { $("topNet").textContent = navigator.onLine ? "Online · data inside, not live" : "Offline · data inside still works"; };
+window.addEventListener("online", kp26Net); window.addEventListener("offline", kp26Net); kp26Net();
+function kp26CurrentPageText() {
+  const vis = [...document.querySelectorAll("[data-page]")].filter(e => !e.hidden);
+  return vis.map(e => e.innerText || "").join("\n\n").trim();
+}
+$("pageDownload").addEventListener("click", () =>
+  kp26Download("kp26-world-ledger-page.md", kp26Brand(document.title, kp26CurrentPageText())));
+$("pageShare").addEventListener("click", () =>
+  kp26Share(document.title, kp26Brand(document.title, kp26CurrentPageText()).substring(0, 2000)));
+$("detailDownload").addEventListener("click", () =>
+  kp26Download("kp26-world-ledger-" + kp26Detail.title.replace(/[^\w]+/g, "-") + ".md",
+    kp26Brand(kp26Detail.title, kp26Detail.body)));
+$("detailShare").addEventListener("click", () =>
+  kp26Share(kp26Detail.title, kp26Brand(kp26Detail.title, kp26Detail.body).substring(0, 2000)));
+// Keyboard shortcuts (laptop): 1-9 pages, / search.
+document.addEventListener("keydown", e => {
+  if (/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)) return;
+  if (e.key === "/") { e.preventDefault(); $("globalSearch").focus(); }
+  const n = Number(e.key);
+  if (n >= 1 && n <= 9) location.hash = "#/" + KP26_PAGES[n - 1];
+});
+kp26RenderHomeLocal(); kp26RenderCompare();
+
+kp26ShowPage();
+
+// ---- Language architecture (2026-12-29): framework + starter packs ----
+// Honest coverage: English full UI; Gujarati/Hindi starter packs in the
+// author's native languages (author verification pending, not claimed
+// checked); every other listed language is machine/unchecked and falls
+// back to English until a validated pack exists. Data values, sources
+// and licences stay in their original language, labelled as such.
+const KP26_I18N = {
+  en: {label: "English", validation: "author language (full UI)",
+    nav: {home:"Home",earth:"Earth",countries:"Countries",sectors:"Sectors",
+      decisions:"Decisions",forecast:"Forecast",ask:"Ask",download:"Download",
+      about:"About / Trust"},
+    start: "Start here — pick one page", search: "country, sector, entity, page…  ( / )"},
+  gu: {label: "ગુજરાતી (Gujarati)", validation: "starter pack, author native language, author verification pending",
+    nav: {home:"ઘર",earth:"પૃથ્વી",countries:"દેશો",sectors:"ક્ષેત્રો",
+      decisions:"નિર્ણયો",forecast:"આગાહી",ask:"પૂછો",download:"ડાઉનલોડ",
+      about:"વિશે / વિશ્વાસ"},
+    start: "અહીંથી શરૂ કરો — એક પેજ પસંદ કરો", search: "દેશ, ક્ષેત્ર, સંસ્થા, પેજ…"},
+  hi: {label: "हिन्दी (Hindi)", validation: "starter pack, author native language, author verification pending",
+    nav: {home:"घर",earth:"पृथ्वी",countries:"देश",sectors:"क्षेत्र",
+      decisions:"निर्णय",forecast:"पूर्वानुमान",ask:"पूछें",download:"डाउनलोड",
+      about:"बारे में / विश्वास"},
+    start: "यहाँ से शुरू करें — एक पेज चुनें", search: "देश, क्षेत्र, संस्था, पेज…"}
+};
+// Living-language selector frame: unchecked languages are listed so the
+// architecture is ready; selecting one shows English + an unchecked label.
+const KP26_LANGS = [["en","English"],["gu","ગુજરાતી"],["hi","हिन्दी"],
+  ["ar","العربية"],["ur","اردو"],["he","עברית"],["fa","فارسی"],["ps","پښتو"],
+  ["bn","বাংলা"],["ta","தமிழ்"],["te","తెలుగు"],["mr","मराठी"],["pa","ਪੰਜਾਬੀ"],
+  ["kn","ಕನ್ನಡ"],["ml","മലയാളം"],["or","ଓଡ଼ିଆ"],["as","অসমীয়া"],["ne","नेपाली"],
+  ["si","සිංහල"],["zh","中文"],["ja","日本語"],["ko","한국어"],["ru","Русский"],
+  ["es","Español"],["fr","Français"],["de","Deutsch"],["pt","Português"],
+  ["it","Italiano"],["nl","Nederlands"],["pl","Polski"],["tr","Türkçe"],
+  ["id","Bahasa Indonesia"],["vi","Tiếng Việt"],["th","ไทย"],["sw","Kiswahili"],
+  ["ha","Hausa"],["yo","Yorùbá"],["ig","Igbo"],["am","አማርኛ"],["uk","Українська"]];
+const KP26_RTL = new Set(["ar","ur","he","fa","ps"]);
+let kp26Lang = kp26Store.get("kp26-lang", "en");
+function kp26LangValidation(code) {
+  return KP26_I18N[code] ? KP26_I18N[code].validation
+    : "machine/unchecked — no validated pack yet, English shown";
+}
+function kp26ApplyLang(code) {
+  kp26Lang = code; kp26Store.set("kp26-lang", code);
+  const pack = KP26_I18N[code] || KP26_I18N.en;
+  document.documentElement.lang = code;
+  document.documentElement.dir = KP26_RTL.has(code) ? "rtl" : "ltr";
+  document.querySelectorAll("[data-nav]").forEach(a => {
+    const t = pack.nav[a.dataset.nav];
+    if (t) a.childNodes[a.childNodes.length - 1].textContent = t;
+  });
+  const homeH = $("homeH"); if (homeH) homeH.textContent = pack.start;
+  $("globalSearch").placeholder = pack.search;
+  $("langNote").textContent = kp26LangValidation(code) +
+    " · data/sources stay in original language";
+  try {
+    $("localeDate").textContent = new Intl.DateTimeFormat(code,
+      {dateStyle: "medium"}).format(new Date()) + " · " +
+      new Intl.NumberFormat(code).format(249) + " countries";
+  } catch (e) { $("localeDate").textContent = ""; }
+}
+$("langSel").innerHTML = KP26_LANGS.map(([code, name]) =>
+  `<option value="${code}">${esc(name)}${KP26_I18N[code] ? "" : " (unchecked)"}</option>`).join("");
+$("langSel").value = KP26_LANGS.some(([c]) => c === kp26Lang) ? kp26Lang : "en";
+$("langSel").addEventListener("change", () => kp26ApplyLang($("langSel").value));
+kp26ApplyLang($("langSel").value);
+
+// 16-language UI packs (Vidya-style start): UI chrome only, machine
+// translated and UNCHECKED except Gujarati/Hindi (author native,
+// verification pending) and English. Page content/data remain in
+// original language until validated content translation exists.
+Object.assign(KP26_I18N, {
+ bn:{label:"বাংলা",validation:"machine/unchecked UI pack",nav:{home:"হোম",earth:"পৃথিবী",countries:"দেশসমূহ",sectors:"খাত",decisions:"সিদ্ধান্ত",forecast:"পূর্বাভাস",ask:"জিজ্ঞাসা",download:"ডাউনলোড",about:"সম্পর্কে / বিশ্বাস"},start:"এখান থেকে শুরু করুন — একটি পৃষ্ঠা বেছে নিন",search:"দেশ, খাত, প্রতিষ্ঠান, পৃষ্ঠা…"},
+ ta:{label:"தமிழ்",validation:"machine/unchecked UI pack",nav:{home:"முகப்பு",earth:"பூமி",countries:"நாடுகள்",sectors:"துறைகள்",decisions:"முடிவுகள்",forecast:"முன்னறிவிப்பு",ask:"கேள்",download:"பதிவிறக்கம்",about:"பற்றி / நம்பிக்கை"},start:"இங்கிருந்து தொடங்கவும் — ஒரு பக்கத்தைத் தேர்வு செய்யவும்",search:"நாடு, துறை, நிறுவனம், பக்கம்…"},
+ te:{label:"తెలుగు",validation:"machine/unchecked UI pack",nav:{home:"హోమ్",earth:"భూమి",countries:"దేశాలు",sectors:"రంగాలు",decisions:"నిర్ణయాలు",forecast:"అంచనా",ask:"అడగండి",download:"డౌన్‌లోడ్",about:"గురించి / నమ్మకం"},start:"ఇక్కడ ప్రారంభించండి — ఒక పేజీని ఎంచుకోండి",search:"దేశం, రంగం, సంస్థ, పేజీ…"},
+ mr:{label:"मराठी",validation:"machine/unchecked UI pack",nav:{home:"मुख्यपृष्ठ",earth:"पृथ्वी",countries:"देश",sectors:"क्षेत्रे",decisions:"निर्णय",forecast:"अंदाज",ask:"विचारा",download:"डाउनलोड",about:"विषयी / विश्वास"},start:"येथून सुरुवात करा — एक पृष्ठ निवडा",search:"देश, क्षेत्र, संस्था, पृष्ठ…"},
+ pa:{label:"ਪੰਜਾਬੀ",validation:"machine/unchecked UI pack",nav:{home:"ਘਰ",earth:"ਧਰਤੀ",countries:"ਦੇਸ਼",sectors:"ਖੇਤਰ",decisions:"ਫੈਸਲੇ",forecast:"ਪੂਰਵ ਅਨੁਮਾਨ",ask:"ਪੁੱਛੋ",download:"ਡਾਊਨਲੋਡ",about:"ਬਾਰੇ / ਭਰੋਸਾ"},start:"ਇੱਥੋਂ ਸ਼ੁਰੂ ਕਰੋ — ਇੱਕ ਪੰਨਾ ਚੁਣੋ",search:"ਦੇਸ਼, ਖੇਤਰ, ਸੰਸਥਾ, ਪੰਨਾ…"},
+ kn:{label:"ಕನ್ನಡ",validation:"machine/unchecked UI pack",nav:{home:"ಮುಖಪುಟ",earth:"ಭೂಮಿ",countries:"ದೇಶಗಳು",sectors:"ಕ್ಷೇತ್ರಗಳು",decisions:"ನಿರ್ಣಯಗಳು",forecast:"ಮುನ್ಸೂಚನೆ",ask:"ಕೇಳಿ",download:"ಡೌನ್‌ಲೋಡ್",about:"ಬಗ್ಗೆ / ನಂಬಿಕೆ"},start:"ಇಲ್ಲಿಂದ ಪ್ರಾರಂಭಿಸಿ — ಒಂದು ಪುಟ ಆಯ್ಕೆಮಾಡಿ",search:"ದೇಶ, ಕ್ಷೇತ್ರ, ಸಂಸ್ಥೆ, ಪುಟ…"},
+ ml:{label:"മലയാളം",validation:"machine/unchecked UI pack",nav:{home:"ഹോം",earth:"ഭൂമി",countries:"രാജ്യങ്ങൾ",sectors:"മേഖലകൾ",decisions:"തീരുമാനങ്ങൾ",forecast:"പ്രവചനം",ask:"ചോദിക്കുക",download:"ഡൗൺലോഡ്",about:"കുറിച്ച് / വിശ്വാസം"},start:"ഇവിടെ തുടങ്ങുക — ഒരു പേജ് തിരഞ്ഞെടുക്കുക",search:"രാജ്യം, മേഖല, സ്ഥാപനം, പേജ്…"},
+ or:{label:"ଓଡ଼ିଆ",validation:"machine/unchecked UI pack",nav:{home:"ମୁଖ୍ୟ",earth:"ପୃଥିବୀ",countries:"ଦେଶ",sectors:"କ୍ଷେତ୍ର",decisions:"ନିଷ୍ପତ୍ତି",forecast:"ପୂର୍ବାନୁମାନ",ask:"ପଚାରନ୍ତୁ",download:"ଡାଉନଲୋଡ୍",about:"ବିଷୟରେ / ବିଶ୍ୱାସ"},start:"ଏଠାରୁ ଆରମ୍ଭ କରନ୍ତୁ — ଗୋଟିଏ ପୃଷ୍ଠା ବାଛନ୍ତୁ",search:"ଦେଶ, କ୍ଷେତ୍ର, ସଂସ୍ଥା, ପୃଷ୍ଠା…"},
+ as:{label:"অসমীয়া",validation:"machine/unchecked UI pack",nav:{home:"মুখ্য",earth:"পৃথিৱী",countries:"দেশসমূহ",sectors:"খণ্ড",decisions:"সিদ্ধান্ত",forecast:"পূৰ্বানুমান",ask:"সোধক",download:"ডাউনলোড",about:"বিষয়ে / বিশ্বাস"},start:"ইয়াত আৰম্ভ কৰক — এটা পৃষ্ঠা বাছক",search:"দেশ, খণ্ড, প্ৰতিষ্ঠান, পৃষ্ঠা…"},
+ ur:{label:"اردو",validation:"machine/unchecked UI pack",nav:{home:"ہوم",earth:"زمین",countries:"ممالک",sectors:"شعبے",decisions:"فیصلے",forecast:"پیش گوئی",ask:"پوچھیں",download:"ڈاؤن لوڈ",about:"بارے میں / اعتماد"},start:"یہاں سے شروع کریں — ایک صفحہ منتخب کریں",search:"ملک، شعبہ، ادارہ، صفحہ…"},
+ ne:{label:"नेपाली",validation:"machine/unchecked UI pack",nav:{home:"गृह",earth:"पृथ्वी",countries:"देशहरू",sectors:"क्षेत्रहरू",decisions:"निर्णयहरू",forecast:"पूर्वानुमान",ask:"सोध्नुहोस्",download:"डाउनलोड",about:"बारेमा / विश्वास"},start:"यहाँबाट सुरु गर्नुहोस् — एउटा पृष्ठ छान्नुहोस्",search:"देश, क्षेत्र, संस्था, पृष्ठ…"},
+ si:{label:"සිංහල",validation:"machine/unchecked UI pack",nav:{home:"මුල් පිටුව",earth:"පෘථිවිය",countries:"රටවල්",sectors:"අංශ",decisions:"තීරණ",forecast:"පුරෝකථනය",ask:"අසන්න",download:"බාගත කරන්න",about:"ගැන / විශ්වාසය"},start:"මෙතැනින් ආරම්භ කරන්න — පිටුවක් තෝරන්න",search:"රට, අංශය, ආයතනය, පිටුව…"},
+ mai:{label:"मैथिली",validation:"machine/unchecked UI pack",nav:{home:"घर",earth:"पृथ्वी",countries:"देश",sectors:"क्षेत्र",decisions:"निर्णय",forecast:"पूर्वानुमान",ask:"पूछू",download:"डाउनलोड",about:"बारे / विश्वास"},start:"एतय सँ शुरू करू — एक पृष्ठ चुनू",search:"देश, क्षेत्र, संस्था, पृष्ठ…"}
+});
+if (!KP26_LANGS.some(([c]) => c === "mai")) KP26_LANGS.push(["mai","मैथिली"]);
+// Rebuild selector now packs exist; re-apply saved language.
+$("langSel").innerHTML = KP26_LANGS.map(([code, name]) =>
+  `<option value="${code}">${esc(name)}${KP26_I18N[code] ? "" : " (unchecked)"}</option>`).join("");
+$("langSel").value = KP26_LANGS.some(([c]) => c === kp26Lang) ? kp26Lang : "en";
+kp26ApplyLang($("langSel").value);

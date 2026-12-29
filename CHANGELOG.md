@@ -5,6 +5,25 @@ Dated entries are records of what happened; they are not rewritten.
 
 ## Unreleased
 
+- Multi-page app redesign (2026-12-29, private): author phone check —
+  installed APK worked and answered, but one single page was too
+  complicated. Now 9 pages (Home, Earth, Countries, Sectors, Decisions,
+  Forecast, Ask, Download, About / Trust), one page at a time, bottom
+  nav on phone, top nav on tablet, sidebar on laptop, cards not walls,
+  simple + standard kept, Ask five checks / download builder / forecast
+  249 preserved, legacy anchors still work. New seal
+  snapshots/2026-12-multipage/ (old seals untouched). Detail pages per country/continent/sector/entity-source (company
+  data not inside yet, labelled unknown), branded shareable download
+  per page (KP26 Research Lab marking, author, source/licence/hash/
+  date/language+validation), global search, compare tray, dark/light,
+  text size, print/PDF view, offline status, favourites/recently
+  viewed (device only), keyboard shortcuts, focus/contrast, language
+  architecture (English full; Gujarati/Hindi starter packs pending
+  author verification; 37 more listed machine/unchecked with English
+  fallback; RTL; locale numbers/dates). Tests 140/140, 16-language UI packs.
+  Test-signed APK rebuilt for author check; not a public release.
+  OSF HELD, no push by worker.
+
 - Gap closing (2026-12-29, private): UNSC Q4 votes closed, WHO female layer added, per-series licence clearance lists; UNGA/UCDP/Ember/WDI Dec-2026 honestly impossible today with evidence. Totals 152 files / 224,872,684 bytes, 38 sources. See docs/GAP_CLOSING_2026-12-29.md. OSF HELD, no push, no exploratory.
 
 - FINAL integration + wave 3 (2026-12-29, private): wave2A

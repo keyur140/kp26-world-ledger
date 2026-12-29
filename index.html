@@ -12,7 +12,22 @@
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 </head>
 <body>
-<header class="hero">
+<div class="layout">
+<nav class="side-nav" aria-label="World Ledger pages">
+<p class="brand">KP26<br>World Ledger</p><a class="nav-link" data-nav="home" href="#/home"><span aria-hidden="true">⌂</span>Home</a><a class="nav-link" data-nav="earth" href="#/earth"><span aria-hidden="true">◎</span>Earth</a><a class="nav-link" data-nav="countries" href="#/countries"><span aria-hidden="true">▦</span>Countries</a><a class="nav-link" data-nav="sectors" href="#/sectors"><span aria-hidden="true">▤</span>Sectors</a><a class="nav-link" data-nav="decisions" href="#/decisions"><span aria-hidden="true">§</span>Decisions</a><a class="nav-link" data-nav="forecast" href="#/forecast"><span aria-hidden="true">↗</span>Forecast</a><a class="nav-link" data-nav="ask" href="#/ask"><span aria-hidden="true">?</span>Ask</a><a class="nav-link" data-nav="download" href="#/download"><span aria-hidden="true">↓</span>Download</a><a class="nav-link" data-nav="about" href="#/about"><span aria-hidden="true">♥</span>About / Trust</a>
+<p class="nav-note">Simple on top.<br>Evidence underneath.<br>Unknown means unknown.</p></nav>
+<div class="content">
+<header class="topbar"><a class="top-title" href="#/home">KP26 World Ledger</a>
+<span class="top-sub">Global Uncertainty, Decisions and Forecasts</span><label class="search-box">Search <input id="globalSearch" type="search" placeholder="country, sector, entity, page…  ( / )" autocomplete="off"></label>
+<label>Language <select id="langSel" aria-label="Language"></select></label>
+<span id="langNote" class="meta"></span><span id="localeDate" class="meta"></span>
+<span id="topNet" role="status"></span>
+<button id="themeBtn" type="button" aria-label="Toggle dark or light">◐</button>
+<button id="textBtn" type="button" aria-label="Text size">A+</button>
+<button id="printBtn" type="button">Print / PDF</button>
+<button id="pageDownload" type="button">↓ Download this page</button><button id="pageShare" type="button">Share</button>
+<div id="searchOut" class="search-out" aria-live="polite"></div></header>
+<header class="hero" data-page="home">
   <p class="kicker">KP26 Research Lab · private first example · not published</p>
   <h1>KP26 World Ledger</h1>
   <p class="sub"><strong>Global Uncertainty, Decisions and Forecasts</strong></p>
@@ -28,15 +43,16 @@
     <button id="installBtn" type="button" hidden>Install app</button>
   </div>
 </header>
-<nav class="app-nav" aria-label="World Ledger sections">
-  <a href="#askSection">Ask</a><a href="#forecastReportSection">Forecast report · 249</a><a href="#bulkSection">All-data waves 1+2</a>
-  <a href="#freshH">Fresh</a><a href="#ledgerH">Ledger</a>
-  <a href="#everyCountryH">Every country</a><a href="#checkerH">Checker</a>
-  <a href="#worldSnapH">World snapshot</a><a href="#trustH">Trust</a>
-</nav>
 
 <main>
-  <section aria-labelledby="askH" id="askSection" class="ask-panel">
+<section data-page="home" aria-labelledby="homeH" class="home-panel">
+<h2 id="homeH">Start here — pick one page</h2>
+<p class="note"><strong>Simple:</strong> one page at a time, big cards, easy
+navigation on phone, tablet and laptop. <strong>Standard:</strong> the same
+checked data, labels, sources and unknowns as before — nothing removed,
+only organised into pages.</p>
+<div id="homeLocal"></div><div class="grid page-cards"><a class="card page-card" href="#/earth"><span class="page-icon" aria-hidden="true">◎</span><strong>Earth</strong><span>How the whole world is moving, origins to 2026.</span></a><a class="card page-card" href="#/countries"><span class="page-icon" aria-hidden="true">▦</span><strong>Countries</strong><span>All 249 by name. India special focus.</span></a><a class="card page-card" href="#/sectors"><span class="page-icon" aria-hidden="true">▤</span><strong>Sectors</strong><span>24 sectors, compare scope, licence and gaps.</span></a><a class="card page-card" href="#/decisions"><span class="page-icon" aria-hidden="true">§</span><strong>Decisions</strong><span>Checked decision ledger, nothing hidden.</span></a><a class="card page-card" href="#/forecast"><span class="page-icon" aria-hidden="true">↗</span><strong>Forecast</strong><span>Every country, 3 months to 5 years, no guessing.</span></a><a class="card page-card" href="#/ask"><span class="page-icon" aria-hidden="true">?</span><strong>Ask</strong><span>Answers only from inside data, five checks.</span></a><a class="card page-card" href="#/download"><span class="page-icon" aria-hidden="true">↓</span><strong>Download</strong><span>Build your own report or data slice.</span></a><a class="card page-card" href="#/about"><span class="page-icon" aria-hidden="true">♥</span><strong>About / Trust</strong><span>Sources, licences, limits and honesty.</span></a></div></section>
+  <section data-page="ask" aria-labelledby="askH" id="askSection" class="ask-panel">
     <h2 id="askH">Ask the Ledger</h2>
     <p class="note"><strong>Simple:</strong> ask about any country, decision or
     forecast. <strong>Standard:</strong> answers come only from data inside this
@@ -57,7 +73,7 @@
     <div id="askOut" aria-live="polite"></div>
   </section>
 
-  <section aria-labelledby="freshH" class="fresh-panel">
+  <section data-page="home" aria-labelledby="freshH" class="fresh-panel">
     <h2 id="freshH">1 · Fresh this month</h2>
     <p class="note">This month's sourced announcements and decisions from summits,
     talks, governments and global bodies — newest first, labelled, with source
@@ -71,7 +87,7 @@
     <div class="grid" id="signalGrid"></div>
   </section>
 
-  <section aria-labelledby="ledgerH" class="ledger-panel">
+  <section data-page="decisions" aria-labelledby="ledgerH" class="ledger-panel">
     <h2 id="ledgerH">2 · Everything view — decision ledger</h2>
     <p class="note"><strong>Everything, not only the biggest stuff.</strong>
     Each and every decision made or taken within the stated coverage is
@@ -101,7 +117,7 @@
     <div id="ledgerAudit"></div>
   </section>
 
-  <section aria-labelledby="checkerH" class="checker-panel">
+  <section data-page="decisions" aria-labelledby="checkerH" class="checker-panel">
     <h2 id="checkerH">3 · Open checker — every line proves itself</h2>
     <p class="note">Every answer, change and effect line carries a claim ID.
     Open a line to see its label, records, sources, date, checked date,
@@ -117,7 +133,7 @@
     <div id="claimLines"></div>
   </section>
 
-  <section aria-labelledby="languageH">
+  <section data-page="about" aria-labelledby="languageH">
     <h2 id="languageH">4 · Language engine (Vidya Open layer)</h2>
     <p class="note" id="languageNote"></p>
     <h3>Explain the words</h3>
@@ -126,7 +142,7 @@
     <div id="languageMap"></div>
   </section>
 
-  <section aria-labelledby="techH">
+  <section data-page="about" aria-labelledby="techH">
     <h2 id="techH">5 · KP26 lab tech inside (mixed advanced)</h2>
     <p class="note">Every KP26 Research Lab technology that genuinely fits,
     with honest status: <strong>integrated</strong> means built and run here,
@@ -138,18 +154,18 @@
     <p class="note" id="pwaNote"></p>
   </section>
 
-  <section aria-labelledby="worldH">
+  <section data-page="earth" aria-labelledby="worldH">
     <h2 id="worldH">6 · Central world view</h2>
     <div class="grid" id="worldGrid"></div>
     <p class="note" id="correlationPolicy"></p>
   </section>
 
-  <section aria-labelledby="continentH">
+  <section data-page="earth" aria-labelledby="continentH">
     <h2 id="continentH">7 · Seven continents</h2>
     <div class="grid continents" id="continentGrid"></div>
   </section>
 
-  <section aria-labelledby="selectH">
+  <section data-page="countries" aria-labelledby="selectH">
     <h2 id="selectH">8 · Select 1–3 countries</h2>
     <div class="selectors">
       <label>Country 1 <select id="sel1"></select></label>
@@ -159,7 +175,7 @@
     <div id="selectionOut"></div>
   </section>
 
-  <section aria-labelledby="deepH" id="deepSection">
+  <section data-page="decisions" aria-labelledby="deepH" id="deepSection">
     <h2 id="deepH">9 · Deep example: India + Pakistan, origins to 2026</h2>
     <div class="card answer">
       <h3>Clear answer first</h3>
@@ -192,21 +208,21 @@
     </div>
   </section>
 
-  <section aria-labelledby="forecastH">
+  <section data-page="forecast" aria-labelledby="forecastH">
     <h2 id="forecastH">10 · Forecasts 3 months to 5 years (format demo)</h2>
     <p class="warn" id="forecastLabel"></p>
     <div class="grid" id="forecasts"></div>
     <p class="note" id="scoringNote"></p>
   </section>
 
-  <section aria-labelledby="trustH">
+  <section data-page="about" aria-labelledby="trustH">
     <h2 id="trustH">11 · Trust, freshness and coverage</h2>
     <div class="card" id="trustPanel"></div>
     <h3>Sources used in this example</h3>
     <div id="sources"></div>
   </section>
 
-  <section aria-labelledby="registryH">
+  <section data-page="about" aria-labelledby="registryH">
     <h2 id="registryH">12 · Source registry — double-checked, counted honestly</h2>
     <p class="note" id="registryHonesty"></p>
     <div id="registryCounts"></div>
@@ -216,7 +232,7 @@
     <div id="registryEntries"></div>
   </section>
 
-  <section aria-labelledby="universeH">
+  <section data-page="about" aria-labelledby="universeH">
     <h2 id="universeH">13 · Decision universe — every single decision</h2>
     <p class="note" id="universePrinciple"></p>
     <div id="universeTiers"></div>
@@ -224,7 +240,7 @@
     <div id="universeKnown"></div>
   </section>
 
-  <section aria-labelledby="storageH">
+  <section data-page="download" aria-labelledby="storageH">
     <h2 id="storageH">14 · Storage &amp; KP26 Shrink — measured, not promised</h2>
     <p class="note" id="storageMethod"></p>
     <div id="storageFiles"></div>
@@ -237,7 +253,7 @@
     <div id="storageChunks"></div>
   </section>
 
-  <section aria-labelledby="multiverseH">
+  <section data-page="forecast" aria-labelledby="multiverseH">
     <h2 id="multiverseH">15 · Information multiverse — five universes, one big multiverse</h2>
     <p class="warn" id="multiverseNote"></p>
     <div id="multiverseCards"></div>
@@ -247,14 +263,14 @@
     <div id="multiverseRoles"></div>
     <div id="retrievalTiming"></div>
   </section>
-  <section aria-labelledby="indicatorsH">
+  <section data-page="sectors" aria-labelledby="indicatorsH">
     <h2 id="indicatorsH">16 · First numeric indicators — World Bank, licence-checked</h2>
     <p class="note" id="indicatorsNote"></p>
     <div id="indicatorCards"></div>
     <h3>Correlations — correlation, never causation</h3>
     <div id="correlationCards"></div>
   </section>
-  <section aria-labelledby="worldSnapH">
+  <section data-page="earth" aria-labelledby="worldSnapH">
     <h2 id="worldSnapH">17 · Whole-world snapshot — every economy, sealed</h2>
     <p class="note" id="worldSnapNote"></p>
     <div id="worldSnapCoverage"></div>
@@ -266,7 +282,7 @@
     <h3>Strongest 2024 correlations — correlation, never causation</h3>
     <div id="worldCorr"></div>
   </section>
-  <section aria-labelledby="everyCountryH">
+  <section data-page="countries" aria-labelledby="everyCountryH">
     <h2 id="everyCountryH">18 · Every country by name — India special</h2>
     <p class="note" id="everyCountryNote"></p>
     <div id="indiaSpecial"></div>
@@ -277,7 +293,7 @@
     <p class="note" id="countryShowing" role="status"></p>
     <div id="everyCountry"></div>
   </section>
-  <section aria-labelledby="forecastReportH" id="forecastReportSection">
+  <section data-page="forecast" aria-labelledby="forecastReportH" id="forecastReportSection">
     <h2 id="forecastReportH">19 · Forecast report — every country, no guessing</h2>
     <p class="note" id="forecastReportNote"></p>
     <div class="filters">
@@ -291,7 +307,7 @@
     <div id="forecastReport"></div>
   </section>
 
-  <section aria-labelledby="bulkH" id="bulkSection">
+  <section data-page="sectors" aria-labelledby="bulkH" id="bulkSection">
     <h2 id="bulkH">20 · All-data waves 1+2 — Earth view, sectors, compare, download builder</h2>
     <p class="note" id="bulkNote"></p>
     <div class="filters">
@@ -304,10 +320,16 @@
       <label>Compare with country <select id="bulkCompare"></select></label>
     </div>
     <div id="bulkOut"></div>
+  </section>
+  <section data-page="earth" aria-labelledby="earthH" id="earthSection">
+    <h2 id="earthH">Earth timeline — origins to 2026</h2>
     <h3>Earth timeline — origins to 2026 (scrub)</h3>
     <label>Year <input id="earthYear" type="range" min="-7000" max="2026" value="2026" step="1">
       <output id="earthYearOut">2026</output></label>
     <div id="earthOut"></div>
+  </section>
+  <section data-page="download" aria-labelledby="downloadH" id="downloadSection">
+    <h2 id="downloadH">Download builder — your slice, your device</h2>
     <h3>Download builder (client-side, from inside data only)</h3>
     <p class="note">Builds a report/data slice in your browser. NC quarantine
       is excluded from downloads; SA stays ShareAlike; every file lists its
@@ -319,12 +341,26 @@
       (inside data only) · 2 citation · 3 hash · 4 unknown-if-absent ·
       5 no-invent. If a check fails, the answer is unknown.</p>
   </section>
+<section data-page="detail" aria-labelledby="detailH" id="detailSection" hidden>
+<h2 id="detailH">Detail page</h2>
+<p class="note"><strong>Simple</strong> first, <strong>standard</strong>
+evidence underneath. Every value precise from inside data; missing is
+unknown, never zero or guessed.</p>
+<div id="detailOut"></div>
+<p><button id="detailDownload" type="button">↓ Download this page (.md)</button>
+<button id="detailShare" type="button">Share this page</button></p>
+<p class="meta">Every download carries KP26 Research Lab marking, author,
+source, licence, SHA-256 hashes and date. NC quarantine excluded from
+downloads; ShareAlike stays ShareAlike.</p></section>
+<div id="compareTray" class="compare-tray" hidden></div>
 </main>
 
 <footer>
-  <p>KP26 World Ledger — Global Uncertainty, Decisions and Forecasts · private local prototype · checked 2026-12-28 · advanced PWA: Ask + every-country forecast report.
+  <p>KP26 World Ledger — Global Uncertainty, Decisions and Forecasts · private local prototype · checked 2026-12-28 · advanced multi-page PWA: Home, Earth, Countries, Sectors, Decisions, Forecast, Ask, Download, About / Trust.
   Nothing here is a live feed. Unknown means unknown.</p>
 </footer>
+</div></div>
+<nav class="bottom-nav" aria-label="World Ledger pages"><a class="nav-link" data-nav="home" href="#/home"><span aria-hidden="true">⌂</span>Home</a><a class="nav-link" data-nav="earth" href="#/earth"><span aria-hidden="true">◎</span>Earth</a><a class="nav-link" data-nav="countries" href="#/countries"><span aria-hidden="true">▦</span>Countries</a><a class="nav-link" data-nav="sectors" href="#/sectors"><span aria-hidden="true">▤</span>Sectors</a><a class="nav-link" data-nav="decisions" href="#/decisions"><span aria-hidden="true">§</span>Decisions</a><a class="nav-link" data-nav="forecast" href="#/forecast"><span aria-hidden="true">↗</span>Forecast</a><a class="nav-link" data-nav="ask" href="#/ask"><span aria-hidden="true">?</span>Ask</a><a class="nav-link" data-nav="download" href="#/download"><span aria-hidden="true">↓</span>Download</a><a class="nav-link" data-nav="about" href="#/about"><span aria-hidden="true">♥</span>About / Trust</a></nav>
 <script src="app/data.js"></script>
 <script src="app/app.js"></script>
 </body>

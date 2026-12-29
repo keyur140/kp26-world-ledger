@@ -347,7 +347,7 @@ summarised, not republished.
 
 ## Open it
 
-Advanced PWA: **Ask the Ledger** (any country/decision/forecast, answers only from inside data with label/source/unknown), every-country forecast report (section 19, all 249), install prompt + offline status, sticky navigation, simple + standard reading. Offline, no server needed: open `index.html` in a browser. No APK yet — an APK wrapper is a later step, not claimed; GitHub Pages/Wiki project page unlock when public (private plan blocks both today), wiki source pages are in `docs/wiki/`.
+Advanced PWA: **Ask the Ledger** (any country/decision/forecast, answers only from inside data with label/source/unknown), every-country forecast report (section 19, all 249), install prompt + offline status, sticky navigation, simple + standard reading. Offline, no server needed: open `index.html` in a browser. A test-signed APK exists for the author phone check (multi-page redesign 2026-12-29), not a public release; GitHub Pages/Wiki project page unlock when public (private plan blocks both today), wiki source pages are in `docs/wiki/`.
 Or serve locally:
 
 ```bash
