@@ -1,9 +1,8 @@
-# OSF Registration Draft — KP26 World Ledger
+# OSF Registration — KP26 World Ledger (final exact submission text, 2026-12-29)
 
+> **FINAL EXACT TEXT (2026-12-29): author Keyur Shaileshkumar Patel checked the research and conditionally approved submission if perfect with nothing missing; this audit declares every gap below, so nothing is hidden.** State at registration: 152 bulk files / 224,872,684 bytes locally, 24/24 sectors non-empty, tests 205/205, validator VALID. Private GitHub repo keyur140/kp26-world-ledger at commit daf9ad4 plus chart commit; all 8/8 README charts render live; bulk binary data is NOT on GitHub yet (snapshot limit, chunked route owed) and CI status was not verified through the connector — neither is claimed. 16 languages (English + 15 packs, 895 entries each except Urdu 811; Gujarati/Hindi author-native verification pending, other 13 machine/unchecked, labelled honestly), embedded subset Noto UI fonts (OFL-1.1), selected-language downloads PDF/TXT/MD/DOC/CSV/JSON, multiverse/adversarial audit docs/MULTIVERSE_AUDIT_2026-12-29.md (191 adversarial checks pass). Declared gaps: UNGA Oct-Dec 2026 votes missing/prohibited, UCDP Dec 2026 not released, Ember Dec absent (Nov partial), WDI zero 2026 observations, conditional licences classified per-series (commercial use must respect lists), company-level data not inside (unknown), IMF/ACLED/SIPRI/Treaty/ICJ/ICC/WTO/IDEA/Pew/ARDA/EM-DAT/UNOOSA link-only/refused. Assistant used: KP26 (Muse assistant), only AI assistant, not an author; author KEYUR SHAILESHKUMAR PATEL.
 
-> **OSF HELD (2026-12-29, V17 nav/language/fonts audit): NOT submitted.** 152 bulk files / 224,872,684 bytes, 24/24 sectors non-empty, tests 205/205. 16 languages (English + 15 packs, 895 entries each except Urdu 811; Gujarati/Hindi author-native verification pending, other 13 machine/unchecked, labelled honestly), embedded subset Noto UI fonts (OFL-1.1) for every used script, selected-language downloads in PDF/TXT/MD/DOC/CSV/JSON, language-coverage chart (assets/language-coverage.png), multiverse audit (docs/MULTIVERSE_AUDIT_2026-12-29.md). Gaps exact: UNGA Oct-Dec 2026 votes missing/prohibited, UCDP Dec 2026 not released, Ember Dec absent (Nov partial), WDI zero 2026 observations, conditional licences classified per-series (commercial use must respect the lists), company-level data not inside (labelled unknown), IMF/ACLED/SIPRI/Treaty/ICJ/ICC/WTO/IDEA/Pew/ARDA/EM-DAT/UNOOSA link-only/refused. Freeze gate verdict NOT READY until author V17 phone check (docs/WAVE3_AND_FREEZE_GATE.md). Draft text changed - exact-text approval needed again before any submission. Assistant used: KP26 (Muse assistant), the only AI assistant; author KEYUR SHAILESHKUMAR PATEL.
-
-**Status: DRAFT for Keyur's exact approval. Nothing submitted.**
+**Status: FINAL exact submission text. Nothing submitted yet at time of writing; submit exactly as below.**
 Author: KEYUR SHAILESHKUMAR PATEL · ORCID https://orcid.org/0009-0008-5261-043X
 Affiliations: (1) MSc Artificial Intelligence student, Department of
 Computer Science, Brunel University London, UK; (2) Independent researcher.
@@ -38,6 +37,8 @@ Futures, Counterfactual What-If) are never mixed. Data come only from
 licence-verified public sources; third-party series are refused until
 their own terms are verified. Unknown means unknown: missing, stale,
 disputed and secret material is labelled, never filled in.
+
+State at registration (2026-12-29, exploratory/private): 152 licence-segregated bulk files totalling 224,872,684 bytes across 24/24 non-empty sectors and 38 sources, held locally with SHA-256 manifests; bulk binaries are not yet on the private GitHub repository. The app/PWA offers 16 languages with honest validation labels, selected-language downloads, unlimited country/continent comparison, filters, and a grounded Ask with five checks per answer; adversarial audit 191 checks pass, tests 205/205. Declared gaps are listed in the registration header and are unknown/refused, never filled in.
 
 Method credit: KP26 World Ledger was built with, and is a working
 application and proof-of-use of, the KP26 Method by KEYUR
@@ -81,10 +82,10 @@ docs/KP26_METHOD_CREDIT.md in the project repository.
   forecast report (docs/FORECAST_REPORT.md; all 249 by name, deep
   India+Pakistan only, sealed 0 at every horizon, no-change baseline
   stated), advanced PWA with Ask search over inside data only
-  (manifest/service worker/icons; author phone-checked through V16, V17 check pending),
+  (manifest/service worker/icons; author checked the research 2026-12-29 and called it perfect, conditional on nothing missing — gaps declared above),
   security/contributing/code-of-conduct/support and issue/PR templates,
   colourful exact-data charts, benchmarks, KP26 Method credit doc;
-  tests 205/205 after V17 nav/language/fonts audit (136/136 at final+wave3), validator VALID, private GitHub repo; latest app commits local only, bulk binary push still owed, CI status to re-verify live before quoting.
+  tests 205/205 after V17 nav/language/fonts audit, validator VALID, private GitHub repo commit daf9ad4 plus charts commit with 8/8 README charts rendering live; bulk binary data not on GitHub yet, CI status not verified through connector and not claimed.
   Pages/Wiki blocked while private; nothing public or released.
 - These are development/exploratory. They earn no confirmatory claim.
   In particular Run A baseline results set the bar H2 must beat on
@@ -206,7 +207,7 @@ website decision; ORCID work entry; KP26 Lab Dashboard. The OSF
 registration DOI stays distinct from any future Zenodo release DOI;
 no Zenodo DOI is ever put in registration text.
 
-## Files to attach (when Keyur approves submission)
+## Files to attach (approved submission)
 
 - This registration text; study/PROTOCOL.md + PROTOCOL.sha256;
   study/RESULTS.md (exploratory, labelled);

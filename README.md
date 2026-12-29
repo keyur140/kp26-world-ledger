@@ -1,8 +1,8 @@
 # 🌍 KP26 World Ledger — Global Uncertainty, Decisions and Forecasts
 
-![KP26 World Ledger data-art banner: 249 countries, India special focus, 120,593 snapshot values, 108 source families, 136/136 tests, 152 bulk files, with dot columns showing country counts by continent](assets/banner.png)
+![KP26 World Ledger data-art banner: 249 countries, India special focus, 120,593 snapshot values, 108 source families, 205/205 tests, 152 bulk files, with dot columns showing country counts by continent](assets/banner.png)
 
-[![Tests](https://img.shields.io/badge/tests-136%2F136-brightgreen)](#rebuild-validate-seal-test)
+[![Tests](https://img.shields.io/badge/tests-205%2F205-brightgreen)](#rebuild-validate-seal-test)
 [![Countries](https://img.shields.io/badge/countries-249_by_name-blue)](docs/COUNTRIES.md)
 [![Snapshot](https://img.shields.io/badge/snapshot-296_entities-orange)](docs/WORLD_SNAPSHOT.md)
 [![Licence](https://img.shields.io/badge/code-AGPL--3.0--only_or_commercial-purple)](LICENSE)
@@ -26,7 +26,7 @@ what is not, no unverified world-first claim.
 | 🗄️ Whole-world snapshot | **296 entities · 12 series · 120,593 values** (47.77% missing, honest) |
 | 🧪 Exploratory Run A (till 2022) | No-change baseline **54/60** vs drift 5 — honest null |
 | 🔭 Exploratory Run B (till 2026) | Indicators 2024 · ledger Dec 2026 · probabilities **0** |
-| ✅ Tests | **136/136** · validator VALID · independent verifier `tools/verify_ledger.py` (24/24 sectors non-empty) |
+| ✅ Tests | **205/205** · validator VALID · independent verifier `tools/verify_ledger.py` (24/24 sectors non-empty) |
 | 📅 Monthly | Snapshot + fresh signals + forecast scoring, 1st monthly |
 | 🔒 Status | Private, unreleased · **OSF HELD, not submitted** |
 | 🗂️ All-data waves 1+2 final | **152 files · 224,872,684 bytes** licence-sorted (bulk 128/205,997,055 B, SA 5/18,685,897 B, NC-quarantine 19/189,732 B) · [gap closing](docs/GAP_CLOSING_2026-12-29.md) · **24/24 sectors non-empty** · [sector matrix](docs/SECTOR_COMPLETENESS.md) · [refusals](docs/REFUSALS.md) · [wave 3 + freeze gate](docs/WAVE3_AND_FREEZE_GATE.md) |
@@ -34,11 +34,11 @@ what is not, no unverified world-first claim.
 ## All-data waves 1+2 final + wave 3 (2026-12-29, private, OSF HELD)
 
 Licence-sorted bulk integration: `data/bulk/` (licence-clear,
-121 files / 205,597,910 bytes), `data/bulk_sa/` (V-Dem, UNESCO UIS -
+128 files / 205,997,055 bytes), `data/bulk_sa/` (V-Dem, UNESCO UIS -
 CC BY-SA, separate, 5 / 18,685,897), `data/quarantine_nc/` (UNGA,
 UNSC, IPU, OpenSanctions, EuRepoC, Dec-2026 UN aggregates -
 non-commercial only, **not for commercial redistribution**,
-18 / 189,244). Total **144 files, 224,473,051 bytes, 34 sources,
+19 / 189,732). Total **152 bulk files, 224,872,684 bytes, 38 sources,
 24/24 sectors non-empty**. Provenance graph: `data/bulk_index.json`
 (file -> source, licence, SHA-256, retrieved). Final integration:
 religion CIA Factbook CC0, sport Olympic CC BY, disasters
@@ -162,7 +162,7 @@ known-answer/readiness gates before any claim, scoring against a
 no-change baseline, null results published (Run A 54/60 honest null),
 every claim labelled, licence-gated ingestion, hash-verified exact
 restore. Honest status: the Method's principles are implemented and
-tested here (136/136); the `kp26kit` package itself is not imported yet
+tested here (205/205); the `kp26kit` package itself is not imported yet
 — sealing is a local SHA-256 manifest, and kp26kit integration is the
 named next test. Full credit and principle-by-principle mapping:
 [docs/KP26_METHOD_CREDIT.md](docs/KP26_METHOD_CREDIT.md).
