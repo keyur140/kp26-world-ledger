@@ -14,9 +14,23 @@ SPDX = "SPDX-License-Identifier: AGPL-3.0-only"
 
 
 def tracked(*patterns):
-    out = subprocess.check_output(
-        ["git", "ls-files", *patterns], cwd=ROOT, text=True)
-    return [line for line in out.splitlines() if line]
+    try:
+        out = subprocess.check_output(
+            ["git", "ls-files", *patterns], cwd=ROOT, text=True,
+            stderr=subprocess.DEVNULL)
+        return [line for line in out.splitlines() if line]
+    except (subprocess.CalledProcessError, FileNotFoundError):
+        # Fresh zip/archive copy with no .git: same checks from the
+        # filesystem, never skipped.
+        found = set()
+        for pattern in patterns:
+            for path in ROOT.rglob(pattern):
+                rel = path.relative_to(ROOT)
+                if any(part in {".git", "__pycache__", "dist"}
+                       for part in rel.parts):
+                    continue
+                found.add(rel.as_posix())
+        return sorted(found)
 
 
 class TestLicenceConsistency(unittest.TestCase):
