@@ -5,6 +5,12 @@ Dated entries are records of what happened; they are not rewritten.
 
 ## Unreleased
 
+- OSF preregistration submitted and DOI approved (2026-12-29):
+  [10.17605/OSF.IO/EJZV4](https://doi.org/10.17605/OSF.IO/EJZV4)
+  ([OSF page](https://osf.io/ejzv4/overview)), CC BY 4.0 for
+  registration/documents. README/CITATION/NOTICE/docs connected.
+  Repo still private, unreleased; no Zenodo/PyPI/public step yet.
+
 - Full final exploratory PDF rebuilt (2026-12-29, private): 20 pages, code-generated (`tools/build_final_pdf.py`) with all 249 countries by continent, 24 sectors, 38 sources, 20 records, fresh/promises, forecast horizons, gaps, charts; extracted text verified 249/249 names. Rule added to docs/MONTHLY_UPDATE.md: every live-run PDF code-generated full detail. OSF HELD, not submitted.
 
 - Nav/language/fonts multiverse audit, V17 (2026-12-29, private):

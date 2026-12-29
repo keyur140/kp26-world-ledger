@@ -1,5 +1,5 @@
 # KP26 World Ledger citation metadata.
-# No DOI has been issued, so no DOI field appears here.
+# OSF preregistration DOI: 10.17605/OSF.IO/EJZV4 (2026-12-29).
 # Assistant used: KP26 (Muse assistant), the only AI assistant;
 # not an author. Author: KEYUR SHAILESHKUMAR PATEL.
 # Dual licence: code AGPL-3.0-only or commercial; documents CC BY 4.0.
@@ -8,6 +8,8 @@ message: "If you use this software, please cite it as below."
 title: "KP26 World Ledger"
 type: software
 version: 0.1.0
+doi: "10.17605/OSF.IO/EJZV4"
+url: "https://osf.io/ejzv4/overview"
 license: AGPL-3.0-only
 authors:
   - given-names: "Keyur Shaileshkumar"
@@ -17,7 +19,7 @@ abstract: >-
   A checkable world-decision ledger: labelled records, licence-gated
   ingestion, SHA-256 sealed monthly snapshots, content-addressed
   chunks, exact pack/restore, and forecast scoring against a baseline.
-  Local and unreleased; no DOI yet. Assistant used: KP26 (Muse
+  Local and unreleased; OSF preregistration DOI 10.17605/OSF.IO/EJZV4. Assistant used: KP26 (Muse
   assistant), the only AI assistant; not an author.
 keywords:
   - forecasting

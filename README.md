@@ -8,6 +8,7 @@
 [![Licence](https://img.shields.io/badge/code-AGPL--3.0--only_or_commercial-purple)](LICENSE)
 [![Docs](https://img.shields.io/badge/docs-CC_BY_4.0-teal)](LICENSE-DOCS.md)
 [![Status](https://img.shields.io/badge/status-private_unreleased-red)](#limits-and-not-tested)
+[![OSF](https://img.shields.io/badge/OSF-10.17605%2FOSF.IO%2FEJZV4-blue)](https://doi.org/10.17605/OSF.IO/EJZV4)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0008--5261--043X-green)](https://orcid.org/0009-0008-5261-043X)
 
 **Every country by name. Every decision in the checked record. Every claim
@@ -29,10 +30,10 @@ what is not, no unverified world-first claim.
 | 🏁 Final live-data run (2026-12-29) | 152 files · 24/24 sectors · 249 countries · probabilities **0** · [results](docs/FINAL_EXPLORATORY_RUN_2026-12-29.md) · [full PDF 20pp, all 249 countries](docs/FINAL_EXPLORATORY_RUN_2026-12-29.pdf) |
 | ✅ Tests | **205/205** · validator VALID · independent verifier `tools/verify_ledger.py` (24/24 sectors non-empty) |
 | 📅 Monthly | Snapshot + fresh signals + forecast scoring, 1st monthly |
-| 🔒 Status | Private, unreleased · **OSF HELD, not submitted** |
+| 🔒 Status | Private, unreleased · **OSF preregistered** [10.17605/OSF.IO/EJZV4](https://doi.org/10.17605/OSF.IO/EJZV4) ([OSF](https://osf.io/ejzv4/overview)) |
 | 🗂️ All-data waves 1+2 final | **152 files · 224,872,684 bytes** licence-sorted (bulk 128/205,997,055 B, SA 5/18,685,897 B, NC-quarantine 19/189,732 B) · [gap closing](docs/GAP_CLOSING_2026-12-29.md) · **24/24 sectors non-empty** · [sector matrix](docs/SECTOR_COMPLETENESS.md) · [refusals](docs/REFUSALS.md) · [wave 3 + freeze gate](docs/WAVE3_AND_FREEZE_GATE.md) |
 
-## All-data waves 1+2 final + wave 3 (2026-12-29, private, OSF HELD)
+## All-data waves 1+2 final + wave 3 (2026-12-29, private, OSF preregistered)
 
 Licence-sorted bulk integration: `data/bulk/` (licence-clear,
 128 files / 205,997,055 bytes), `data/bulk_sa/` (V-Dem, UNESCO UIS -
@@ -63,7 +64,7 @@ Blueprint fixes: [docs/WAVE2_BLUEPRINT.md](docs/WAVE2_BLUEPRINT.md).
 Report system: `report/` (index + 7 continents + 249 countries).
 PWA: Earth timeline, sector/country/region/world select + compare,
 download builder; grounded Ask five checks.
-**OSF HELD - not submitted. Final live-data exploratory run done 2026-12-29** (protocol sealed `f96e83b5…`, [results](docs/FINAL_EXPLORATORY_RUN_2026-12-29.md), probabilities 0).
+**OSF preregistration submitted 2026-12-29: [10.17605/OSF.IO/EJZV4](https://doi.org/10.17605/OSF.IO/EJZV4). Final live-data exploratory run done 2026-12-29** (protocol sealed `f96e83b5…`, [results](docs/FINAL_EXPLORATORY_RUN_2026-12-29.md), probabilities 0).
 
 ## Results (exploratory, never confirmatory)
 
@@ -71,7 +72,7 @@ download builder; grounded Ask five checks.
 |---|---|---|---|
 | Run A till 2022 | 92,951 values, 43.34% missing | No-change 54/60, drift 5, log-drift 1 | Naive drift does **not** beat no-change — the bar live forecasts must beat |
 | Run B till 2026 | 96,946 values, indicators 2024 | 45 correlation pairs (2024), null sectors listed | Correlation never causation; no probability issued |
-| Final live till Dec 2026 | 152 files, 224,872,684 B, 38 sources, 24/24 sectors, 249 countries | Gate NOT ISSUED all horizons, probabilities 0 | Exploratory pre-OSF; honest null, gaps named |
+| Final live till Dec 2026 | 152 files, 224,872,684 B, 38 sources, 24/24 sectors, 249 countries | Gate NOT ISSUED all horizons, probabilities 0 | Exploratory, declared in OSF preregistration; honest null, gaps named |
 
 
 ## Benchmarks (measured, honest)
@@ -331,7 +332,7 @@ summarised, not republished.
 - **Actual code package** `src/world_ledger/` (CLI `world-ledger`:
   validate, ingest-world-bank, snapshot, seal, chunk, shrink-pack,
   restore, query/index, countries/country, forecast-score, study-check), `pyproject.toml`
-  0.1.0 unreleased, `CITATION.cff` (no DOI invented), `CONTRIBUTING.md`,
+  0.1.0 unreleased, `CITATION.cff` (OSF DOI 10.17605/OSF.IO/EJZV4), `CONTRIBUTING.md`,
   `CHANGELOG.md`, CI workflow (read-only permissions), dual licence
   (below).
 - **Whole-world snapshot** `data/world_snapshot.json`: World Bank WDI,
@@ -349,10 +350,9 @@ summarised, not republished.
   `python3 tools/run_study.py`.
 - **Reuse audit** `docs/REUSE_AUDIT.md`: EARLY-ACT/MEWS/Regional/Vidya
   routes and methods reused; locked/dated/results files never copied.
-- **OSF pack ready, not submitted**: `osf/REGISTRATION_DRAFT.md`
+- **OSF preregistered**: [10.17605/OSF.IO/EJZV4](https://doi.org/10.17605/OSF.IO/EJZV4) · `osf/REGISTRATION_DRAFT.md` (submitted text)
   (exploratory done vs confirmatory future separated),
-  `osf/SUBMISSION_CHECKLIST.md`, `osf/REPO_METADATA.md`. Submission and
-  private GitHub repo each need Keyur's exact approval of final form.
+  `osf/SUBMISSION_CHECKLIST.md`, `osf/REPO_METADATA.md`.
 
 ## Open it
 
@@ -405,15 +405,15 @@ Schema: `docs/SCHEMA.md` and `schema/`. Brief: `PROJECT_BRIEF.md`.
 - Installed PyPI kp26-shrink package not tested; local old kp26shrink.py
   exact container tested (see `docs/STORAGE_SHRINK.md`), phone restore
   time not tested. PWA install on a real phone not tested.
-- No release, tag, PyPI upload or DOI exists yet.
+- No release, tag or PyPI upload exists yet. OSF DOI: 10.17605/OSF.IO/EJZV4.
 - Browser rendering checked headlessly where available; real-phone check by
   Keyur still owed before any public step.
 
 ## Your decision next
 
 Name chosen: KP26 World Ledger. Licence decided 2026-12-28 (below).
-Next exact approvals: OSF registration submission —
-each separately, on the final form. Phone check still owed.
+OSF preregistration done (10.17605/OSF.IO/EJZV4). Next exact approvals:
+public repo / Zenodo release — each separately. Phone check still owed.
 
 ## Licence (same dual licence as AI AUDIT ACT KP26)
 

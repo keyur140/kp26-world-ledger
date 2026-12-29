@@ -37,7 +37,7 @@ All documentation is made in the code repository itself. Every doc:
 - [SIGNALS.md](SIGNALS.md) — all-signals mix + Fresh this month
 - [COMPLETENESS.md](COMPLETENESS.md) — everything, not only the biggest stuff
 
-## All-data waves 1+2 final + wave 3 (2026-12-29, OSF HELD) — 144 files, 224,473,051 bytes, 24/24 sectors non-empty; freeze gate NOT READY (named gaps)
+## All-data waves 1+2 final + wave 3 (2026-12-29, OSF preregistered 10.17605/OSF.IO/EJZV4) — 152 files, 224,872,684 bytes, 24/24 sectors non-empty; gaps named
 - [GAP_CLOSING_2026-12-29.md](GAP_CLOSING_2026-12-29.md) — gap closing: closed vs source-not-published
 - [FONT_LICENCES.md](FONT_LICENCES.md) — embedded Noto subset fonts (OFL-1.1) for selected-language PDF downloads
 - [WAVE3_AND_FREEZE_GATE.md](WAVE3_AND_FREEZE_GATE.md) — wave-3 integrity + final five, implemented vs designed, freeze gate table with failures
@@ -78,14 +78,14 @@ All documentation is made in the code repository itself. Every doc:
 - [../SUPPORT.md](../SUPPORT.md) — where questions, security and licence queries go
 - `../.github/ISSUE_TEMPLATE/` + `../.github/PULL_REQUEST_TEMPLATE.md` — bug, data-correction and reproduction templates; PR evidence checklist
 - [../CHANGELOG.md](../CHANGELOG.md) — dated record, not rewritten
-- [../CITATION.cff](../CITATION.cff) — citation metadata (no DOI yet)
+- [../CITATION.cff](../CITATION.cff) — citation metadata (OSF DOI 10.17605/OSF.IO/EJZV4)
 
 ## Study and OSF (sealed records — never edit in place)
 - [../exploratory/PROTOCOL.md](../exploratory/PROTOCOL.md) + [RESULTS.md](../exploratory/RESULTS.md)
 - [../study/PROTOCOL.md](../study/PROTOCOL.md) + [RESULTS.md](../study/RESULTS.md)
 - Run A till 2022: [../study/run_a_till_2022/](../study/run_a_till_2022/)
 - Run B till 2026: [../study/run_b_till_2026/](../study/run_b_till_2026/)
-- OSF pack (draft, not submitted): [../osf/REGISTRATION_DRAFT.md](../osf/REGISTRATION_DRAFT.md),
+- OSF preregistration [10.17605/OSF.IO/EJZV4](https://doi.org/10.17605/OSF.IO/EJZV4) ([OSF page](https://osf.io/ejzv4/overview)); submitted text: [../osf/REGISTRATION_DRAFT.md](../osf/REGISTRATION_DRAFT.md),
   [../osf/SUBMISSION_CHECKLIST.md](../osf/SUBMISSION_CHECKLIST.md),
   [../osf/REPO_METADATA.md](../osf/REPO_METADATA.md)
 

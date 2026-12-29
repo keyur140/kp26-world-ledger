@@ -32,7 +32,7 @@ No release or public distribution exists yet; the licences above apply
 to this private build and to any future release unless Keyur states
 otherwise in writing.
 
-How to cite (private draft, do not cite publicly yet):
-Patel, K. S. (2026). KP26 World Ledger: Global Uncertainty, Decisions
-and Forecasts (private first example).
-KP26 Research Lab.
+How to cite:
+Patel, K. S. (2026). KP26 World Ledger: a checkable decision-and-forecast
+ledger for global uncertainty — preregistered monthly snapshots, sealed
+forecasts and open scoring. OSF. https://doi.org/10.17605/OSF.IO/EJZV4
