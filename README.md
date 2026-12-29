@@ -1,8 +1,8 @@
 # 🌍 KP26 World Ledger — Global Uncertainty, Decisions and Forecasts
 
-![KP26 World Ledger data-art banner: 249 countries, India special focus, 120,593 snapshot values, 108 source families, 102/102 tests, with dot columns showing country counts by continent](assets/banner.png)
+![KP26 World Ledger data-art banner: 249 countries, India special focus, 120,593 snapshot values, 108 source families, 107/107 tests, with dot columns showing country counts by continent](assets/banner.png)
 
-[![Tests](https://img.shields.io/badge/tests-102%2F102-brightgreen)](#rebuild-validate-seal-test)
+[![Tests](https://img.shields.io/badge/tests-107%2F107-brightgreen)](#rebuild-validate-seal-test)
 [![Countries](https://img.shields.io/badge/countries-249_by_name-blue)](docs/COUNTRIES.md)
 [![Snapshot](https://img.shields.io/badge/snapshot-296_entities-orange)](docs/WORLD_SNAPSHOT.md)
 [![Licence](https://img.shields.io/badge/code-AGPL--3.0--only_or_commercial-purple)](LICENSE)
@@ -20,7 +20,7 @@ labelled, sourced and checkable. India special focus — never India only.**
 | 🗄️ Whole-world snapshot | **296 entities · 12 series · 120,593 values** (47.77% missing, honest) |
 | 🧪 Exploratory Run A (till 2022) | No-change baseline **54/60** vs drift 5 — honest null |
 | 🔭 Exploratory Run B (till 2026) | Indicators 2024 · ledger Dec 2026 · probabilities **0** |
-| ✅ Tests | **102/102** · validator VALID |
+| ✅ Tests | **107/107** · validator VALID |
 | 📅 Monthly | Snapshot + fresh signals + forecast scoring, 1st monthly |
 | 🔒 Status | Private, unreleased · OSF draft ready, not submitted |
 
@@ -108,7 +108,7 @@ known-answer/readiness gates before any claim, scoring against a
 no-change baseline, null results published (Run A 54/60 honest null),
 every claim labelled, licence-gated ingestion, hash-verified exact
 restore. Honest status: the Method's principles are implemented and
-tested here (102/102); the `kp26kit` package itself is not imported yet
+tested here (107/107); the `kp26kit` package itself is not imported yet
 — sealing is a local SHA-256 manifest, and kp26kit integration is the
 named next test. Full credit and principle-by-principle mapping:
 [docs/KP26_METHOD_CREDIT.md](docs/KP26_METHOD_CREDIT.md).
@@ -299,7 +299,7 @@ summarised, not republished.
 
 ## Open it
 
-Offline, no server needed: open `index.html` in a browser.
+Advanced PWA: **Ask the Ledger** (any country/decision/forecast, answers only from inside data with label/source/unknown), every-country forecast report (section 19, all 249), install prompt + offline status, sticky navigation, simple + standard reading. Offline, no server needed: open `index.html` in a browser. No APK yet — an APK wrapper is a later step, not claimed; GitHub Pages/Wiki project page unlock when public (private plan blocks both today), wiki source pages are in `docs/wiki/`.
 Or serve locally:
 
 ```bash

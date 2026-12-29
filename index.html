@@ -22,9 +22,41 @@
   <a href="https://orcid.org/0009-0008-5261-043X">ORCID 0009-0008-5261-043X</a> ·
   Independent research, not an official Brunel University London project.</p>
   <div class="badges" id="heroBadges"></div>
+  <div class="app-status" role="status">
+    <span id="netStatus">Checking connection…</span>
+    <span id="installStatus"></span>
+    <button id="installBtn" type="button" hidden>Install app</button>
+  </div>
 </header>
+<nav class="app-nav" aria-label="World Ledger sections">
+  <a href="#askSection">Ask</a><a href="#forecastReportSection">Forecast report · 249</a>
+  <a href="#freshH">Fresh</a><a href="#ledgerH">Ledger</a>
+  <a href="#everyCountryH">Every country</a><a href="#checkerH">Checker</a>
+  <a href="#worldSnapH">World snapshot</a><a href="#trustH">Trust</a>
+</nav>
 
 <main>
+  <section aria-labelledby="askH" id="askSection" class="ask-panel">
+    <h2 id="askH">Ask the Ledger</h2>
+    <p class="note"><strong>Simple:</strong> ask about any country, decision or
+    forecast. <strong>Standard:</strong> answers come only from data inside this
+    checked snapshot, each with its label and source; anything not inside is
+    answered <em>unknown</em>, never guessed. No live feed, no outside search.</p>
+    <div class="ask-row">
+      <label class="ask-label">Your question
+        <input id="askInput" type="search" autocomplete="off"
+          placeholder="India forecast · Kenya decisions · Indus treaty · Pakistan fresh">
+      </label>
+      <button id="askBtn" type="button">Ask</button>
+      <label>Reading
+        <select id="askLevel"><option value="both" selected>Simple + Standard</option>
+        <option value="simple">Simple only</option>
+        <option value="standard">Standard only</option></select></label>
+    </div>
+    <div class="ask-chips" id="askChips" aria-label="Example questions"></div>
+    <div id="askOut" aria-live="polite"></div>
+  </section>
+
   <section aria-labelledby="freshH" class="fresh-panel">
     <h2 id="freshH">1 · Fresh this month</h2>
     <p class="note">This month's sourced announcements and decisions from summits,
@@ -245,10 +277,23 @@
     <p class="note" id="countryShowing" role="status"></p>
     <div id="everyCountry"></div>
   </section>
+  <section aria-labelledby="forecastReportH" id="forecastReportSection">
+    <h2 id="forecastReportH">19 · Forecast report — every country, no guessing</h2>
+    <p class="note" id="forecastReportNote"></p>
+    <div class="filters">
+      <label>Search country <input id="frSearch" type="search" placeholder="India, Kenya, BR…"></label>
+      <label>Continent <select id="frContinent"><option value="">All seven continents</option></select></label>
+      <label>Decisions inside <select id="frDeep">
+        <option value="">All 249</option><option value="deep">Deep decision coverage</option>
+        <option value="none">No checked decision record yet</option></select></label>
+    </div>
+    <p class="note" id="frShowing" role="status"></p>
+    <div id="forecastReport"></div>
+  </section>
 </main>
 
 <footer>
-  <p>KP26 World Ledger — Global Uncertainty, Decisions and Forecasts · private local prototype · checked 2026-12-28.
+  <p>KP26 World Ledger — Global Uncertainty, Decisions and Forecasts · private local prototype · checked 2026-12-28 · advanced PWA: Ask + every-country forecast report.
   Nothing here is a live feed. Unknown means unknown.</p>
 </footer>
 <script src="app/data.js"></script>

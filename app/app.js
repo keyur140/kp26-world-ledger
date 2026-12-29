@@ -189,10 +189,12 @@ $("techGrid").innerHTML = (R.kp26_tech || []).map(t => `
   <p class="note"><strong>Evidence:</strong> ${esc(t.evidence)}</p>
   <p class="meta"><strong>Next test:</strong> ${esc(t.next_test)}</p></div>`).join("");
 $("pwaNote").textContent =
-  "PWA: when served over http(s) this page can be installed and opened " +
-  "offline from the checked snapshot. Opening index.html from file:// also " +
-  "works; the service worker only registers on http(s). Install on a real " +
-  "phone is not tested yet.";
+  "Advanced PWA: Ask the Ledger (inside data only), every-country forecast " +
+  "report (section 19), install prompt when the browser offers it, offline " +
+  "status above. Served over http(s) it installs and opens offline from the " +
+  "checked snapshot; file:// also works, service worker registers on http(s) " +
+  "only. No APK yet — an APK wrapper is a later step, not claimed. Install " +
+  "on a real phone is not tested yet.";
 
 // World view.
 const tierCounts = [1, 2, 3].map(t => countries.filter(c => c.coverage_tier === t).length);
@@ -542,5 +544,179 @@ renderEveryCountry();
 
 // PWA offline shell: http(s) only, so file:// opening never errors.
 if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
-  navigator.serviceWorker.register("sw.js").catch(() => {});
+  navigator.serviceWorker.register("sw.js").then(reg => {
+    reg.addEventListener("updatefound", () => {
+      $("installStatus").textContent = "Update downloaded — reopen to use the newest checked snapshot";
+    });
+  }).catch(() => {
+    $("installStatus").textContent = "Offline shell unavailable in this browser — page still works";
+  });
 }
+
+// ---- Advanced PWA: Ask the Ledger (inside data only) ----------------------
+// Answers are assembled only from KP26_DATA in this checked snapshot.
+// Anything not inside is answered unknown with the reason, never guessed.
+const FR = D.forecast_report || {countries: []};
+const frByCode = Object.fromEntries(FR.countries.map(c => [c.code_alpha2, c]));
+const ciByCode = Object.fromEntries((CI.countries || []).map(c => [c.code_alpha2, c]));
+const horizonLabel = m => m < 12 ? `${m} months` : `${m / 12} year${m > 12 ? "s" : ""}`;
+function forecastReasons(c) {
+  const reasons = [];
+  if (!c.deep_decision_coverage) reasons.push("no checked decision record yet for this country");
+  reasons.push("probability is null: no probability issued until the method earns it",
+    "no baseline probability to beat yet",
+    "readiness gate has not passed, so nothing is sealed");
+  return reasons;
+}
+function countryAnswer(c, level) {
+  const ci = ciByCode[c.code_alpha2] || {};
+  const known = Object.entries(ci.latest_values || {}).filter(([, v]) => v);
+  const simple = `${c.special_focus ? "★ " : ""}${c.name}: Tier ${c.coverage_tier}, ${c.continent}. ` +
+    (c.deep_decision_coverage
+      ? `${c.decision_records_inside.length} checked record(s) inside. `
+      : "No checked decision record yet — its decisions are unknown here, never guessed. ") +
+    `Forecast: not issued at any horizon (sealed ${FR.sealed_forecasts}, probabilities ${FR.probabilities_issued}).`;
+  const standard = `Latest snapshot values: ${known.length}/12 series` +
+    (known.length ? " (" + known.map(([code, v]) =>
+      `${(CI.series[code] || {}).name || code} ${v.year}: ${Number(v.value).toLocaleString(undefined, {maximumFractionDigits: 2})}`).join("; ") + ")" : " — unknown, never zero") +
+    `. Baseline: ${FR.baseline}. Not issued because: ${forecastReasons(c).join("; ")}. ` +
+    `Fresh this month: ${c.fresh_this_month.length}; promises: ${c.promises.length}. Checked ${FR.checked_date}.`;
+  return `<article class="timeline-item ask-answer">
+    <h4>${esc(c.name)} (${esc(c.code_alpha2)})</h4>
+    ${tag(c.deep_decision_coverage ? "report" : "unknown")}
+    <span class="tag">forecast not issued</span>
+    ${level !== "standard" ? `<p class="level level-simple"><strong>Simple:</strong> ${esc(simple)}</p>` : ""}
+    ${level !== "simple" ? `<p class="level level-standard"><strong>Standard:</strong> ${esc(standard)}</p>` : ""}
+    ${c.decision_records_inside.length ? `<p class="meta"><strong>Decisions/records inside:</strong> ` +
+      c.decision_records_inside.map(r => `${esc(r.title)} (${esc(r.date_label)}, ${esc(r.claim_type.replaceAll("_", " "))})`).join(" · ") + "</p>"
+      : `<p class="meta"><strong>Unknown:</strong> ${esc(c.decision_records_note)} Deep coverage is India + Pakistan only today.</p>`}
+    <p class="meta">Source: inside snapshot — country index + forecast report (World Bank WDI licence-gated series; checked ${esc(FR.checked_date)}). Full report: section 19 below.</p>
+  </article>`;
+}
+function recordAnswer(r, level) {
+  return `<article class="timeline-item ask-answer">
+    <span class="date">${esc(r.date_label)}</span> ${tag(r.claim_type)}
+    <span class="tag">${esc(r.ledger_kind)}</span>
+    <h4>${esc(r.title)}</h4>
+    ${level !== "standard" ? `<p class="level level-simple"><strong>Simple:</strong> ${esc(r.summary)}</p>` : ""}
+    ${level !== "simple" ? `<p class="level level-standard"><strong>Standard:</strong> Countries: ${r.countries.map(c => esc(`${countryName(c)} (${c})`)).join(", ") || "pre-state / place record"} · Sectors: ${r.sectors.map(x => esc(x.replaceAll("_", " "))).join(", ")} · Record <code>${esc(r.id)}</code></p>` : ""}
+    <p class="meta">Source: ${sourceLink(r.source_id)} · checked ${esc(r.checked_date)}</p>
+    ${r.unknowns.length ? `<p class="meta"><strong>Unknown:</strong> ${r.unknowns.map(esc).join("; ")}</p>` : ""}
+  </article>`;
+}
+function askLedger(raw) {
+  const q = raw.trim().toLowerCase();
+  const level = $("askLevel").value || "both";
+  if (!q) { $("askOut").innerHTML = `<p class="note">Ask about a country, a decision, or a forecast — for example “India forecast”.</p>`; return; }
+  const tokens = q.split(/[^a-z0-9]+/).filter(t => t.length > 2 &&
+    !["the", "what", "about", "show", "tell", "forecast", "forecasts", "decision", "decisions", "country", "will", "happen"].includes(t));
+  const wantsForecast = /forecast|future|predict|will/.test(q);
+  const countryHits = FR.countries.filter(c =>
+    q.includes(c.name.toLowerCase()) || tokens.includes(c.code_alpha2.toLowerCase()));
+  const recordHits = R.records.filter(r => tokens.length &&
+    tokens.every(t => `${r.title} ${r.summary} ${r.countries.join(" ")}`.toLowerCase().includes(t)));
+  const freshHits = fresh.items.filter(f => tokens.length &&
+    tokens.some(t => `${f.title} ${f.summary} ${f.actor}`.toLowerCase().includes(t)));
+  let html = "";
+  if (countryHits.length) html += `<p class="note">${countryHits.length} countr${countryHits.length > 1 ? "ies" : "y"} matched — all shown, no top-N cut.</p>` + countryHits.map(c => countryAnswer(c, level)).join("");
+  if (recordHits.length && !wantsForecast) html += `<p class="note">${recordHits.length} record(s) matched — all shown, no top-N cut.</p>` + recordHits.map(r => recordAnswer(r, level)).join("");
+  if (freshHits.length) html += freshHits.map(f => `<article class="timeline-item ask-answer">
+    <span class="date">${esc(f.date)}</span> ${tag(f.claim_type)}<span class="tag">fresh</span>
+    <h4>${esc(f.title)}</h4><p>${esc(f.summary)}</p>
+    <p class="meta">Source: ${sourceLink(f.source_id)} · checked ${esc(f.checked_date)} · Claim <code>${esc(f.claim_id)}</code></p>
+    ${f.unknowns.length ? `<p class="meta"><strong>Unknown:</strong> ${f.unknowns.map(esc).join("; ")}</p>` : ""}</article>`).join("");
+  if (!html) html = `<article class="timeline-item ask-answer">${tag("unknown")}
+    <h4>Unknown — not inside the checked data</h4>
+    <p class="level level-simple"><strong>Simple:</strong> I cannot answer “${esc(raw.trim())}” from what is inside this snapshot, so I will not guess.</p>
+    <p class="level level-standard"><strong>Standard:</strong> Inside today: ${FR.frame_entries} countries by name, ${R.records.length} ledger records (deep: India + Pakistan), ${fresh.items.length} fresh item(s), sealed forecasts ${FR.sealed_forecasts}, probabilities ${FR.probabilities_issued}. Try a country name, “India forecast”, or a record word like “treaty”.</p></article>`;
+  $("askOut").innerHTML = html;
+}
+$("askBtn").addEventListener("click", () => askLedger($("askInput").value));
+$("askInput").addEventListener("keydown", e => { if (e.key === "Enter") askLedger($("askInput").value); });
+$("askLevel").addEventListener("change", () => { if ($("askInput").value.trim()) askLedger($("askInput").value); });
+$("askChips").innerHTML = ["India forecast", "Pakistan decisions", "Kenya forecast",
+  "Indus treaty", "Fresh this month", "Antarctica"]
+  .map(q => `<button type="button" class="chip">${esc(q)}</button>`).join("");
+$("askChips").addEventListener("click", e => {
+  if (e.target.classList.contains("chip")) { $("askInput").value = e.target.textContent; askLedger(e.target.textContent); }
+});
+document.addEventListener("keydown", e => {
+  if (e.key === "/" && !/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)) {
+    e.preventDefault(); $("askInput").focus();
+  }
+});
+
+// ---- Forecast report section: all 249, grouped, nothing hidden -----------
+$("forecastReportNote").textContent = FR.countries.length
+  ? `Simple: ${FR.simple_reading} Standard: ${FR.label}; checked ${FR.checked_date}; ` +
+    `${FR.entries_with_latest_values} with latest values, ${FR.entries_unknown_latest} unknown; ` +
+    `deep decision countries: ${FR.deep_decision_countries.join(" + ")}; records loaded ${FR.records_loaded}; ` +
+    `sealed forecasts ${FR.sealed_forecasts}, probabilities issued ${FR.probabilities_issued}; baseline: ${FR.baseline}.`
+  : "Forecast report not loaded — unknown, not zero.";
+$("frContinent").innerHTML += Object.keys(FR.continents || {})
+  .map(c => `<option value="${esc(c)}">${esc(c)} (${FR.continents[c]})</option>`).join("");
+function renderForecastReport() {
+  const q = $("frSearch").value.trim().toLowerCase();
+  const cont = $("frContinent").value, deep = $("frDeep").value;
+  const rows = FR.countries.filter(c =>
+    (!cont || c.continent === cont) &&
+    (!deep || (deep === "deep") === c.deep_decision_coverage) &&
+    (!q || c.name.toLowerCase().includes(q) || c.code_alpha2.toLowerCase() === q));
+  $("frShowing").textContent = `Showing ${rows.length} of ${FR.countries.length} countries. ` +
+    `Filters narrow the view only; every country stays in the report.`;
+  $("forecastReport").innerHTML = Object.keys(FR.continents || {}).map(name => {
+    const inCont = rows.filter(c => c.continent === name);
+    if (!inCont.length) return "";
+    return `<h3>${esc(name)} (${inCont.length})</h3>` + inCont.map(c => {
+      const ci = ciByCode[c.code_alpha2] || {};
+      const known = Object.values(ci.latest_values || {}).filter(Boolean).length;
+      return `<article class="timeline-item fr-item" data-country="${esc(c.name)}">
+        <h4>${c.special_focus ? "★ " : ""}${esc(c.name)} (${esc(c.code_alpha2)}) · Tier ${c.coverage_tier}</h4>
+        ${tag(c.deep_decision_coverage ? "report" : "unknown")}
+        <span class="tag">sealed 0 · probability not issued</span>
+        <p class="level level-simple"><strong>Simple:</strong> ${c.deep_decision_coverage
+          ? `${c.decision_records_inside.length} checked record(s) inside; forecast not issued yet, so what will happen is not claimed.`
+          : "No checked decision record yet — unknown, never guessed. Forecast not issued."}</p>
+        <p class="meta"><strong>Standard:</strong> latest snapshot ${known}/12 series (${esc(c.latest_status.replaceAll("_", " "))}) ·
+        fresh ${c.fresh_this_month.length} · promises ${c.promises.length} ·
+        horizons ${c.forecast_horizons.map(h => `${horizonLabel(h.months)}: ${h.status.replaceAll("_", " ")}`).join(" · ")}</p>
+        ${c.decision_records_inside.length
+          ? `<p class="meta"><strong>Decisions/records inside:</strong> ${c.decision_records_inside.map(r => `${esc(r.title)} (${esc(r.date_label)})`).join(" · ")}</p>`
+          : `<p class="meta"><strong>Unknown:</strong> ${esc(c.decision_records_note)}</p>`}
+      </article>`;
+    }).join("");
+  }).join("");
+}
+["frSearch", "frContinent", "frDeep"].forEach(id =>
+  $(id).addEventListener("input", renderForecastReport));
+renderForecastReport();
+
+// ---- Install prompt + offline status (advanced PWA) -----------------------
+let deferredInstall = null;
+const standalone = window.matchMedia("(display-mode: standalone)").matches || navigator.standalone;
+function renderNetStatus() {
+  $("netStatus").textContent = navigator.onLine
+    ? "Online — showing the checked snapshot (not a live feed)"
+    : "Offline — showing the checked snapshot from this device";
+}
+window.addEventListener("online", renderNetStatus);
+window.addEventListener("offline", renderNetStatus);
+renderNetStatus();
+$("installStatus").textContent = standalone
+  ? "Installed app mode"
+  : "Browser mode — install when your browser offers it";
+window.addEventListener("beforeinstallprompt", e => {
+  e.preventDefault(); deferredInstall = e; $("installBtn").hidden = false;
+  $("installStatus").textContent = "Install available";
+});
+$("installBtn").addEventListener("click", async () => {
+  if (!deferredInstall) return;
+  deferredInstall.prompt();
+  const choice = await deferredInstall.userChoice.catch(() => null);
+  $("installStatus").textContent = choice && choice.outcome === "accepted"
+    ? "Installing…" : "Install dismissed — browser mode still works";
+  deferredInstall = null; $("installBtn").hidden = true;
+});
+window.addEventListener("appinstalled", () => {
+  $("installStatus").textContent = "Installed app mode"; $("installBtn").hidden = true;
+});

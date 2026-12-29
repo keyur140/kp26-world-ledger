@@ -2,7 +2,7 @@
 
 Author: KEYUR SHAILESHKUMAR PATEL · KP26 Research Lab (independent) · Documents CC BY 4.0, code AGPL-3.0-only or commercial.
 
-Every country by name (249), India special focus, checkable decision-and-forecast ledger.
+Every country by name (249), India special focus, checkable decision-and-forecast ledger. Advanced PWA: Ask the Ledger + every-country forecast report, install/offline, simple + standard.
 
 - [Getting Started](Getting-Started.md)
 - [Countries and India Special](Countries-and-India-Special.md)

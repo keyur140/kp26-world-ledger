@@ -12,15 +12,15 @@
     "docs/KP26_TECH.md": "6c455eb700980d0bce6ead8f124ef54edfade00927db4f7ad7696a427bd2746e",
     "docs/COMPLETENESS.md": "a963dcb4680e68af63b95dbbb42267536aafe10a3b6fb57d88af4d7ad5837cf9",
     "docs/SOURCE_REGISTRY.md": "2c4fd5fefb51fcb5d2684c77589d045ebd602f1bf408f94e82c98ff725196a15",
-    "docs/STORAGE_SHRINK.md": "694ac9953956cc49f8ac8ae6ef0534151e0a6f9158935112fc70ab4bdb127730",
+    "docs/STORAGE_SHRINK.md": "1177406e9b63434a36837c8d39dd5f17337c7aa9e39709011c639e5c4a87c529",
     "docs/MULTIVERSE.md": "f5e130d5e58575e3e238f32dbdaf246ff5b622ebe869438f54388eaa0e64f046",
     "data/source_registry.json": "eb212ff668d6d473ebca7c2bc9462a4f581a8d56457b60d670e63acaaebb246f",
-    "data/storage.json": "2a675b880dca7d3ee1592eaab375764c4611c922f08981558dbf118666ea42c6",
+    "data/storage.json": "16a81f4d2cd78f6ef788d72bb859bd2f38281474639a86920dc6f60deed93bc9",
     "data/indicators.json": "bbef8abbd3051068bd9bf50b48600baeda0c1045f48acd355a765fa8455117c1",
     "exploratory/PROTOCOL.md": "a155b3c105bc44c367fe0f0a78cd969307100728e8e0b99bcc6426b13012d5bb",
-    "README.md": "fce4ecd77c91a1b5939d831f605bd90f6e7739399dead18995bbc21e4149ec70",
-    "manifest.webmanifest": "7c9b2b88914f07f8829729e9ac53d84d5f54c0301a76817bf94d5eed595cc0dc"
+    "README.md": "f7026743d67ed7bc1e4bfe7afc23ad8edc2d6ba540e4eb1c003e923d57fb3bd8",
+    "manifest.webmanifest": "cc7f89ac225597e8c72c266ac15ac291cc446ea996ae5919349d81cce1fb0ebb"
   },
   "forecast_demo_sha256": "ad1b661a763ec1e29418854a5b53e79662784584753e65575303e3f4170b4e9f",
-  "manifest_sha256": "bcbaca79c48e599dd09b9a5d18d421c944aae522417ceb6ffc27f41a8789ed22"
+  "manifest_sha256": "e0479f14d80f7598680cfba2f07375cd5449fed50cf599f9b7150db1437bf0b9"
 }

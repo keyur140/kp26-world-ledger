@@ -5,6 +5,17 @@ Dated entries are records of what happened; they are not rewritten.
 
 ## Unreleased
 
+- Advanced PWA app (2026-12-29, Keyur's direction): Ask the Ledger
+  panel (search any country/decision/forecast; answers only from
+  inside data with label/source/unknown, simple + standard),
+  forecast-report section with all 249 countries grouped by
+  continent, install-prompt handling, offline/online status,
+  sticky advanced navigation, manifest shortcuts, service-worker
+  cache v3. Compact forecast report embedded in `app/data.js`
+  (latest values joined from country index). No APK claim — APK
+  wrapper later; Pages/Wiki unlock when public. Tests 107/107.
+  Private, unreleased.
+
 - Every-country forecast report (2026-12-29, Keyur's direction):
   `tools/build_forecast_report.py` generates
   `docs/FORECAST_REPORT.md` + `data/forecast_report.json` covering
