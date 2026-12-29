@@ -1,0 +1,34 @@
+# Yemen (YE)
+
+Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab. OSF HELD. Unknown means unknown, never zero.
+
+- Continent: Asia; coverage tier 1; ISO3 YEM
+- Latest snapshot values: 11/12 series present: EG.ELC.ACCS.ZS 2024=86.3; NE.EXP.GNFS.ZS 2018=8.75610238271449; NE.IMP.GNFS.ZS 2018=47.3217203387932; NE.TRD.GNFS.ZS 2018=56.0778227215077; NV.AGR.TOTL.ZS 2018=28.7451403146812; NV.SRV.TOTL.ZS 2018=41.8118618427961; NY.GDP.MKTP.KD.ZG 2018=0.752447592962554; NY.GDP.PCAP.CD 2018=633.887202451545; NY.GNP.PCAP.CD 2018=740; SI.POV.DDAY 2014=33.3; SI.POV.GINI 2014=36.7
+
+## Decisions
+
+- No checked decision record yet for this country (deep coverage: India + Pakistan only). Decisions here are **unknown**, never guessed. Use `../decision_template.md` when a source is checked.
+
+## Data (bulk wave 1)
+
+- Bulk index: 86 files, 150,160,492 bytes, sources: catalogues_eurostat_oecd_eu, cr_unsc, ember, gdelt, ilo_ilostat, ipu_parline, nasa_power, natural_earth, noaa, opensanctions, owid, ucdp, un_sdg, un_wpp, undp_hdi, unesco_uis, unga, unhcr, unsc, vdem, wfp_food_prices, who_gho, world_bank. Per-country extraction from bulk files is via `tools/build_offline_packs.py` and the query API spec; values are not copied here without a join check.
+
+## Promise vs evidence (labelled)
+
+- Promises recorded for this country: 0 - unknown, none checked yet.
+
+## Early warning (labelled)
+
+- No early-warning signal defined for this country yet; absence of a signal is not evidence of safety.
+
+## Disagreement (labelled)
+
+- No disagreement record checked yet for this country.
+
+## What-if (labelled scenario, not a forecast)
+
+- No what-if scenario run. Forecast: not issued (sealed 0, probabilities 0, readiness gate not passed).
+
+## Unknowns
+
+- Decisions, promises, disagreements and most sector values for this country until checked sources are joined; see `docs/SECTOR_COMPLETENESS.md` for exact sector gaps and `docs/REFUSALS.md` for link-only sources.

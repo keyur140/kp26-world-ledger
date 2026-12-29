@@ -2,7 +2,7 @@
 
 ![KP26 World Ledger data-art banner: 249 countries, India special focus, 120,593 snapshot values, 108 source families, 107/107 tests, with dot columns showing country counts by continent](assets/banner.png)
 
-[![Tests](https://img.shields.io/badge/tests-107%2F107-brightgreen)](#rebuild-validate-seal-test)
+[![Tests](https://img.shields.io/badge/tests-120%2F120-brightgreen)](#rebuild-validate-seal-test)
 [![Countries](https://img.shields.io/badge/countries-249_by_name-blue)](docs/COUNTRIES.md)
 [![Snapshot](https://img.shields.io/badge/snapshot-296_entities-orange)](docs/WORLD_SNAPSHOT.md)
 [![Licence](https://img.shields.io/badge/code-AGPL--3.0--only_or_commercial-purple)](LICENSE)
@@ -26,9 +26,32 @@ what is not, no unverified world-first claim.
 | 🗄️ Whole-world snapshot | **296 entities · 12 series · 120,593 values** (47.77% missing, honest) |
 | 🧪 Exploratory Run A (till 2022) | No-change baseline **54/60** vs drift 5 — honest null |
 | 🔭 Exploratory Run B (till 2026) | Indicators 2024 · ledger Dec 2026 · probabilities **0** |
-| ✅ Tests | **107/107** · validator VALID |
+| ✅ Tests | **120/120** · validator VALID |
 | 📅 Monthly | Snapshot + fresh signals + forecast scoring, 1st monthly |
-| 🔒 Status | Private, unreleased · OSF draft ready, not submitted |
+| 🔒 Status | Private, unreleased · **OSF HELD, not submitted** |
+| 🗂️ All-data wave 1 | **86 files · 150,160,492 bytes** licence-sorted (bulk/SA/NC-quarantine) · [sector matrix](docs/SECTOR_COMPLETENESS.md) · [refusals](docs/REFUSALS.md) |
+
+## All-data wave 1 (2026-12-29, private, OSF HELD)
+
+Licence-sorted bulk integration of staging waves A-F: `data/bulk/`
+(licence-clear), `data/bulk_sa/` (V-Dem, UNESCO UIS - CC BY-SA, separate),
+`data/quarantine_nc/` (UNGA, UNSC, IPU, OpenSanctions - non-commercial
+only, **not for commercial redistribution**). Provenance graph:
+`data/bulk_index.json` (file -> source, licence, SHA-256, retrieved).
+24-sector completeness matrix with exact coverage/denominator/gap:
+[docs/SECTOR_COMPLETENESS.md](docs/SECTOR_COMPLETENESS.md); refused
+link-only sources (IMF/ACLED/SIPRI/Treaty/ICJ/ICC/WTO/IDEA...):
+[docs/REFUSALS.md](docs/REFUSALS.md). Report system: `report/`
+(index + 7 continents + 249 countries, decision template, labelled
+2016 template - no 2016 record yet). PWA section 20: Earth timeline
+origins-2026, sector/country/region/world select + compare, download
+builder; grounded Ask five checks. Also: revision history never
+overwrite, contradiction detector, promise-vs-evidence, early-warning
+(labelled), correction workflow, offline packs, query API spec,
+calibration vs baselines + Wilson intervals, entity aliases,
+adversarial audit. **Not complete:** UNGA to 17 Sep 2026, UNSC to
+29 Sep 2026, WDI zero 2026 values, FAO/EIA absent, religion/sport/
+space/cyber unknown - exact gaps in the sector matrix. OSF HELD.
 
 ## Results (exploratory, never confirmatory)
 

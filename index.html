@@ -29,7 +29,7 @@
   </div>
 </header>
 <nav class="app-nav" aria-label="World Ledger sections">
-  <a href="#askSection">Ask</a><a href="#forecastReportSection">Forecast report · 249</a>
+  <a href="#askSection">Ask</a><a href="#forecastReportSection">Forecast report · 249</a><a href="#bulkSection">All-data wave 1</a>
   <a href="#freshH">Fresh</a><a href="#ledgerH">Ledger</a>
   <a href="#everyCountryH">Every country</a><a href="#checkerH">Checker</a>
   <a href="#worldSnapH">World snapshot</a><a href="#trustH">Trust</a>
@@ -289,6 +289,35 @@
     </div>
     <p class="note" id="frShowing" role="status"></p>
     <div id="forecastReport"></div>
+  </section>
+
+  <section aria-labelledby="bulkH" id="bulkSection">
+    <h2 id="bulkH">20 · All-data wave 1 — Earth view, sectors, compare, download builder</h2>
+    <p class="note" id="bulkNote"></p>
+    <div class="filters">
+      <label>Scope <select id="bulkScope">
+        <option value="world">World</option><option value="region">Region / continent</option>
+        <option value="country">Country</option><option value="sector">Sector</option></select></label>
+      <label>Sector <select id="bulkSector"></select></label>
+      <label>Country <select id="bulkCountry"></select></label>
+      <label>Region <select id="bulkRegion"></select></label>
+      <label>Compare with country <select id="bulkCompare"></select></label>
+    </div>
+    <div id="bulkOut"></div>
+    <h3>Earth timeline — origins to 2026 (scrub)</h3>
+    <label>Year <input id="earthYear" type="range" min="-7000" max="2026" value="2026" step="1">
+      <output id="earthYearOut">2026</output></label>
+    <div id="earthOut"></div>
+    <h3>Download builder (client-side, from inside data only)</h3>
+    <p class="note">Builds a report/data slice in your browser. NC quarantine
+      is excluded from downloads; SA stays ShareAlike; every file lists its
+      licence and SHA-256. Nothing is uploaded.</p>
+    <button id="dlReport" type="button">Download report slice (.md)</button>
+    <button id="dlData" type="button">Download data slice (.json)</button>
+    <h3>Grounded Ask — five checks</h3>
+    <p class="note" id="askChecks">Every Ask answer must pass: 1 retrieval
+      (inside data only) · 2 citation · 3 hash · 4 unknown-if-absent ·
+      5 no-invent. If a check fails, the answer is unknown.</p>
   </section>
 </main>
 

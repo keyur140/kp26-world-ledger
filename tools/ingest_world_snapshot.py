@@ -77,6 +77,15 @@ REFUSED_EXAMPLES = {
     "SP.POP.TOTL": "population (UN)",
 }
 ALLOWED_PRIMARY_MARKERS = ("Country official statistics", "World Bank")
+# BUG FIX 2026-12-29 (wave A): the old substring gate passed 28 joint /
+# third-party series whose primary source merely MENTIONS the World Bank
+# (UNICEF/WHO JME 15, WHO/UNICEF JMP 6, UN WUP 5, UN IGME 1) plus 1
+# explicit CC BY-NC Tracking SDG7 series. Those values were never
+# fetched in wave A and must never be ingested through WDI. Joint or
+# NC primaries are refused even if they mention the World Bank.
+JOINT_OR_NC_MARKERS = ("UNICEF", "WHO", "JME", "JMP", "IGME", "WUP",
+                       "United Nations", "Tracking SDG7", "CC BY-NC",
+                       "NonCommercial", "non-commercial")
 
 
 def sha256_bytes(data: bytes) -> str:
@@ -123,6 +132,8 @@ def primary_source(source_org: str) -> str:
 
 def gate_passes(source_org: str) -> bool:
     primary = primary_source(source_org)
+    if any(marker in primary for marker in JOINT_OR_NC_MARKERS):
+        return False  # joint/third-party/NC: refused, see note above
     return any(marker in primary for marker in ALLOWED_PRIMARY_MARKERS)
 
 

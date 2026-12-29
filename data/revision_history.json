@@ -1,0 +1,29 @@
+{
+ "label": "append-only, never overwrite",
+ "entries": [
+  {
+   "seq": 1,
+   "date": "2026-12-29",
+   "change": "Wave 1 integration: bulk/SA/NC buckets, bulk_index provenance graph; OSF HELD",
+   "supersedes": null,
+   "prev_hash": "GENESIS",
+   "hash": "8c99cad55a50e190226087e34e9305c206eb256f3a37c9d533f55b86dab58aa3"
+  },
+  {
+   "seq": 2,
+   "date": "2026-12-29",
+   "change": "WB gate bug fixed: 28 joint/NC series refused (substring gate)",
+   "supersedes": null,
+   "prev_hash": "8c99cad55a50e190226087e34e9305c206eb256f3a37c9d533f55b86dab58aa3",
+   "hash": "4e28841305becb4a1fa271665ae749934cbe71118bc6b1de6fa535ed151a8ecd"
+  },
+  {
+   "seq": 3,
+   "date": "2026-12-29",
+   "change": "Dec 2026 snapshot resealed after wave-1 PWA/storage change (supersedes prior seal; old hashes in git history)",
+   "supersedes": null,
+   "prev_hash": "4e28841305becb4a1fa271665ae749934cbe71118bc6b1de6fa535ed151a8ecd",
+   "hash": "0d3da7e1b5ee8e921bb5b842e29c3e8f6cdab5d9950a9f39019cbd417be1fd4a"
+  }
+ ]
+}

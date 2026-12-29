@@ -4,7 +4,7 @@
   "author": "KEYUR SHAILESHKUMAR PATEL",
   "status": "designed_not_integrated",
   "shrink_note": "Manifest plus a locally tested exact .kp26 container of records.json (old local kp26shrink.py, restore hash matched; see docs/STORAGE_SHRINK.md). Installed PyPI kp26-shrink package not tested.",
-  "snapshot_manifest_sha256": "84764084fb6fc73474128c0962432d94b3fe3e889df3f81a1979877da7e06e5a",
+  "snapshot_manifest_sha256": "b354a67dabe67d12051748bb986a5afe02cd23d9c1ecf294b57d2e75d2d807ab",
   "claim_ids": [
     "claim_roots_1947",
     "claim_wars_treaties",
@@ -39,7 +39,7 @@
   "files": {
     "data/records.json": "098ed6eaef9e9e16ab1760d29877d946b38c5821734c1a55ad9b8b342db16e97",
     "data/countries.json": "3e4019fd6bc277f8397cc6df8617bc41e126b6d01c21d38811ff6ebc546acecf",
-    "README.md": "e0dfe8eb67e6d341b22096483ff36da8986ba00e7cbd040675262281cbaf1a63",
+    "README.md": "300440700118eb4f0e8e219080761b67ca53a0fb46848d6fcc65539b4ce6c8ca",
     "docs/DATA_CATALOGUE.md": "f5b0d5ca6d54d8692a30a5d274af2c936aa41b261cee0570f6050f46b458efde",
     "docs/SIGNALS.md": "c0015ca5c90fd2e57aa931d9858505af915c0d3df3ff571dc1ae342b9a1a6d68",
     "docs/CHECKER_LANGUAGE.md": "22611ad6cdfe80c846c4d418a7f59026dff02f1b1eecedde43b1f46adb55bd50",
@@ -47,12 +47,12 @@
     "docs/MONTHLY_UPDATE.md": "44f8d8e2f04f673d3981fc2272865da618eb9c57f26712d06de36331b1ecfd56",
     "docs/SOURCE_REGISTRY.md": "2c4fd5fefb51fcb5d2684c77589d045ebd602f1bf408f94e82c98ff725196a15",
     "data/source_registry.json": "eb212ff668d6d473ebca7c2bc9462a4f581a8d56457b60d670e63acaaebb246f",
-    "data/storage.json": "16a81f4d2cd78f6ef788d72bb859bd2f38281474639a86920dc6f60deed93bc9",
-    "docs/STORAGE_SHRINK.md": "1177406e9b63434a36837c8d39dd5f17337c7aa9e39709011c639e5c4a87c529",
+    "data/storage.json": "446a50e23dcf544e5c853f007e975912e3d6478652cfddf26d35f6ae2dff31ea",
+    "docs/STORAGE_SHRINK.md": "f7f19a21f1d17febf8beebdbee19b915d29a28a51a6404e11348fdf497b2f89c",
     "docs/MULTIVERSE.md": "f5e130d5e58575e3e238f32dbdaf246ff5b622ebe869438f54388eaa0e64f046",
     "manifest.webmanifest": "cc7f89ac225597e8c72c266ac15ac291cc446ea996ae5919349d81cce1fb0ebb",
     "data/indicators.json": "bbef8abbd3051068bd9bf50b48600baeda0c1045f48acd355a765fa8455117c1",
     "exploratory/PROTOCOL.md": "a155b3c105bc44c367fe0f0a78cd969307100728e8e0b99bcc6426b13012d5bb"
   },
-  "pack_sha256": "df602c2bb21a0a96477113ffe7642bb4f88367fd743558b46760b05fd9d18ffd"
+  "pack_sha256": "d5ea4391e8650933232beb8686097041b8f8e458998b980ee0460552a84d5f35"
 }

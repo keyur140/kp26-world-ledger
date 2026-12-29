@@ -5,6 +5,22 @@ Dated entries are records of what happened; they are not rewritten.
 
 ## Unreleased
 
+- All-data integration wave 1 (2026-12-29, Keyur approved, private):
+  staging waves A-F integrated licence-sorted - 86 files,
+  150,160,492 bytes (bulk 70/
+  132,604,515 B, SA 4/
+  17,431,128 B, NC quarantine
+  12/124,849 B);
+  bulk_index provenance graph; 24-sector completeness matrix; refusals
+  link-only doc; report system (249+7 pages, decision template, 2016
+  labelled template); PWA Earth view/select/compare/download builder;
+  grounded Ask five checks; revision history (never overwrite),
+  contradiction detector, promise-vs-evidence, early-warning labelled,
+  correction workflow, offline packs, columnar/query API, calibration
+  vs baselines + Wilson intervals, entity aliases, adversarial audit,
+  Dockerfile. WB gate bug fixed (28 joint/NC series refused). Tests
+  120/120. **OSF HELD - not submitted. No push by agent; local commit.**
+
 - State of the Art (SOTA) comparison report (2026-12-29, Keyur's
   direction): `docs/NOVELTY_AND_STATE.md`, latest dated edition,
   linked prominently in README + docs index + OSF attach list.

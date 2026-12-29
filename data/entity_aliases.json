@@ -1,0 +1,2544 @@
+{
+ "label": "entity aliases (English names from repo data only)",
+ "entities": [
+  {
+   "code_alpha2": "DZ",
+   "iso3": "DZA",
+   "continent": "Africa",
+   "names_en": [
+    "Algeria"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "AO",
+   "iso3": "AGO",
+   "continent": "Africa",
+   "names_en": [
+    "Angola"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "BJ",
+   "iso3": "BEN",
+   "continent": "Africa",
+   "names_en": [
+    "Benin"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "BW",
+   "iso3": "BWA",
+   "continent": "Africa",
+   "names_en": [
+    "Botswana"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "BF",
+   "iso3": "BFA",
+   "continent": "Africa",
+   "names_en": [
+    "Burkina Faso"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "BI",
+   "iso3": "BDI",
+   "continent": "Africa",
+   "names_en": [
+    "Burundi"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "CM",
+   "iso3": "CMR",
+   "continent": "Africa",
+   "names_en": [
+    "Cameroon"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "CV",
+   "iso3": "CPV",
+   "continent": "Africa",
+   "names_en": [
+    "Cabo Verde",
+    "Cape Verde"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "CF",
+   "iso3": "CAF",
+   "continent": "Africa",
+   "names_en": [
+    "Central African Rep.",
+    "Central African Republic"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "TD",
+   "iso3": "TCD",
+   "continent": "Africa",
+   "names_en": [
+    "Chad"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "KM",
+   "iso3": "COM",
+   "continent": "Africa",
+   "names_en": [
+    "Comoros"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "CD",
+   "iso3": "COD",
+   "continent": "Africa",
+   "names_en": [
+    "Congo (Dem. Rep.)",
+    "Congo, Dem. Rep."
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "CG",
+   "iso3": "COG",
+   "continent": "Africa",
+   "names_en": [
+    "Congo (Rep.)",
+    "Congo, Rep."
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "CI",
+   "iso3": "CIV",
+   "continent": "Africa",
+   "names_en": [
+    "Cote d'Ivoire",
+    "Côte d’Ivoire"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "DJ",
+   "iso3": "DJI",
+   "continent": "Africa",
+   "names_en": [
+    "Djibouti"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "EG",
+   "iso3": "EGY",
+   "continent": "Africa",
+   "names_en": [
+    "Egypt",
+    "Egypt, Arab Rep."
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "GQ",
+   "iso3": "GNQ",
+   "continent": "Africa",
+   "names_en": [
+    "Equatorial Guinea"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "ER",
+   "iso3": "ERI",
+   "continent": "Africa",
+   "names_en": [
+    "Eritrea"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "SZ",
+   "iso3": "SWZ",
+   "continent": "Africa",
+   "names_en": [
+    "Eswatini",
+    "Eswatini (Swaziland)"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "ET",
+   "iso3": "ETH",
+   "continent": "Africa",
+   "names_en": [
+    "Ethiopia"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "GA",
+   "iso3": "GAB",
+   "continent": "Africa",
+   "names_en": [
+    "Gabon"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "GM",
+   "iso3": "GMB",
+   "continent": "Africa",
+   "names_en": [
+    "Gambia",
+    "Gambia, The"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "GH",
+   "iso3": "GHA",
+   "continent": "Africa",
+   "names_en": [
+    "Ghana"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "GN",
+   "iso3": "GIN",
+   "continent": "Africa",
+   "names_en": [
+    "Guinea"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "GW",
+   "iso3": "GNB",
+   "continent": "Africa",
+   "names_en": [
+    "Guinea-Bissau"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "KE",
+   "iso3": "KEN",
+   "continent": "Africa",
+   "names_en": [
+    "Kenya"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "LS",
+   "iso3": "LSO",
+   "continent": "Africa",
+   "names_en": [
+    "Lesotho"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "LR",
+   "iso3": "LBR",
+   "continent": "Africa",
+   "names_en": [
+    "Liberia"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "LY",
+   "iso3": "LBY",
+   "continent": "Africa",
+   "names_en": [
+    "Libya"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "MG",
+   "iso3": "MDG",
+   "continent": "Africa",
+   "names_en": [
+    "Madagascar"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "MW",
+   "iso3": "MWI",
+   "continent": "Africa",
+   "names_en": [
+    "Malawi"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "ML",
+   "iso3": "MLI",
+   "continent": "Africa",
+   "names_en": [
+    "Mali"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "MR",
+   "iso3": "MRT",
+   "continent": "Africa",
+   "names_en": [
+    "Mauritania"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "MU",
+   "iso3": "MUS",
+   "continent": "Africa",
+   "names_en": [
+    "Mauritius"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "YT",
+   "iso3": null,
+   "continent": "Africa",
+   "names_en": [
+    "Mayotte"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "MA",
+   "iso3": "MAR",
+   "continent": "Africa",
+   "names_en": [
+    "Morocco"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "MZ",
+   "iso3": "MOZ",
+   "continent": "Africa",
+   "names_en": [
+    "Mozambique"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "NA",
+   "iso3": "NAM",
+   "continent": "Africa",
+   "names_en": [
+    "Namibia"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "NE",
+   "iso3": "NER",
+   "continent": "Africa",
+   "names_en": [
+    "Niger"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "NG",
+   "iso3": "NGA",
+   "continent": "Africa",
+   "names_en": [
+    "Nigeria"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "RW",
+   "iso3": "RWA",
+   "continent": "Africa",
+   "names_en": [
+    "Rwanda"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "RE",
+   "iso3": null,
+   "continent": "Africa",
+   "names_en": [
+    "Réunion"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "ST",
+   "iso3": "STP",
+   "continent": "Africa",
+   "names_en": [
+    "Sao Tome & Principe",
+    "Sao Tome and Principe"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "SN",
+   "iso3": "SEN",
+   "continent": "Africa",
+   "names_en": [
+    "Senegal"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "SC",
+   "iso3": "SYC",
+   "continent": "Africa",
+   "names_en": [
+    "Seychelles"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "SL",
+   "iso3": "SLE",
+   "continent": "Africa",
+   "names_en": [
+    "Sierra Leone"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "SO",
+   "iso3": "SOM",
+   "continent": "Africa",
+   "names_en": [
+    "Somalia",
+    "Somalia, Fed. Rep."
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "ZA",
+   "iso3": "ZAF",
+   "continent": "Africa",
+   "names_en": [
+    "South Africa"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "SS",
+   "iso3": "SSD",
+   "continent": "Africa",
+   "names_en": [
+    "South Sudan"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "SH",
+   "iso3": null,
+   "continent": "Africa",
+   "names_en": [
+    "St Helena"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "SD",
+   "iso3": "SDN",
+   "continent": "Africa",
+   "names_en": [
+    "Sudan"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "TZ",
+   "iso3": "TZA",
+   "continent": "Africa",
+   "names_en": [
+    "Tanzania"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "TG",
+   "iso3": "TGO",
+   "continent": "Africa",
+   "names_en": [
+    "Togo"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "TN",
+   "iso3": "TUN",
+   "continent": "Africa",
+   "names_en": [
+    "Tunisia"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "UG",
+   "iso3": "UGA",
+   "continent": "Africa",
+   "names_en": [
+    "Uganda"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "EH",
+   "iso3": null,
+   "continent": "Africa",
+   "names_en": [
+    "Western Sahara"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "ZM",
+   "iso3": "ZMB",
+   "continent": "Africa",
+   "names_en": [
+    "Zambia"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "ZW",
+   "iso3": "ZWE",
+   "continent": "Africa",
+   "names_en": [
+    "Zimbabwe"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "AF",
+   "iso3": "AFG",
+   "continent": "Asia",
+   "names_en": [
+    "Afghanistan"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "AM",
+   "iso3": "ARM",
+   "continent": "Asia",
+   "names_en": [
+    "Armenia"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "AZ",
+   "iso3": "AZE",
+   "continent": "Asia",
+   "names_en": [
+    "Azerbaijan"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "BH",
+   "iso3": "BHR",
+   "continent": "Asia",
+   "names_en": [
+    "Bahrain"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "BD",
+   "iso3": "BGD",
+   "continent": "Asia",
+   "names_en": [
+    "Bangladesh"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "BT",
+   "iso3": "BTN",
+   "continent": "Asia",
+   "names_en": [
+    "Bhutan"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "IO",
+   "iso3": null,
+   "continent": "Asia",
+   "names_en": [
+    "British Indian Ocean Territory"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "BN",
+   "iso3": "BRN",
+   "continent": "Asia",
+   "names_en": [
+    "Brunei",
+    "Brunei Darussalam"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "KH",
+   "iso3": "KHM",
+   "continent": "Asia",
+   "names_en": [
+    "Cambodia"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "CN",
+   "iso3": "CHN",
+   "continent": "Asia",
+   "names_en": [
+    "China"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "CY",
+   "iso3": "CYP",
+   "continent": "Asia",
+   "names_en": [
+    "Cyprus"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "TL",
+   "iso3": "TLS",
+   "continent": "Asia",
+   "names_en": [
+    "East Timor",
+    "Timor-Leste"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "GE",
+   "iso3": "GEO",
+   "continent": "Asia",
+   "names_en": [
+    "Georgia"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "HK",
+   "iso3": "HKG",
+   "continent": "Asia",
+   "names_en": [
+    "Hong Kong",
+    "Hong Kong SAR, China"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "IN",
+   "iso3": "IND",
+   "continent": "Asia",
+   "names_en": [
+    "India"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": true
+  },
+  {
+   "code_alpha2": "ID",
+   "iso3": "IDN",
+   "continent": "Asia",
+   "names_en": [
+    "Indonesia"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "IR",
+   "iso3": "IRN",
+   "continent": "Asia",
+   "names_en": [
+    "Iran",
+    "Iran, Islamic Rep."
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "IQ",
+   "iso3": "IRQ",
+   "continent": "Asia",
+   "names_en": [
+    "Iraq"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "IL",
+   "iso3": "ISR",
+   "continent": "Asia",
+   "names_en": [
+    "Israel"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "JP",
+   "iso3": "JPN",
+   "continent": "Asia",
+   "names_en": [
+    "Japan"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "JO",
+   "iso3": "JOR",
+   "continent": "Asia",
+   "names_en": [
+    "Jordan"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "KZ",
+   "iso3": "KAZ",
+   "continent": "Asia",
+   "names_en": [
+    "Kazakhstan"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "KP",
+   "iso3": "PRK",
+   "continent": "Asia",
+   "names_en": [
+    "Korea (North)",
+    "Korea, Dem. People's Rep."
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "KR",
+   "iso3": "KOR",
+   "continent": "Asia",
+   "names_en": [
+    "Korea (South)",
+    "Korea, Rep."
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "KW",
+   "iso3": "KWT",
+   "continent": "Asia",
+   "names_en": [
+    "Kuwait"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "KG",
+   "iso3": "KGZ",
+   "continent": "Asia",
+   "names_en": [
+    "Kyrgyz Republic",
+    "Kyrgyzstan"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "LA",
+   "iso3": "LAO",
+   "continent": "Asia",
+   "names_en": [
+    "Lao PDR",
+    "Laos"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "LB",
+   "iso3": "LBN",
+   "continent": "Asia",
+   "names_en": [
+    "Lebanon"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "MO",
+   "iso3": "MAC",
+   "continent": "Asia",
+   "names_en": [
+    "Macao SAR, China",
+    "Macau"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "MY",
+   "iso3": "MYS",
+   "continent": "Asia",
+   "names_en": [
+    "Malaysia"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "MV",
+   "iso3": "MDV",
+   "continent": "Asia",
+   "names_en": [
+    "Maldives"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "MN",
+   "iso3": "MNG",
+   "continent": "Asia",
+   "names_en": [
+    "Mongolia"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "MM",
+   "iso3": "MMR",
+   "continent": "Asia",
+   "names_en": [
+    "Myanmar",
+    "Myanmar (Burma)"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "NP",
+   "iso3": "NPL",
+   "continent": "Asia",
+   "names_en": [
+    "Nepal"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "OM",
+   "iso3": "OMN",
+   "continent": "Asia",
+   "names_en": [
+    "Oman"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "PK",
+   "iso3": "PAK",
+   "continent": "Asia",
+   "names_en": [
+    "Pakistan"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "PS",
+   "iso3": "PSE",
+   "continent": "Asia",
+   "names_en": [
+    "Palestine",
+    "West Bank and Gaza"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "PH",
+   "iso3": "PHL",
+   "continent": "Asia",
+   "names_en": [
+    "Philippines"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "QA",
+   "iso3": "QAT",
+   "continent": "Asia",
+   "names_en": [
+    "Qatar"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "SA",
+   "iso3": "SAU",
+   "continent": "Asia",
+   "names_en": [
+    "Saudi Arabia"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "SG",
+   "iso3": "SGP",
+   "continent": "Asia",
+   "names_en": [
+    "Singapore"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "LK",
+   "iso3": "LKA",
+   "continent": "Asia",
+   "names_en": [
+    "Sri Lanka"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "SY",
+   "iso3": "SYR",
+   "continent": "Asia",
+   "names_en": [
+    "Syria",
+    "Syrian Arab Republic"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "TW",
+   "iso3": null,
+   "continent": "Asia",
+   "names_en": [
+    "Taiwan"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "TJ",
+   "iso3": "TJK",
+   "continent": "Asia",
+   "names_en": [
+    "Tajikistan"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "TH",
+   "iso3": "THA",
+   "continent": "Asia",
+   "names_en": [
+    "Thailand"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "TR",
+   "iso3": "TUR",
+   "continent": "Asia",
+   "names_en": [
+    "Turkey",
+    "Turkiye"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "TM",
+   "iso3": "TKM",
+   "continent": "Asia",
+   "names_en": [
+    "Turkmenistan"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "AE",
+   "iso3": "ARE",
+   "continent": "Asia",
+   "names_en": [
+    "United Arab Emirates"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "UZ",
+   "iso3": "UZB",
+   "continent": "Asia",
+   "names_en": [
+    "Uzbekistan"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "VN",
+   "iso3": "VNM",
+   "continent": "Asia",
+   "names_en": [
+    "Viet Nam",
+    "Vietnam"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "YE",
+   "iso3": "YEM",
+   "continent": "Asia",
+   "names_en": [
+    "Yemen",
+    "Yemen, Rep."
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "AL",
+   "iso3": "ALB",
+   "continent": "Europe",
+   "names_en": [
+    "Albania"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "AD",
+   "iso3": "AND",
+   "continent": "Europe",
+   "names_en": [
+    "Andorra"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "AT",
+   "iso3": "AUT",
+   "continent": "Europe",
+   "names_en": [
+    "Austria"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "BY",
+   "iso3": "BLR",
+   "continent": "Europe",
+   "names_en": [
+    "Belarus"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "BE",
+   "iso3": "BEL",
+   "continent": "Europe",
+   "names_en": [
+    "Belgium"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "BA",
+   "iso3": "BIH",
+   "continent": "Europe",
+   "names_en": [
+    "Bosnia & Herzegovina",
+    "Bosnia and Herzegovina"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "GB",
+   "iso3": "GBR",
+   "continent": "Europe",
+   "names_en": [
+    "Britain (UK)",
+    "United Kingdom"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "BG",
+   "iso3": "BGR",
+   "continent": "Europe",
+   "names_en": [
+    "Bulgaria"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "HR",
+   "iso3": "HRV",
+   "continent": "Europe",
+   "names_en": [
+    "Croatia"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "CZ",
+   "iso3": "CZE",
+   "continent": "Europe",
+   "names_en": [
+    "Czech Republic",
+    "Czechia"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "DK",
+   "iso3": "DNK",
+   "continent": "Europe",
+   "names_en": [
+    "Denmark"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "EE",
+   "iso3": "EST",
+   "continent": "Europe",
+   "names_en": [
+    "Estonia"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "FO",
+   "iso3": "FRO",
+   "continent": "Europe",
+   "names_en": [
+    "Faroe Islands"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "FI",
+   "iso3": "FIN",
+   "continent": "Europe",
+   "names_en": [
+    "Finland"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "FR",
+   "iso3": "FRA",
+   "continent": "Europe",
+   "names_en": [
+    "France"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "DE",
+   "iso3": "DEU",
+   "continent": "Europe",
+   "names_en": [
+    "Germany"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "GI",
+   "iso3": "GIB",
+   "continent": "Europe",
+   "names_en": [
+    "Gibraltar"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "GR",
+   "iso3": "GRC",
+   "continent": "Europe",
+   "names_en": [
+    "Greece"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "GG",
+   "iso3": null,
+   "continent": "Europe",
+   "names_en": [
+    "Guernsey"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "HU",
+   "iso3": "HUN",
+   "continent": "Europe",
+   "names_en": [
+    "Hungary"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "IS",
+   "iso3": "ISL",
+   "continent": "Europe",
+   "names_en": [
+    "Iceland"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "IE",
+   "iso3": "IRL",
+   "continent": "Europe",
+   "names_en": [
+    "Ireland"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "IM",
+   "iso3": "IMN",
+   "continent": "Europe",
+   "names_en": [
+    "Isle of Man"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "IT",
+   "iso3": "ITA",
+   "continent": "Europe",
+   "names_en": [
+    "Italy"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "JE",
+   "iso3": null,
+   "continent": "Europe",
+   "names_en": [
+    "Jersey"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "LV",
+   "iso3": "LVA",
+   "continent": "Europe",
+   "names_en": [
+    "Latvia"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "LI",
+   "iso3": "LIE",
+   "continent": "Europe",
+   "names_en": [
+    "Liechtenstein"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "LT",
+   "iso3": "LTU",
+   "continent": "Europe",
+   "names_en": [
+    "Lithuania"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "LU",
+   "iso3": "LUX",
+   "continent": "Europe",
+   "names_en": [
+    "Luxembourg"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "MT",
+   "iso3": "MLT",
+   "continent": "Europe",
+   "names_en": [
+    "Malta"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "MD",
+   "iso3": "MDA",
+   "continent": "Europe",
+   "names_en": [
+    "Moldova"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "MC",
+   "iso3": "MCO",
+   "continent": "Europe",
+   "names_en": [
+    "Monaco"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "ME",
+   "iso3": "MNE",
+   "continent": "Europe",
+   "names_en": [
+    "Montenegro"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "NL",
+   "iso3": "NLD",
+   "continent": "Europe",
+   "names_en": [
+    "Netherlands"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "MK",
+   "iso3": "MKD",
+   "continent": "Europe",
+   "names_en": [
+    "North Macedonia"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "NO",
+   "iso3": "NOR",
+   "continent": "Europe",
+   "names_en": [
+    "Norway"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "PL",
+   "iso3": "POL",
+   "continent": "Europe",
+   "names_en": [
+    "Poland"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "PT",
+   "iso3": "PRT",
+   "continent": "Europe",
+   "names_en": [
+    "Portugal"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "RO",
+   "iso3": "ROU",
+   "continent": "Europe",
+   "names_en": [
+    "Romania"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "RU",
+   "iso3": "RUS",
+   "continent": "Europe",
+   "names_en": [
+    "Russia",
+    "Russian Federation"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "SM",
+   "iso3": "SMR",
+   "continent": "Europe",
+   "names_en": [
+    "San Marino"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "RS",
+   "iso3": "SRB",
+   "continent": "Europe",
+   "names_en": [
+    "Serbia"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "SK",
+   "iso3": "SVK",
+   "continent": "Europe",
+   "names_en": [
+    "Slovak Republic",
+    "Slovakia"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "SI",
+   "iso3": "SVN",
+   "continent": "Europe",
+   "names_en": [
+    "Slovenia"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "ES",
+   "iso3": "ESP",
+   "continent": "Europe",
+   "names_en": [
+    "Spain"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "SJ",
+   "iso3": null,
+   "continent": "Europe",
+   "names_en": [
+    "Svalbard & Jan Mayen"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "SE",
+   "iso3": "SWE",
+   "continent": "Europe",
+   "names_en": [
+    "Sweden"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "CH",
+   "iso3": "CHE",
+   "continent": "Europe",
+   "names_en": [
+    "Switzerland"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "UA",
+   "iso3": "UKR",
+   "continent": "Europe",
+   "names_en": [
+    "Ukraine"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "VA",
+   "iso3": null,
+   "continent": "Europe",
+   "names_en": [
+    "Vatican City"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "AX",
+   "iso3": null,
+   "continent": "Europe",
+   "names_en": [
+    "Åland Islands"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "AI",
+   "iso3": null,
+   "continent": "North America",
+   "names_en": [
+    "Anguilla"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "AG",
+   "iso3": "ATG",
+   "continent": "North America",
+   "names_en": [
+    "Antigua & Barbuda",
+    "Antigua and Barbuda"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "AW",
+   "iso3": "ABW",
+   "continent": "North America",
+   "names_en": [
+    "Aruba"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "BS",
+   "iso3": "BHS",
+   "continent": "North America",
+   "names_en": [
+    "Bahamas",
+    "Bahamas, The"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "BB",
+   "iso3": "BRB",
+   "continent": "North America",
+   "names_en": [
+    "Barbados"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "BZ",
+   "iso3": "BLZ",
+   "continent": "North America",
+   "names_en": [
+    "Belize"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "BM",
+   "iso3": "BMU",
+   "continent": "North America",
+   "names_en": [
+    "Bermuda"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "CA",
+   "iso3": "CAN",
+   "continent": "North America",
+   "names_en": [
+    "Canada"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "BQ",
+   "iso3": null,
+   "continent": "North America",
+   "names_en": [
+    "Caribbean NL"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "KY",
+   "iso3": "CYM",
+   "continent": "North America",
+   "names_en": [
+    "Cayman Islands"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "CR",
+   "iso3": "CRI",
+   "continent": "North America",
+   "names_en": [
+    "Costa Rica"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "CU",
+   "iso3": "CUB",
+   "continent": "North America",
+   "names_en": [
+    "Cuba"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "CW",
+   "iso3": "CUW",
+   "continent": "North America",
+   "names_en": [
+    "Curacao",
+    "Curaçao"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "DM",
+   "iso3": "DMA",
+   "continent": "North America",
+   "names_en": [
+    "Dominica"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "DO",
+   "iso3": "DOM",
+   "continent": "North America",
+   "names_en": [
+    "Dominican Republic"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "SV",
+   "iso3": "SLV",
+   "continent": "North America",
+   "names_en": [
+    "El Salvador"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "GL",
+   "iso3": "GRL",
+   "continent": "North America",
+   "names_en": [
+    "Greenland"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "GD",
+   "iso3": "GRD",
+   "continent": "North America",
+   "names_en": [
+    "Grenada"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "GP",
+   "iso3": null,
+   "continent": "North America",
+   "names_en": [
+    "Guadeloupe"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "GT",
+   "iso3": "GTM",
+   "continent": "North America",
+   "names_en": [
+    "Guatemala"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "HT",
+   "iso3": "HTI",
+   "continent": "North America",
+   "names_en": [
+    "Haiti"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "HN",
+   "iso3": "HND",
+   "continent": "North America",
+   "names_en": [
+    "Honduras"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "JM",
+   "iso3": "JAM",
+   "continent": "North America",
+   "names_en": [
+    "Jamaica"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "MQ",
+   "iso3": null,
+   "continent": "North America",
+   "names_en": [
+    "Martinique"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "MX",
+   "iso3": "MEX",
+   "continent": "North America",
+   "names_en": [
+    "Mexico"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "MS",
+   "iso3": null,
+   "continent": "North America",
+   "names_en": [
+    "Montserrat"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "NI",
+   "iso3": "NIC",
+   "continent": "North America",
+   "names_en": [
+    "Nicaragua"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "PA",
+   "iso3": "PAN",
+   "continent": "North America",
+   "names_en": [
+    "Panama"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "PR",
+   "iso3": "PRI",
+   "continent": "North America",
+   "names_en": [
+    "Puerto Rico",
+    "Puerto Rico (US)"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "BL",
+   "iso3": null,
+   "continent": "North America",
+   "names_en": [
+    "St Barthelemy"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "KN",
+   "iso3": "KNA",
+   "continent": "North America",
+   "names_en": [
+    "St Kitts & Nevis",
+    "St. Kitts and Nevis"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "LC",
+   "iso3": "LCA",
+   "continent": "North America",
+   "names_en": [
+    "St Lucia",
+    "St. Lucia"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "SX",
+   "iso3": "SXM",
+   "continent": "North America",
+   "names_en": [
+    "Sint Maarten (Dutch part)",
+    "St Maarten (Dutch)"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "MF",
+   "iso3": "MAF",
+   "continent": "North America",
+   "names_en": [
+    "St Martin (French)",
+    "St. Martin (French part)"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "PM",
+   "iso3": null,
+   "continent": "North America",
+   "names_en": [
+    "St Pierre & Miquelon"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "VC",
+   "iso3": "VCT",
+   "continent": "North America",
+   "names_en": [
+    "St Vincent",
+    "St. Vincent and the Grenadines"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "TT",
+   "iso3": "TTO",
+   "continent": "North America",
+   "names_en": [
+    "Trinidad & Tobago",
+    "Trinidad and Tobago"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "TC",
+   "iso3": "TCA",
+   "continent": "North America",
+   "names_en": [
+    "Turks & Caicos Is",
+    "Turks and Caicos Islands"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "US",
+   "iso3": "USA",
+   "continent": "North America",
+   "names_en": [
+    "United States"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "VG",
+   "iso3": "VGB",
+   "continent": "North America",
+   "names_en": [
+    "British Virgin Islands",
+    "Virgin Islands (UK)"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "VI",
+   "iso3": "VIR",
+   "continent": "North America",
+   "names_en": [
+    "Virgin Islands (U.S.)",
+    "Virgin Islands (US)"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "AR",
+   "iso3": "ARG",
+   "continent": "South America",
+   "names_en": [
+    "Argentina"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "BO",
+   "iso3": "BOL",
+   "continent": "South America",
+   "names_en": [
+    "Bolivia"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "BR",
+   "iso3": "BRA",
+   "continent": "South America",
+   "names_en": [
+    "Brazil"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "CL",
+   "iso3": "CHL",
+   "continent": "South America",
+   "names_en": [
+    "Chile"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "CO",
+   "iso3": "COL",
+   "continent": "South America",
+   "names_en": [
+    "Colombia"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "EC",
+   "iso3": "ECU",
+   "continent": "South America",
+   "names_en": [
+    "Ecuador"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "FK",
+   "iso3": null,
+   "continent": "South America",
+   "names_en": [
+    "Falkland Islands"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "GF",
+   "iso3": null,
+   "continent": "South America",
+   "names_en": [
+    "French Guiana"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "GY",
+   "iso3": "GUY",
+   "continent": "South America",
+   "names_en": [
+    "Guyana"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "PY",
+   "iso3": "PRY",
+   "continent": "South America",
+   "names_en": [
+    "Paraguay"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "PE",
+   "iso3": "PER",
+   "continent": "South America",
+   "names_en": [
+    "Peru"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "SR",
+   "iso3": "SUR",
+   "continent": "South America",
+   "names_en": [
+    "Suriname"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "UY",
+   "iso3": "URY",
+   "continent": "South America",
+   "names_en": [
+    "Uruguay"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "VE",
+   "iso3": "VEN",
+   "continent": "South America",
+   "names_en": [
+    "Venezuela",
+    "Venezuela, RB"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "AU",
+   "iso3": "AUS",
+   "continent": "Oceania",
+   "names_en": [
+    "Australia"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "CX",
+   "iso3": null,
+   "continent": "Oceania",
+   "names_en": [
+    "Christmas Island"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "CC",
+   "iso3": null,
+   "continent": "Oceania",
+   "names_en": [
+    "Cocos (Keeling) Islands"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "CK",
+   "iso3": null,
+   "continent": "Oceania",
+   "names_en": [
+    "Cook Islands"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "FJ",
+   "iso3": "FJI",
+   "continent": "Oceania",
+   "names_en": [
+    "Fiji"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "PF",
+   "iso3": "PYF",
+   "continent": "Oceania",
+   "names_en": [
+    "French Polynesia"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "GU",
+   "iso3": "GUM",
+   "continent": "Oceania",
+   "names_en": [
+    "Guam"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "HM",
+   "iso3": null,
+   "continent": "Oceania",
+   "names_en": [
+    "Heard Island & McDonald Islands"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "KI",
+   "iso3": "KIR",
+   "continent": "Oceania",
+   "names_en": [
+    "Kiribati"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "MH",
+   "iso3": "MHL",
+   "continent": "Oceania",
+   "names_en": [
+    "Marshall Islands"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "FM",
+   "iso3": "FSM",
+   "continent": "Oceania",
+   "names_en": [
+    "Micronesia",
+    "Micronesia, Fed. Sts."
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "NR",
+   "iso3": "NRU",
+   "continent": "Oceania",
+   "names_en": [
+    "Naoero",
+    "Nauru"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "NC",
+   "iso3": "NCL",
+   "continent": "Oceania",
+   "names_en": [
+    "New Caledonia"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "NZ",
+   "iso3": "NZL",
+   "continent": "Oceania",
+   "names_en": [
+    "New Zealand"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "NU",
+   "iso3": null,
+   "continent": "Oceania",
+   "names_en": [
+    "Niue"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "NF",
+   "iso3": null,
+   "continent": "Oceania",
+   "names_en": [
+    "Norfolk Island"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "MP",
+   "iso3": "MNP",
+   "continent": "Oceania",
+   "names_en": [
+    "Northern Mariana Islands"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "PW",
+   "iso3": "PLW",
+   "continent": "Oceania",
+   "names_en": [
+    "Palau"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "PG",
+   "iso3": "PNG",
+   "continent": "Oceania",
+   "names_en": [
+    "Papua New Guinea"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "PN",
+   "iso3": null,
+   "continent": "Oceania",
+   "names_en": [
+    "Pitcairn"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "AS",
+   "iso3": "ASM",
+   "continent": "Oceania",
+   "names_en": [
+    "American Samoa",
+    "Samoa (American)"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "WS",
+   "iso3": "WSM",
+   "continent": "Oceania",
+   "names_en": [
+    "Samoa",
+    "Samoa (western)"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "SB",
+   "iso3": "SLB",
+   "continent": "Oceania",
+   "names_en": [
+    "Solomon Islands"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "TK",
+   "iso3": null,
+   "continent": "Oceania",
+   "names_en": [
+    "Tokelau"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "TO",
+   "iso3": "TON",
+   "continent": "Oceania",
+   "names_en": [
+    "Tonga"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "TV",
+   "iso3": "TUV",
+   "continent": "Oceania",
+   "names_en": [
+    "Tuvalu"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "UM",
+   "iso3": null,
+   "continent": "Oceania",
+   "names_en": [
+    "US minor outlying islands"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "VU",
+   "iso3": "VUT",
+   "continent": "Oceania",
+   "names_en": [
+    "Vanuatu"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "WF",
+   "iso3": null,
+   "continent": "Oceania",
+   "names_en": [
+    "Wallis & Futuna"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "AQ",
+   "iso3": null,
+   "continent": "Antarctica",
+   "names_en": [
+    "Antarctica"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "BV",
+   "iso3": null,
+   "continent": "Antarctica",
+   "names_en": [
+    "Bouvet Island"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "TF",
+   "iso3": null,
+   "continent": "Antarctica",
+   "names_en": [
+    "French S. Terr."
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  },
+  {
+   "code_alpha2": "GS",
+   "iso3": null,
+   "continent": "Antarctica",
+   "names_en": [
+    "South Georgia & the South Sandwich Islands"
+   ],
+   "names_other_languages": "unknown - no licence-clear multilingual source ingested yet",
+   "special_focus": false
+  }
+ ],
+ "count": 249
+}

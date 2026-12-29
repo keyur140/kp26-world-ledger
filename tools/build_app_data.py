@@ -66,7 +66,22 @@ def main() -> None:
         } for c in fr["countries"]]
     ws_path = ROOT / "data" / "world_summary.json"
     world_summary = load_json(ws_path) if ws_path.exists() else {}
-    payload = {"records": records, "countries": countries["countries"],
+    bulk_path = ROOT / "data" / "bulk_index.json"
+    bulk_summary = {}
+    if bulk_path.exists():
+        bi = load_json(bulk_path)
+        bulk_summary = {
+            "label": bi["label"], "integrated": bi["integrated"],
+            "osf": bi["osf"], "total_files": bi["total_files"],
+            "total_bytes": bi["total_bytes"],
+            "totals_by_bucket": bi["totals_by_bucket"],
+            "sources": bi["sources"],
+            "entries": [{k: e[k] for k in (
+                "path", "source", "bucket", "licence", "sectors",
+                "coverage", "denominator", "gap", "rows", "bytes",
+                "sha256", "retrieved", "commercial_redistribution")}
+                for e in bi["entries"]]}
+    payload = {"bulk_summary": bulk_summary, "records": records, "countries": countries["countries"],
                "source_registry": registry, "storage": storage,
                "indicators": indicators, "world_summary": world_summary,
                "country_index": country_index,

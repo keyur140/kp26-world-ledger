@@ -720,3 +720,112 @@ $("installBtn").addEventListener("click", async () => {
 window.addEventListener("appinstalled", () => {
   $("installStatus").textContent = "Installed app mode"; $("installBtn").hidden = true;
 });
+
+// ---- All-data wave 1: Earth view, select/compare, download builder ------
+// Grounded Ask five checks (retrieval, citation, hash, unknown-if-absent,
+// no-invent) are enforced in src/world_ledger/ask.py and mirrored here:
+// bulk answers cite path + SHA-256; no hit renders explicit unknown.
+const BULK = D.bulk_summary || {entries: [], sources: []};
+const SECTORS24 = ["economy","trade","energy","health","education","military",
+  "conflict","migration","climate","food","water","technology","law",
+  "treaties","elections","budgets","infrastructure","demographics",
+  "culture","religion","sport","disasters","space","cyber"];
+if ($("bulkNote")) {
+  $("bulkNote").textContent = BULK.total_files
+    ? `Wave 1 integrated ${BULK.integrated}: ${BULK.total_files} files, ` +
+      `${BULK.total_bytes.toLocaleString()} bytes, sources ${BULK.sources.join(", ")}. ` +
+      `OSF ${BULK.osf}. NC quarantine is not for commercial redistribution; ` +
+      `SA layer stays ShareAlike; refused sources are link-only. Unknowns stay visible.`
+    : "Bulk wave 1 not loaded — unknown, not zero.";
+  $("bulkSector").innerHTML = SECTORS24.map(x =>
+    `<option value="${x}">${x}</option>`).join("");
+  const countryOpts = (CI.countries || []).map(c =>
+    `<option value="${esc(c.code_alpha2)}">${esc(c.name)} (${esc(c.code_alpha2)})</option>`).join("");
+  $("bulkCountry").innerHTML = countryOpts;
+  $("bulkCompare").innerHTML = countryOpts;
+  $("bulkRegion").innerHTML = Object.keys(CI.continents || {}).map(c =>
+    `<option value="${esc(c)}">${esc(c)}</option>`).join("");
+  const bulkSlice = () => {
+    const scope = $("bulkScope").value, sector = $("bulkSector").value;
+    return BULK.entries.filter(e => !e.path.includes("manifest") &&
+      (scope !== "sector" || e.sectors.includes(sector)));
+  };
+  const countryLine = code => {
+    const c = ciByCode[code] || {};
+    const known = Object.entries(c.latest_values || {}).filter(([, v]) => v);
+    return `${c.name || code}: ${known.length}/12 latest series` +
+      (known.length ? " (" + known.map(([k, v]) => `${k} ${v.year}=${v.value}`).join("; ") + ")"
+                    : " — unknown, never zero");
+  };
+  const renderBulk = () => {
+    const scope = $("bulkScope").value, rows = bulkSlice();
+    let head = "";
+    if (scope === "country") head = `<p>${esc(countryLine($("bulkCountry").value))}</p>` +
+      `<p>Compare: ${esc(countryLine($("bulkCompare").value))}</p>`;
+    if (scope === "region") head = `<p>${esc($("bulkRegion").value)}: ` +
+      `${(CI.grouped_names[$("bulkRegion").value] || []).length} frame entries; ` +
+      `per-country bulk join not claimed yet — unknown until mapping pass.</p>`;
+    if (scope === "world") head = `<p>World: ${BULK.total_files} files across ` +
+      `${BULK.sources.length} sources; sector gaps in docs/SECTOR_COMPLETENESS.md.</p>`;
+    if (scope === "sector") head = `<p>Sector ${esc($("bulkSector").value)}: ` +
+      `${rows.length} value file(s)` + (rows.length ? "" :
+      " — NONE ingested, this sector is unknown (see refusals/gaps)") + `.</p>`;
+    $("bulkOut").innerHTML = head + (rows.length ? rows.map(e =>
+      `<article class="timeline-item"><h4>${esc(e.source)} · ${esc(e.bucket)}</h4>` +
+      `<p>${esc(e.coverage)}</p><p class="meta">Licence: ${esc(e.licence)}<br>` +
+      `Denominator: ${esc(e.denominator)}<br>Gap: ${esc(e.gap)}<br>` +
+      `File: <code>${esc(e.path)}</code> · ${e.bytes.toLocaleString()} B · ` +
+      `SHA-256 <code>${esc(e.sha256)}</code> · retrieved ${esc(e.retrieved)}</p></article>`
+    ).join("") : `<p class="note">Unknown — no licence-clear file for this selection.</p>`);
+  };
+  ["bulkScope","bulkSector","bulkCountry","bulkRegion","bulkCompare"]
+    .forEach(id => $(id).addEventListener("input", renderBulk));
+  renderBulk();
+  const renderEarth = () => {
+    const year = Number($("earthYear").value), sector = $("bulkSector").value;
+    $("earthYearOut").textContent = year < 0 ? `${-year} BCE` : year;
+    const recs = R.records.filter(r => (r.year_start ?? 9999) <= year);
+    // Direction arrows ONLY from data: indicator series with two points
+    // at/before the scrub year (IND/PAK/WLD only); otherwise unknown.
+    const arrows = (D.indicators.indicators || []).map(ind => {
+      const pts = Object.entries((ind.values || {}).WLD || {})
+        .map(([y, v]) => [Number(y), v]).filter(([y]) => y <= year)
+        .sort((a, b) => a[0] - b[0]);
+      if (pts.length < 2) return `${ind.code}: direction unknown`;
+      const [y1, v1] = pts[pts.length - 2], [y2, v2] = pts[pts.length - 1];
+      return `${ind.code} WLD ${y1}→${y2}: ${v2 > v1 ? "▲" : v2 < v1 ? "▼" : "■"} (${v1} → ${v2})`;
+    });
+    const covering = BULK.entries.filter(e => e.sectors.includes(sector) &&
+      !e.path.includes("manifest"));
+    $("earthOut").innerHTML =
+      `<p>Earth view ${year < 0 ? -year + " BCE" : year} · sector ${esc(sector)} · ` +
+      `country ${esc(countryLine($("bulkCountry").value))}</p>` +
+      `<p>Ledger records at/before this year: ${recs.length}/${R.records.length}` +
+      (recs.length ? " — " + recs.map(r => esc(r.title)).join(" · ") : " — unknown") + `</p>` +
+      `<p>Bulk files covering this sector (coverage years in section above): ${covering.length}` +
+      (covering.length ? "" : " — unknown sector") + `</p>` +
+      `<p class="meta">Direction arrows only from data: ${arrows.map(esc).join(" · ")}</p>` +
+      `<p class="meta">Unknowns visible: deep decisions India + Pakistan only; ` +
+      `most sector/country/year cells are unknown, never zero.</p>`;
+  };
+  ["earthYear","bulkSector","bulkCountry"]
+    .forEach(id => $(id).addEventListener("input", renderEarth));
+  renderEarth();
+  const download = (name, text, type) => {
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([text], {type}));
+    a.download = name; a.click(); URL.revokeObjectURL(a.href);
+  };
+  const sliceNoNc = () => bulkSlice().filter(e => e.bucket !== "quarantine_nc");
+  $("dlReport").addEventListener("click", () => download(
+    "world-ledger-report-slice.md",
+    `# KP26 World Ledger report slice\nAuthor: KEYUR SHAILESHKUMAR PATEL\n` +
+    `Scope ${$("bulkScope").value} sector ${$("bulkSector").value}\n\n` +
+    sliceNoNc().map(e => `- ${e.source} (${e.bucket}): ${e.coverage}\n` +
+      `  Licence: ${e.licence}\n  Gap: ${e.gap}\n  ${e.path} sha256=${e.sha256}`).join("\n") +
+    `\n\nNC quarantine excluded. OSF HELD.\n`, "text/markdown"));
+  $("dlData").addEventListener("click", () => download(
+    "world-ledger-data-slice.json",
+    JSON.stringify({author: "KEYUR SHAILESHKUMAR PATEL", nc_excluded: true,
+      osf: BULK.osf, entries: sliceNoNc()}, null, 1), "application/json"));
+}

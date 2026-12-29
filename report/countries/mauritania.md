@@ -1,0 +1,34 @@
+# Mauritania (MR)
+
+Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab. OSF HELD. Unknown means unknown, never zero.
+
+- Continent: Africa; coverage tier 1; ISO3 MRT
+- Latest snapshot values: 12/12 series present: EG.ELC.ACCS.ZS 2024=52.2; NE.EXP.GNFS.ZS 2024=39.5592473190097; NE.IMP.GNFS.ZS 2024=52.8057746159949; NE.TRD.GNFS.ZS 2024=92.3650219350046; NV.AGR.TOTL.ZS 2024=19.4481375783597; NV.IND.MANF.ZS 2024=6.19025355520218; NV.SRV.TOTL.ZS 2024=42.2455784983662; NY.GDP.MKTP.KD.ZG 2024=5.92422230031151; NY.GDP.PCAP.CD 2024=2091.83010157782; NY.GNP.PCAP.CD 2024=2100; SI.POV.DDAY 2019=10.2; SI.POV.GINI 2019=32
+
+## Decisions
+
+- No checked decision record yet for this country (deep coverage: India + Pakistan only). Decisions here are **unknown**, never guessed. Use `../decision_template.md` when a source is checked.
+
+## Data (bulk wave 1)
+
+- Bulk index: 86 files, 150,160,492 bytes, sources: catalogues_eurostat_oecd_eu, cr_unsc, ember, gdelt, ilo_ilostat, ipu_parline, nasa_power, natural_earth, noaa, opensanctions, owid, ucdp, un_sdg, un_wpp, undp_hdi, unesco_uis, unga, unhcr, unsc, vdem, wfp_food_prices, who_gho, world_bank. Per-country extraction from bulk files is via `tools/build_offline_packs.py` and the query API spec; values are not copied here without a join check.
+
+## Promise vs evidence (labelled)
+
+- Promises recorded for this country: 0 - unknown, none checked yet.
+
+## Early warning (labelled)
+
+- No early-warning signal defined for this country yet; absence of a signal is not evidence of safety.
+
+## Disagreement (labelled)
+
+- No disagreement record checked yet for this country.
+
+## What-if (labelled scenario, not a forecast)
+
+- No what-if scenario run. Forecast: not issued (sealed 0, probabilities 0, readiness gate not passed).
+
+## Unknowns
+
+- Decisions, promises, disagreements and most sector values for this country until checked sources are joined; see `docs/SECTOR_COMPLETENESS.md` for exact sector gaps and `docs/REFUSALS.md` for link-only sources.

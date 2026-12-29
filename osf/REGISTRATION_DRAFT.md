@@ -1,5 +1,8 @@
 # OSF Registration Draft — KP26 World Ledger
 
+
+> **OSF HELD (2026-12-29, wave 1): NOT submitted.** Gaps exact: UNGA votes to 17 Sep 2026, UNSC to 29 Sep 2026, UCDP 2026 preliminary Jan-Nov, WDI zero 2026 observations, FAO/EIA absent, IMF/ACLED/SIPRI/Treaty/ICJ/ICC/WTO/IDEA link-only, religion/sport/space/cyber unknown. Draft text changed by wave 1 status - exact-text approval needed again before any submission.
+
 **Status: DRAFT for Keyur's exact approval. Nothing submitted.**
 Author: KEYUR SHAILESHKUMAR PATEL · ORCID https://orcid.org/0009-0008-5261-043X
 Affiliations: (1) MSc Artificial Intelligence student, Department of

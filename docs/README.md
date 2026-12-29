@@ -37,6 +37,15 @@ All documentation is made in the code repository itself. Every doc:
 - [SIGNALS.md](SIGNALS.md) — all-signals mix + Fresh this month
 - [COMPLETENESS.md](COMPLETENESS.md) — everything, not only the biggest stuff
 
+## All-data wave 1 (2026-12-29, OSF HELD)
+- [SECTOR_COMPLETENESS.md](SECTOR_COMPLETENESS.md) — 24-sector matrix: source/licence/exact coverage/denominator/gap
+- [REFUSALS.md](REFUSALS.md) — IMF/ACLED/SIPRI/Treaty/ICJ/ICC/WTO/IDEA + more, link-only
+- [COLUMNAR_AND_QUERY_API.md](COLUMNAR_AND_QUERY_API.md) — csv.gz canonical, parquet spec (pyarrow absent), query API, offline packs/download builder
+- [CORRECTION_WORKFLOW.md](CORRECTION_WORKFLOW.md) — never overwrite, hash-chained revision history
+- [ADVERSARIAL_AUDIT.md](ADVERSARIAL_AUDIT.md) — attacking our own wave-1 claims
+- `../report/` — report system: index + 7 continents + 249 countries + decision template + 2016 labelled template (`../tools/build_report_system.py`)
+- `../data/bulk_index.json` — provenance graph; `../data/bulk/`, `../data/bulk_sa/` (SA), `../data/quarantine_nc/` (NC, not commercial)
+
 ## Advanced layer
 - [ROADMAP.md](ROADMAP.md) — done, next gates, standing rules
 - [SECURITY_AND_ETHICS.md](SECURITY_AND_ETHICS.md) — security + ethics posture, honest not-yet-done

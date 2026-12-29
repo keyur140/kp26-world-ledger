@@ -1,5 +1,8 @@
 # OSF Submission Checklist — KP26 World Ledger
 
+
+> **OSF HELD (2026-12-29, wave 1): NOT submitted.** Gaps exact: UNGA votes to 17 Sep 2026, UNSC to 29 Sep 2026, UCDP 2026 preliminary Jan-Nov, WDI zero 2026 observations, FAO/EIA absent, IMF/ACLED/SIPRI/Treaty/ICJ/ICC/WTO/IDEA link-only, religion/sport/space/cyber unknown. Draft text changed by wave 1 status - exact-text approval needed again before any submission.
+
 Nothing here is submitted. Each step needs Keyur's exact yes.
 Updated 2026-12-29 to current reality.
 
