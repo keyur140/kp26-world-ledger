@@ -7,28 +7,12 @@
 [![Snapshot](https://img.shields.io/badge/snapshot-296_entities-orange)](docs/WORLD_SNAPSHOT.md)
 [![Licence](https://img.shields.io/badge/code-AGPL--3.0--only_or_commercial-purple)](LICENSE)
 [![Docs](https://img.shields.io/badge/docs-CC_BY_4.0-teal)](LICENSE-DOCS.md)
-[![Status](https://img.shields.io/badge/status-private_unreleased-red)](#limits-and-not-tested)
+[![Status](https://img.shields.io/badge/status-public_unreleased-brightgreen)](#limits-and-not-tested)
 [![OSF](https://img.shields.io/badge/OSF-10.17605%2FOSF.IO%2FEJZV4-blue)](https://doi.org/10.17605/OSF.IO/EJZV4)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0008--5261--043X-green)](https://orcid.org/0009-0008-5261-043X)
 
 **Every country by name. Every decision in the checked record. Every claim
 labelled, sourced and checkable. India special focus — never India only.**
-
-## 🏁 Last results — final live-data exploratory run (2026-12-29)
-
-> 📄 **[Full results PDF — 20 pages, all 249 countries by name](docs/FINAL_EXPLORATORY_RUN_2026-12-29.pdf)**
-> · 📝 [Results in Markdown](docs/FINAL_EXPLORATORY_RUN_2026-12-29.md)
-> · 🔬 [Sealed study record](study/final_live_till_2026-12/RESULTS.md)
-> · 🔒 [OSF preregistration 10.17605/OSF.IO/EJZV4](https://doi.org/10.17605/OSF.IO/EJZV4)
-
-| Last run | Exact result |
-|---|---|
-| 🌍 Coverage | **249 countries** by name · **24/24 sectors** non-empty · **38 sources** |
-| 🗂️ Data inside | **152 files · 224,872,684 bytes** licence-sorted |
-| 🔭 Forecast gate | **NOT ISSUED** at 3/6/12/24/36/48/60 months — sealed **0**, probabilities **0**, scored **0** (honest null; no probability until the gate passes) |
-| 📏 Baseline bar | No-change **54/60** vs drift 5, log-drift 1 (Run A) — the bar live forecasts must beat |
-| ✅ Checks | Tests **205/205** · validator VALID · independent verifier VERIFIED |
-| ⚠️ Gaps named | UNGA Oct–Dec 2026 missing · UCDP/Ember Dec absent · WDI zero 2026 · company data unknown — never filled in |
 
 📊 **[State of the Art (SOTA) Comparison — Novelty and State, latest
 edition 2026-12-29](docs/NOVELTY_AND_STATE.md)** — today's exact state,
@@ -46,10 +30,10 @@ what is not, no unverified world-first claim.
 | 🏁 Final live-data run (2026-12-29) | 152 files · 24/24 sectors · 249 countries · probabilities **0** · [results](docs/FINAL_EXPLORATORY_RUN_2026-12-29.md) · [full PDF 20pp, all 249 countries](docs/FINAL_EXPLORATORY_RUN_2026-12-29.pdf) |
 | ✅ Tests | **205/205** · validator VALID · independent verifier `tools/verify_ledger.py` (24/24 sectors non-empty) |
 | 📅 Monthly | Snapshot + fresh signals + forecast scoring, 1st monthly |
-| 🔒 Status | Private, unreleased · **OSF preregistered** [10.17605/OSF.IO/EJZV4](https://doi.org/10.17605/OSF.IO/EJZV4) ([OSF](https://osf.io/ejzv4/overview)) |
+| 🔒 Status | Public, unreleased · **OSF preregistered** [10.17605/OSF.IO/EJZV4](https://doi.org/10.17605/OSF.IO/EJZV4) ([OSF](https://osf.io/ejzv4/overview)) |
 | 🗂️ All-data waves 1+2 final | **152 files · 224,872,684 bytes** licence-sorted (bulk 128/205,997,055 B, SA 5/18,685,897 B, NC-quarantine 19/189,732 B) · [gap closing](docs/GAP_CLOSING_2026-12-29.md) · **24/24 sectors non-empty** · [sector matrix](docs/SECTOR_COMPLETENESS.md) · [refusals](docs/REFUSALS.md) · [wave 3 + freeze gate](docs/WAVE3_AND_FREEZE_GATE.md) |
 
-## All-data waves 1+2 final + wave 3 (2026-12-29, private, OSF preregistered)
+## All-data waves 1+2 final + wave 3 (2026-12-29, public, OSF preregistered)
 
 Licence-sorted bulk integration: `data/bulk/` (licence-clear,
 128 files / 205,997,055 bytes), `data/bulk_sa/` (V-Dem, UNESCO UIS -
@@ -90,6 +74,22 @@ download builder; grounded Ask five checks.
 | Run B till 2026 | 96,946 values, indicators 2024 | 45 correlation pairs (2024), null sectors listed | Correlation never causation; no probability issued |
 | Final live till Dec 2026 | 152 files, 224,872,684 B, 38 sources, 24/24 sectors, 249 countries | Gate NOT ISSUED all horizons, probabilities 0 | Exploratory, declared in OSF preregistration; honest null, gaps named |
 
+
+### 🏁 Last results — final live-data exploratory run (2026-12-29)
+
+> 📄 **[Full results PDF — 20 pages, all 249 countries by name](docs/FINAL_EXPLORATORY_RUN_2026-12-29.pdf)**
+> · 📝 [Results in Markdown](docs/FINAL_EXPLORATORY_RUN_2026-12-29.md)
+> · 🔬 [Sealed study record](study/final_live_till_2026-12/RESULTS.md)
+> · 🔒 [OSF preregistration 10.17605/OSF.IO/EJZV4](https://doi.org/10.17605/OSF.IO/EJZV4)
+
+| Last run | Exact result |
+|---|---|
+| 🌍 Coverage | **249 countries** by name · **24/24 sectors** non-empty · **38 sources** |
+| 🗂️ Data inside | **152 files · 224,872,684 bytes** licence-sorted |
+| 🔭 Forecast gate | **NOT ISSUED** at 3/6/12/24/36/48/60 months — sealed **0**, probabilities **0**, scored **0** (honest null; no probability until the gate passes) |
+| 📏 Baseline bar | No-change **54/60** vs drift 5, log-drift 1 (Run A) — the bar live forecasts must beat |
+| ✅ Checks | Tests **205/205** · validator VALID · independent verifier VERIFIED |
+| ⚠️ Gaps named | UNGA Oct–Dec 2026 missing · UCDP/Ember Dec absent · WDI zero 2026 · company data unknown — never filled in |
 
 ## Benchmarks (measured, honest)
 
@@ -209,9 +209,10 @@ company. Assistant used: KP26 (Muse assistant) — the only AI assistant used
 to draft, build and test this prototype; no other assistant. The
 author, KEYUR SHAILESHKUMAR PATEL, takes responsibility for decisions. Contact: kp26.research.lab@gmail.com
 
-> **Private build. Not published. Not a live feed.**
-> Private GitHub repo `keyur140/kp26-world-ledger` was created empty
-> 2026-12-28; push, OSF, Hugging Face, Zenodo and LinkedIn each need
+> **Public repo. Not a live feed.**
+> GitHub repo `keyur140/kp26-world-ledger` is public (2026-12-29);
+> OSF preregistration is connected ([10.17605/OSF.IO/EJZV4](https://doi.org/10.17605/OSF.IO/EJZV4)).
+> Release, Zenodo, Hugging Face and LinkedIn each still need
 > Keyur's separate yes for that exact step.
 
 ## In easy words
@@ -372,7 +373,7 @@ summarised, not republished.
 
 ## Open it
 
-Advanced PWA: **Ask the Ledger** (any country/decision/forecast, answers only from inside data with label/source/unknown), every-country forecast report (section 19, all 249), install prompt + offline status, sticky navigation, simple + standard reading. Offline, no server needed: open `index.html` in a browser. A test-signed APK exists for the author phone check (multi-page redesign 2026-12-29), not a public release; GitHub Pages/Wiki project page unlock when public (private plan blocks both today), wiki source pages are in `docs/wiki/`.
+Advanced PWA: **Ask the Ledger** (any country/decision/forecast, answers only from inside data with label/source/unknown), every-country forecast report (section 19, all 249), install prompt + offline status, sticky navigation, simple + standard reading. Offline, no server needed: open `index.html` in a browser. A test-signed APK exists for the author phone check (multi-page redesign 2026-12-29), not a public release; GitHub repo is public; wiki source pages are in `docs/wiki/` (live Wiki/Pages verified separately before claiming them live).
 Or serve locally:
 
 ```bash
