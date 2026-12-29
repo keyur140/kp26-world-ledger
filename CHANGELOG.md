@@ -6,6 +6,7 @@ Dated entries are records of what happened; they are not rewritten.
 ## 0.1.1 - 2026-12-29
 
 - Second snapshot release v0.1.1 (2026-12-29): decision coverage complete 248/249, PWA audit fixes, all green; synced GitHub/PyPI/Zenodo on release.
+- Zenodo v0.1.1 DOI [10.5281/zenodo.25772509](https://doi.org/10.5281/zenodo.25772509) published and connected everywhere current (2026-12-29); v0.1.0 DOI [10.5281/zenodo.25768573](https://doi.org/10.5281/zenodo.25768573) kept in dated/historical records. No new release for this DOI sync.
 
 - Decision-coverage expansion (2026-12-29): licence-clear sources for the 54 unknown, protocol sealed `52d52895…`; Factbook Government profiles (CC0, 240/249 matched, 3,904 fields) + Wikidata elections (CC0, 90,790 items, 226 codes) + ReliefWeb (CC BY) + Natural Earth (public domain); tiers separate 195 A + 49 B + 4 C = 248/249 any record inside, 1 UNKNOWN (US minor outlying islands); full PDF 12pp verified 249/249 names.
 

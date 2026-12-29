@@ -7,5 +7,5 @@ class T(unittest.TestCase):
   for x in ['unknownEntity','Atlantis','of ${countries.length} countries','ledger records inside','unchecked RTL','earthSector','syncEarth']: self.assertIn(x,js)
   for x in ['data-theme="dark"] .hero','data-theme="dark"] .hero h1','data-theme="dark"] .hero .sub','data-theme="dark"] .hero .badge','white-space:nowrap','7.2rem','[dir="rtl"] main']: self.assertIn(x,css)
   self.assertIn('id="earthSector"',html); self.assertIn('id="earthCountry"',html)
-  self.assertIn('v13',(R/'sw.js').read_text())
+  self.assertIn('v14',(R/'sw.js').read_text())
 if __name__=='__main__': unittest.main()

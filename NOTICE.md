@@ -28,11 +28,13 @@ and decisions are the author's, KEYUR SHAILESHKUMAR PATEL.
   `docs/DATA_CATALOGUE.md`; ingestion is licence-gated. Government
   statements are linked and summarised only.
 
+Released v0.1.1 (2026-12-29): GitHub, PyPI `kp26-world-ledger`,
+Zenodo DOI https://doi.org/10.5281/zenodo.25772509.
 Released v0.1.0 (2026-12-29): GitHub, PyPI `kp26-world-ledger`,
 Zenodo DOI https://doi.org/10.5281/zenodo.25768573.
 
 How to cite:
 Patel, K. S. (2026). KP26 World Ledger: a checkable decision-and-forecast
 ledger for global uncertainty — preregistered monthly snapshots, sealed
-forecasts and open scoring. Zenodo. https://doi.org/10.5281/zenodo.25768573
+forecasts and open scoring. Zenodo. https://doi.org/10.5281/zenodo.25772509
 OSF preregistration: https://doi.org/10.17605/OSF.IO/EJZV4

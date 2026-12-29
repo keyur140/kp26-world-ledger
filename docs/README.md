@@ -78,7 +78,7 @@ All documentation is made in the code repository itself. Every doc:
 - [../SUPPORT.md](../SUPPORT.md) — where questions, security and licence queries go
 - `../.github/ISSUE_TEMPLATE/` + `../.github/PULL_REQUEST_TEMPLATE.md` — bug, data-correction and reproduction templates; PR evidence checklist
 - [../CHANGELOG.md](../CHANGELOG.md) — dated record, not rewritten
-- [../CITATION.cff](../CITATION.cff) — citation metadata (Zenodo DOI 10.5281/zenodo.25768573; OSF DOI 10.17605/OSF.IO/EJZV4)
+- [../CITATION.cff](../CITATION.cff) — citation metadata (Zenodo DOI 10.5281/zenodo.25772509; OSF DOI 10.17605/OSF.IO/EJZV4)
 
 ## Study and OSF (sealed records — never edit in place)
 - [../exploratory/PROTOCOL.md](../exploratory/PROTOCOL.md) + [RESULTS.md](../exploratory/RESULTS.md)
