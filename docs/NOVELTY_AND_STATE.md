@@ -1,11 +1,16 @@
 # State of the Art (SOTA) Comparison — Novelty and State of KP26 World Ledger
 
-**Latest edition: 2026-12-29** · Author: KEYUR SHAILESHKUMAR PATEL ·
+**Latest edition: 2026-12-30** · Author: KEYUR SHAILESHKUMAR PATEL ·
 ORCID https://orcid.org/0009-0008-5261-043X · KP26 Research Lab
 (independent; not an official Brunel University London project).
 Documents CC BY 4.0; code AGPL-3.0-only or commercial (dual licence,
-whole project). Status: private, unreleased; OSF draft ready, not
-submitted; no DOI claimed.
+whole project). Status: public; latest released version **v0.1.2**
+(2026-12-30, consistency sync, authoritative current release;
+Zenodo DOI stays labelled v0.1.1, 10.5281/zenodo.25772509,
+until the v0.1.2 archive DOI is connected); OSF preregistered
+10.17605/OSF.IO/EJZV4. Harvard Data Science Review article **proposal**
+submitted 2026-12-30, manuscript HDSR-2026-333 (proposal only,
+not an accepted paper).
 
 > **Honest scope of this comparison.** This is a comparison against
 > well-known reference systems, from their official pages accessed
@@ -16,7 +21,7 @@ submitted; no DOI claimed.
 > own official descriptions. A reader who knows a closer system is
 > invited to open an issue with its official reference.
 
-## 1. Today's state — exact numbers (2026-12-29)
+## 1. Today's state — exact numbers (2026-12-30)
 
 All numbers below are from this repository's own files and checks,
 re-run for this edition. Nothing is rounded up.
@@ -33,12 +38,12 @@ re-run for this edition. Nothing is rounded up.
 | Exploratory Run B (till 2026) | Indicators through 2024: 96,946 values, 42.72% missing; ledger through Dec 2026; **probabilities issued 0, scored outcomes 0** |
 | Forecast report | All **249 by name** (`docs/FORECAST_REPORT.md`): tier, decisions inside, latest values or unknown, horizons 3/6/12/24/36/48/60 months all **not issued** until readiness gate passes, no-change baseline stated |
 | Code | Package `src/world_ledger/`, CLI `world-ledger` (validate, ingest, snapshot, seal, chunk, shrink-pack, restore, query, index, countries, country, forecast-score, study-check); fresh-copy install verified |
-| Tests / validator | **136/136 tests OK (final integration + wave 3; 129/129 wave-2, 107/107 first edition today)**; bulk **144 files / 224,473,051 bytes, 24/24 sectors**, freeze gate NOT READY (`docs/WAVE3_AND_FREEZE_GATE.md`); validator **VALID** (records=20, countries=249, registry_families=108, licence_verified=37, licence_to_verify=71) |
-| PWA | Manifest + service worker + 192/512 icons, Ask the Ledger panel, forecast-249 section, install/offline handling; **real-phone install not tested yet** |
+| Tests / validator | **210/210 tests OK**; bulk **152 files / 224,872,684 bytes, 38 sources, 24/24 sectors**; decision coverage **195 A + 49 B + 4 C = 248/249** tiered, 1 unknown, deep India+Pakistan only; validator **VALID**; independent verifier `tools/verify_ledger.py` VERIFIED |
+| PWA | Live at https://keyur140.github.io/kp26-world-ledger/ ; manifest + service worker + 192/512 icons, Ask the Ledger, forecast-249, install/offline handling |
 | Benchmarks (measured) | Validator median 0.640 s; country search ~61 µs; snapshot load 0.065 s; chunk dedupe 0 new on identical re-put, restore hash match; brotli ×2.618–×12.111 exact files |
 | Licence | **Dual licence, whole project:** code AGPL-3.0-only or commercial; documents CC BY 4.0; third-party data keep their own terms |
 | Method credit | Built with the **KP26 Method** (kp26-method repo, kp26kit 1.2.6) as working application / proof-of-use; kp26kit code **not imported yet**, stated honestly (`docs/KP26_METHOD_CREDIT.md`) |
-| Public state | Private repository, CI green; GitHub Pages/Wiki blocked while private (wiki source pages in `docs/wiki/`); no release, no DOI, no probability issued |
+| Public state | Public repository; v0.1.2 GitHub/PyPI release (2026-12-30), Zenodo v0.1.1 DOI 10.5281/zenodo.25772509 until v0.1.2 archive DOI connected (v0.1.0: 10.5281/zenodo.25768573); OSF preregistration 10.17605/OSF.IO/EJZV4; Wiki (9 pages) and PWA live; HDSR proposal HDSR-2026-333 submitted (not a paper); probabilities issued 0, scored 0 |
 
 ## 2. SOTA comparison — reference systems (official descriptions)
 
@@ -105,18 +110,17 @@ in the compared systems' official descriptions:
 
 ## 5. Rating and path (author's own candid assessment)
 
-**8/10 as a private build (2026-12-29).** Real code, real data,
+**8/10 as a public v0.1.2 build (2026-12-30).** Real code, real data,
 sealed exploratory runs, honest null, every-country forecast report,
 advanced PWA, CI green. Not higher yet because: deep decision
 coverage is India + Pakistan only; no live forecast has been scored;
 no external reproduction yet; phone/PWA install untested by the
 author; 71 source licences still to verify.
 
-Path to 9+: OSF registration before the first January 2027 monthly
-run (so forecasts are confirmatory, not retrospective); first sealed
-forecast only when the readiness gate passes; deepen five countries
-(India, Pakistan, USA, China, UK); licence verification in batches;
-public only after OSF + phone check, then Pages/Wiki/Zenodo/ORCID.
+Path to 9+: first January 2027 monthly run under the OSF
+preregistration; first sealed forecast only when the readiness gate
+passes; deepen five countries (India, Pakistan, USA, China, UK);
+licence verification in batches; external reproduction.
 
 ## References (official pages, accessed 2026-12-29)
 

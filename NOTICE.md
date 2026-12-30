@@ -1,7 +1,7 @@
 # Notice
 
 KP26 World Ledger — Global Uncertainty, Decisions and Forecasts.
-Public v0.1.1. Renamed 2026-12-28 (formerly KP26 Global
+Public; latest released v0.1.2 (2026-12-30, consistency sync). Renamed 2026-12-28 (formerly KP26 Global
 Uncertainty); historical sealed records keep the old name.
 Author and copyright holder: KEYUR SHAILESHKUMAR PATEL.
 ORCID: https://orcid.org/0009-0008-5261-043X
@@ -28,6 +28,9 @@ and decisions are the author's, KEYUR SHAILESHKUMAR PATEL.
   `docs/DATA_CATALOGUE.md`; ingestion is licence-gated. Government
   statements are linked and summarised only.
 
+Released v0.1.2 (2026-12-30): GitHub, PyPI `kp26-world-ledger`
+(consistency sync; Zenodo DOI stays labelled v0.1.1 until the
+v0.1.2 archive DOI is connected).
 Released v0.1.1 (2026-12-29): GitHub, PyPI `kp26-world-ledger`,
 Zenodo DOI https://doi.org/10.5281/zenodo.25772509.
 Released v0.1.0 (2026-12-29): GitHub, PyPI `kp26-world-ledger`,

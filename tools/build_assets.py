@@ -80,7 +80,7 @@ def banner(countries, coverage, registry):
     chips = [f"{sum(counts)} countries", "India special focus",
              f"{coverage['values_present']:,} snapshot values",
              f"{registry['seed_count']} source families",
-             "205/205 tests", "152 bulk files"]
+             "210/210 tests", "152 bulk files"]
     x = 0.37
     for chip in chips:
         w = 0.26 + len(chip) * 0.088

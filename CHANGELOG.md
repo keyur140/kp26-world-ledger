@@ -3,6 +3,12 @@
 KP26 World Ledger. Author: KEYUR SHAILESHKUMAR PATEL.
 Dated entries are records of what happened; they are not rewritten.
 
+## 0.1.2 - 2026-12-30
+
+- Consistency sync: novelty/SOTA edition 2026-12-30 (public, OSF 10.17605/OSF.IO/EJZV4, Zenodo v0.1.1 10.5281/zenodo.25772509, tests 210/210, bulk 152 files); roadmap/support synced; historical wave-3/refusals docs labelled historical, numbers untouched; banner chart regenerated 210/210.
+- Harvard Data Science Review article proposal submitted 2026-12-30, manuscript HDSR-2026-333 (proposal only, not an accepted paper).
+- Released 2026-12-30 on Keyur's exact-version yes: GitHub release v0.1.2 + PyPI publish follow from the tag; Zenodo DOI stays labelled v0.1.1 (10.5281/zenodo.25772509) until the v0.1.2 archive DOI is connected.
+
 ## 0.1.1 - 2026-12-29
 
 - Second snapshot release v0.1.1 (2026-12-29): decision coverage complete 248/249, PWA audit fixes, all green; synced GitHub/PyPI/Zenodo on release.

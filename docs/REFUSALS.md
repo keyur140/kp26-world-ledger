@@ -1,5 +1,10 @@
 # Refused / link-only sources - waves 1+2 final (2026-12-29)
 
+> **Historical record (2026-12-29, pre-release stage).** Numbers and
+> OSF/public status below describe that stage; current state is
+> public v0.1.1, OSF 10.17605/OSF.IO/EJZV4, Zenodo
+> 10.5281/zenodo.25772509 — see README.md.
+
 Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab (independent).
 OSF: **HELD - not submitted.** These sources are NOT stored in this
 repo. Link-only means: cite and link, never bulk-copy, until written

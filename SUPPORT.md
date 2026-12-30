@@ -2,12 +2,13 @@
 
 Author: KEYUR SHAILESHKUMAR PATEL · KP26 Research Lab
 
-This is a private, unreleased research build by one MSc student.
+This is a public research build by one MSc student; latest
+released version v0.1.1 (2026-12-29).
 There is no support desk and no response-time promise.
 
 - **Questions / reproduction reports:** open a GitHub issue or
-  discussion (templates in `.github/ISSUE_TEMPLATE/`) once the repo
-  is public; until then email **kp26.research.lab@gmail.com**.
+  discussion (templates in `.github/ISSUE_TEMPLATE/`), or email
+  **kp26.research.lab@gmail.com**.
 - **Security problems:** see `SECURITY.md` — email, not public issue.
 - **Licence / commercial use:** code is AGPL-3.0-only or commercial
   (`LICENSE`, `COMMERCIAL.md`); documents are CC BY 4.0
