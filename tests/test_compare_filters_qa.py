@@ -112,7 +112,10 @@ class TestQaSweepAllPages(unittest.TestCase):
 
     def test_every_js_id_ref_exists(self):
         html_ids = set(re.findall(r'id="([^"]+)"', HTML))
-        dynamic = {"cmpCountry", "cmpContinent"}  # created by compare tray
+        dynamic = {"cmpCountry", "cmpContinent",  # created by compare tray
+                   "shardExplorer", "shardDataset", "shardSearch", "shardYear",
+                   "shardStatus", "shardOut", "shardPrev", "shardNext",
+                   "shardPage", "continentShard"}  # created by shard explorer
         refs = set(re.findall(r'\$\("([A-Za-z0-9_]+)"\)', APP))
         missing = refs - html_ids - dynamic
         self.assertEqual(missing, set(), f"broken bindings: {missing}")

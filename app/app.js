@@ -756,15 +756,28 @@ $("multiverseNote").textContent =
   `${MV.interpretation_note || ""} ${MV.principle || ""}`;
 $("multiverseCards").innerHTML = MV.universes.map(u => {
   const n = R.records.filter(r => r.universe === u.id).length;
+  const recs = R.records.filter(r => r.universe === u.id);
+  const extra = u.id === "fresh_this_month"
+    ? `${fresh.items.length} fresh item(s) inside: ${fresh.items.map(f=>f.title).join("; ") || "unknown — none checked"}`
+    : u.id === "forecast_futures"
+    ? `Sealed forecasts ${(D.forecast_report||{}).sealed_forecasts ?? 0}, probabilities issued ${(D.forecast_report||{}).probabilities_issued ?? 0} — not issued, unknown skill, never claimed`
+    : u.id === "counterfactual_what_if"
+    ? "No counterfactual record loaded — unknown, labelled inference only if added, never reality"
+    : recs.length ? recs.map(r => `${r.title} (${r.date_label}, ${r.claim_type})`).join("; ")
+    : "Unknown — no loaded record in this universe yet";
   return `<div class="card"><h3>${esc(u.name)}</h3><p>${esc(u.role)}</p>
   <p class="meta">Loaded records labelled here: ${n} · allowed claim types:
-  ${u.claim_types_allowed.join(", ")}</p></div>`;
+  ${u.claim_types_allowed.join(", ")}<br><strong>Inside facts:</strong> ${esc(extra)}</p></div>`;
 }).join("");
 $("empiricalViews").innerHTML = (MV.empirical_views || []).map(v => `
   <div class="card"><h3>${esc(v.name)} (${v.count})</h3>
   <p><strong>Simple:</strong> ${esc(v.simple)}</p>
   <p><strong>Standard:</strong> ${esc(v.standard)}</p>
-  <p class="meta">Membership: ${esc(v.membership_rule)}</p></div>`).join("");
+  <p class="meta">Membership: ${esc(v.membership_rule)}<br><strong>Inside entries:</strong> ${
+    v.id === "disagreement" ? esc((R.deep_example.disagreements||[]).join("; ") || "unknown")
+    : v.id === "unknowns" ? esc((R.deep_example.unknowns||[]).join("; ") || "unknown")
+    : v.id === "promises_vs_evidence" ? esc((R.promise_tracker||[]).map(x=>`${x.promise} — ${x.status}: ${x.evidence}`).join("; ") || "unknown")
+    : "0 scored outcomes — unknown skill, misses would stay published"}</p></div>`).join("");
 $("multiverseRoles").innerHTML = MV.forecast_engine_roles.map(x => `
   <div class="timeline-item"><h4>${esc(x.engine_id)}</h4>
   <p class="meta">${esc(x.role)}</p></div>`).join("");
@@ -981,6 +994,7 @@ function countryAnswer(c, level) {
       `Baseline: ${esc(FR.baseline)}.</p>` : ""}
     <h5>Next questions</h5>
     <p>${nextQs.map(q => `<button type="button" class="chip" data-ask-next="${esc(q)}">${esc(q)}</button>`).join(" ")}</p>
+    <p class="meta"><a href="#/country/${esc(c.code_alpha2)}">Open every record inside for ${esc(c.name)} — searchable, paginated</a></p>
     <p class="meta">Source: inside snapshot — country index + forecast report ` +
     `(World Bank WDI licence-gated series; checked ${esc(FR.checked_date)}).</p>
   </article>`;
@@ -2079,7 +2093,8 @@ function kp26CountryDetail(code) {
     (dcByCode[code] ? `\nBulk tier ${dcByCode[code].decision_tier}: ` +
       DC_KINDS.map(k => `${k}=${dcCount(dcByCode[code], k)} (${dcYearSpan(dcByCode[code], k)})`).join(", ") : "") +
     `\nSource: country index + forecast report inside snapshot, checked ${D.country_index.checked_date}. Licence: see snapshot sources; values keep source terms.`;
-  kp26SetDetail(`${c.name} (${c.code_alpha2})`, html, body, `#/country/${code}`);
+  kp26SetDetail(`${c.name} (${c.code_alpha2})`, html + kp26ExplorerHtml(code), body, `#/country/${code}`);
+  kp26MountExplorer(code);
 }
 function kp26ContinentDetail(name) {
   const rows = (D.country_index.countries || []).filter(c => c.continent_primary === name);
@@ -2088,11 +2103,13 @@ function kp26ContinentDetail(name) {
   const html = `<p class="level level-simple"><strong>Simple:</strong> ${esc(name)} has ${rows.length} country/territory entries by name; ${known} have joined latest values, ${rows.length - known} unknown.</p>` +
     `<p><button type="button" onclick="kp26CompareAddContinent('${esc(name)}')">Add continent to compare</button> ` +
     `<button type="button" onclick="kp26CompareAddAllContinent('${esc(name)}')">Select all countries in continent</button></p>` +
-    `<div class="grid">${rows.map(c => `<div class="card"><h4><a href="#/country/${esc(c.code_alpha2)}">${esc(c.name)} (${esc(c.code_alpha2)})</a></h4><p class="meta">Tier ${c.coverage_tier}</p></div>`).join("")}</div>`;
+    `<div class="grid">${rows.map(c => `<div class="card"><h4><a href="#/country/${esc(c.code_alpha2)}">${esc(c.name)} (${esc(c.code_alpha2)})</a></h4><p class="meta">Tier ${c.coverage_tier}</p></div>`).join("")}</div>` +
+    `<div class="card" id="continentShard"><p class="meta">Loading continent shard…</p></div>`;
   kp26SetDetail(`${name} — continent / region`, html,
     `## Simple\n${rows.length} entries; ${known} with latest values, ${rows.length - known} unknown.\n\n## Standard\n` +
     rows.map(c => `- ${c.name} (${c.code_alpha2}) tier ${c.coverage_tier}`).join("\n"),
     `#/continent/${encodeURIComponent(name)}`);
+  kp26MountContinent(name);
 }
 function kp26SectorDetail(sector) {
   const entries = D.bulk_summary.entries.filter(e => e.sectors.includes(sector) && !e.path.includes("manifest"));
@@ -2720,3 +2737,118 @@ kp26SetLang($("langSel").value);
  window.addEventListener("error",e=>{const el=document.getElementById("topNet");
   if(el)el.textContent="Error — data inside still shown; reload if needed";});
 })();
+
+// ---- All-data country shards: lazy load, searchable/filterable/paginated
+// Every record inside named sources, not a dump: 25 rows/page, search,
+// dataset + year filters, unknown labelled. NC sources counts only.
+const kp26ShardCache = {};
+async function kp26LoadShard(path) {
+  if (kp26ShardCache[path]) return kp26ShardCache[path];
+  const r = await fetch(path);
+  if (!r.ok) throw new Error("shard " + r.status);
+  const j = await r.json(); kp26ShardCache[path] = j; return j;
+}
+function kp26ShardRows(shard, dataset) {
+  if (dataset === "deep") return shard.deep_records.map(r => ({
+    year: r.year_start, title: r.title, detail: `${r.date_label} · ${r.claim_type} · ${r.ledger_kind} · sectors ${r.sectors.join(", ")} · ${r.summary} Unknown: ${(r.unknowns||[]).join("; ") || "none stated"}`}));
+  if (dataset === "wb") return shard.wb_projects.map(p => ({
+    year: (p.boardapprovaldate || "").substring(0, 4) || "undated",
+    title: `${p.id} · ${p.project_name}`,
+    detail: `${p.boardapprovaldate || "date unknown"} · status ${p.status || "unknown"} · sectors ${(p.sector||[]).map(s=>s.Name).join(", ") || "unknown"} · commitment ${p.totalcommamt ?? "unknown"} · ${p.url || ""}`}));
+  if (dataset === "q4") return shard.unsc_q4_2026_votes.map(r => ({
+    year: 2026, title: `UNSC ${r.resolution} · vote ${r.vote}`,
+    detail: `${r.date} · draft ${r.draft} · outcome ${r.outcome} · member ${r.member}`}));
+  if (dataset === "relief") return shard.reliefweb_rows_detail.map(r => ({
+    year: r.year, title: `${r.type_name} (${r.type_code})`,
+    detail: `${r.disaster_country_type_count} disaster-country-type row(s) · context, NOT a decision`}));
+  if (dataset === "counts") return Object.entries(shard.bulk_by_year).flatMap(([kind, ys]) =>
+    Object.entries(ys).map(([y, n]) => ({year: y, title: kind.replaceAll("_"," "),
+      detail: `${n.toLocaleString()} record(s) inside in ${y}` +
+        (/unga|unsc_votes|ipu/.test(kind) ? " · NC quarantine: counts only, text not redistributed" : "")})))
+    .concat([{year: "undated", title: "Wikidata elections (CC0)",
+      detail: `${shard.wikidata_elections_count.toLocaleString()} election item(s); no year split inside — unknown years, not zero`},
+      {year: "undated", title: "CIA Factbook government fields (CC0)",
+      detail: shard.factbook_gov_field_names.length ? shard.factbook_gov_field_names.join("; ")
+        : "unknown — no government profile fields inside for this entry"}]);
+  if (dataset === "indicators") return Object.entries(shard.indicators_wdi).flatMap(([code, ys]) =>
+    Object.entries(ys).map(([y, v]) => ({year: y,
+      title: `${((window.KP26_IND_CAT||{})[code]||{}).name || code}`,
+      detail: `${v} · ${code} · topics ${(((window.KP26_IND_CAT||{})[code]||{}).topics||[]).join(", ") || "unknown"} · missing years unknown, never zero`})));
+  if (dataset === "snapshot") return Object.entries(shard.indicators_snapshot12).flatMap(([code, ys]) =>
+    Object.entries(ys).map(([y, v]) => ({year: y, title: kp26IndicatorLabel(code),
+      detail: `${v} · ${code} · sealed snapshot series`})));
+  if (dataset === "sectors") return Object.entries(shard.sectors).map(([s, n]) => ({
+    year: "all years", title: s, detail: `${n.toLocaleString()} project/series link(s) inside for this country`}));
+  return [];
+}
+function kp26ExplorerHtml(code) {
+  return `<div class="card" id="shardExplorer"><h3>All data inside for this country — every record, searchable</h3>
+  <p class="meta">Lazy-loaded shard <code>app/shards/${esc(code)}.json</code>. Deep records, World Bank projects (full rows),
+  UNSC Q4 2026 votes, ReliefWeb rows, counts by year (UNGA/UNSC/IPU NC counts only), WDI indicators all years,
+  snapshot series, sectors. Unknown labelled, never zero-filled. 25 rows per page — not a dump.</p>
+  <p><label>Dataset <select id="shardDataset">
+    <option value="wb">World Bank projects (full rows)</option>
+    <option value="deep">Deep checked decisions</option>
+    <option value="counts">Bulk counts by year + Wikidata/Factbook</option>
+    <option value="indicators">WDI indicators — all series, all years</option>
+    <option value="snapshot">Snapshot 12 series — all years</option>
+    <option value="q4">UNSC Q4 2026 vote rows</option>
+    <option value="relief">ReliefWeb context rows</option>
+    <option value="sectors">Sectors</option></select></label>
+  <label>Search <input id="shardSearch" type="search" placeholder="word, code, sector…"></label>
+  <label>Year <input id="shardYear" type="search" inputmode="numeric" placeholder="e.g. 2020"></label></p>
+  <p class="meta" id="shardStatus">Loading shard…</p><div id="shardOut"></div>
+  <p><button type="button" id="shardPrev">← Prev</button>
+  <span id="shardPage" class="meta"></span>
+  <button type="button" id="shardNext">Next →</button></p></div>`;
+}
+async function kp26MountExplorer(code) {
+  const host = $("shardExplorer"); if (!host) return;
+  let shard;
+  try { shard = await kp26LoadShard(`app/shards/${code}.json`);
+    if (!window.KP26_IND_CAT) { const ix = await kp26LoadShard("app/shards/index.json");
+      window.KP26_IND_CAT = ix.indicator_catalogue || {}; } }
+  catch (e) { $("shardStatus").textContent =
+    "Unknown — shard could not load in this browser (offline/file mode). Data is in app/shards/" + code + ".json in the repo; nothing guessed."; return; }
+  let page = 0;
+  const render = () => {
+    const ds = $("shardDataset").value, q = $("shardSearch").value.trim().toLowerCase(),
+      y = $("shardYear").value.trim();
+    const all = kp26ShardRows(shard, ds);
+    const rows = all.filter(r => (!y || String(r.year) === y) &&
+      (!q || `${r.title} ${r.detail} ${r.year}`.toLowerCase().includes(q)));
+    const pages = Math.max(1, Math.ceil(rows.length / 25));
+    page = Math.min(page, pages - 1);
+    $("shardStatus").textContent = `${shard.name}: ${all.length.toLocaleString()} row(s) in dataset; ` +
+      `showing ${rows.length.toLocaleString()} after filters. Deep ${shard.deep_records.length}, ` +
+      `WB projects ${shard.wb_projects.length.toLocaleString()}, indicator values ${shard.indicator_values_known.toLocaleString()} ` +
+      `across ${shard.indicator_series_known} series. ${shard.deep_note}`;
+    $("shardOut").innerHTML = rows.length ? `<div class="compare-scroll"><table class="compare-table">
+      <thead><tr><th scope="col">Year</th><th scope="col">Record</th><th scope="col">Detail (inside facts)</th></tr></thead>
+      <tbody>${rows.slice(page*25, page*25+25).map(r =>
+        `<tr><td>${esc(r.year)}</td><th scope="row">${esc(r.title)}</th><td>${esc(r.detail)}</td></tr>`).join("")}</tbody></table></div>`
+      : `<p class="warn">Unknown — no row inside matches these filters. That is not "nothing happened".</p>`;
+    $("shardPage").textContent = `Page ${page+1} of ${pages}`;
+  };
+  ["shardDataset","shardSearch","shardYear"].forEach(id =>
+    $(id).addEventListener("input", () => { page = 0; render(); }));
+  $("shardPrev").addEventListener("click", () => { page = Math.max(0, page-1); render(); });
+  $("shardNext").addEventListener("click", () => { page += 1; render(); });
+  render();
+}
+async function kp26MountContinent(name) {
+  const host = $("continentShard"); if (!host) return;
+  const slug = name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  try {
+    const s = await kp26LoadShard(`app/shards/continent-${slug}.json`);
+    host.innerHTML = `<h3>All data inside — ${esc(name)} totals</h3>
+    <p class="meta">${s.totals.countries} countries · deep records ${s.totals.deep_records} ·
+    WB projects ${s.totals.wb_projects.toLocaleString()} · indicator values ${s.totals.indicator_values.toLocaleString()} ·
+    tiers ${esc(JSON.stringify(s.totals.decision_tiers))}. ${esc(s.note)}</p>
+    <div class="compare-scroll"><table class="compare-table"><thead><tr><th scope="col">Country</th>
+    <th scope="col">Tier</th><th scope="col">Deep</th><th scope="col">WB projects</th><th scope="col">Indicator values</th></tr></thead>
+    <tbody>${s.countries.map(c => `<tr><th scope="row"><a href="#/country/${esc(c.code_alpha2)}">${esc(c.name)} (${esc(c.code_alpha2)})</a></th>
+    <td>${esc(c.decision_tier)}</td><td>${c.deep_records}</td><td>${c.wb_projects.toLocaleString()}</td>
+    <td>${c.indicator_values.toLocaleString()}</td></tr>`).join("")}</tbody></table></div>`;
+  } catch (e) { host.innerHTML = `<p class="warn">Unknown — continent shard could not load here; nothing guessed.</p>`; }
+}

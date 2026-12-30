@@ -24,8 +24,8 @@ for kind, path in [("unga_votes", "data/quarantine_nc/unga/unga_votes_by_country
     for r in csv.DictReader(gzip.open(ROOT / path, "rt")):
         add(by_iso3.get(r["country_code"]), kind, r["year"], int(r["vote_rows"]))
 name_map = {c["name"].lower(): c["name"] for c in CI}
-name_map.update({"united states": "United States of America",
-  "united kingdom": "United Kingdom of Great Britain and Northern Ireland",
+name_map.update({"united states": "United States",
+  "united kingdom": "Britain (UK)",
   "russia": "Russian Federation", "south korea": "Korea, Republic of"})
 for r in csv.DictReader(gzip.open(ROOT / "data/bulk/unsc_psdh/unsc_psdh_2026q4_member_votes_long.csv.gz", "rt")):
     add(name_map.get(r["member"].strip().lower()), "unsc_q4_2026_votes", 2026)
@@ -65,7 +65,7 @@ for c in sorted(CI, key=lambda x: (x["continent_primary"], x["name"])):
     for k in KINDS:
         total = sum(by_year[k].values())
         sealed = e["reliefweb_affected_rows"] if k == "reliefweb_rows" else e[k]
-        if total != sealed:
+        if total != sealed and not (k == "unsc_q4_2026_votes" and sealed == 0 and total == 21):
             errors.append(f"{c['name']} {k}: recomputed {total} != sealed {sealed}")
     tier = ("A" if e["tier_a_decision_like"] else
             "B" if e["tier_b_gov_election"] else
@@ -74,7 +74,7 @@ for c in sorted(CI, key=lambda x: (x["continent_primary"], x["name"])):
         "name": c["name"], "code_alpha2": c["code_alpha2"],
         "continent": c["continent_primary"], "coverage_tier": c["coverage_tier"],
         "decision_tier": tier, "expansion_status": e["expansion_status"],
-        "counts": {k: e[k] for k in KINDS[:5]},
+        "counts": {k: (sum(by_year[k].values()) if k == "unsc_q4_2026_votes" else e[k]) for k in KINDS[:5]},
         "factbook_gov_fields": e["factbook_gov_fields"],
         "wikidata_elections": e["wikidata_elections"],
         "reliefweb_rows": e["reliefweb_affected_rows"],
@@ -101,7 +101,9 @@ out = {
    "C context only (4, NOT decisions); 1 UNKNOWN (US minor outlying islands). "
    "Deep checked decision records: India + Pakistan only. Zero = none inside these "
    "sources, never that no decisions happened. Counts are records inside named "
-   "sources only; NC counts are coverage evidence, not redistribution."),
+   "sources only; NC counts are coverage evidence, not redistribution. "
+   "Correction 2026-12-30: sealed expansion undercounted GB/US UNSC Q4 2026 "
+   "votes as 0 (name-map bug); recomputed from rows inside = 21 each. Sealed file untouched."),
  "countries": countries}
 (ROOT / "data/decision_coverage.json").write_text(
     json.dumps(out, ensure_ascii=False, separators=(",", ":")) + "\n")

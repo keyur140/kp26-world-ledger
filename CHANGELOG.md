@@ -5,6 +5,8 @@ Dated entries are records of what happened; they are not rewritten.
 
 ## Unreleased
 
+- All-data PWA shards (2026-12-30): every country (249) and continent (7) lazy-loads a shard with every record inside the named sources — deep records full (India + Pakistan), World Bank projects full rows, UNSC Q4 2026 vote rows, ReliefWeb rows, bulk counts by year (UNGA/UNSC/IPU NC counts only), WDI 492 series all years, snapshot 12 series, sectors — searchable/filterable/paginated (25/page) on country pages, continent totals, Ask full-data link, multiverse views show inside facts or unknown. Correction: GB/US UNSC Q4 2026 votes were undercounted as 0 in the sealed expansion (name-map bug); recomputed 21 each, sealed file untouched. Headless QA 53/53 across all pages/datasets.
+
 - Per-country bulk decisions in app (2026-12-30): Ask, Decisions and country pages now show bulk decision-like records inside for all 249 (counts by type, source and year, origins-2026; Tier A 195, B 49, C 4, 1 UNKNOWN), from `data/decision_coverage.json` cross-checked against the sealed decision-coverage runs. Deep checked records remain India + Pakistan only; bulk is not deep checking.
 
 - PyPI long description prepared for the next release (2026-12-30): `docs/PYPI.md` added and wired as `readme` in `pyproject.toml`, with `[project.urls]` (Homepage, App, Documentation, Changelog, Issues, OSF, Zenodo). The published v0.1.2 PyPI page has no project description and PyPI metadata cannot be edited after upload, so the description appears only from the next version Keyur approves; no release was made for this fix.
