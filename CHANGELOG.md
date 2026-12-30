@@ -3,6 +3,12 @@
 KP26 World Ledger. Author: KEYUR SHAILESHKUMAR PATEL.
 Dated entries are records of what happened; they are not rewritten.
 
+## Unreleased
+
+- Per-country bulk decisions in app (2026-12-30): Ask, Decisions and country pages now show bulk decision-like records inside for all 249 (counts by type, source and year, origins-2026; Tier A 195, B 49, C 4, 1 UNKNOWN), from `data/decision_coverage.json` cross-checked against the sealed decision-coverage runs. Deep checked records remain India + Pakistan only; bulk is not deep checking.
+
+- PyPI long description prepared for the next release (2026-12-30): `docs/PYPI.md` added and wired as `readme` in `pyproject.toml`, with `[project.urls]` (Homepage, App, Documentation, Changelog, Issues, OSF, Zenodo). The published v0.1.2 PyPI page has no project description and PyPI metadata cannot be edited after upload, so the description appears only from the next version Keyur approves; no release was made for this fix.
+
 ## 0.1.2 - 2026-12-30
 
 - Zenodo v0.1.2 DOI [10.5281/zenodo.25774259](https://doi.org/10.5281/zenodo.25774259) published and connected everywhere current (2026-12-30); v0.1.1 DOI [10.5281/zenodo.25772509](https://doi.org/10.5281/zenodo.25772509) and v0.1.0 DOI [10.5281/zenodo.25768573](https://doi.org/10.5281/zenodo.25768573) kept in dated/historical records. No new release for this DOI sync.

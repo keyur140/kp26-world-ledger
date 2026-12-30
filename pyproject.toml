@@ -13,6 +13,7 @@ build-backend = "setuptools.build_meta"
 name = "kp26-world-ledger"
 version = "0.1.2"
 description = "KP26 World Ledger: validate, ingest, seal, chunk, pack, query and score a checkable world-decision ledger"
+readme = "docs/PYPI.md"
 requires-python = ">=3.10"
 license = { text = "AGPL-3.0-only" }
 authors = [
@@ -24,6 +25,15 @@ dependencies = []
 [project.optional-dependencies]
 # Optional only: storage falls back to gzip when brotli is absent.
 brotli = ["brotli>=1.0"]
+
+[project.urls]
+Homepage = "https://github.com/keyur140/kp26-world-ledger"
+App = "https://keyur140.github.io/kp26-world-ledger/"
+Documentation = "https://github.com/keyur140/kp26-world-ledger/wiki"
+Changelog = "https://github.com/keyur140/kp26-world-ledger/blob/main/CHANGELOG.md"
+Issues = "https://github.com/keyur140/kp26-world-ledger/issues"
+OSF = "https://doi.org/10.17605/OSF.IO/EJZV4"
+Zenodo = "https://doi.org/10.5281/zenodo.25774259"
 
 [project.scripts]
 world-ledger = "world_ledger.cli:main"

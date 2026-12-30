@@ -18,6 +18,56 @@ const kp26Store = (() => { const mem = {}; return {
               catch (e) { return k in mem ? mem[k] : d; } },
   set(k, v) { mem[k] = v; try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* in-memory fallback */ } }
 }; })();
+
+// Per-country bulk decision-like records origins-2026 (counts only,
+// tiers separate; deep checked India + Pakistan only). 2026-12-30.
+const DC = D.decision_coverage || {countries: [], sources: []};
+const dcByCode = Object.fromEntries((DC.countries || []).map(c => [c.code_alpha2, c]));
+const DC_KINDS = ["unga_votes", "unsc_votes", "unsc_q4_2026_votes",
+  "wb_projects", "ipu_elections", "wikidata_elections",
+  "factbook_gov_fields", "reliefweb_rows"];
+const dcCount = (dc, kind) => kind === "wikidata_elections" ? dc.wikidata_elections
+  : kind === "factbook_gov_fields" ? dc.factbook_gov_fields
+  : kind === "reliefweb_rows" ? dc.reliefweb_rows : (dc.counts || {})[kind] || 0;
+const dcBulkTotal = dc => ["unga_votes", "unsc_votes", "unsc_q4_2026_votes",
+  "wb_projects", "ipu_elections"].reduce((n, k) => n + dcCount(dc, k), 0);
+function dcYearSpan(dc, kind) {
+  const ys = Object.keys((dc.by_year || {})[kind] || {})
+    .filter(y => y !== "undated").sort();
+  const undated = ((dc.by_year || {})[kind] || {}).undated || 0;
+  if (!ys.length) return undated ? `${undated} undated` : "no year split inside";
+  return `${ys[0]}-${ys[ys.length - 1]}` +
+    (undated ? ` + ${undated} undated` : "");
+}
+function dcBulkHtml(dc) {
+  if (!dc) return `<p class="meta"><strong>Bulk decisions:</strong> unknown — no coverage record inside.</p>`;
+  const src = Object.fromEntries((DC.sources || []).map(x => [x.kind, x]));
+  const rows = DC_KINDS.filter(k => dcCount(dc, k) > 0).map(k => {
+    const byYear = (dc.by_year || {})[k] || {};
+    const years = Object.entries(byYear).sort()
+      .map(([y, n]) => `${y}: ${n.toLocaleString()}`).join(" · ");
+    return `<tr><th scope="row">${esc(src[k] ? src[k].type : k)}` +
+      `<br><span class="meta">${esc(dcYearSpan(dc, k))} · ` +
+      `${esc(src[k] ? src[k].source : "")}</span></th>` +
+      `<td>${dcCount(dc, k).toLocaleString()}</td></tr>` +
+      (years ? `<tr><td colspan="2" class="meta"><details>` +
+        `<summary>Counts by year</summary>${esc(years)}</details></td></tr>` : "");
+  }).join("");
+  const tierText = dc.decision_tier === "A"
+    ? `Tier A: ${dcBulkTotal(dc).toLocaleString()} bulk decision-like record(s) inside, origins-2026`
+    : dc.decision_tier === "B"
+    ? "Tier B: government/election profile evidence inside (not dated decisions); no Tier A bulk record"
+    : dc.decision_tier === "C"
+    ? "Tier C: context only inside (NOT decisions); no Tier A/B record"
+    : "UNKNOWN: no record inside expanded sources (not 'no decisions happened')";
+  return `<p class="meta"><strong>Bulk decisions inside:</strong> ${esc(tierText)}. ` +
+    `Deep checked decision records: ${dc.deep_records} for this country ` +
+    `(deep layer is India + Pakistan only; bulk is not deep checking).</p>` +
+    (rows ? `<div class="compare-scroll"><table class="compare-table">` +
+      `<thead><tr><th scope="col">Type · years · source</th>` +
+      `<th scope="col">Count</th></tr></thead>` +
+      `<tbody>${rows}</tbody></table></div>` : "");
+}
 const sources = Object.fromEntries(R.sources.map(s => [s.id, s]));
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -97,6 +147,10 @@ $("ledgerCounts").innerHTML = `<div class="card">
   ${audit.counts.events_loaded} events, ${audit.counts.context_loaded} context,
   ${audit.counts.gaps_loaded} gaps, ${audit.counts.fresh_items_loaded} fresh item(s).
   Sources checked: ${audit.sources_checked.length} registered sources.</p>
+  <p class="meta"><strong>Bulk decision-like records inside (origins-2026, counts only):</strong>
+  Tier A 195/249 countries · Tier B government/election evidence 49 · Tier C context only 4 ·
+  1 UNKNOWN (US minor outlying islands). Pick any country below to see its counts by
+  type, source and year. Deep checked records stay India + Pakistan only.</p>
   <p class="meta"><strong>By label:</strong> ${countLine(audit.counts.by_label)}<br>
   <strong>By sector:</strong> ${countLine(audit.counts.by_sector)}</p></div>`;
 const countryName = code => (countries.find(c => c.code_alpha2 === code) || {}).name || code;
@@ -182,13 +236,14 @@ function renderLedger() {
     notes.push(`<p><strong>${esc(frame.name || country)} (${esc(country)}):</strong> ` +
       `${esc(frame.continent_primary || ci.continent_primary || "continent unknown")}, ` +
       `coverage tier ${esc(frame.coverage_tier ?? ci.coverage_tier ?? "unknown")}. ` +
-      (n ? `${n} checked record(s) loaded for this country. `
-         : `No checked decision record loaded for this country yet — ` +
-           `its decisions are <strong>unknown here, never guessed</strong>. ` +
-           `Deep decision coverage today is India + Pakistan only. `) +
+      (n ? `${n} deep checked record(s) loaded for this country. `
+         : `No deep checked decision record loaded for this country yet — ` +
+           `deep coverage is India + Pakistan only, never guessed. ` +
+           `Bulk decision-like records inside are shown below. `) +
       `Latest indicator series known inside: ${known}/${total}` +
       `${known ? "" : " (unknown, never zero)"}. ` +
-      `<a href="#/country/${esc(country)}">Open ${esc(frame.name || country)} page</a></p>`);
+      `<a href="#/country/${esc(country)}">Open ${esc(frame.name || country)} page</a></p>` +
+      dcBulkHtml(dcByCode[country]));
   }
   if (year !== null) {
     const inYear = R.records.filter(r => r.year_start === year);
@@ -204,7 +259,15 @@ function renderLedger() {
           `coverage is India + Pakistan only today, and bulk sector data ` +
           `for this year lives on the Sectors and Earth pages. `) +
       `Origins to 2026: pick any year to see its loaded records or this ` +
-      `honest unknown count.</p>`);
+      `honest unknown count.</p>` +
+      (() => { const dc = country ? dcByCode[country] : null;
+        const kinds = ["unga_votes","unsc_votes","unsc_q4_2026_votes","wb_projects","ipu_elections","reliefweb_rows"];
+        const line = kinds.map(k => {
+          const total = dc ? ((dc.by_year || {})[k] || {})[String(year)] || 0
+            : (DC.countries || []).reduce((n, c) => n + (((c.by_year || {})[k] || {})[String(year)] || 0), 0);
+          return `${k.replaceAll("_", " ")}: ${total.toLocaleString()}`; }).join(" · ");
+        return `<p class="meta"><strong>Bulk counts in ${esc(yearLabel(year))}` +
+          `${country ? " for " + esc(countryName(country)) : " (all 249)"}:</strong> ${esc(line)}.</p>`; })());
   }
   if (!rows.length && (continent || sector || signal || label || kind)) {
     const picked = [["continent", continent], ["sector", sector],
@@ -874,14 +937,18 @@ function countryAnswer(c, level) {
     `${known.length} of ${vals.length || 12} latest series are known` +
     (keyNums.length ? ` — for example ${keyNums[0][0]} ` +
       `${keyNums[0][1]} in ${keyNums[0][2]}` : "") +
-    `. ${recs.length ? recs.length + " checked decision record(s) are inside" :
-      "No checked decision record is inside yet, so its decisions are unknown here"}; ` +
+    `. ${recs.length ? recs.length + " deep checked decision record(s) are inside" :
+      "No deep checked decision record yet (deep: India + Pakistan only)"}` +
+    `${dcByCode[c.code_alpha2] ? "; bulk decision-like records inside: " +
+      dcBulkTotal(dcByCode[c.code_alpha2]).toLocaleString() +
+      " (tier " + dcByCode[c.code_alpha2].decision_tier + ", origins-2026)" : ""}; ` +
     `${fresh.length} fresh item(s) this month. Forecast: not issued — no probability is claimed.`;
   const nextQs = [`${c.name} decisions`, `${c.name} forecast`,
     "Fresh this month", `What is unknown about ${c.name}?`];
   return `<article class="timeline-item ask-answer">
     <h4>How is ${esc(c.name)} doing? (${esc(c.code_alpha2)})</h4>
     ${tag(c.deep_decision_coverage ? "report" : "unknown")}
+    <span class="tag">bulk tier ${esc((dcByCode[c.code_alpha2] || {}).decision_tier || "unknown")}</span>
     <span class="tag">forecast not issued</span>
     ${level !== "standard" ? `<p class="level level-simple"><strong>Simple:</strong> ${esc(simple)}</p>` : ""}
     ${keyNums.length ? `<h5>Key numbers</h5><div class="compare-scroll"><table class="compare-table">
@@ -897,8 +964,9 @@ function countryAnswer(c, level) {
         `<li>${esc(r.title)} <span class="meta">(${esc(r.date_label)}, ${esc(r.claim_type.replaceAll("_", " "))})</span></li>`).join("")}</ul>` +
         `<p class="meta">${recs.length} checked record(s) inside in total; most recent shown. ` +
         `<a href="#/decisions">Open Decisions</a> · <a href="#/country/${esc(c.code_alpha2)}">Open ${esc(c.name)} page</a></p>`
-        : `<p class="meta">Unknown — ${esc(c.decision_records_note || "no checked decision record yet")}. ` +
+        : `<p class="meta">Deep checked: unknown yet — ${esc(c.decision_records_note || "no deep checked decision record yet")}. ` +
           `Deep decision coverage is India + Pakistan only today.</p>`) +
+      dcBulkHtml(dcByCode[c.code_alpha2]) +
       `<p class="meta"><strong>Fresh this month:</strong> ${fresh.length}` +
       (fresh.length ? " — " + fresh.map(f => esc(f.title || f)).join(" · ") : " (none inside)") +
       ` · <strong>Promises tracked:</strong> ${(c.promises || []).length}</p>
@@ -1988,13 +2056,15 @@ function kp26CountryDetail(code) {
   const recs = (fr && fr.decision_records_inside) || [];
   const html = `<p class="level level-simple"><strong>Simple:</strong> ${esc(c.name)} is in ${esc(c.continent_primary)}, coverage tier ${c.coverage_tier}${c.special_focus ? ", special focus" : ""}. ` +
     `${known.length} of ${vals.length} latest snapshot series are known; the rest are unknown, never zero. ` +
-    `${recs.length ? recs.length + " checked decision record(s) inside." : "No checked decision record yet — unknown, never guessed."} Forecast not issued (sealed 0, no probability).</p>` +
+    `${recs.length ? recs.length + " deep checked decision record(s) inside." : "No deep checked decision record yet (deep: India + Pakistan only)."} ` +
+    `${dcByCode[code] ? "Bulk decision-like records inside: " + dcBulkTotal(dcByCode[code]).toLocaleString() + " (tier " + dcByCode[code].decision_tier + ")." : ""} Forecast not issued (sealed 0, no probability).</p>` +
     `<div class="detail-grid"><div class="card"><h3>Latest values (standard)</h3>` +
     (known.length ? `<ul>${known.map(([k, v]) => `<li>${esc(kp26IndicatorLabel(k))}: <strong>${esc(kp26Round(v.value))}</strong> (${esc(v.year)}) <span class="meta">${esc(k)}</span></li>`).join("")}</ul>`
       : `<p>Unknown — no joined latest values.</p>`) +
     `<p class="meta">Unknown series: ${vals.filter(([, v]) => !v).map(([k]) => esc(k)).join(", ") || "none"}</p></div>` +
     `<div class="card"><h3>Decisions, fresh, promises</h3>` +
-    (recs.length ? `<ul>${recs.map(r => `<li>${esc(r.title)} (${esc(r.date_label)})</li>`).join("")}</ul>` : `<p>Unknown — ${esc(fr ? fr.decision_records_note : "")}</p>`) +
+    (recs.length ? `<ul>${recs.map(r => `<li>${esc(r.title)} (${esc(r.date_label)})</li>`).join("")}</ul>` : `<p>Deep checked: unknown yet — ${esc(fr ? fr.decision_records_note : "")}</p>`) +
+    dcBulkHtml(dcByCode[code]) +
     `<p class="meta">Fresh this month: ${(fr && fr.fresh_this_month.length) || 0} · Promises: ${(fr && fr.promises.length) || 0}</p></div>` +
     `<div class="card"><h3>Forecast horizons</h3><ul>${((fr && fr.forecast_horizons) || []).map(h =>
       `<li>${h.months} months: ${esc(h.status.replaceAll("_", " "))} · probability ${h.probability === null ? "not issued" : h.probability}</li>`).join("")}</ul></div>` +
@@ -2006,6 +2076,8 @@ function kp26CountryDetail(code) {
     known.map(([k, v]) => `- ${kp26IndicatorLabel(k)}: ${kp26Round(v.value)} (${v.year})`).join("\n") +
     `\nUnknown series: ${vals.filter(([, v]) => !v).map(([k]) => kp26IndicatorLabel(k)).join(", ") || "none"}\n` +
     recs.map(r => `- Decision/record: ${r.title} (${r.date_label})`).join("\n") +
+    (dcByCode[code] ? `\nBulk tier ${dcByCode[code].decision_tier}: ` +
+      DC_KINDS.map(k => `${k}=${dcCount(dcByCode[code], k)} (${dcYearSpan(dcByCode[code], k)})`).join(", ") : "") +
     `\nSource: country index + forecast report inside snapshot, checked ${D.country_index.checked_date}. Licence: see snapshot sources; values keep source terms.`;
   kp26SetDetail(`${c.name} (${c.code_alpha2})`, html, body, `#/country/${code}`);
 }

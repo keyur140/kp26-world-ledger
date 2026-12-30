@@ -48,7 +48,7 @@ class TestDecisionsFiltersAllValues(unittest.TestCase):
     def test_honest_unknown_counts(self):
         self.assertIn("0 loaded records (unknown)", APP)
         self.assertIn('unknown, not "nothing happened"', APP)
-        self.assertIn("unknown here, never guessed", APP)
+        self.assertIn("deep coverage is India + Pakistan only, never guessed", APP)
         self.assertIn('id="ledgerFilterNote"', HTML)
 
 
