@@ -37,10 +37,13 @@ re-run for this edition. Nothing is rounded up.
 | Exploratory Run A (till 2022) | 92,951 values, 43.34% missing; 60/60 series-horizon cells; **no-change baseline best 54, drift 5, log-drift 1 — honest null** |
 | Exploratory Run B (till 2026) | Indicators through 2024: 96,946 values, 42.72% missing; ledger through Dec 2026; **probabilities issued 0, scored outcomes 0** |
 | Forecast report | All **249 by name** (`docs/FORECAST_REPORT.md`): tier, decisions inside, latest values or unknown, horizons 3/6/12/24/36/48/60 months all **not issued** until readiness gate passes, no-change baseline stated |
-| Code | Package `src/world_ledger/`, CLI `world-ledger` (validate, ingest, snapshot, seal, chunk, shrink-pack, restore, query, index, countries, country, forecast-score, study-check); fresh-copy install verified |
-| Tests / validator | **210/210 tests OK**; bulk **152 files / 224,872,684 bytes, 38 sources, 24/24 sectors**; decision coverage **195 A + 49 B + 4 C = 248/249** tiered, 1 unknown, deep India+Pakistan only; validator **VALID**; independent verifier `tools/verify_ledger.py` VERIFIED |
+| Code | Package `src/world_ledger/`, CLI `world-ledger` (validate, ingest-world-bank, snapshot, seal, chunk, shrink-pack, restore, query/index, countries, country, forecast-score, study-check); fresh-copy install verified |
+| Decision coverage | **195 A** bulk decision-like + **49 B** government-profile/election evidence + **4 C** context-only = **248/249** any record inside, tiers never collapsed; **1 UNKNOWN** (US minor outlying islands); deep checked India + Pakistan only |
+| Monthly / forecast gate | Monthly snapshot + fresh signals + scoring from 1 Jan 2027, approval-gated publication; gate **NOT ISSUED** at 3/6/12/24/36/48/60 months in final exploratory run — sealed **0**, probabilities **0**, scored **0** |
+| Languages | **16 UI language packs** (English + 15; 895 entries ×14, Urdu 811); Gujarati/Hindi author languages, verification pending; other 13 machine/unchecked and labelled |
+| Tests / validator | **210/210 tests OK**; bulk **152 files / 224,872,684 bytes, 38 sources, 24/24 sectors**; validator **VALID**; independent verifier `tools/verify_ledger.py` VERIFIED |
 | PWA | Live at https://keyur140.github.io/kp26-world-ledger/ ; manifest + service worker + 192/512 icons, Ask the Ledger, forecast-249, install/offline handling |
-| Benchmarks (measured) | Validator median 0.640 s; country search ~61 µs; snapshot load 0.065 s; chunk dedupe 0 new on identical re-put, restore hash match; brotli ×2.618–×12.111 exact files |
+| Benchmarks (measured 2026-12-29) | Validator median 0.677793 s (5 runs); country search (find India) 61.0 µs median; snapshot load median 0.066941 s; chunk dedupe 0 new on identical re-put, restore hash match; brotli ×2.618–×12.111 exact files (`docs/BENCHMARKS.md`) |
 | Licence | **Dual licence, whole project:** code AGPL-3.0-only or commercial; documents CC BY 4.0; third-party data keep their own terms |
 | Method credit | Built with the **KP26 Method** (kp26-method repo, kp26kit 1.2.6) as working application / proof-of-use; kp26kit code **not imported yet**, stated honestly (`docs/KP26_METHOD_CREDIT.md`) |
 | Public state | Public repository; v0.1.2 GitHub/PyPI release (2026-12-30), Zenodo v0.1.1 DOI 10.5281/zenodo.25772509 until v0.1.2 archive DOI connected (v0.1.0: 10.5281/zenodo.25768573); OSF preregistration 10.17605/OSF.IO/EJZV4; Wiki (9 pages) and PWA live; HDSR proposal HDSR-2026-333 submitted (not a paper); probabilities issued 0, scored 0 |
@@ -144,4 +147,7 @@ Project-internal sources for Section 1: `README.md`,
 `docs/COUNTRIES.md`, `docs/WORLD_SNAPSHOT.md`,
 `docs/FORECAST_REPORT.md`, `docs/SOURCES_AND_LICENCES.md`,
 `docs/BENCHMARKS.md`, `docs/KP26_METHOD_CREDIT.md`,
-`study/run_a_till_2022/RESULTS.md`, `study/run_b_till_2026/RESULTS.md`.
+`study/run_a_till_2022/RESULTS.md`, `study/run_b_till_2026/RESULTS.md`,
+`docs/FINAL_EXPLORATORY_RUN_2026-12-29.md`,
+`docs/DECISION_COVERAGE_2026-12-29.md`,
+`docs/DECISION_COVERAGE_EXPANSION_2026-12-29.md`.

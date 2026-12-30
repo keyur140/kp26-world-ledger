@@ -26,11 +26,13 @@ what is not, no unverified world-first claim.
 | 🌐 Countries by name | **249** across 7 continents ([full list](docs/COUNTRIES.md)) |
 | ⭐ Special focus | **India** (Tier 3 deep) · Pakistan Tier 3 deep pair |
 | 🗄️ Whole-world snapshot | **296 entities · 12 series · 120,593 values** (47.77% missing, honest) |
-| 🧪 Exploratory Run A (till 2022) | No-change baseline **54/60** vs drift 5 — honest null |
+| 🧪 Exploratory Run A (till 2022) | No-change baseline **54/60** vs drift 5, log-drift 1 — honest null |
 | 🔭 Exploratory Run B (till 2026) | Indicators 2024 · ledger Dec 2026 · probabilities **0** |
 | 🏁 Final live-data run (2026-12-29) | 152 files · 24/24 sectors · 249 countries · probabilities **0** · [results](docs/FINAL_EXPLORATORY_RUN_2026-12-29.md) · [full PDF 20pp, all 249 countries](docs/FINAL_EXPLORATORY_RUN_2026-12-29.pdf) |
 | ✅ Tests | **210/210** · validator VALID · independent verifier `tools/verify_ledger.py` (24/24 sectors non-empty) |
-| 📅 Monthly | Snapshot + fresh signals + forecast scoring, 1st monthly |
+| 📅 Monthly | Snapshot + fresh signals + forecast scoring, 1st monthly from 1 Jan 2027, readiness-gate permitting; never publishes without Keyur approval |
+| 🗳️ Decision coverage | **195 A + 49 B + 4 C = 248/249** any record inside, tiers separate; **1 UNKNOWN**; deep checked India + Pakistan only |
+| 📄 HDSR proposal | Harvard Data Science Review **proposal** submitted 2026-12-30, **HDSR-2026-333** — proposal only, not an accepted paper |
 | 🔒 Status | Public, **v0.1.2 latest released** (consistency sync, 2026-12-30) · **OSF preregistered** [10.17605/OSF.IO/EJZV4](https://doi.org/10.17605/OSF.IO/EJZV4) ([OSF](https://osf.io/ejzv4/overview)) · **Zenodo v0.1.1** [10.5281/zenodo.25772509](https://doi.org/10.5281/zenodo.25772509) · PyPI `pip install kp26-world-ledger` |
 | 🗂️ All-data waves 1+2 final | **152 files · 224,872,684 bytes** licence-sorted (bulk 128/205,997,055 B, SA 5/18,685,897 B, NC-quarantine 19/189,732 B) · [gap closing](docs/GAP_CLOSING_2026-12-29.md) · **24/24 sectors non-empty** · [sector matrix](docs/SECTOR_COMPLETENESS.md) · [refusals](docs/REFUSALS.md) · [wave 3 + freeze gate](docs/WAVE3_AND_FREEZE_GATE.md) |
 
@@ -72,8 +74,8 @@ download builder; grounded Ask five checks.
 | Run | Data | Headline result | Honest read |
 |---|---|---|---|
 | Run A till 2022 | 92,951 values, 43.34% missing | No-change 54/60, drift 5, log-drift 1 | Naive drift does **not** beat no-change — the bar live forecasts must beat |
-| Run B till 2026 | 96,946 values, indicators 2024 | 45 correlation pairs (2024), null sectors listed | Correlation never causation; no probability issued |
-| Final live till Dec 2026 | 152 files, 224,872,684 B, 38 sources, 24/24 sectors, 249 countries | Gate NOT ISSUED all horizons, probabilities 0 | Exploratory, declared in OSF preregistration; honest null, gaps named |
+| Run B till 2026 | 96,946 values, 42.72% missing, indicators 2024 | 45 correlation pairs (2024), null sectors listed; probabilities 0, scored 0 | Correlation never causation; no probability issued |
+| Final live till Dec 2026 | 152 files, 224,872,684 B, 38 sources, 24/24 sectors, 249 countries | Gate NOT ISSUED all horizons, sealed 0, probabilities 0, scored 0 | Exploratory, declared in OSF preregistration; honest null, gaps named |
 | Decision-coverage till Dec 2026 | UNGA 954,382 + UNSC 41,559 vote rows, WB 22,525 projects, IPU 278 elections, CR-UNSC 2,815 resolutions | **195/249** ≥1 bulk decision-like inside, **54 UNKNOWN**; deep checked India+Pakistan only — [results](docs/DECISION_COVERAGE_2026-12-29.md) · [full PDF 12pp, all 249](docs/DECISION_COVERAGE_2026-12-29.pdf) | Bulk presence is **not** deep checking; UNKNOWN means none inside these sources, never that no decisions happened |
 | Decision-coverage expansion (54 unknown) | Factbook gov profiles (CC0) + Wikidata elections 90,790 items (CC0) + ReliefWeb (CC BY) + Natural Earth (public domain) | **195 A + 49 B + 4 C = 248/249** any record inside, tiers separate; **1 UNKNOWN** (US minor outlying islands); deep checked India+Pakistan only — [results](docs/DECISION_COVERAGE_EXPANSION_2026-12-29.md) · [full PDF 12pp, all 249](docs/DECISION_COVERAGE_EXPANSION_2026-12-29.pdf) | 248/249 is any-record coverage, **not** 248 deep records; B is profile/election evidence, C is context only — tiers never collapsed into decisions |
 
@@ -87,7 +89,7 @@ download builder; grounded Ask five checks.
 
 | Last run | Exact result |
 |---|---|
-| 🌍 Coverage | **249 countries** by name · **24/24 sectors** non-empty · **38 sources** |
+| 🌍 Coverage | **249 countries** by name · **24/24 sectors** non-empty · **38 sources** · snapshot join **215** with latest values, **34 unknown** |
 | 🗂️ Data inside | **152 files · 224,872,684 bytes** licence-sorted |
 | 🔭 Forecast gate | **NOT ISSUED** at 3/6/12/24/36/48/60 months — sealed **0**, probabilities **0**, scored **0** (honest null; no probability until the gate passes) |
 | 📏 Baseline bar | No-change **54/60** vs drift 5, log-drift 1 (Run A) — the bar live forecasts must beat |
@@ -98,11 +100,11 @@ download builder; grounded Ask five checks.
 
 | Benchmark | Measured |
 |---|---|
-| Validator wall time | median 0.701709 s (5 runs) |
-| Country search, 249 entries | ~60.0 µs median (find India) |
-| Snapshot load | median 0.064467 s (2,729,886 B) |
+| Validator wall time | median 0.677793 s (5 runs, measured 2026-12-29) |
+| Country search, 249 entries | 61.0 µs median (find India, 200 repeats) |
+| Snapshot load | median 0.066941 s (2,729,886 B, 5 runs) |
 | Chunk dedupe | 42 unique chunks, 0 new on identical re-put, restore hash match |
-| Storage | world snapshot brotli ×2.618, records ×4.592 (exact files only) |
+| Storage | brotli exact files only: country index ×12.111, UI data ×8.767, records ×4.592, world snapshot ×2.618 |
 | Forecast baselines (Run A) | no-change best 54/60 — honest null, the bar live forecasts must beat |
 
 Advanced layer: [roadmap](docs/ROADMAP.md) · [security & ethics](docs/SECURITY_AND_ETHICS.md) · [accessibility](docs/ACCESSIBILITY.md) · [data-quality scorecard](docs/DATA_QUALITY_SCORECARD.md) · [India profile example](docs/examples/INDIA_PROFILE.md) (any of 249: `python3 tools/country_profile.py NAME`). Forecast readiness gate: `src/world_ledger/readiness.py` — no probability until every check passes. Every-country forecast report: [docs/FORECAST_REPORT.md](docs/FORECAST_REPORT.md) + `data/forecast_report.json` (all 249 by name, decisions inside, horizons 3/6/12/24/36/48/60m not issued until gate passes, no guessing; `python3 tools/build_forecast_report.py`).
@@ -217,8 +219,8 @@ author, KEYUR SHAILESHKUMAR PATEL, takes responsibility for decisions. Contact: 
 > latest release v0.1.2 (2026-12-30, consistency sync);
 > v0.1.1 snapshot archived on Zenodo
 > [10.5281/zenodo.25772509](https://doi.org/10.5281/zenodo.25772509); v0.1.0 archived on Zenodo
-> [10.5281/zenodo.25768573](https://doi.org/10.5281/zenodo.25768573))
-> and published on PyPI [`kp26-world-ledger`](https://pypi.org/project/kp26-world-ledger/)).
+> [10.5281/zenodo.25768573](https://doi.org/10.5281/zenodo.25768573)
+> and published on PyPI [`kp26-world-ledger`](https://pypi.org/project/kp26-world-ledger/).
 > OSF preregistration is connected ([10.17605/OSF.IO/EJZV4](https://doi.org/10.17605/OSF.IO/EJZV4)).
 > Live PWA: https://keyur140.github.io/kp26-world-ledger/
 > Hugging Face and LinkedIn are still pending Keyur's separate yes
@@ -233,7 +235,7 @@ claim labelled and sourced. Unknown means unknown.
 
 ## What this build contains (real vs demo)
 
-Real, sourced, checked 2026-12-29:
+Real, sourced, data checked 2026-12-29, status synced 2026-12-30 (v0.1.2):
 
 - **Every country by name**: 249 country/territory entries across seven
   continents (Africa 58, Asia 52, Europe 51, North America 41, South
@@ -300,7 +302,7 @@ Real, sourced, checked 2026-12-29:
   every family with category/scope/access/licence status/terms/cadence/gate
   in [`docs/SOURCES_AND_LICENCES.md`](docs/SOURCES_AND_LICENCES.md)
   (generated by `python3 tools/build_sources_doc.py`);
-  data in `data/source_registry.json`. First licence-gated ingestion done (World Bank, below); no scraping run yet.
+  data in `data/source_registry.json`. Licence-gated bulk ingestion done (152 files, below); no unlicensed scraping.
 - **Decision universe**: each and every single decision across the whole
   globe, tier by tier — global bodies, national governments, subnational,
   institutional — each with denominator definition and coverage audit
@@ -358,7 +360,7 @@ summarised, not republished.
 - **Actual code package** `src/world_ledger/` (CLI `world-ledger`:
   validate, ingest-world-bank, snapshot, seal, chunk, shrink-pack,
   restore, query/index, countries/country, forecast-score, study-check), `pyproject.toml`
-  0.1.0 (public, v0.1.0 released 2026-12-29; Zenodo DOI 10.5281/zenodo.25768573),
+  0.1.2 (public; v0.1.0 first released 2026-12-29, Zenodo DOI 10.5281/zenodo.25768573; v0.1.2 consistency sync 2026-12-30),
   `CITATION.cff` (Zenodo v0.1.1 DOI 10.5281/zenodo.25772509; OSF DOI 10.17605/OSF.IO/EJZV4), `CONTRIBUTING.md`,
   `CHANGELOG.md`, CI workflow (read-only permissions), dual licence
   (below).
@@ -383,7 +385,7 @@ summarised, not republished.
 
 ## Open it
 
-Advanced PWA: **Ask the Ledger** (any country/decision/forecast, answers only from inside data with label/source/unknown), every-country forecast report (section 19, all 249), install prompt + offline status, sticky navigation, simple + standard reading. Offline, no server needed: open `index.html` in a browser. A test-signed APK exists for the author phone check (multi-page redesign 2026-12-29), not a public release; GitHub repo is public; wiki source pages are in `docs/wiki/` (live Wiki/Pages verified separately before claiming them live).
+Advanced PWA: **Ask the Ledger** (any country/decision/forecast, answers only from inside data with label/source/unknown), every-country forecast report (section 19, all 249), install prompt + offline status, sticky navigation, simple + standard reading. Offline, no server needed: open `index.html` in a browser. A test-signed APK exists for the author phone check (multi-page redesign 2026-12-29), not a public release; GitHub repo is public; wiki source pages are in `docs/wiki/`; live Wiki (9 pages) and GitHub Pages PWA verified 2026-12-29.
 Or serve locally:
 
 ```bash
@@ -425,8 +427,10 @@ Schema: `docs/SCHEMA.md` and `schema/`. Brief: `PROJECT_BRIEF.md`.
 - Not live: checked 2026-12-29; anything after the latest checked primary
   statement is unknown here. The fresh panel is not a global live feed:
   only the deep pair has checked December 2026 fresh items.
-- Secondary timelines are labelled `report`; primary treaty/legal texts and
-  most numeric indicators are not ingested yet (first batch below).
+- Secondary timelines are labelled `report`; bulk numeric/decision-like
+  data are ingested licence-sorted (152 files), but deep checked decision
+  records remain India + Pakistan only and primary treaty/legal texts are
+  link-and-summarise until licence-verified.
 - MEWS data-card/licence audit not done yet (method reuse only).
 - kp26kit integration not tested; sealing here is a local SHA-256 manifest.
 - Installed PyPI kp26-shrink package not tested; local old kp26shrink.py
