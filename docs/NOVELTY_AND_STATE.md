@@ -6,8 +6,7 @@ ORCID https://orcid.org/0009-0008-5261-043X · KP26 Research Lab
 Documents CC BY 4.0; code AGPL-3.0-only or commercial (dual licence,
 whole project). Status: public; latest released version **v0.1.2**
 (2026-12-30, consistency sync, authoritative current release;
-Zenodo DOI stays labelled v0.1.1, 10.5281/zenodo.25772509,
-until the v0.1.2 archive DOI is connected); OSF preregistered
+Zenodo v0.1.2 DOI 10.5281/zenodo.25774259); OSF preregistered
 10.17605/OSF.IO/EJZV4. Harvard Data Science Review article **proposal**
 submitted 2026-12-30, manuscript HDSR-2026-333 (proposal only,
 not an accepted paper).
@@ -46,7 +45,7 @@ re-run for this edition. Nothing is rounded up.
 | Benchmarks (measured 2026-12-29) | Validator median 0.677793 s (5 runs); country search (find India) 61.0 µs median; snapshot load median 0.066941 s; chunk dedupe 0 new on identical re-put, restore hash match; brotli ×2.618–×12.111 exact files (`docs/BENCHMARKS.md`) |
 | Licence | **Dual licence, whole project:** code AGPL-3.0-only or commercial; documents CC BY 4.0; third-party data keep their own terms |
 | Method credit | Built with the **KP26 Method** (kp26-method repo, kp26kit 1.2.6) as working application / proof-of-use; kp26kit code **not imported yet**, stated honestly (`docs/KP26_METHOD_CREDIT.md`) |
-| Public state | Public repository; v0.1.2 GitHub/PyPI release (2026-12-30), Zenodo v0.1.1 DOI 10.5281/zenodo.25772509 until v0.1.2 archive DOI connected (v0.1.0: 10.5281/zenodo.25768573); OSF preregistration 10.17605/OSF.IO/EJZV4; Wiki (9 pages) and PWA live; HDSR proposal HDSR-2026-333 submitted (not a paper); probabilities issued 0, scored 0 |
+| Public state | Public repository; v0.1.2 GitHub/PyPI release (2026-12-30), Zenodo v0.1.2 DOI 10.5281/zenodo.25774259 (v0.1.1: 10.5281/zenodo.25772509; v0.1.0: 10.5281/zenodo.25768573); OSF preregistration 10.17605/OSF.IO/EJZV4; Wiki (9 pages) and PWA live; HDSR proposal HDSR-2026-333 submitted (not a paper); probabilities issued 0, scored 0 |
 
 ## 2. SOTA comparison — reference systems (official descriptions)
 

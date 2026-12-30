@@ -450,7 +450,7 @@ function kp26AboutBody() {
     `Brunel University London project. ORCID https://orcid.org/` +
     `${KP26_ABOUT.orcid}. GitHub: github.com/${KP26_ABOUT.github} ` +
     `(this repo is public, v0.1.2 latest released; OSF preregistered ` +
-    `10.17605/OSF.IO/EJZV4; Zenodo 10.5281/zenodo.25772509; not a live feed). ` +
+    `10.17605/OSF.IO/EJZV4; Zenodo 10.5281/zenodo.25774259; not a live feed). ` +
     `Licences: code AGPL-3.0-only or commercial; documents CC BY 4.0; ` +
     `third-party data keeps its own terms (ShareAlike stays ShareAlike, ` +
     `NonCommercial quarantine is not for commercial redistribution). ` +
@@ -493,7 +493,7 @@ function kp26AboutBody() {
       `rel="noopener">github.com/${esc(KP26_ABOUT.github)}</a> ` +
       `(this World Ledger repo is public, v0.1.2 latest released; OSF ` +
       `preregistered 10.17605/OSF.IO/EJZV4; Zenodo ` +
-      `10.5281/zenodo.25772509).`) +
+      `10.5281/zenodo.25774259).`) +
     card("Assistant credit — transparency",
       `<strong>KP26 (Muse assistant)</strong> helped build and test ` +
       `this project. It is the <strong>only AI assistant</strong> used ` +
@@ -553,11 +553,11 @@ function kp26AboutAnswer(q, level) {
      `Email ${A.email}. Corrections welcome — please include a source.`,
      `ORCID https://orcid.org/${A.orcid} · GitHub github.com/` +
      `${A.github}. This repo is public, v0.1.2 latest released; Zenodo ` +
-     `10.5281/zenodo.25772509.`],
+     `10.5281/zenodo.25774259.`],
     [/orcid|github/,
      `ORCID ${A.orcid}; GitHub github.com/${A.github}.`,
      `Author ${A.author}. The World Ledger repo is public and ` +
-     `v0.1.2 latest released; OSF 10.17605/OSF.IO/EJZV4; Zenodo 10.5281/zenodo.25772509.`],
+     `v0.1.2 latest released; OSF 10.17605/OSF.IO/EJZV4; Zenodo 10.5281/zenodo.25774259.`],
     [/assistant|muse|which ai|chatgpt|claude|helped build/,
      `KP26 (Muse assistant) — the only AI assistant used here. ` +
      `It is not an author.`,
@@ -576,7 +576,7 @@ function kp26AboutAnswer(q, level) {
      `personal research name, not a registered company.`],
     [/publish|public|osf|live|released/,
      `Public, v0.1.2 latest released, OSF preregistered, Zenodo ` +
-     `10.5281/zenodo.25772509 — not a live feed, ` +
+     `10.5281/zenodo.25774259 — not a live feed, ` +
      `checked ${R.checked_date}.`,
      `Status inside: ${R.status} Release steps each need ` +
      `the author's exact approval; nothing here claims otherwise.`],

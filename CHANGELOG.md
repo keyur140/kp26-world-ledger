@@ -5,6 +5,8 @@ Dated entries are records of what happened; they are not rewritten.
 
 ## 0.1.2 - 2026-12-30
 
+- Zenodo v0.1.2 DOI [10.5281/zenodo.25774259](https://doi.org/10.5281/zenodo.25774259) published and connected everywhere current (2026-12-30); v0.1.1 DOI [10.5281/zenodo.25772509](https://doi.org/10.5281/zenodo.25772509) and v0.1.0 DOI [10.5281/zenodo.25768573](https://doi.org/10.5281/zenodo.25768573) kept in dated/historical records. No new release for this DOI sync.
+
 - Consistency sync: novelty/SOTA edition 2026-12-30 (public, OSF 10.17605/OSF.IO/EJZV4, Zenodo v0.1.1 10.5281/zenodo.25772509, tests 210/210, bulk 152 files); roadmap/support synced; historical wave-3/refusals docs labelled historical, numbers untouched; banner chart regenerated 210/210.
 - Harvard Data Science Review article proposal submitted 2026-12-30, manuscript HDSR-2026-333 (proposal only, not an accepted paper).
 - Released 2026-12-30 on Keyur's exact-version yes: GitHub release v0.1.2 + PyPI publish follow from the tag; Zenodo DOI stays labelled v0.1.1 (10.5281/zenodo.25772509) until the v0.1.2 archive DOI is connected.

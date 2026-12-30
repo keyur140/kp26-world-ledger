@@ -13,9 +13,8 @@ anything public, submitted or released.
   exploratory, benchmarks, sources/licences (108 families),
   data-quality scorecard, country profiles, forecast readiness gate.
 - Public GitHub repo, Wiki (9 pages) and PWA live; v0.1.0 and
-  v0.1.1 and v0.1.2 released (GitHub/PyPI); Zenodo DOI stays
-  labelled v0.1.1 (10.5281/zenodo.25772509) until the v0.1.2
-  archive DOI is connected;
+  v0.1.1 and v0.1.2 released (GitHub/PyPI/Zenodo); Zenodo
+  v0.1.2 DOI 10.5281/zenodo.25774259;
   OSF preregistered 10.17605/OSF.IO/EJZV4; monthly schedule from
   1 Jan 2027; decision coverage 248/249 tiered, 1 unknown.
 - Harvard Data Science Review article proposal submitted

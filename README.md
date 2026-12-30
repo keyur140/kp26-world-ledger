@@ -9,7 +9,7 @@
 [![Docs](https://img.shields.io/badge/docs-CC_BY_4.0-teal)](LICENSE-DOCS.md)
 [![Status](https://img.shields.io/badge/status-public_v0.1.2-brightgreen)](#limits-and-not-tested)
 [![OSF](https://img.shields.io/badge/OSF-10.17605%2FOSF.IO%2FEJZV4-blue)](https://doi.org/10.17605/OSF.IO/EJZV4)
-[![Zenodo](https://zenodo.org/badge/DOI/10.5281/zenodo.25772509.svg)](https://doi.org/10.5281/zenodo.25772509)
+[![Zenodo](https://zenodo.org/badge/DOI/10.5281/zenodo.25774259.svg)](https://doi.org/10.5281/zenodo.25774259)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0008--5261--043X-green)](https://orcid.org/0009-0008-5261-043X)
 
 **Every country by name. Every decision in the checked record. Every claim
@@ -33,7 +33,7 @@ what is not, no unverified world-first claim.
 | 📅 Monthly | Snapshot + fresh signals + forecast scoring, 1st monthly from 1 Jan 2027, readiness-gate permitting; never publishes without Keyur approval |
 | 🗳️ Decision coverage | **195 A + 49 B + 4 C = 248/249** any record inside, tiers separate; **1 UNKNOWN**; deep checked India + Pakistan only |
 | 📄 HDSR proposal | Harvard Data Science Review **proposal** submitted 2026-12-30, **HDSR-2026-333** — proposal only, not an accepted paper |
-| 🔒 Status | Public, **v0.1.2 latest released** (consistency sync, 2026-12-30) · **OSF preregistered** [10.17605/OSF.IO/EJZV4](https://doi.org/10.17605/OSF.IO/EJZV4) ([OSF](https://osf.io/ejzv4/overview)) · **Zenodo v0.1.1** [10.5281/zenodo.25772509](https://doi.org/10.5281/zenodo.25772509) · PyPI `pip install kp26-world-ledger` |
+| 🔒 Status | Public, **v0.1.2 latest released** (consistency sync, 2026-12-30) · **OSF preregistered** [10.17605/OSF.IO/EJZV4](https://doi.org/10.17605/OSF.IO/EJZV4) ([OSF](https://osf.io/ejzv4/overview)) · **Zenodo v0.1.2** [10.5281/zenodo.25774259](https://doi.org/10.5281/zenodo.25774259) · PyPI `pip install kp26-world-ledger` |
 | 🗂️ All-data waves 1+2 final | **152 files · 224,872,684 bytes** licence-sorted (bulk 128/205,997,055 B, SA 5/18,685,897 B, NC-quarantine 19/189,732 B) · [gap closing](docs/GAP_CLOSING_2026-12-29.md) · **24/24 sectors non-empty** · [sector matrix](docs/SECTOR_COMPLETENESS.md) · [refusals](docs/REFUSALS.md) · [wave 3 + freeze gate](docs/WAVE3_AND_FREEZE_GATE.md) |
 
 ## All-data waves 1+2 final + wave 3 (2026-12-29, public, OSF preregistered)
@@ -216,7 +216,8 @@ author, KEYUR SHAILESHKUMAR PATEL, takes responsibility for decisions. Contact: 
 
 > **Public repo. Not a live feed.**
 > GitHub repo `keyur140/kp26-world-ledger` is public (2026-12-29) and
-> latest release v0.1.2 (2026-12-30, consistency sync);
+> latest release v0.1.2 (2026-12-30, consistency sync) archived on Zenodo
+> [10.5281/zenodo.25774259](https://doi.org/10.5281/zenodo.25774259);
 > v0.1.1 snapshot archived on Zenodo
 > [10.5281/zenodo.25772509](https://doi.org/10.5281/zenodo.25772509); v0.1.0 archived on Zenodo
 > [10.5281/zenodo.25768573](https://doi.org/10.5281/zenodo.25768573)
@@ -361,7 +362,7 @@ summarised, not republished.
   validate, ingest-world-bank, snapshot, seal, chunk, shrink-pack,
   restore, query/index, countries/country, forecast-score, study-check), `pyproject.toml`
   0.1.2 (public; v0.1.0 first released 2026-12-29, Zenodo DOI 10.5281/zenodo.25768573; v0.1.2 consistency sync 2026-12-30),
-  `CITATION.cff` (Zenodo v0.1.1 DOI 10.5281/zenodo.25772509; OSF DOI 10.17605/OSF.IO/EJZV4), `CONTRIBUTING.md`,
+  `CITATION.cff` (Zenodo v0.1.2 DOI 10.5281/zenodo.25774259; OSF DOI 10.17605/OSF.IO/EJZV4), `CONTRIBUTING.md`,
   `CHANGELOG.md`, CI workflow (read-only permissions), dual licence
   (below).
 - **Whole-world snapshot** `data/world_snapshot.json`: World Bank WDI,
@@ -436,13 +437,13 @@ Schema: `docs/SCHEMA.md` and `schema/`. Brief: `PROJECT_BRIEF.md`.
 - Installed PyPI kp26-shrink package not tested; local old kp26shrink.py
   exact container tested (see `docs/STORAGE_SHRINK.md`), phone restore
   time not tested. PWA install on a real phone not tested.
-- Released v0.1.2 (2026-12-30, latest): consistency sync; v0.1.1 (2026-12-29): GitHub/PyPI, Zenodo DOI [10.5281/zenodo.25772509](https://doi.org/10.5281/zenodo.25772509); v0.1.0 Zenodo [10.5281/zenodo.25768573](https://doi.org/10.5281/zenodo.25768573). OSF DOI: 10.17605/OSF.IO/EJZV4.
+- Released v0.1.2 (2026-12-30, latest): consistency sync, Zenodo DOI [10.5281/zenodo.25774259](https://doi.org/10.5281/zenodo.25774259); v0.1.1 (2026-12-29): GitHub/PyPI, Zenodo DOI [10.5281/zenodo.25772509](https://doi.org/10.5281/zenodo.25772509); v0.1.0 Zenodo [10.5281/zenodo.25768573](https://doi.org/10.5281/zenodo.25768573). OSF DOI: 10.17605/OSF.IO/EJZV4.
 - Harvard Data Science Review article **proposal** submitted 2026-12-30, manuscript **HDSR-2026-333** — proposal only, not an accepted paper; full manuscript only if invited.
 
 ## Your decision next
 
 Name chosen: KP26 World Ledger. Licence decided 2026-12-28 (below).
-OSF preregistration done (10.17605/OSF.IO/EJZV4); repo public; v0.1.2 consistency release on GitHub/PyPI (v0.1.1 snapshot 2026-12-29); Zenodo v0.1.1 DOI [10.5281/zenodo.25772509](https://doi.org/10.5281/zenodo.25772509) (v0.1.0 DOI [10.5281/zenodo.25768573](https://doi.org/10.5281/zenodo.25768573)). Monthly live forecasts from 1 Jan 2027, gate permitting. HDSR proposal HDSR-2026-333 submitted 2026-12-30 (not a paper). v0.1.2 released 2026-12-30 on exact-version yes; Zenodo DOI stays labelled v0.1.1 until the v0.1.2 archive DOI is connected.
+OSF preregistration done (10.17605/OSF.IO/EJZV4); repo public; v0.1.2 consistency release on GitHub/PyPI (v0.1.1 snapshot 2026-12-29); Zenodo v0.1.2 DOI [10.5281/zenodo.25774259](https://doi.org/10.5281/zenodo.25774259) (v0.1.1 DOI [10.5281/zenodo.25772509](https://doi.org/10.5281/zenodo.25772509); v0.1.0 DOI [10.5281/zenodo.25768573](https://doi.org/10.5281/zenodo.25768573)). Monthly live forecasts from 1 Jan 2027, gate permitting. HDSR proposal HDSR-2026-333 submitted 2026-12-30 (not a paper). v0.1.2 released 2026-12-30 on exact-version yes; Zenodo v0.1.2 DOI 10.5281/zenodo.25774259 connected 2026-12-30; no new release for this DOI sync.
 
 ## Licence (same dual licence as AI AUDIT ACT KP26)
 
