@@ -38,7 +38,7 @@ what is not, no unverified world-first claim.
 | 📅 Monthly | Runs by itself from 1 Jan 2027: data on days 1–3, seal on day 10. Forecasts only when a method passes the readiness gate; nothing is published without Keyur approval |
 | 🗳️ Decision coverage | **195 A + 49 B + 4 C = 248/249** any record inside, tiers separate; **1 UNKNOWN**; deep checked India + Pakistan only |
 | 📄 HDSR proposal | Harvard Data Science Review **proposal** submitted 2026-12-30, **HDSR-2026-333** — proposal only, not an accepted paper |
-| 🔒 Status | Public, **v0.1.2 latest released** (consistency sync, 2026-12-30) · **OSF preregistered** [10.17605/OSF.IO/EJZV4](https://doi.org/10.17605/OSF.IO/EJZV4) ([OSF](https://osf.io/ejzv4/overview)) · **Zenodo v0.1.2** [10.5281/zenodo.25774259](https://doi.org/10.5281/zenodo.25774259) · PyPI `pip install kp26-world-ledger` |
+| 🔒 Status | Public, **v0.1.3 latest released** (2026-12-31) · **OSF preregistered** [10.17605/OSF.IO/EJZV4](https://doi.org/10.17605/OSF.IO/EJZV4) ([OSF](https://osf.io/ejzv4/overview)) · **Zenodo, all versions** [10.5281/zenodo.25768572](https://doi.org/10.5281/zenodo.25768572) · PyPI `pip install kp26-world-ledger` |
 | 🗂️ All-data waves 1+2 final | **152 files · 224,872,684 bytes** licence-sorted (bulk 128/205,997,055 B, SA 5/18,685,897 B, NC-quarantine 19/189,732 B) · [gap closing](docs/GAP_CLOSING_2026-12-29.md) · **24/24 sectors non-empty** · [sector matrix](docs/SECTOR_COMPLETENESS.md) · [refusals](docs/REFUSALS.md) · [wave 3 + freeze gate](docs/WAVE3_AND_FREEZE_GATE.md) |
 
 ## All-data waves 1+2 final + wave 3 (2026-12-29, public, OSF preregistered)
@@ -221,7 +221,7 @@ author. The author, KEYUR SHAILESHKUMAR PATEL, takes responsibility for decision
 
 > **Public repo. Not a live feed.**
 > GitHub repo `keyur140/kp26-world-ledger` is public (2026-12-29) and
-> latest release v0.1.2 (2026-12-30, consistency sync) archived on Zenodo
+> latest release v0.1.3 (2026-12-31) archived on Zenodo
 > [10.5281/zenodo.25774259](https://doi.org/10.5281/zenodo.25774259);
 > v0.1.1 snapshot archived on Zenodo
 > [10.5281/zenodo.25772509](https://doi.org/10.5281/zenodo.25772509); v0.1.0 archived on Zenodo
@@ -241,7 +241,7 @@ claim labelled and sourced. Unknown means unknown.
 
 ## What this build contains (real vs demo)
 
-Real, sourced, data checked 2026-12-29, status synced 2026-12-30 (v0.1.2):
+Real, sourced, data checked 2026-12-29, status synced 2026-12-31 (v0.1.3):
 
 - **Every country by name**: 249 country/territory entries across seven
   continents (Africa 58, Asia 52, Europe 51, North America 41, South
@@ -366,8 +366,8 @@ summarised, not republished.
 - **Actual code package** `src/world_ledger/` (CLI `world-ledger`:
   validate, ingest-world-bank, snapshot, seal, chunk, shrink-pack,
   restore, query/index, countries/country, forecast-score, study-check), `pyproject.toml`
-  0.1.2 (public; v0.1.0 first released 2026-12-29, Zenodo DOI 10.5281/zenodo.25768573; v0.1.2 consistency sync 2026-12-30),
-  `CITATION.cff` (Zenodo v0.1.2 DOI 10.5281/zenodo.25774259; OSF DOI 10.17605/OSF.IO/EJZV4), `CONTRIBUTING.md`,
+  (public; v0.1.0 first released 2026-12-29; every release with its Zenodo DOI is listed under Status below),
+  `CITATION.cff` (Zenodo DOI for all versions 10.5281/zenodo.25768572; OSF DOI 10.17605/OSF.IO/EJZV4), `CONTRIBUTING.md`,
   `CHANGELOG.md`, CI workflow (read-only permissions), dual licence
   (below).
 - **Whole-world snapshot** `data/world_snapshot.json`: World Bank WDI,
@@ -450,13 +450,13 @@ Schema: `docs/SCHEMA.md` and `schema/`. Brief: `PROJECT_BRIEF.md`.
 - Installed PyPI kp26-shrink package not tested; local old kp26shrink.py
   exact container tested (see `docs/STORAGE_SHRINK.md`), phone restore
   time not tested. PWA install on a real phone not tested.
-- Released v0.1.2 (2026-12-30, latest): consistency sync, Zenodo DOI [10.5281/zenodo.25774259](https://doi.org/10.5281/zenodo.25774259); v0.1.1 (2026-12-29): GitHub/PyPI, Zenodo DOI [10.5281/zenodo.25772509](https://doi.org/10.5281/zenodo.25772509); v0.1.0 Zenodo [10.5281/zenodo.25768573](https://doi.org/10.5281/zenodo.25768573). OSF DOI: 10.17605/OSF.IO/EJZV4.
+- Released v0.1.3 (2026-12-31): check and repair of the whole app, the monthly update that runs by itself, and the PyPI description, Zenodo DOI [10.5281/zenodo.25843718](https://doi.org/10.5281/zenodo.25843718); v0.1.2 (2026-12-30): consistency sync, Zenodo DOI [10.5281/zenodo.25774259](https://doi.org/10.5281/zenodo.25774259); v0.1.1 (2026-12-29): GitHub/PyPI, Zenodo DOI [10.5281/zenodo.25772509](https://doi.org/10.5281/zenodo.25772509); v0.1.0 Zenodo [10.5281/zenodo.25768573](https://doi.org/10.5281/zenodo.25768573). OSF DOI: 10.17605/OSF.IO/EJZV4.
 - Harvard Data Science Review article **proposal** submitted 2026-12-30, manuscript **HDSR-2026-333** — proposal only, not an accepted paper; full manuscript only if invited.
 
 ## Your decision next
 
 Name chosen: KP26 World Ledger. Licence decided 2026-12-28 (below).
-OSF preregistration done (10.17605/OSF.IO/EJZV4); repo public; v0.1.2 consistency release on GitHub/PyPI (v0.1.1 snapshot 2026-12-29); Zenodo v0.1.2 DOI [10.5281/zenodo.25774259](https://doi.org/10.5281/zenodo.25774259) (v0.1.1 DOI [10.5281/zenodo.25772509](https://doi.org/10.5281/zenodo.25772509); v0.1.0 DOI [10.5281/zenodo.25768573](https://doi.org/10.5281/zenodo.25768573)). Monthly live forecasts from 1 Jan 2027, gate permitting. HDSR proposal HDSR-2026-333 submitted 2026-12-30 (not a paper). v0.1.2 released 2026-12-30 on exact-version yes; Zenodo v0.1.2 DOI 10.5281/zenodo.25774259 connected 2026-12-30; no new release for this DOI sync.
+OSF preregistration done (10.17605/OSF.IO/EJZV4); repo public; v0.1.3 released 2026-12-31 on GitHub/PyPI, Zenodo v0.1.3 DOI [10.5281/zenodo.25843718](https://doi.org/10.5281/zenodo.25843718), on the author's word; v0.1.2 consistency release (v0.1.1 snapshot 2026-12-29); Zenodo v0.1.2 DOI [10.5281/zenodo.25774259](https://doi.org/10.5281/zenodo.25774259) (v0.1.1 DOI [10.5281/zenodo.25772509](https://doi.org/10.5281/zenodo.25772509); v0.1.0 DOI [10.5281/zenodo.25768573](https://doi.org/10.5281/zenodo.25768573)). Monthly data run from 1 Jan 2027; forecasts only when a method passes the readiness gate. HDSR proposal HDSR-2026-333 submitted 2026-12-30 (not a paper). v0.1.2 released 2026-12-30 on exact-version yes; Zenodo v0.1.2 DOI 10.5281/zenodo.25774259 connected 2026-12-30; no new release for this DOI sync.
 
 ## Licence (same dual licence as AI AUDIT ACT KP26)
 

@@ -39,7 +39,7 @@ every change.
 
 | No. | Found | State | What | Proof or way out |
 |---|---|---|---|---|
-| P1 | 30 Dec 2026 | Open until the next release | The PyPI page of versions 0.1.0 to 0.1.2 has no description and no links. A published version cannot be changed. | The text is ready in `docs/PYPI.md`. |
+| P1 | 30 Dec 2026 | Fixed in 0.1.3 | The PyPI page of versions 0.1.0 to 0.1.2 has no description and no links. A published version cannot be changed. | Version 0.1.3 (31 Dec 2026) carries the description from `docs/PYPI.md` and the links. |
 | P2 | 31 Dec 2026 | Limit | The installed package holds the commands, not the data. Outside a clone of this repository the data commands stop with "no KP26 World Ledger root found". | `docs/PYPI.md` says how to start. |
 | P3 | 31 Dec 2026 | Fixed | The half-yearly release would have stopped on GitHub, because the storage measurement needs the package brotli and nothing installed it. | |
 | P4 | 31 Dec 2026 | Fixed | `SHA256SUMS` did not fit two files, named 153 files that are not here and left out two. | `python3 tools/sums.py --check` runs on every change. |
