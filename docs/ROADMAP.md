@@ -5,7 +5,7 @@ not an official Brunel University London project). Documents CC BY 4.0.
 No dates are promises; each stage needs Keyur's exact approval before
 anything public, submitted or released.
 
-## Done (public v0.1.2, released 2026-12-30)
+## Done (public, released)
 
 - Code package + CLI, offline PWA UI, every country by name (249,
   India special), whole-world sealed snapshot (296 entities, 12
@@ -21,6 +21,10 @@ anything public, submitted or released.
   2026-12-30, HDSR-2026-333 (proposal only, not an accepted paper;
   full manuscript only if invited).
 - v0.1.2 consistency sync released 2026-12-30.
+- v0.1.3 released 2026-12-31: check and repair of the whole app, a
+  browser test on every change, the monthly data run that starts by
+  itself (first run 1 Jan 2027), the PyPI description; Zenodo v0.1.3
+  DOI 10.5281/zenodo.25843718.
 
 ## Next gates (in order, each ask-first)
 

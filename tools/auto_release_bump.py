@@ -56,6 +56,12 @@ def main():
     readme = read("README.md")
     readme = readme.replace(f"status-public_v{old}-",
                             f"status-public_v{new}-", 1)
+    readme = re.sub(rf"\*\*v{re.escape(old)} latest released\*\* \(\d{{4}}-\d\d-\d\d\)",
+                    f"**v{new} latest released** ({today.isoformat()})",
+                    readme, count=1)
+    readme = re.sub(rf"> latest release v{re.escape(old)} \(\d{{4}}-\d\d-\d\d\)",
+                    f"> latest release v{new} ({today.isoformat()})",
+                    readme, count=1)
     readme = readme.replace(f"**v{old} snapshot release**",
                             f"**v{new} snapshot release**", 1)
     write("README.md", readme)
@@ -75,7 +81,17 @@ def main():
     marker = "## " + old + " - "
     if marker not in changelog:
         sys.exit("changelog marker for current version not found")
-    write("CHANGELOG.md", changelog.replace(marker, entry + marker, 1))
+    # What stood under "Unreleased" is released now: it moves into the
+    # new section, and "Unreleased" starts empty.
+    open_title = "## Unreleased\n"
+    if open_title in changelog.split(marker, 1)[0]:
+        head, waiting = changelog.split(marker, 1)[0].split(open_title, 1)
+        changelog = (head + open_title + "\n" + entry + waiting.strip("\n")
+                     + ("\n\n" if waiting.strip() else "")
+                     + marker + changelog.split(marker, 1)[1])
+    else:
+        changelog = changelog.replace(marker, entry + marker, 1)
+    write("CHANGELOG.md", changelog)
 
     # Service-worker cache bump so the PWA picks up new wording.
     sw = read("sw.js")

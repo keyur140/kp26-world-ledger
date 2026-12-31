@@ -5,6 +5,11 @@ Dated entries are records of what happened; they are not rewritten.
 
 ## Unreleased
 
+- Zenodo v0.1.3 DOI [10.5281/zenodo.25843718](https://doi.org/10.5281/zenodo.25843718) archived 2026-12-31. Living pages now give the DOI for all versions, [10.5281/zenodo.25768572](https://doi.org/10.5281/zenodo.25768572), which stays right after each release, and the release tool renews the status lines of the README and moves the "Unreleased" entries under the new version. No new release for this sync.
+
+## 0.1.3 - 2026-12-31
+
+- Six-month auto snapshot release v0.1.3 (2026-12-31): patch bump by the auto-release workflow (author-approved 2026-12-29), tests gate green before release; GitHub release, PyPI publish and Zenodo archive follow from the tag. Previous Zenodo DOI stays labelled v0.1.2 until the new archive DOI is connected.
 - **Monthly update that runs by itself (2026-12-31).** `tools/monthly_run.py` and `.github/workflows/monthly-update.yml` read the World Bank on days 1 to 3 (492 measures and all projects with a board date since 2025), compare every value with the month before, and on day 10 write the completeness numbers, test the exact restore and seal the month. The result reaches the app when the author merges it. The app shows the newest value of each measure and what changed. First read on 2026-12-31 to close two gaps: the newest values of the 12 country-page measures (2025), and the World Bank projects of 2025 and 2026 (1,014 for the countries here). The first registered month is January 2027. No forecast is issued: no method has passed the readiness gate.
 - **Check and repair of the whole app (2026-12-31, by Claude, asked for by the author).** A country page opened by a link now shows its data; it used to say "shard could not load", online too. The data table opens on a dataset that has rows (77 countries opened empty before, 44 of them with indicator values inside) and shows the number of rows of each. A country opened once opens offline. The app no longer deletes the offline copies of the author's other apps on the same address. Ask and Search find "UK", "US", "South Korea" and "Ivory Coast", and no longer take Somalia for Mali. Phone: whole names in the bottom bar, shorter header, no sideways scroll, table rows as blocks. An update is no longer announced on the first visit. Data, records, studies and sealed protocols are unchanged. Every fault: [ISSUES.md](ISSUES.md).
 - **Checks and upkeep (2026-12-31).** `tools/browser_check.cjs` tries the app in a real browser on every change, all 249 countries included. `tools/sums.py` writes and checks `SHA256SUMS`, now also on every change; before, the list did not fit. New workflows copy `docs/wiki/` to the wiki and run the OpenSSF Scorecard. The half-yearly release installs brotli, without which it would have stopped. Actions are pinned to exact versions. Texts that still said "private" or "OSF HELD" are corrected; dated records are not rewritten.
@@ -14,10 +19,6 @@ Dated entries are records of what happened; they are not rewritten.
 - Per-country bulk decisions in app (2026-12-30): Ask, Decisions and country pages now show bulk decision-like records inside for all 249 (counts by type, source and year, origins-2026; Tier A 195, B 49, C 4, 1 UNKNOWN), from `data/decision_coverage.json` cross-checked against the sealed decision-coverage runs. Deep checked records remain India + Pakistan only; bulk is not deep checking.
 
 - PyPI long description prepared for the next release (2026-12-30): `docs/PYPI.md` added and wired as `readme` in `pyproject.toml`, with `[project.urls]` (Homepage, App, Documentation, Changelog, Issues, OSF, Zenodo). The published v0.1.2 PyPI page has no project description and PyPI metadata cannot be edited after upload, so the description appears only from the next version Keyur approves; no release was made for this fix.
-
-## 0.1.3 - 2026-12-31
-
-- Six-month auto snapshot release v0.1.3 (2026-12-31): patch bump by the auto-release workflow (author-approved 2026-12-29), tests gate green before release; GitHub release, PyPI publish and Zenodo archive follow from the tag. Previous Zenodo DOI stays labelled v0.1.2 until the new archive DOI is connected.
 
 ## 0.1.2 - 2026-12-30
 

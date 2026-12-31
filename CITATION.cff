@@ -1,5 +1,6 @@
 # KP26 World Ledger citation metadata.
-# Zenodo DOI (v0.1.2): 10.5281/zenodo.25774259 (2026-12-30).
+# Zenodo DOI for all versions: 10.5281/zenodo.25768572. It leads to the newest version
+# (v0.1.3: 10.5281/zenodo.25843718, 2026-12-31; v0.1.2: 10.5281/zenodo.25774259).
 # OSF preregistration DOI: 10.17605/OSF.IO/EJZV4 (2026-12-29).
 # AI assistants used: KP26 (Muse assistant) and Claude (Anthropic);
 # not authors. Author: KEYUR SHAILESHKUMAR PATEL.
@@ -9,8 +10,8 @@ message: "If you use this software, please cite it as below."
 title: "KP26 World Ledger"
 type: software
 version: 0.1.3
-doi: "10.5281/zenodo.25774259"
-url: "https://doi.org/10.5281/zenodo.25774259"
+doi: "10.5281/zenodo.25768572"
+url: "https://doi.org/10.5281/zenodo.25768572"
 license: AGPL-3.0-only
 authors:
   - given-names: "Keyur Shaileshkumar"
@@ -20,7 +21,7 @@ abstract: >-
   A checkable world-decision ledger: labelled records, licence-gated
   ingestion, SHA-256 sealed monthly snapshots, content-addressed
   chunks, exact pack/restore, and forecast scoring against a baseline.
-  Version 0.1.2 released 2026-12-30 (consistency sync); previous v0.1.1 snapshot; Zenodo v0.1.2 DOI 10.5281/zenodo.25774259 (v0.1.1 DOI 10.5281/zenodo.25772509; v0.1.0 DOI 10.5281/zenodo.25768573); OSF preregistration DOI 10.17605/OSF.IO/EJZV4. AI assistants used: KP26 (Muse
+  First released 2026-12-29. Zenodo DOI for all versions 10.5281/zenodo.25768572 (v0.1.3 DOI 10.5281/zenodo.25843718; v0.1.2 DOI 10.5281/zenodo.25774259; v0.1.1 DOI 10.5281/zenodo.25772509; v0.1.0 DOI 10.5281/zenodo.25768573); OSF preregistration DOI 10.17605/OSF.IO/EJZV4. AI assistants used: KP26 (Muse
   assistant) and Claude (Anthropic); not authors.
 keywords:
   - forecasting
