@@ -64,7 +64,7 @@ class TestPreciseAsk(unittest.TestCase):
     def test_country_answer_structure(self):
         for needle in ["How is ${esc(c.name)} doing?", "Key numbers",
                        "Decisions and fresh", "Unknowns", "Next questions",
-                       "data-ask-next", "World Bank WDI, checked snapshot"]:
+                       "data-ask-next", "World Bank WDI, read"]:
             self.assertIn(needle, APP, needle)
 
 

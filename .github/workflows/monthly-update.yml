@@ -1,0 +1,118 @@
+# KP26 World Ledger. Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab.
+# SPDX-License-Identifier: AGPL-3.0-only
+# The registered monthly schedule (osf/, docs/MONTHLY_UPDATE.md):
+#   days 1 to 3   read the sources (a day that succeeds ends the step)
+#   day 10        completeness, checks, exact restore, seal
+# Every test runs before anything is written. The result is a branch
+# monthly/YYYY-MM-fetch or -seal and an issue with a link; it reaches the
+# public app when Keyur merges it. With the repository variable
+# MONTHLY_PUBLISH set to "main", it is written to main directly instead.
+# A red step writes nothing. A month that was missed stays a gap.
+name: monthly-update
+
+on:
+  schedule:
+    - cron: "17 5 1-3 * *"
+    - cron: "17 5 10 * *"
+  workflow_dispatch:
+    inputs:
+      step:
+        description: "What to do for the current month"
+        type: choice
+        options: [fetch, seal]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: monthly-update
+  cancel-in-progress: false
+
+jobs:
+  month:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write   # the branch of the month
+      issues: write     # the message that it is ready
+      pages: write      # new build of the app after a direct write to main
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PUBLISH: ${{ vars.MONTHLY_PUBLISH }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: What is due
+        id: due
+        env:
+          ASKED: ${{ inputs.step }}
+        run: |
+          month=$(date -u +%Y-%m)
+          step=$ASKED
+          if [ -z "$step" ]; then
+            if [ "$(date -u +%-d)" -le 3 ]; then step=fetch; else step=seal; fi
+          fi
+          run=true
+          if [ "$step" = fetch ] && [ -f "data/monthly/$month/summary.json" ]; then run=false; fi
+          if [ "$step" = seal ] && [ -f "snapshots/$month/MANIFEST.json" ]; then run=false; fi
+          if [ "$step" = seal ] && [ ! -f "data/monthly/$month/summary.json" ] \
+            && git ls-remote --exit-code origin "refs/heads/monthly/$month-fetch" >/dev/null; then
+            echo "::error::The data of $month was read but is not merged (branch monthly/$month-fetch). Merge it, then run the seal by hand. Sealing now would record a gap."
+            exit 1
+          fi
+          if git ls-remote --exit-code origin "refs/heads/monthly/$month-$step" >/dev/null; then
+            echo "Branch monthly/$month-$step waits for a merge; delete it to run again."
+            run=false
+          fi
+          echo "$step for $month, run: $run"
+          { echo "month=$month"; echo "step=$step"; echo "run=$run"; } >> "$GITHUB_OUTPUT"
+      - name: Read or seal the month
+        if: steps.due.outputs.run == 'true'
+        env:
+          STEP: ${{ steps.due.outputs.step }}
+        run: |
+          python3 -m pip install --quiet brotli==1.2.0
+          python3 -u tools/monthly_run.py "$STEP"
+          python3 tools/monthly_run.py verify
+      - name: Every test
+        if: steps.due.outputs.run == 'true'
+        run: |
+          PYTHONPATH=src python3 -m unittest discover -s tests
+          PYTHONPATH=src python3 -m world_ledger validate
+          python3 tools/monthly_update.py --validate
+          python3 tools/verify_ledger.py
+          python3 tools/sums.py --check
+          npm install --no-save --no-audit --no-fund --prefix /tmp/pw playwright-core@1.63.0
+          NODE_PATH=/tmp/pw/node_modules node tools/browser_check.cjs
+      - name: Hand over
+        if: steps.due.outputs.run == 'true'
+        env:
+          MONTH: ${{ steps.due.outputs.month }}
+          STEP: ${{ steps.due.outputs.step }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email \
+            "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Monthly $STEP $MONTH"
+          if [ "$PUBLISH" = main ]; then
+            git push origin HEAD:main
+            gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" || true
+            exit 0
+          fi
+          branch="monthly/$MONTH-$STEP"
+          git push origin "HEAD:refs/heads/$branch"
+          python3 tools/monthly_run.py status > /tmp/status.json
+          {
+            echo "The monthly $STEP for $MONTH ran and every test passed."
+            echo
+            echo "**To publish it:** [open the pull request](https://github.com/$GITHUB_REPOSITORY/compare/main...$branch?expand=1) and merge it."
+            echo
+            echo '```json'; cat /tmp/status.json; echo '```'
+          } > /tmp/body.md
+          gh issue create --title "Monthly $STEP $MONTH is ready to publish" \
+            --body-file /tmp/body.md

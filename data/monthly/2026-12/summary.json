@@ -1,0 +1,9984 @@
+{
+ "month": "2026-12",
+ "retrieved": "2026-12-31",
+ "source": "World Bank (CC BY 4.0, licence read per series)",
+ "source_last_updated": [
+  "2026-12-16"
+ ],
+ "compared_with": "the data the app was published with",
+ "series_read": 492,
+ "series_refused": {},
+ "series_without_recent_value": [
+  "NY.TRF.NCTR.KN"
+ ],
+ "values_read": 531244,
+ "countries_with_values": 215,
+ "new_values": 0,
+ "revised_values": 0,
+ "withdrawn_values": 0,
+ "projects_since": "2025-01-01",
+ "projects_read": 1178,
+ "projects_by_status": {
+  "Active": 1038,
+  "Pipeline": 20,
+  "Dropped": 86,
+  "Closed": 34
+ },
+ "projects_on_country_pages": 1014,
+ "projects_new": 841,
+ "projects_outside_frame": [
+  "1M",
+  "1W",
+  "3E",
+  "3S",
+  "3T",
+  "3W",
+  "4E",
+  "6L",
+  "6R",
+  "7B",
+  "7C",
+  "7E",
+  "8S",
+  "E2",
+  "E3",
+  "E4",
+  "GZ",
+  "P3",
+  "RY",
+  "TP",
+  "W1",
+  "W2",
+  "XK",
+  "ZR"
+ ],
+ "gaps": [],
+ "missed_months": [],
+ "additions_sha256": "95efaa96eb9463f6d5bb806eb6f0eca5f3361ff3d09003b818e3a8a0e744cef8",
+ "pack": {
+  "file": "month.json.kp26",
+  "bytes": 3745829,
+  "sha256_restored": "f203e90b00e5697790d39477e8e0b03764b7ff8c896d5183096a06f678c41baf",
+  "merkle_root_sha256": "237795079f69a85fd2cec39a489cf6f3e2124a6507c3a2d5d7eae6667b03f91d"
+ },
+ "latest": {
+  "DZ": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 6051.00322704182
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 3.81554371887785
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 5850
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 38.9789440161631
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 16.8347751595565
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 22.1441688566065
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 14.5120041000651
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2024,
+    "value": 9.45462250569716
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 45.6814597798915
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2011,
+    "value": 0
+   },
+   "SI.POV.GINI": {
+    "year": 2011,
+    "value": 27.6
+   }
+  },
+  "AO": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 3106.39970125349
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 3.13353542450008
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 2850
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 34.9040244472812
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 23.1484479130821
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 11.7555765341991
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 25.4284964333162
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 6.84308221077778
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 46.4955952253926
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 55.5
+   },
+   "SI.POV.DDAY": {
+    "year": 2018,
+    "value": 39.3
+   },
+   "SI.POV.GINI": {
+    "year": 2018,
+    "value": 51.3
+   }
+  },
+  "BJ": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 1963.53435332687
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 8.0723924306612
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 1900
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 50.9722110329922
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 22.0190872072964
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 28.9531238256958
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 24.5272817690104
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 9.1902901440263
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 49.3547860788586
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 59
+   },
+   "SI.POV.DDAY": {
+    "year": 2021,
+    "value": 27.2
+   },
+   "SI.POV.GINI": {
+    "year": 2021,
+    "value": 34.4
+   }
+  },
+  "BW": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 7777.22984257266
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": -0.733898313278246
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 7510
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 68.9572224329786
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 31.7905108827941
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 37.1667115501844
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 1.78136524085194
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 5.69181807011271
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 64.6221474813429
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 80.2
+   },
+   "SI.POV.DDAY": {
+    "year": 2015,
+    "value": 21.4
+   },
+   "SI.POV.GINI": {
+    "year": 2015,
+    "value": 54.9
+   }
+  },
+  "BF": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 1147.57131635601
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 5.29461839319283
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 980
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 65.0029506969427
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 34.9899001231927
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 30.01305057375
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 19.9429410767908
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 6.61760688368652
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 41.5182507301725
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 34
+   },
+   "SI.POV.DDAY": {
+    "year": 2021,
+    "value": 42.1
+   },
+   "SI.POV.GINI": {
+    "year": 2021,
+    "value": 37.4
+   }
+  },
+  "BI": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 253.803119388947
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 4.26103325583973
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 250
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 35.9543893463255
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 12.7345442773942
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 40.9438464114611
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 20.1
+   },
+   "SI.POV.DDAY": {
+    "year": 2020,
+    "value": 74.2
+   },
+   "SI.POV.GINI": {
+    "year": 2020,
+    "value": 37.5
+   }
+  },
+  "CM": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 1982.67306914459
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 3.46476810668494
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 1850
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 33.8678424319777
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 15.1050066716946
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 18.7628357602831
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 18.8872773684516
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 13.3169925160991
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 50.6309102512038
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 72
+   },
+   "SI.POV.DDAY": {
+    "year": 2021,
+    "value": 26.7
+   },
+   "SI.POV.GINI": {
+    "year": 2021,
+    "value": 42.2
+   }
+  },
+  "CV": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 5796.47207860911
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 6.29698518253096
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 5590
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 95.3284601191981
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 41.9760625876389
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 53.3523975315592
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 5.03715103863143
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 5.19056243697251
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 67.9202863754408
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 98.4
+   },
+   "SI.POV.DDAY": {
+    "year": 2015,
+    "value": 14.6
+   },
+   "SI.POV.GINI": {
+    "year": 2015,
+    "value": 42.4
+   }
+  },
+  "CF": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 873.585920429879
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 5.50926839167451
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 860
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 39.3204619594207
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 16.8180116934861
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 22.5024502659346
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 20.5943647629816
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2021,
+    "value": 14.9208093329897
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 51.6379407847345
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 18.2
+   },
+   "SI.POV.DDAY": {
+    "year": 2021,
+    "value": 71.6
+   },
+   "SI.POV.GINI": {
+    "year": 2021,
+    "value": 43
+   }
+  },
+  "TD": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 1021.98711097461
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 5.90953157760828
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 980
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 43.2869187148433
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 25.7771449866088
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 17.5097737282345
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 38.9276057638078
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 7.42506341365396
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 31.7176504305564
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 13.4
+   },
+   "SI.POV.DDAY": {
+    "year": 2022,
+    "value": 39.5
+   },
+   "SI.POV.GINI": {
+    "year": 2022,
+    "value": 37.4
+   }
+  },
+  "KM": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 2034.06316636536
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 3.70000000941613
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 1910
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 37.6828073478513
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 9.38613567585958
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 28.2966716719918
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 35.4205624211789
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 8.36392379968126
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 48.5554478316369
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 91.7
+   },
+   "SI.POV.DDAY": {
+    "year": 2024,
+    "value": 5.1
+   },
+   "SI.POV.GINI": {
+    "year": 2024,
+    "value": 30.3
+   }
+  },
+  "CD": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 822.755787804632
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 5.71071892829933
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 730
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 85.0866610486813
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 40.3639406981742
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 44.7227203505071
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 9.02385005126724
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 7.97829985269876
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 48.4325749002161
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 22.5
+   },
+   "SI.POV.DDAY": {
+    "year": 2020,
+    "value": 85.3
+   },
+   "SI.POV.GINI": {
+    "year": 2020,
+    "value": 44.7
+   }
+  },
+  "CG": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 2514.73393584747
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 3.08292728120063
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 2280
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 91.6690172364453
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 48.022613302008
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 43.6464039344374
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 10.1087564987465
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2020,
+    "value": 12.8531970155196
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 54.2789527577317
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 53
+   },
+   "SI.POV.DDAY": {
+    "year": 2011,
+    "value": 39.2
+   },
+   "SI.POV.GINI": {
+    "year": 2011,
+    "value": 48.9
+   }
+  },
+  "CI": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 3050.10202257321
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 6.4999999999999
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 2780
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 54.5579069336573
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 29.785395705048
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 24.7725112286093
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 16.7636825512357
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 12.2868015807717
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 51.170143636328
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 72.9
+   },
+   "SI.POV.DDAY": {
+    "year": 2021,
+    "value": 20.8
+   },
+   "SI.POV.GINI": {
+    "year": 2021,
+    "value": 35.3
+   }
+  },
+  "DJ": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 3791.46135497216
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 4.85145925540245
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 3880
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 238.73589565258
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 123.557152976177
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 115.178742676403
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 2.64081749130101
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 8.71205262012615
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 71.7254559631338
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 69.2
+   },
+   "SI.POV.DDAY": {
+    "year": 2017,
+    "value": 25.4
+   },
+   "SI.POV.GINI": {
+    "year": 2017,
+    "value": 41.6
+   }
+  },
+  "EG": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 3085.80713059139
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 4.39201068570188
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 3260
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 49.4646066982058
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 19.8216826016475
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 29.6429240965583
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 16.551922508574
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 14.4989288825664
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 47.3136363185232
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2021,
+    "value": 1.4
+   },
+   "SI.POV.GINI": {
+    "year": 2021,
+    "value": 28.5
+   }
+  },
+  "GQ": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 6615.25245207167
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": -5.84678505700693
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 5890
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 74.9321719146879
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 46.5199788593141
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 28.4121930553738
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 3.20678649748914
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 22.3056145795708
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 55.5144853694936
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 65.1
+   },
+   "SI.POV.DDAY": {
+    "year": 2022,
+    "value": 8.8
+   },
+   "SI.POV.GINI": {
+    "year": 2022,
+    "value": 38.5
+   }
+  },
+  "ER": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2011,
+    "value": 688.68165957684
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2011,
+    "value": 8.67980010138049
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2011,
+    "value": 650
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2011,
+    "value": 47.3937901188684
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2011,
+    "value": 18.1548372567671
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2011,
+    "value": 29.2389528621013
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2009,
+    "value": 14.1242274354984
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2009,
+    "value": 5.49275511380493
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 55.3
+   }
+  },
+  "SZ": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 4299.56082216607
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 4.84145548158503
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 3890
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 107.589683081827
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 53.4248276718624
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 54.164855409965
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 7.02871100623072
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 28.7824214949595
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 52.3256536049183
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 89.3
+   },
+   "SI.POV.DDAY": {
+    "year": 2016,
+    "value": 44.5
+   },
+   "SI.POV.GINI": {
+    "year": 2016,
+    "value": 54.6
+   }
+  },
+  "ET": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 932.729354571255
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 9.7715182213808
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 1110
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 33.4597826560583
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 13.2837545840516
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 20.1760280720067
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 32.8186147011708
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 4.2024644818608
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 36.57464774593
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 56.6
+   },
+   "SI.POV.DDAY": {
+    "year": 2021,
+    "value": 38.6
+   },
+   "SI.POV.GINI": {
+    "year": 2021,
+    "value": 31.1
+   }
+  },
+  "GA": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 9159.68124236914
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 3.23234337757987
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 8970
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 74.0505321830906
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 43.5699871569873
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 30.4805450261034
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 6.9453901135844
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 16.316475462448
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 41.41501006489
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 95.1
+   },
+   "SI.POV.DDAY": {
+    "year": 2017,
+    "value": 3.8
+   },
+   "SI.POV.GINI": {
+    "year": 2017,
+    "value": 38
+   }
+  },
+  "GM": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 992.786607147291
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 5.73173332678456
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 970
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 37.3478721325199
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 8.25074837805646
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 29.0971237544635
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 23.5956533774437
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 1.18483303764752
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 52.6671724740617
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 69
+   },
+   "SI.POV.DDAY": {
+    "year": 2020,
+    "value": 22
+   },
+   "SI.POV.GINI": {
+    "year": 2020,
+    "value": 38.8
+   }
+  },
+  "GH": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 3257.1589768134
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 5.9544171575531
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 2630
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 63.5050540992504
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 35.6871552019578
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 27.8178988972926
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 21.2758634417128
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 10.106538477089
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 42.8735994540989
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 91.9
+   },
+   "SI.POV.DDAY": {
+    "year": 2016,
+    "value": 39
+   },
+   "SI.POV.GINI": {
+    "year": 2016,
+    "value": 43.5
+   }
+  },
+  "GN": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 2811.38102030015
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 7.27003895858205
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 2730
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 51.1848822206553
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 30.9183136234482
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 20.2665685972071
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 31.7184194778142
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2024,
+    "value": 9.60780447056359
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 25.0419359567995
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 53.8
+   },
+   "SI.POV.DDAY": {
+    "year": 2018,
+    "value": 11.7
+   },
+   "SI.POV.GINI": {
+    "year": 2018,
+    "value": 29.6
+   }
+  },
+  "GW": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 1122.65613623963
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 5.73892586756253
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 1090
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 40.9197671019825
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 13.8803489455663
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 27.0394181564162
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 40.7417883965506
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 8.5210473381397
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 39.037791884551
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 43.7
+   },
+   "SI.POV.DDAY": {
+    "year": 2021,
+    "value": 39.9
+   },
+   "SI.POV.GINI": {
+    "year": 2021,
+    "value": 33.4
+   }
+  },
+  "KE": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 2362.86091198611
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 4.63261093844984
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 2200
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 37.5210445911226
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 15.7640677825707
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 21.756976808552
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 23.1599874772131
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 7.1226109521363
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 55.0532477294769
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 77
+   },
+   "SI.POV.DDAY": {
+    "year": 2022,
+    "value": 45.5
+   },
+   "SI.POV.GINI": {
+    "year": 2022,
+    "value": 38.5
+   }
+  },
+  "LS": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 1065.8608753304
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 3.87386662820519
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 1290
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 157.320244880583
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 50.605208596055
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 106.715036284528
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 6.55864251273192
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2024,
+    "value": 12.0679991461933
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 53.6089552771759
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 60.6
+   },
+   "SI.POV.DDAY": {
+    "year": 2017,
+    "value": 41.9
+   },
+   "SI.POV.GINI": {
+    "year": 2017,
+    "value": 44.9
+   }
+  },
+  "LR": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 910.105133195352
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 5.04835604957081
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 830
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 32.7385667177914
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2011,
+    "value": 2.27703502919099
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 39.8970741947853
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 34.9
+   },
+   "SI.POV.DDAY": {
+    "year": 2016,
+    "value": 33.6
+   },
+   "SI.POV.GINI": {
+    "year": 2016,
+    "value": 35.3
+   }
+  },
+  "LY": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 5973.51611693085
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 15.8715649407
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 7260
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 166.870351410125
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 80.6189235156243
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 86.2514278945008
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 2.27858319019132
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2017,
+    "value": 2.80678251468398
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 55.3327597921832
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 77.4
+   }
+  },
+  "MG": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 594.942184334952
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 3.00257251699104
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 550
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 54.2413699999803
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 21.3332599999855
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 32.9081099999948
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 21.8602298771862
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2024,
+    "value": 13.1203166063729
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 49.0913393394268
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 42.5
+   },
+   "SI.POV.DDAY": {
+    "year": 2021,
+    "value": 69.2
+   },
+   "SI.POV.GINI": {
+    "year": 2021,
+    "value": 36.8
+   }
+  },
+  "MW": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 636.469267571822
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 2.46151986088149
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 590
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 42.9279484279634
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 11.0436156741718
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 31.8843327537917
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 34.0467080199279
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 9.44116361087655
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 43.7713348267306
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 15.6
+   },
+   "SI.POV.DDAY": {
+    "year": 2019,
+    "value": 75.4
+   },
+   "SI.POV.GINI": {
+    "year": 2019,
+    "value": 38.5
+   }
+  },
+  "ML": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 1195.85634340602
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 5.60397586847519
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 1120
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 51.2484594460712
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 25.0560101075206
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 26.1924493385506
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 32.3709740219533
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 7.3345209756542
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 35.5816929398055
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 49.5
+   },
+   "SI.POV.DDAY": {
+    "year": 2021,
+    "value": 36.1
+   },
+   "SI.POV.GINI": {
+    "year": 2021,
+    "value": 35.7
+   }
+  },
+  "MR": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 2325.09097878974
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 3.56449934577874
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 2230
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 97.7867320505962
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 38.9243173704091
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 58.862414680187
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 20.4227898091087
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 6.36323421347349
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 39.8092305242535
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 52.2
+   },
+   "SI.POV.DDAY": {
+    "year": 2019,
+    "value": 10.2
+   },
+   "SI.POV.GINI": {
+    "year": 2019,
+    "value": 32
+   }
+  },
+  "MU": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 14164.1825657384
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 3.51041939188279
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 15080
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 134.394410033703
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 64.9142487618921
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 69.4801612718111
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 4.5898539939702
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 10.0370352544523
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 66.7003575179345
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2017,
+    "value": 0.5
+   },
+   "SI.POV.GINI": {
+    "year": 2017,
+    "value": 36.8
+   }
+  },
+  "MA": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 4713.423828125
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 4.85881990797526
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 4400
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 92.7702634750241
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 41.941959108267
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 50.8283043667571
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 10.5759152564148
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 14.4120367329167
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 52.6197810604691
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2013,
+    "value": 3.7
+   },
+   "SI.POV.GINI": {
+    "year": 2013,
+    "value": 39.5
+   }
+  },
+  "MZ": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 660.596341009509
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": -0.168684989792453
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 590
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 90.1981143985954
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 37.9041850924218
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 52.2939293061736
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 25.8376086281959
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 6.23492097029232
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 40.7983596081288
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 36.9
+   },
+   "SI.POV.DDAY": {
+    "year": 2022,
+    "value": 81.4
+   },
+   "SI.POV.GINI": {
+    "year": 2022,
+    "value": 49.6
+   }
+  },
+  "NA": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 4875.92558158247
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 1.73018153869818
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 4340
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 108.580501175662
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 44.6767598570161
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 63.903741318646
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 6.98913188197923
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 10.0163268139243
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 54.9832988368949
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 59.3
+   },
+   "SI.POV.DDAY": {
+    "year": 2015,
+    "value": 22.9
+   },
+   "SI.POV.GINI": {
+    "year": 2015,
+    "value": 59.1
+   }
+  },
+  "NE": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 760.432006153064
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 6.89275648334863
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 740
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 29.8732017734009
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 13.4143147109838
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 16.4588870624171
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 45.9107717622208
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 7.09332824784873
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 32.5921012883479
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 21.3
+   },
+   "SI.POV.DDAY": {
+    "year": 2021,
+    "value": 60.5
+   },
+   "SI.POV.GINI": {
+    "year": 2021,
+    "value": 32.9
+   }
+  },
+  "NG": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 1224.25410237743
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 4.01336180702789
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 1360
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 1960,
+    "value": 26.1665128655299
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 1960,
+    "value": 9.24153046405216
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 1960,
+    "value": 16.9249824014777
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 22.9790557916205
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 8.25747939801458
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 58.2321782641716
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 62.5
+   },
+   "SI.POV.DDAY": {
+    "year": 2022,
+    "value": 41.8
+   },
+   "SI.POV.GINI": {
+    "year": 2022,
+    "value": 33.9
+   }
+  },
+  "RW": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 1123.73874600445
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 9.37579834182446
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 1150
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 56.673349749538
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 21.5547314535693
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 35.1186182959686
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 20.3036785808482
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 8.31617557383322
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 52.3279597556171
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 72
+   },
+   "SI.POV.DDAY": {
+    "year": 2023,
+    "value": 38.6
+   },
+   "SI.POV.GINI": {
+    "year": 2023,
+    "value": 39.4
+   }
+  },
+  "ST": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 4043.90228905756
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 1.02847453097097
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 3790
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 46.5686308941032
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 13.2636548253815
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 33.3049760687217
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 12.1902347368193
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 0.59435006188306
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 81.3903904067992
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 77.7
+   },
+   "SI.POV.DDAY": {
+    "year": 2017,
+    "value": 13
+   },
+   "SI.POV.GINI": {
+    "year": 2017,
+    "value": 40.7
+   }
+  },
+  "SN": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 2244.15617466911
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 6.47114641752975
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 2040
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 64.2130409014783
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 30.7022265271538
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 33.5108143743245
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 16.1242064301215
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 10.5068979315218
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 50.8476593452207
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 82.9
+   },
+   "SI.POV.DDAY": {
+    "year": 2021,
+    "value": 17.9
+   },
+   "SI.POV.GINI": {
+    "year": 2021,
+    "value": 36.2
+   }
+  },
+  "SC": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 19449.3836346926
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 5.79795669973812
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 19200
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 172.28733997155
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 79.6187766714083
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 92.6685633001423
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 2.60597439544808
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 5.40811009957326
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 67.9260310099573
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2018,
+    "value": 0.7
+   },
+   "SI.POV.GINI": {
+    "year": 2018,
+    "value": 32.1
+   }
+  },
+  "SL": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 846.296172499617
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 4.60865077581276
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 830
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 49.0960746822456
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 20.8910645571601
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 28.2050101250856
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 29.5399786679525
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2024,
+    "value": 6.95777965373964
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 41.5963076272761
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 39.2
+   },
+   "SI.POV.DDAY": {
+    "year": 2018,
+    "value": 41.5
+   },
+   "SI.POV.GINI": {
+    "year": 2018,
+    "value": 35.7
+   }
+  },
+  "SO": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 673.323619306265
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 3.0813328556073
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 670
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 95.0052894060753
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 20.3188756233943
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 74.686413782681
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 1990,
+    "value": 55.7941831853969
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 1990,
+    "value": 3.93713101493711
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 54.4
+   }
+  },
+  "ZA": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 6944.81717032243
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 0.946095016080207
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 6580
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 57.6005256746224
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 29.8537516248355
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 27.7467740497869
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 2.82108626405934
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 11.4448220130122
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 63.8349594284973
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 90.2
+   },
+   "SI.POV.DDAY": {
+    "year": 2022,
+    "value": 17.4
+   },
+   "SI.POV.GINI": {
+    "year": 2022,
+    "value": 54.1
+   }
+  },
+  "SS": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2015,
+    "value": 1080.14718624765
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2015,
+    "value": -10.7933646271143
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2015,
+    "value": 1050
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2015,
+    "value": 65.5513491845003
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2015,
+    "value": 36.6513492804707
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2015,
+    "value": 28.8999999040295
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2015,
+    "value": 10.3550274477245
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2015,
+    "value": 3.53427701123526
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2015,
+    "value": 56.5504512594544
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 5.4
+   },
+   "SI.POV.DDAY": {
+    "year": 2016,
+    "value": 76.5
+   },
+   "SI.POV.GINI": {
+    "year": 2016,
+    "value": 44
+   }
+  },
+  "SD": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 1164.53991699219
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 3.06427934232549
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 900
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 2.38193028386231
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 1.10304202692064
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 1.27888825694166
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 29.3570939629964
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2009,
+    "value": 5.13451130938813
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 36.9930654771452
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 66
+   },
+   "SI.POV.DDAY": {
+    "year": 2014,
+    "value": 10.1
+   },
+   "SI.POV.GINI": {
+    "year": 2014,
+    "value": 34.2
+   }
+  },
+  "TZ": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 1318.81921386719
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 5.94349490774924
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 1270
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 37.1697050225275
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 18.419686064307
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 18.7500189582205
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 24.1357002597952
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 5.9137233401387
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 39.6281454424747
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 52.4
+   },
+   "SI.POV.DDAY": {
+    "year": 2018,
+    "value": 51.3
+   },
+   "SI.POV.GINI": {
+    "year": 2018,
+    "value": 40.5
+   }
+  },
+  "TG": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 1383.89974929887
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 6.31032671625633
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 1350
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 61.2582915205735
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 25.3691225087078
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 35.8891690118657
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 21.4730660716232
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2024,
+    "value": 11.4183866369158
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 51.4059653938949
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 61.1
+   },
+   "SI.POV.DDAY": {
+    "year": 2021,
+    "value": 34.7
+   },
+   "SI.POV.GINI": {
+    "year": 2021,
+    "value": 37.9
+   }
+  },
+  "TN": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 4638.5075810843
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 2.49311010666248
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 4280
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 102.615558770255
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 47.4945249446377
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 55.1210338256174
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 10.1561912840731
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 14.3199716153554
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 62.1746646073428
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2021,
+    "value": 0.7
+   },
+   "SI.POV.GINI": {
+    "year": 2021,
+    "value": 33.7
+   }
+  },
+  "UG": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 1206.30450828714
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 6.33181157677313
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 1120
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 50.1990176084385
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 21.4395980877865
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 28.759419520652
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 26.1325416269988
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 14.4736098895766
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 42.0913186550949
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 55.3
+   },
+   "SI.POV.DDAY": {
+    "year": 2023,
+    "value": 54.4
+   },
+   "SI.POV.GINI": {
+    "year": 2023,
+    "value": 38.2
+   }
+  },
+  "ZM": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 1427.31880644888
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 5.38627146575206
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 1230
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 85.3576657876074
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 44.0866067663101
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 41.2710590212972
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 4.47880999523706
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 8.5789462058261
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 55.051101111092
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 53.6
+   },
+   "SI.POV.DDAY": {
+    "year": 2022,
+    "value": 71.7
+   },
+   "SI.POV.GINI": {
+    "year": 2022,
+    "value": 51.5
+   }
+  },
+  "ZW": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 2876.78091192966
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 8.28703005313353
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 2630
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 38.8212880428088
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 18.9332244668412
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 19.8880635759676
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 11.1087678157628
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 16.8450903340357
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 45.0588877353154
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 62
+   },
+   "SI.POV.DDAY": {
+    "year": 2019,
+    "value": 49.2
+   },
+   "SI.POV.GINI": {
+    "year": 2019,
+    "value": 50.3
+   }
+  },
+  "AF": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2024,
+    "value": 416.871146273728
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2024,
+    "value": 1.87319280045979
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2024,
+    "value": 390
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2024,
+    "value": 83.763025087768
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2024,
+    "value": 15.7027518479481
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2024,
+    "value": 68.0602732398198
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2024,
+    "value": 34.2931004992905
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2024,
+    "value": 8.41781184357888
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2024,
+    "value": 45.1614722268607
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 87.8
+   }
+  },
+  "AM": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 9495.4079363298
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 7.09999999999999
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 9000
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 105.890841951488
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 49.4271012032266
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 56.4637407482617
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 7.70340714599453
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 10.3932411040281
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 62.07768813132
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2024,
+    "value": 0.8
+   },
+   "SI.POV.GINI": {
+    "year": 2024,
+    "value": 27.4
+   }
+  },
+  "AZ": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 7413.16517586786
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 1.44985591122698
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 7380
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 79.8295815452306
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 43.0222163694672
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 36.8073651757634
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 5.92521728352983
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 5.97975118905604
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 44.9559235905619
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2005,
+    "value": 0
+   },
+   "SI.POV.GINI": {
+    "year": 2005,
+    "value": 26.6
+   }
+  },
+  "BH": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 30541.3504558929
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 3.48137573668635
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 28740
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2024,
+    "value": 157.480869430187
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2024,
+    "value": 87.4874315086406
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2024,
+    "value": 69.9934379215464
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 0.240579157170771
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 19.8945041496894
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 54.3219305027559
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   }
+  },
+  "BD": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 2597.34352335275
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 3.48990671836833
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 2840
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 27.9505840425563
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 11.1161085689856
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 16.8344754735707
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 11.4240222467121
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 22.441399081658
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 52.1348168391294
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 99.5
+   },
+   "SI.POV.DDAY": {
+    "year": 2022,
+    "value": 5.9
+   },
+   "SI.POV.GINI": {
+    "year": 2022,
+    "value": 30.9
+   }
+  },
+  "BT": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 4586.59102378549
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 8.52117285834342
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 4390
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 104.626485312878
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 37.0565381272118
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 67.5699471856658
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 13.4106912007383
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 7.50189995206004
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 48.5846597412247
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2022,
+    "value": 0
+   },
+   "SI.POV.GINI": {
+    "year": 2022,
+    "value": 28.5
+   }
+  },
+  "BN": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 32159.7898104977
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 0.983993094612146
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 34830
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 123.896829457702
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 71.7378792411237
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 52.1589502165782
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 1.1646275261031
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 9.95789226197021
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 40.5787675456248
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   }
+  },
+  "KH": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 2872.42926639909
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 5.34932084570453
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 2750
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 136.089748673383
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 68.6465213655928
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 67.4432273077899
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 16.1106828275296
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 29.0234709956558
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 34.9797740770508
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 99.2
+   }
+  },
+  "CN": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 13861.970224368
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 4.95994886238805
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 14230
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 37.9563878652794
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 21.0711983566927
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 16.8851895085867
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 6.65869070601804
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 24.7344421687689
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 57.6996434500205
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2022,
+    "value": 0
+   },
+   "SI.POV.GINI": {
+    "year": 2022,
+    "value": 36
+   }
+  },
+  "CY": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 43879.5078125
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 4.78558426929739
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 36710
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 191.602142920902
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 99.3455666144491
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 92.2565763064525
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 1.19199061649953
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 4.47694658305593
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 77.2366593360244
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2023,
+    "value": 0
+   },
+   "SI.POV.GINI": {
+    "year": 2023,
+    "value": 31.8
+   }
+  },
+  "TL": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 1410.34587530498
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 6.91593203965735
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 1620
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 89.3685972945311
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 10.5603590043705
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 78.8082382901606
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 21.471552828462
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 2.11002741378135
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 73.185603955934
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 94.3
+   },
+   "SI.POV.DDAY": {
+    "year": 2014,
+    "value": 44
+   },
+   "SI.POV.GINI": {
+    "year": 2014,
+    "value": 28.7
+   }
+  },
+  "GE": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 10045.4775013517
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 8.43936456126573
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 9130
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 97.2590982913295
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 45.9483375356151
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 51.3107607557143
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 4.99469505491419
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 8.22559076185314
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 63.5581624796204
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2024,
+    "value": 4.2
+   },
+   "SI.POV.GINI": {
+    "year": 2024,
+    "value": 33.9
+   }
+  },
+  "HK": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 56950.0405662385
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 3.60731404670791
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 62540
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 396.938834653766
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 199.925101573858
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 197.013733079908
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 0.0363380495717065
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 0.979986143490849
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 91.3109416870405
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   }
+  },
+  "IN": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 2670.30209540351
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 7.81882437165595
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 2750
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 46.6671285681861
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 22.2061915674267
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 24.4609370007594
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 16.5435987397818
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 13.5234340415156
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 49.1186951058979
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 99.9
+   },
+   "SI.POV.DDAY": {
+    "year": 2023,
+    "value": 2.6
+   },
+   "SI.POV.GINI": {
+    "year": 2023,
+    "value": 23
+   }
+  },
+  "ID": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 5059.62596404457
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 5.10808904438025
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 5120
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 43.3912070511204
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 22.8465482987858
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 20.5446587523346
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 13.0995463199278
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 19.0651099808827
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 43.941698402252
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 99.9
+   },
+   "SI.POV.DDAY": {
+    "year": 2025,
+    "value": 3.7
+   },
+   "SI.POV.GINI": {
+    "year": 2025,
+    "value": 34.4
+   }
+  },
+  "IR": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 4795.92199762093
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": -0.982472688133171
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 5070
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 52.6637572618075
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 24.5303880064389
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 28.1333692553686
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 10.8019873757729
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 21.1370947403597
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 49.4801317790681
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2023,
+    "value": 2.5
+   },
+   "SI.POV.GINI": {
+    "year": 2023,
+    "value": 35.9
+   }
+  },
+  "IQ": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 4874.9774066192
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": -2.1557421906618
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 5170
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 85.6864714242814
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 42.3858989062017
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 43.3005725180797
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 3.78811168554262
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 4.43489105978672
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 58.0056378842305
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2023,
+    "value": 0.5
+   },
+   "SI.POV.GINI": {
+    "year": 2023,
+    "value": 29.8
+   }
+  },
+  "IL": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 60911.4940104199
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 3.48596227251134
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 56630
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 53.6987905905387
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 28.1679586970475
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 25.5308318934911
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2024,
+    "value": 1.28513289583824
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2024,
+    "value": 11.2422190872096
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2024,
+    "value": 72.846943224759
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2022,
+    "value": 0.4
+   },
+   "SI.POV.GINI": {
+    "year": 2022,
+    "value": 38.3
+   }
+  },
+  "JP": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 35951.0449549304
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 1.19311288444599
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 38430
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2024,
+    "value": 44.8529388577573
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2024,
+    "value": 21.9799093698461
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2024,
+    "value": 22.8730294879112
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2024,
+    "value": 0.958270395726444
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2024,
+    "value": 18.817440470747
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2024,
+    "value": 71.4295377357598
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2020,
+    "value": 1.2
+   },
+   "SI.POV.GINI": {
+    "year": 2020,
+    "value": 32.3
+   }
+  },
+  "JO": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 5347.77731384797
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 2.82660839845745
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 5260
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2007,
+    "value": 145.994246288526
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2007,
+    "value": 54.234912993661
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2007,
+    "value": 91.7593332948654
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 5.56169367394688
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 17.3719425926956
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 56.7678244696911
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2010,
+    "value": 0.1
+   },
+   "SI.POV.GINI": {
+    "year": 2010,
+    "value": 33.7
+   }
+  },
+  "KZ": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 14696.4798502856
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 6.49999999980726
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 13750
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 55.7686458417856
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 29.5051612487867
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 26.2634845929989
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 3.85602456019761
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 12.9238838553495
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 57.7820795466908
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2021,
+    "value": 0
+   },
+   "SI.POV.GINI": {
+    "year": 2021,
+    "value": 29.2
+   }
+  },
+  "KR": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 36408.3118507925
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 1.13903989041719
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 37960
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 86.5088355148709
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 45.987820410608
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 40.521015104263
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 1.40088366356645
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 27.7954908829418
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 56.9682951399251
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2021,
+    "value": 0.1
+   },
+   "SI.POV.GINI": {
+    "year": 2021,
+    "value": 32.9
+   }
+  },
+  "KW": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 32312.3119953634
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 2.731825804492
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2024,
+    "value": 41110
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2024,
+    "value": 93.9909162684119
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2024,
+    "value": 55.7559768271522
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2024,
+    "value": 38.2349394412597
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 0.530516126274945
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 7.7428262302651
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 59.6249951530893
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   }
+  },
+  "KG": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 3080.96893823359
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 11.0960203288051
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 2820
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 92.4074476416439
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 26.8114572968262
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 65.5959903448177
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 7.99943573872639
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 13.6978370760337
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 51.1866487444225
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2024,
+    "value": 2.2
+   },
+   "SI.POV.GINI": {
+    "year": 2024,
+    "value": 27.5
+   }
+  },
+  "LA": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 2324.76353094911
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 4.82892256504223
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 2150
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2016,
+    "value": 75.0918909204124
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2016,
+    "value": 33.209427456122
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2016,
+    "value": 41.8824634642904
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 16.6175844045764
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 9.11406760057107
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 43.5657698488215
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 96.5
+   },
+   "SI.POV.DDAY": {
+    "year": 2024,
+    "value": 7.1
+   },
+   "SI.POV.GINI": {
+    "year": 2024,
+    "value": 34.7
+   }
+  },
+  "LB": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 6304.62100293689
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 4.22420002840735
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 5320
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 86.3158972459363
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 21.2839648189311
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 65.0319324270052
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 4.00436375250771
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2021,
+    "value": 1.57655355018045
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 85.6343809402761
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2022,
+    "value": 5.8
+   },
+   "SI.POV.GINI": {
+    "year": 2022,
+    "value": 35.5
+   }
+  },
+  "MO": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 75289.1432889245
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 3.91551318059878
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 76950
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 140.010273328414
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 92.6832679795305
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 47.3270053488832
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2024,
+    "value": 0.64763152260161
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2024,
+    "value": 92.1636837663892
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   }
+  },
+  "MY": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 13139.4987327064
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 5.15054685918102
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 12400
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 138.97925035265
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 72.2225626413624
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 66.7566877112876
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 8.23076352623386
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 22.0755406765845
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 54.7911655546937
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2021,
+    "value": 0
+   },
+   "SI.POV.GINI": {
+    "year": 2021,
+    "value": 40.7
+   }
+  },
+  "MV": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 14617.002062653
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 6.31673233997515
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 12990
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 149.020387451096
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 80.6454325548331
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 68.3749548962626
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 4.42500549219262
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 1.8689914567742
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 70.3853309330706
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2019,
+    "value": 0
+   },
+   "SI.POV.GINI": {
+    "year": 2019,
+    "value": 29.3
+   }
+  },
+  "MN": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 7100.55385302006
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 6.84391415938607
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 6300
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 130.707440813275
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 68.0690875802365
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 62.6383532330381
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 8.93883278645661
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 5.87524621968522
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 44.3414463411948
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 99.1
+   },
+   "SI.POV.DDAY": {
+    "year": 2022,
+    "value": 0.4
+   },
+   "SI.POV.GINI": {
+    "year": 2022,
+    "value": 31.4
+   }
+  },
+  "MM": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 1540.58113536651
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": -2.0118447579798
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 1350
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 26.913022207462
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 24.5648173554585
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 37.5389974235821
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 80.4
+   },
+   "SI.POV.DDAY": {
+    "year": 2017,
+    "value": 10.3
+   },
+   "SI.POV.GINI": {
+    "year": 2017,
+    "value": 30.7
+   }
+  },
+  "NP": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 1535.87781246307
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 4.43073194983359
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 1570
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 42.5520448428369
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 8.82763359925247
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 33.7244112435844
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 21.5578137957376
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 4.98224395298016
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 54.3679395133002
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 97.9
+   },
+   "SI.POV.DDAY": {
+    "year": 2022,
+    "value": 2.4
+   },
+   "SI.POV.GINI": {
+    "year": 2022,
+    "value": 30
+   }
+  },
+  "OM": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 19969.6369316036
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 2.31567708450471
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 19510
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 108.864843607605
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 60.3754574593492
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 48.4893861482555
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 2.83411936124407
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 9.00474594778493
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 47.3841856613159
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   }
+  },
+  "PK": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 1601.08832989048
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 3.74360407556371
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 1500
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 27.215097355512
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 9.97926247133213
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 17.2358348841798
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 22.9060072466397
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 12.9788433193388
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 51.0518632552997
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 95.7
+   },
+   "SI.POV.DDAY": {
+    "year": 2024,
+    "value": 23
+   },
+   "SI.POV.GINI": {
+    "year": 2024,
+    "value": 33.5
+   }
+  },
+  "PS": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 3171.10844621579
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 4.34444072337577
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 3250
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 74.7604429402753
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 21.2278136668395
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 53.5326292734358
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2024,
+    "value": 5.52041905737065
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2024,
+    "value": 11.3180453146364
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2024,
+    "value": 60.2089043447858
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2023,
+    "value": 2.1
+   },
+   "SI.POV.GINI": {
+    "year": 2023,
+    "value": 36.4
+   }
+  },
+  "PH": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 4170.72350370143
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 4.40240386819445
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 4850
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 66.7936073396814
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 26.550336514526
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 40.2432708251554
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 8.59170862053054
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 15.3303426087922
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 64.4185250697654
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 94.8
+   },
+   "SI.POV.DDAY": {
+    "year": 2023,
+    "value": 5.3
+   },
+   "SI.POV.GINI": {
+    "year": 2023,
+    "value": 39.3
+   }
+  },
+  "QA": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 75018.9726110839
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 1.86780938974356
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 77260
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2022,
+    "value": 99.3442719226032
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2022,
+    "value": 68.003306957091
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2022,
+    "value": 31.3409649655122
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 0.305660036162798
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 7.87923239129813
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 47.011750713967
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2017,
+    "value": 0
+   },
+   "SI.POV.GINI": {
+    "year": 2017,
+    "value": 35.1
+   }
+  },
+  "SA": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 34445.0152728529
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 4.59460456247744
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 36060
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 57.993354034796
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 29.8667875531583
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 28.1265664816377
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 2.59726581557551
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 15.9678631777094
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 49.0478932457814
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   }
+  },
+  "SG": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 98813.9788172877
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 5.02588199508003
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 81760
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 320.306025413626
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 177.851484150301
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 142.454541263325
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 0.0246222685620747
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 17.4295896845867
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 71.5907910689054
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   }
+  },
+  "LK": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 5002.07905132456
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 4.95343391159982
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 4670
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 41.8090026525631
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 18.9673796128412
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 22.8416230397219
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 8.36247166027393
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 17.1158915360439
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 54.6309397511406
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2019,
+    "value": 2.7
+   },
+   "SI.POV.GINI": {
+    "year": 2019,
+    "value": 37.7
+   }
+  },
+  "SY": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2022,
+    "value": 1056.78264718197
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2022,
+    "value": -0.202472898404949
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2022,
+    "value": 750
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2022,
+    "value": 35.4372421451582
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2022,
+    "value": 6.7771895571266
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2022,
+    "value": 28.6600525880316
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2022,
+    "value": 41.6992454905255
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2022,
+    "value": 45.591666803713
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 89.3
+   },
+   "SI.POV.DDAY": {
+    "year": 2022,
+    "value": 18
+   },
+   "SI.POV.GINI": {
+    "year": 2022,
+    "value": 26.4
+   }
+  },
+  "TJ": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 1637.2542942547
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 8.40000053390075
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 2080
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2024,
+    "value": 59.0899316296485
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2024,
+    "value": 11.2126477768242
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2024,
+    "value": 47.8772838528243
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2024,
+    "value": 23.0548214545919
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2024,
+    "value": 13.2364769401716
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2024,
+    "value": 36.4537028537609
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 99.9
+   },
+   "SI.POV.DDAY": {
+    "year": 2024,
+    "value": 6.1
+   },
+   "SI.POV.GINI": {
+    "year": 2024,
+    "value": 36.1
+   }
+  },
+  "TH": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 8055.72582783751
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 2.44128345852519
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 7680
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 138.5529927256
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 71.2052233912595
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 67.3477693343403
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 8.7523039536287
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 23.7515270083876
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 60.170160495592
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2024,
+    "value": 0
+   },
+   "SI.POV.GINI": {
+    "year": 2024,
+    "value": 33.3
+   }
+  },
+  "TR": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 18664.2583349925
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 3.73749951566431
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 16350
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 49.7483973886388
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 24.7479641074328
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 25.0004332812059
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 5.23265844413668
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 15.5822371236284
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 59.1089913377672
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2023,
+    "value": 0.2
+   },
+   "SI.POV.GINI": {
+    "year": 2023,
+    "value": 43.7
+   }
+  },
+  "TM": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 6540.17876401136
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 6.30000003697894
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 6340
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 28.1332539416811
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 14.4618563840449
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 13.6713975576362
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 12.3560088049428
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2004,
+    "value": 20.4565158493633
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 48.8765133726083
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 1998,
+    "value": 35.1
+   },
+   "SI.POV.GINI": {
+    "year": 1998,
+    "value": 40.8
+   }
+  },
+  "AE": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 53364.9276893252
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 6.23429997860796
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 56770
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 224.496565614468
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 122.437867608265
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 102.058698006203
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 0.695043632561695
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 9.22838472881204
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 58.3704600513278
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2018,
+    "value": 0
+   },
+   "SI.POV.GINI": {
+    "year": 2018,
+    "value": 26.4
+   }
+  },
+  "UZ": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 4562.91443554448
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 7.83177618136253
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 4200
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 50.2522829168411
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 19.164248422503
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 31.0880344943382
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 16.5017364433431
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 20.3271731778159
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 46.9178471544306
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2025,
+    "value": 2.3
+   },
+   "SI.POV.GINI": {
+    "year": 2025,
+    "value": 32.7
+   }
+  },
+  "VN": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 5065.99091906064
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 8.01882998978245
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 4970
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 190.336808817292
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 98.2444078637672
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 92.0924009535244
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 11.6440301326976
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 24.5280159649268
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 42.7438415027506
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2022,
+    "value": 1.6
+   },
+   "SI.POV.GINI": {
+    "year": 2022,
+    "value": 36.1
+   }
+  },
+  "YE": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2018,
+    "value": 633.887202451545
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2018,
+    "value": 0.752447592962554
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2018,
+    "value": 740
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2018,
+    "value": 56.0778227215077
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2018,
+    "value": 8.75610238271449
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2018,
+    "value": 47.3217203387932
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2018,
+    "value": 28.7451403146812
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2018,
+    "value": 41.8118618427961
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 86.3
+   },
+   "SI.POV.DDAY": {
+    "year": 2014,
+    "value": 33.3
+   },
+   "SI.POV.GINI": {
+    "year": 2014,
+    "value": 36.7
+   }
+  },
+  "AL": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 12985.7321895831
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 3.6600603118393
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 12040
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 79.6074372938384
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 37.0488508144488
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 42.5585864793896
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 14.5881906642829
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 6.46172017448272
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 49.0978821080545
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2020,
+    "value": 0.3
+   },
+   "SI.POV.GINI": {
+    "year": 2020,
+    "value": 29.4
+   }
+  },
+  "AD": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 55144.3329236934
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 3.86803450687808
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 52180
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 0.484947352810322
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2024,
+    "value": 3.12516727152048
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 77.8889218448762
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   }
+  },
+  "AT": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 63601.5242320024
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 0.667055517071361
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 60640
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 107.357449434691
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 54.871878750547
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 52.4855706841445
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 1.24389071514523
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 15.068968892212
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 63.3850277672688
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2023,
+    "value": 0.5
+   },
+   "SI.POV.GINI": {
+    "year": 2023,
+    "value": 31.2
+   }
+  },
+  "BY": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 10282.9905968604
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 1.29999999999998
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 9200
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 112.107625821378
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 55.0805784287869
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 57.0270473925912
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 6.89929684872689
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 20.5061251885559
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 49.9824526150836
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2020,
+    "value": 0
+   },
+   "SI.POV.GINI": {
+    "year": 2020,
+    "value": 24.4
+   }
+  },
+  "BE": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 60864.3338700755
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 0.983117967125906
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 59680
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 152.917788719365
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 75.4500710497086
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 77.4677176696568
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 0.730169514651754
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 11.1712290968767
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 71.2309348390918
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2023,
+    "value": 0.1
+   },
+   "SI.POV.GINI": {
+    "year": 2023,
+    "value": 26.8
+   }
+  },
+  "BA": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 10671.6428866236
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 2.42912354934441
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 9960
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 92.3962849280757
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 39.8547535759827
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 52.541531352093
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 4.28035424496286
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 12.5558137429221
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 57.0366010804743
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2021,
+    "value": 0.3
+   },
+   "SI.POV.GINI": {
+    "year": 2021,
+    "value": 30.3
+   }
+  },
+  "GB": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 57679.1960941668
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 1.31474048837619
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 54420
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 61.2843945695222
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 29.9943769185645
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 31.2900176509577
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 0.638968611249973
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 7.66565262888911
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 72.9844110577634
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2021,
+    "value": 0.4
+   },
+   "SI.POV.GINI": {
+    "year": 2021,
+    "value": 32.4
+   }
+  },
+  "BG": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 20430.6571100195
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 3.01652442689124
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 17640
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 102.724346329684
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 50.8475664055691
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 51.8767799241154
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 2.45845103396776
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 63.5667390954503
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2023,
+    "value": 1
+   },
+   "SI.POV.GINI": {
+    "year": 2023,
+    "value": 39.5
+   }
+  },
+  "HR": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 27418.8653511853
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 3.53848671294476
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 25020
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 101.437034771346
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 47.9540465568203
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 53.482988214526
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 2.52582124976158
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 10.9570822648809
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 60.4175808055447
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2023,
+    "value": 0.3
+   },
+   "SI.POV.GINI": {
+    "year": 2023,
+    "value": 30.1
+   }
+  },
+  "CZ": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 35832.3822493006
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 2.58046673293437
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 33560
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 128.039437374276
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 66.9450959346234
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 61.0943414396528
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 1.94982686749134
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 19.422337669866
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 60.7998735924657
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2023,
+    "value": 0
+   },
+   "SI.POV.GINI": {
+    "year": 2023,
+    "value": 25.7
+   }
+  },
+  "DK": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 78371.628367809
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 3.45442131600836
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 78340
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 127.576219545293
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 69.2049794360332
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 58.3712401092597
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 1.14846870210685
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 18.4018526432027
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 61.5404861708354
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2023,
+    "value": 0.4
+   },
+   "SI.POV.GINI": {
+    "year": 2023,
+    "value": 29.9
+   }
+  },
+  "EE": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 34655.6609535813
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 1.2824374019568
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 32680
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 155.328072856447
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 78.2037490629205
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 77.1243237935269
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 1.63688247323258
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 10.7160576637243
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 65.4229547787041
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2023,
+    "value": 0.3
+   },
+   "SI.POV.GINI": {
+    "year": 2023,
+    "value": 30.7
+   }
+  },
+  "FO": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 81149.7110532354
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 1.93753390684337
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 80460
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 110.556094516394
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 57.5415697102501
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 53.0145248061437
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 17.1987680033649
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 9.87191576833579
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 53.6108491686058
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   }
+  },
+  "FI": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 56411.4116059095
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 0.842841033269124
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 55670
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 84.1924459601892
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 42.848574967262
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 41.3438709929272
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 2.5995180688686
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 14.1793507770164
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 61.8266538435605
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2023,
+    "value": 0.2
+   },
+   "SI.POV.GINI": {
+    "year": 2023,
+    "value": 27.4
+   }
+  },
+  "FR": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 48985.0347318866
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 0.804517938987416
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 48640
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 67.9747342736055
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 33.7463535870393
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 34.2283806865662
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 1.39755997204867
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 9.44825872361663
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 70.5679121543666
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2023,
+    "value": 0.1
+   },
+   "SI.POV.GINI": {
+    "year": 2023,
+    "value": 31.8
+   }
+  },
+  "DE": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 61283.111169914
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 0.228942151650855
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 60170
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 77.9662494950008
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 40.0904914442646
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 37.8757580507361
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 0.859922599901539
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 17.3806270158575
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 63.6086857657554
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2022,
+    "value": 0.7
+   },
+   "SI.POV.GINI": {
+    "year": 2022,
+    "value": 33.7
+   }
+  },
+  "GR": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 27063.6556060571
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 2.07306882481713
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 25610
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 83.4516228818392
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 39.4617692969977
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 43.9898535848415
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 3.5703052168837
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 9.07606721018579
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 67.4491828137468
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2023,
+    "value": 0.6
+   },
+   "SI.POV.GINI": {
+    "year": 2023,
+    "value": 33.4
+   }
+  },
+  "HU": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 25908.2531324274
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 0.509542309726868
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 24040
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 140.779303903333
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 72.6304321068483
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 68.1488717964849
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 2.65399769872221
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 15.1438280236576
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 60.0624898084973
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2017,
+    "value": 0.9
+   },
+   "SI.POV.GINI": {
+    "year": 2017,
+    "value": 30.6
+   }
+  },
+  "IS": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 98168.1337782849
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 1.08572212822919
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 89070
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 82.9786327455408
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 40.4230367525516
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 42.5555959929893
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 3.66479085879507
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 8.55426499900611
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 66.418692930286
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2019,
+    "value": 0.1
+   },
+   "SI.POV.GINI": {
+    "year": 2019,
+    "value": 26.8
+   }
+  },
+  "IE": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 124327.966098746
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 7.97045784062249
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 87070
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 256.206683304315
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 146.861488094135
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 109.345195210179
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 1.12064847786236
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 35.9660346445258
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 60.1499514674402
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2023,
+    "value": 0.1
+   },
+   "SI.POV.GINI": {
+    "year": 2023,
+    "value": 29
+   }
+  },
+  "IM": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2023,
+    "value": 90015.2074234398
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2023,
+    "value": -2.03524496955581
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2023,
+    "value": 87030
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2023,
+    "value": 0.372599048577164
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2023,
+    "value": 2.02144540409221
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2023,
+    "value": 95.1657771276585
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   }
+  },
+  "IT": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 43421.7513744548
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 0.617711401685582
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 42080
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 61.8279052672127
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 31.6283491960826
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 30.1995560711302
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 2.05915446009441
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 14.9555331616632
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 64.3162954566275
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2023,
+    "value": 0.9
+   },
+   "SI.POV.GINI": {
+    "year": 2023,
+    "value": 34.3
+   }
+  },
+  "LV": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 26623.1386053706
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 2.44262204760422
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 25170
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 126.930170393691
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 60.668148702848
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 66.262021690843
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 3.95194427623371
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 9.84421897651539
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 63.3213179897652
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2023,
+    "value": 0.4
+   },
+   "SI.POV.GINI": {
+    "year": 2023,
+    "value": 34
+   }
+  },
+  "LI": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2024,
+    "value": 220161.782660636
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2009,
+    "value": -1.15748291975636
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2009,
+    "value": 116380
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2023,
+    "value": 0.159394839929758
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2023,
+    "value": 34.1726327164663
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2023,
+    "value": 57.4267188977442
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   }
+  },
+  "LT": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 33288.7056457704
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 3.00321655543922
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 30870
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 139.73813831094
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 71.2715240778162
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 68.4666142331234
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 2.24870157542546
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 13.0019729372938
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 64.148662477615
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2023,
+    "value": 1.1
+   },
+   "SI.POV.GINI": {
+    "year": 2023,
+    "value": 36
+   }
+  },
+  "LU": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 147360.290955571
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 0.63787818818335
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 95170
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 349.886879178876
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 190.522135684017
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 159.364743494859
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 0.232212272400724
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 3.72308165971097
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 81.4468728023096
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2023,
+    "value": 0.1
+   },
+   "SI.POV.GINI": {
+    "year": 2023,
+    "value": 33.6
+   }
+  },
+  "MT": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 47997.8623286339
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 4.72338304064701
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 40640
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 241.53474257904
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 130.185479976194
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 111.349262602846
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 0.542800900943823
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 5.2280020818304
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 81.1018408331634
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2023,
+    "value": 0.4
+   },
+   "SI.POV.GINI": {
+    "year": 2023,
+    "value": 31.8
+   }
+  },
+  "MD": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 8561.57830241382
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 2.41649734575068
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 8000
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 92.6661727857921
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 31.7519320468579
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 60.9142407389342
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 7.37632402548248
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 7.40902670514193
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 61.4579249522184
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2024,
+    "value": 0
+   },
+   "SI.POV.GINI": {
+    "year": 2024,
+    "value": 26.8
+   }
+  },
+  "MC": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 312316.953230325
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 1.74802790768329
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 91.3599003500958
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   }
+  },
+  "ME": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 14995.4638773699
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 3.32859278081786
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 14270
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 105.212796796579
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 39.5977167949233
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 65.6150800016558
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 3.33744460268223
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 3.51050780245266
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 63.8560699298824
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2021,
+    "value": 2.5
+   },
+   "SI.POV.GINI": {
+    "year": 2021,
+    "value": 34.3
+   }
+  },
+  "NL": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 73131.3043252498
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 1.56473281512986
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 68490
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 152.733818050725
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 81.6079051477944
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 71.1259129029309
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 1.69599830511226
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 10.1581354184553
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 70.9452330855073
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2021,
+    "value": 0.1
+   },
+   "SI.POV.GINI": {
+    "year": 2021,
+    "value": 25.7
+   }
+  },
+  "MK": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 11107.9454206937
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 3.84830275185359
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 10220
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 133.264208012927
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 60.8024146813495
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 72.4617933315781
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 5.5343685845324
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2017,
+    "value": 12.6025415597351
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 57.0155414349295
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2019,
+    "value": 3.9
+   },
+   "SI.POV.GINI": {
+    "year": 2019,
+    "value": 33.5
+   }
+  },
+  "NO": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 94594.1929573987
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 1.08528185031417
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 97230
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 79.0528319312867
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 45.3729560131418
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 33.6798759181448
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 1.64200398430636
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 6.11534117435545
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 55.048527923492
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2023,
+    "value": 0.2
+   },
+   "SI.POV.GINI": {
+    "year": 2023,
+    "value": 26.5
+   }
+  },
+  "PL": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 28591.9121819256
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 3.8276172377935
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 25670
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 97.2631873063094
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 49.9965776113464
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 47.266609694963
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 2.60515289138207
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 14.8540606641375
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 59.7693871932173
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2023,
+    "value": 0.2
+   },
+   "SI.POV.GINI": {
+    "year": 2023,
+    "value": 28.5
+   }
+  },
+  "PT": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 30567.6313646244
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 1.88397022250422
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 28330
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 86.056925444125
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 43.3987636682979
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 42.6581617758271
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 1.94888682742639
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 11.2313697886791
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 66.1680827537245
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2023,
+    "value": 0.4
+   },
+   "SI.POV.GINI": {
+    "year": 2023,
+    "value": 33.9
+   }
+  },
+  "RO": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 22670.6646916172
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 0.756665998970661
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 20250
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 75.4564569699419
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 35.2012456410336
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 40.2552113289083
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 2.73479867145441
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 13.1996341836232
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 60.0367215391232
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2023,
+    "value": 0.7
+   },
+   "SI.POV.GINI": {
+    "year": 2023,
+    "value": 29.8
+   }
+  },
+  "RU": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 17546.609375
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 1.00117656925254
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 15960
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 33.7100508676169
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 18.2030774281801
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 15.5069734394368
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 3.05735752542378
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 13.6558110636433
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 58.8772323584008
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2023,
+    "value": 0.1
+   },
+   "SI.POV.GINI": {
+    "year": 2023,
+    "value": 33
+   }
+  },
+  "SM": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2023,
+    "value": 59871.3288101478
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2023,
+    "value": 0.401932371532837
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2023,
+    "value": 53910
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2023,
+    "value": 340.983400117352
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2023,
+    "value": 185.992797278666
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2023,
+    "value": 154.990602838686
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2023,
+    "value": 0.0150943420378973
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2023,
+    "value": 31.7668375385299
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2023,
+    "value": 56.8955514733865
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   }
+  },
+  "RS": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 15503.6642592362
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 2.14999018104265
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 13600
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 111.350519410143
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 53.5531712719942
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 57.7973481381489
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 3.5417585994535
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 12.2352326268248
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 59.4643995839385
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2023,
+    "value": 1.1
+   },
+   "SI.POV.GINI": {
+    "year": 2023,
+    "value": 32.8
+   }
+  },
+  "SK": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 28540.4179289996
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 0.807418690144758
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 26670
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 170.342496403331
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 85.0946294110273
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 85.2478669923037
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 1.59299327980239
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 16.194388078966
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 59.8076497946185
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2023,
+    "value": 0.5
+   },
+   "SI.POV.GINI": {
+    "year": 2023,
+    "value": 23.8
+   }
+  },
+  "SI": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 37703.9183259649
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 1.54472200714828
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 35520
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 150.47618486928
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 77.9597336419923
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 72.5164512272877
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 1.61843758183672
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 18.4258031095334
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 58.0733557153973
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2023,
+    "value": 0
+   },
+   "SI.POV.GINI": {
+    "year": 2023,
+    "value": 24.7
+   }
+  },
+  "ES": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 38689.5480303069
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 2.59201899063706
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 37230
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 69.1044797315049
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 36.4783208639939
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 32.626158867511
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 2.67779163698246
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 10.5786231103684
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 68.2412314232088
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2023,
+    "value": 0.8
+   },
+   "SI.POV.GINI": {
+    "year": 2023,
+    "value": 33.4
+   }
+  },
+  "SE": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 63844.9321215908
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 1.39683405129519
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 63620
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 102.883593802326
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 52.7095222005071
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 50.1740716018185
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 1.4865508597471
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 12.3141341083562
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 66.2804546285768
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2023,
+    "value": 0.8
+   },
+   "SI.POV.GINI": {
+    "year": 2023,
+    "value": 29.3
+   }
+  },
+  "CH": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 114829.341555501
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 1.30007790958307
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 107200
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 147.162051317959
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 78.0527434720482
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 69.109307845911
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 0.644624328848247
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 18.9254181216114
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 71.7465500326877
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2023,
+    "value": 0.1
+   },
+   "SI.POV.GINI": {
+    "year": 2023,
+    "value": 33.5
+   }
+  },
+  "UA": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 5865.884765625
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 1.82152376904871
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 5530
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 77.1802739924807
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 25.3335332319508
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 51.8467407605299
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 7.57270528442222
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 8.31869736566018
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 60.9882284496339
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2020,
+    "value": 0
+   },
+   "SI.POV.GINI": {
+    "year": 2020,
+    "value": 25.6
+   }
+  },
+  "AG": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 23876.9748742257
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 2.07483377255868
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 23050
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2022,
+    "value": 118.302584056113
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2022,
+    "value": 55.0022835102638
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2022,
+    "value": 63.3003005458487
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 1.61292181544262
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 2.3047855831529
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 69.4338473190691
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   }
+  },
+  "AW": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 39785.1871371891
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 3.37283105481181
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 38210
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 154.778547360429
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 80.3212686531271
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 74.4572787073023
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2023,
+    "value": 0.0395295815769187
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2023,
+    "value": 2.35562159558748
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2023,
+    "value": 76.2797668485336
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   }
+  },
+  "BS": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 42722.8043361214
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 3.80069524913094
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 41190
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 76.8344880856278
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 38.3757194213268
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 38.458768664301
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 0.488422470918246
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 1.82011417818999
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 77.4117674388891
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   }
+  },
+  "BB": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 28364.8181499736
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 2.74626784712484
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 27190
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2024,
+    "value": 1.55475800099254
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2024,
+    "value": 4.94955595317238
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2024,
+    "value": 75.841887607388
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2016,
+    "value": 1.7
+   },
+   "SI.POV.GINI": {
+    "year": 2016,
+    "value": 34.1
+   }
+  },
+  "BZ": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 7884.28095349638
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 2.91793637817518
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 7540
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 104.437693329306
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 52.5273514100997
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 51.9103419192066
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 7.84406322374282
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 6.3754799106005
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 63.4478264815053
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 99.6
+   },
+   "SI.POV.DDAY": {
+    "year": 2018,
+    "value": 1
+   },
+   "SI.POV.GINI": {
+    "year": 2018,
+    "value": 39.9
+   }
+  },
+  "BM": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 145922.081945628
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 0.593579996701934
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 149760
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 80.0987261146497
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 56.3577494692144
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 23.7409766454352
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2024,
+    "value": 0.178160876410993
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2024,
+    "value": 0.310239851023966
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2024,
+    "value": 91.3097385730316
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   }
+  },
+  "CA": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 55728.4366779295
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 1.85340022615217
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 55690
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 63.5179278559448
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 31.3153010686057
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 32.2026267873392
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2022,
+    "value": 1.93275289413659
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2022,
+    "value": 9.32446695410476
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2022,
+    "value": 64.1108208953921
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2022,
+    "value": 0.3
+   },
+   "SI.POV.GINI": {
+    "year": 2022,
+    "value": 31.5
+   }
+  },
+  "KY": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 107016.935635909
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 3.22332223662882
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2024,
+    "value": 81920
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2020,
+    "value": 105.472789465325
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2020,
+    "value": 59.6335983892308
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2020,
+    "value": 45.8391910760943
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2024,
+    "value": 0.452648773322952
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2024,
+    "value": 0.865519072921263
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2024,
+    "value": 86.5437448315298
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   }
+  },
+  "CR": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 19970.0989059622
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 4.56033547844829
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 17930
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 71.4919046503354
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 38.8499059117269
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 32.6419987386085
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 3.36580665096026
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 13.5774703219227
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 69.2211908253804
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 99.8
+   },
+   "SI.POV.DDAY": {
+    "year": 2025,
+    "value": 0.8
+   },
+   "SI.POV.GINI": {
+    "year": 2025,
+    "value": 45.5
+   }
+  },
+  "CU": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2020,
+    "value": 9605.27914559614
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2024,
+    "value": -1.06173273220524
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2019,
+    "value": 9010
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2024,
+    "value": 124.863238865053
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2024,
+    "value": 42.4701633021061
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2024,
+    "value": 82.393075562947
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2024,
+    "value": 1.23974637193497
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2024,
+    "value": 10.6773248471059
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2024,
+    "value": 73.391823647738
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   }
+  },
+  "CW": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 24324.741325578
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 5.12999999999992
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2024,
+    "value": 22560
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2018,
+    "value": 155.268858771687
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2018,
+    "value": 63.2460008659465
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2018,
+    "value": 92.0228579057409
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 0.277072786266948
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 2.60386718148741
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 72.8399467411396
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   }
+  },
+  "DM": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 11206.7525921878
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 3.72492523359375
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 10810
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 12.2088764462105
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 4.64994932618883
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 56.2163219844065
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   }
+  },
+  "DO": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 11059.2081531834
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 2.11739113534632
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 10620
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 51.4949057079303
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 23.6399210081098
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 27.8549846998204
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 4.6027191760655
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 12.2645466994074
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 60.0988725815718
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 99.5
+   },
+   "SI.POV.DDAY": {
+    "year": 2024,
+    "value": 0.8
+   },
+   "SI.POV.GINI": {
+    "year": 2024,
+    "value": 39
+   }
+  },
+  "SV": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 5766.72574029107
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 3.90594176595913
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 5410
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 88.1580664327311
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 32.0465695455309
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 56.1114968872001
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 4.40281452790678
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 12.6736843711104
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 58.8728485340161
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 98.7
+   },
+   "SI.POV.DDAY": {
+    "year": 2023,
+    "value": 4.6
+   },
+   "SI.POV.GINI": {
+    "year": 2023,
+    "value": 39.8
+   }
+  },
+  "GL": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2023,
+    "value": 58498.9707973609
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2023,
+    "value": 0.865961986998158
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2007,
+    "value": 34800
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2023,
+    "value": 91.8900994375821
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2023,
+    "value": 40.7986421686905
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2023,
+    "value": 51.0914572688916
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2023,
+    "value": 16.5579499888738
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2023,
+    "value": 2.72308007801422
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2023,
+    "value": 60.9876564756598
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   }
+  },
+  "GD": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 12449.3459325501
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 5.80000000000014
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 12070
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 2.97900004452074
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 3.58876333132705
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 62.3608529805327
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 95.6
+   },
+   "SI.POV.DDAY": {
+    "year": 2018,
+    "value": 0.8
+   },
+   "SI.POV.GINI": {
+    "year": 2018,
+    "value": 43.8
+   }
+  },
+  "GT": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 6598.18032988711
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 4.28003207921405
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 6350
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 46.527609355823
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 15.5591718853697
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 30.9684374704532
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 9.55178298050142
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 13.1944274823535
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 62.1250607418556
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 90.9
+   },
+   "SI.POV.DDAY": {
+    "year": 2023,
+    "value": 9.7
+   },
+   "SI.POV.GINI": {
+    "year": 2023,
+    "value": 45.2
+   }
+  },
+  "HT": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 2694.18969788505
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": -2.71291075761471
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 2010
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 15.8854793452678
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 1.55997335042545
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 14.3255059948423
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 15.8072127269132
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 20.2030175323763
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 54.191109862227
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 53.9
+   },
+   "SI.POV.DDAY": {
+    "year": 2012,
+    "value": 40.4
+   },
+   "SI.POV.GINI": {
+    "year": 2012,
+    "value": 41.1
+   }
+  },
+  "HN": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 3598.21450440452
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 3.75143102801252
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 3270
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 91.507337541504
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 34.9917417691344
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 56.5155957723696
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 13.3192833947532
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 14.9704722637769
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 57.5672005935223
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 95.5
+   },
+   "SI.POV.DDAY": {
+    "year": 2024,
+    "value": 15.7
+   },
+   "SI.POV.GINI": {
+    "year": 2024,
+    "value": 45.7
+   }
+  },
+  "JM": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 8002.92104076242
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 0.200000000000074
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 7840
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 8.74303657894802
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 7.69325318795472
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 59.8424148367688
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 97.7
+   },
+   "SI.POV.DDAY": {
+    "year": 2021,
+    "value": 1.4
+   },
+   "SI.POV.GINI": {
+    "year": 2021,
+    "value": 39.9
+   }
+  },
+  "MX": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 13907.4082015559
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 0.49702770288711
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 13720
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 80.678944347017
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 39.6046542677511
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 41.0742900792659
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 3.81819490344023
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 19.9925555648823
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 58.950625003072
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 99.8
+   },
+   "SI.POV.DDAY": {
+    "year": 2024,
+    "value": 1.6
+   },
+   "SI.POV.GINI": {
+    "year": 2024,
+    "value": 42.6
+   }
+  },
+  "NI": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 3173.33849695827
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 4.92390712645854
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 2850
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 96.4497477348939
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 41.5934756102802
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 54.8562721246137
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 14.477156163704
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 12.588329623131
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 45.1959121879225
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 88.7
+   },
+   "SI.POV.DDAY": {
+    "year": 2014,
+    "value": 6.6
+   },
+   "SI.POV.GINI": {
+    "year": 2014,
+    "value": 46.2
+   }
+  },
+  "PA": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 19841.3997217427
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 4.36626004351626
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 19100
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 83.5327583656649
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 44.3152096834303
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 39.2175486822347
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 2.71980055142636
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 4.74366086333951
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 69.8187795026606
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 96
+   },
+   "SI.POV.DDAY": {
+    "year": 2024,
+    "value": 3.1
+   },
+   "SI.POV.GINI": {
+    "year": 2024,
+    "value": 49.7
+   }
+  },
+  "PR": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 40620.1526923687
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 0.317670046196895
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 27320
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 90.4580438617492
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 46.8831342261072
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 43.574909635642
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 0.685792994219519
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 43.9741567969522
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 51.9016671788471
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   }
+  },
+  "KN": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 25009.9850500515
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 2.12199636724625
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 24370
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 1.91163010888433
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 3.82799431907843
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 66.3225501025722
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   }
+  },
+  "LC": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 14745.8389896594
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": -0.574561739700542
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 13410
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 1.65732299185351
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 3.57592496803724
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 72.2790526475759
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2015,
+    "value": 0.1
+   },
+   "SI.POV.GINI": {
+    "year": 2015,
+    "value": 43.7
+   }
+  },
+  "SX": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 43141.8579568587
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 3.49999999999999
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 41430
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2013,
+    "value": 0.0764609503003823
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2021,
+    "value": 1.17053397088981
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2021,
+    "value": 89.3434063425011
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   }
+  },
+  "MF": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2021,
+    "value": 21668.3776525323
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2021,
+    "value": 4.89999967133534
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   }
+  },
+  "VC": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 11964.2409712863
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 1.21210764172666
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 11450
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 3.48772727695182
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 3.13176719157096
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 66.0087549451809
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   }
+  },
+  "TT": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 18954.7660323626
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": -0.490595644226275
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 18680
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 0.782693848554888
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 14.5536841647973
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 58.4437507732851
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 1992,
+    "value": 3.2
+   },
+   "SI.POV.GINI": {
+    "year": 1992,
+    "value": 40.2
+   }
+  },
+  "TC": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 39257.2831074592
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 4.40000000000001
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 39020
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2024,
+    "value": 0.351671672268128
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2024,
+    "value": 0.446951892369447
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2024,
+    "value": 72.6356697517672
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   }
+  },
+  "US": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 90026.5163005744
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 2.16138195623856
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 89200
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2024,
+    "value": 25.0160172978284
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2024,
+    "value": 10.97469647515
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2024,
+    "value": 14.0413208226783
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2024,
+    "value": 0.941326635359196
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2024,
+    "value": 9.88312756909487
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2024,
+    "value": 78.2669118209484
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2024,
+    "value": 1.1
+   },
+   "SI.POV.GINI": {
+    "year": 2024,
+    "value": 41.8
+   }
+  },
+  "VI": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2022,
+    "value": 44320.909185774
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2022,
+    "value": -1.31123206333498
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2022,
+    "value": 205.629280821918
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2022,
+    "value": 97.3672945205479
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2022,
+    "value": 108.26198630137
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   }
+  },
+  "AR": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 14944.0845080863
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 4.48324462754515
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 14700
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 30.3477906782891
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 15.5316584156849
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 14.8161322626042
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 5.48287439143951
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 13.4261904204
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 56.8374468070092
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 98.4
+   },
+   "SI.POV.DDAY": {
+    "year": 2024,
+    "value": 1
+   },
+   "SI.POV.GINI": {
+    "year": 2024,
+    "value": 42.4
+   }
+  },
+  "BO": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 5147.81081955367
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": -1.58237567348246
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 4420
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2024,
+    "value": 46.9778716148403
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2024,
+    "value": 21.4350624296
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2024,
+    "value": 25.5428091852403
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2024,
+    "value": 8.82625884280481
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2024,
+    "value": 13.0661500585552
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2024,
+    "value": 53.36246116287
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 96.6
+   },
+   "SI.POV.DDAY": {
+    "year": 2024,
+    "value": 2.1
+   },
+   "SI.POV.GINI": {
+    "year": 2024,
+    "value": 40.9
+   }
+  },
+  "BR": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 10713.2856869511
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 2.2857464902475
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 10570
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 35.2914822615074
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 17.8207228961707
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 17.4707593653367
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 6.08621695565171
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 11.7722632755736
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 59.7388368058983
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 99.8
+   },
+   "SI.POV.DDAY": {
+    "year": 2024,
+    "value": 3
+   },
+   "SI.POV.GINI": {
+    "year": 2024,
+    "value": 50.3
+   }
+  },
+  "CL": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 17994.5911957485
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 2.45925474781374
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 16960
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 64.984377042281
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 34.5635609348334
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 30.4208161074476
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 3.45290754387223
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 8.95351962627781
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 55.5140420637813
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 99
+   },
+   "SI.POV.DDAY": {
+    "year": 2024,
+    "value": 0.4
+   },
+   "SI.POV.GINI": {
+    "year": 2024,
+    "value": 43
+   }
+  },
+  "CO": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 8555.73289706839
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 2.56989020482376
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 7900
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 35.4277340271068
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 15.0115239087371
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 20.4162101183697
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 9.96119114575181
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 9.90473208936292
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 58.4974118434476
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 98.9
+   },
+   "SI.POV.DDAY": {
+    "year": 2024,
+    "value": 8.5
+   },
+   "SI.POV.GINI": {
+    "year": 2024,
+    "value": 54.4
+   }
+  },
+  "EC": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 7125.27618527738
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 3.72594857272087
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 6890
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 59.3567812036511
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 31.438582119541
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 27.9181990841101
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 9.70295482246867
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 13.2360441415045
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 56.9721353807192
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 98.5
+   },
+   "SI.POV.DDAY": {
+    "year": 2025,
+    "value": 3.4
+   },
+   "SI.POV.GINI": {
+    "year": 2025,
+    "value": 45.9
+   }
+  },
+  "GY": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 32016.020416759
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 19.3095097204126
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 28260
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2005,
+    "value": 194.350757310172
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2005,
+    "value": 84.6228685715672
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2005,
+    "value": 109.727888738605
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 7.7791004411619
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 1.94061777001343
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 15.0300573910074
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 93
+   },
+   "SI.POV.DDAY": {
+    "year": 1998,
+    "value": 13
+   },
+   "SI.POV.GINI": {
+    "year": 1998,
+    "value": 45.1
+   }
+  },
+  "PY": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 7026.61906146401
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 6.64262511156879
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 6750
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 76.4780703309698
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 37.1780127232973
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 39.3000576076725
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 11.6411252072814
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 19.4274059189452
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 48.0733014001199
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 99.8
+   },
+   "SI.POV.DDAY": {
+    "year": 2024,
+    "value": 2.1
+   },
+   "SI.POV.GINI": {
+    "year": 2024,
+    "value": 44.2
+   }
+  },
+  "PE": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 9684.41170314988
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 3.43056395124466
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 8420
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 51.8154829678647
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 29.9698270665613
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 21.8456559013034
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 7.36507575047218
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 11.5550446733554
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 50.6479143503945
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 96.5
+   },
+   "SI.POV.DDAY": {
+    "year": 2024,
+    "value": 5.1
+   },
+   "SI.POV.GINI": {
+    "year": 2024,
+    "value": 40.1
+   }
+  },
+  "SR": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 7416.07868596196
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 4.00975775472712
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 6260
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2010,
+    "value": 90.9613941465855
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2010,
+    "value": 52.5473192695739
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2010,
+    "value": 38.4140748770116
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 5.14850205770268
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 24.7480389962863
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 49.5984696625397
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 99
+   },
+   "SI.POV.DDAY": {
+    "year": 2022,
+    "value": 2.2
+   },
+   "SI.POV.GINI": {
+    "year": 2022,
+    "value": 39.2
+   }
+  },
+  "UY": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 25215.5507880839
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 1.78471117082752
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 23860
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 49.7171497188849
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 27.0714370867375
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 22.6457126321473
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 6.3800077320062
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 9.95737019740282
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 65.1694749202045
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2024,
+    "value": 0.2
+   },
+   "SI.POV.GINI": {
+    "year": 2024,
+    "value": 40
+   }
+  },
+  "VE": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 3494.8138870244
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 1.57068062827224
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 3860
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 25.0115313779011
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 14.9031673538596
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 10.1083640240415
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2011,
+    "value": 0
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2011,
+    "value": 0
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2011,
+    "value": 0
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2006,
+    "value": 9.7
+   },
+   "SI.POV.GINI": {
+    "year": 2006,
+    "value": 44.7
+   }
+  },
+  "AU": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 65368.7568025769
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 1.57966857848039
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 64360
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 46.3267107819478
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 23.1860178416598
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 23.140692940288
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 2.14350208014045
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 5.25955319113841
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 67.8059448771745
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2020,
+    "value": 0.9
+   },
+   "SI.POV.GINI": {
+    "year": 2020,
+    "value": 33.8
+   }
+  },
+  "FJ": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 6617.39739941858
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 2.52360506920219
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 6200
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2024,
+    "value": 118.359963714547
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2024,
+    "value": 54.1301742825269
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2024,
+    "value": 64.2297894320202
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 13.486216544085
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 10.1040285522135
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 55.2697116966539
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 95.9
+   },
+   "SI.POV.DDAY": {
+    "year": 2019,
+    "value": 4.7
+   },
+   "SI.POV.GINI": {
+    "year": 2019,
+    "value": 30.7
+   }
+  },
+  "PF": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 24388.8599275361
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 1.2
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 25940
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 60.8528726175785
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 17.3042643630879
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 43.5486082544906
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2020,
+    "value": 2.21570108763617
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2020,
+    "value": 4.72964986303904
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2020,
+    "value": 75.9039508824945
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   }
+  },
+  "GU": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2022,
+    "value": 41833.1517132825
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2022,
+    "value": 5.09986426216793
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2022,
+    "value": 71.8668596237337
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2022,
+    "value": 7.88712011577424
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2022,
+    "value": 63.9797395079595
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   }
+  },
+  "KI": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 2804.4333761176
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 5.27114273951645
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 3970
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 103.729869071145
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 6.7392735566582
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 96.9905955144869
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 23.6643223882923
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 4.63642581706552
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 63.4755500896167
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 97.7
+   },
+   "SI.POV.DDAY": {
+    "year": 2023,
+    "value": 0.9
+   },
+   "SI.POV.GINI": {
+    "year": 2023,
+    "value": 24.7
+   }
+  },
+  "MH": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 8355.67499035334
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 1.8089623291763
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 10010
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 124.626485103935
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 42.172399711572
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 82.454085392363
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 18.0423511498526
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 4.09568393782042
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 64.7950624190611
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 97.2
+   },
+   "SI.POV.DDAY": {
+    "year": 2019,
+    "value": 2.1
+   },
+   "SI.POV.GINI": {
+    "year": 2019,
+    "value": 35.5
+   }
+  },
+  "FM": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 4525.92120193872
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 2.08074883320974
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 4810
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 90.7641544949733
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 21.573492824287
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 69.1906616706863
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 29.0194172631544
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 0.453092566698163
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 59.1152919465162
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 88.9
+   },
+   "SI.POV.DDAY": {
+    "year": 2013,
+    "value": 26.1
+   },
+   "SI.POV.GINI": {
+    "year": 2013,
+    "value": 40.1
+   }
+  },
+  "NR": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 14639.5046929186
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 2.14285714285656
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 20690
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 165.441176470588
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 61.7647058823529
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 103.676470588235
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2012,
+    "value": 9.7
+   },
+   "SI.POV.GINI": {
+    "year": 2012,
+    "value": 32.4
+   }
+  },
+  "NC": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 29265.7086920616
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 0.699999999999989
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 30540
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 42.4498343799235
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 13.6073679159235
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 28.842466464
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2019,
+    "value": 1.78613861386139
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2017,
+    "value": 5.60354479440873
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2019,
+    "value": 65.1940594059406
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   }
+  },
+  "NZ": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 49591.0405731713
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 0.462871830681081
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 48520
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2024,
+    "value": 50.6607664427853
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2024,
+    "value": 24.7052588214056
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2024,
+    "value": 25.9555076213797
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2023,
+    "value": 4.00852725247614
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2023,
+    "value": 8.26688384013797
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2023,
+    "value": 68.2335892307508
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   }
+  },
+  "MP": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2022,
+    "value": 23785.754590043
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2022,
+    "value": 16.6427546628408
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2022,
+    "value": 93.1569343065693
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2022,
+    "value": 22.2627737226277
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2022,
+    "value": 70.8941605839416
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   }
+  },
+  "PW": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 19910.3811640152
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 5.95681011924796
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 20010
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 108.1602511413
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 34.8010748543241
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 73.3591762869761
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 2.60571019146116
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 1.16642434563101
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 71.0023063262231
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   }
+  },
+  "PG": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 3075.92483837388
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 6.21393400154166
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 3020
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2004,
+    "value": 131.082911016249
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2004,
+    "value": 72.1640496028947
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2004,
+    "value": 58.9188614133539
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 17.516297148509
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 1.5938671856355
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 39.1144456444547
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 43.3
+   },
+   "SI.POV.DDAY": {
+    "year": 2009,
+    "value": 52.2
+   },
+   "SI.POV.GINI": {
+    "year": 2009,
+    "value": 41.9
+   }
+  },
+  "AS": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2022,
+    "value": 18017.4589383973
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2022,
+    "value": 1.73501577287065
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2022,
+    "value": 124.684270952928
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2022,
+    "value": 46.9575200918485
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2022,
+    "value": 77.7267508610792
+   }
+  },
+  "WS": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 5872.78333308796
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 4.20440659006225
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 5640
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 70.6296323498584
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 27.6189873403951
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 43.0106450094633
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 9.0895376966202
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 4.92483817224069
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 72.0914985951919
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2013,
+    "value": 4.5
+   },
+   "SI.POV.GINI": {
+    "year": 2013,
+    "value": 38.7
+   }
+  },
+  "SB": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 2086.18955928928
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 3.61715088072386
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 2020
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2024,
+    "value": 111.352972154204
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2024,
+    "value": 40.5685062735727
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2024,
+    "value": 70.7844658806318
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2024,
+    "value": 29.7259901683685
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2024,
+    "value": 10.0914170556093
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2024,
+    "value": 46.9208638145337
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 81.5
+   },
+   "SI.POV.DDAY": {
+    "year": 2012,
+    "value": 40.3
+   },
+   "SI.POV.GINI": {
+    "year": 2012,
+    "value": 37.1
+   }
+  },
+  "TO": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 6593.0000561352
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 4.40604019389828
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 7130
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2025,
+    "value": 80.8593454057903
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2025,
+    "value": 17.2601987442155
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2025,
+    "value": 63.5991466615748
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2025,
+    "value": 19.3378379799222
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2025,
+    "value": 4.46619014075595
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2025,
+    "value": 49.9510231335547
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2021,
+    "value": 0.4
+   },
+   "SI.POV.GINI": {
+    "year": 2021,
+    "value": 27.1
+   }
+  },
+  "TV": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 7399.07809398491
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 5.26315789473684
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 9700
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2015,
+    "value": 15.9163265306122
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2011,
+    "value": 1.02631578947368
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   },
+   "SI.POV.DDAY": {
+    "year": 2010,
+    "value": 9
+   },
+   "SI.POV.GINI": {
+    "year": 2010,
+    "value": 39.1
+   }
+  },
+  "VU": {
+   "NY.GDP.PCAP.CD": {
+    "year": 2025,
+    "value": 4008.7321398226
+   },
+   "NY.GDP.MKTP.KD.ZG": {
+    "year": 2025,
+    "value": 3.66131983371156
+   },
+   "NY.GNP.PCAP.CD": {
+    "year": 2025,
+    "value": 4400
+   },
+   "NE.TRD.GNFS.ZS": {
+    "year": 2024,
+    "value": 73.3835043414732
+   },
+   "NE.EXP.GNFS.ZS": {
+    "year": 2024,
+    "value": 25.3486432492193
+   },
+   "NE.IMP.GNFS.ZS": {
+    "year": 2024,
+    "value": 48.0348610922539
+   },
+   "NV.AGR.TOTL.ZS": {
+    "year": 2024,
+    "value": 26.6274867298977
+   },
+   "NV.IND.MANF.ZS": {
+    "year": 2024,
+    "value": 4.04859346613134
+   },
+   "NV.SRV.TOTL.ZS": {
+    "year": 2024,
+    "value": 56.7650044287552
+   },
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 65.5
+   },
+   "SI.POV.DDAY": {
+    "year": 2019,
+    "value": 19.5
+   },
+   "SI.POV.GINI": {
+    "year": 2019,
+    "value": 32.3
+   }
+  },
+  "KP": {
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 61.4
+   }
+  },
+  "GI": {
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   }
+  },
+  "VG": {
+   "EG.ELC.ACCS.ZS": {
+    "year": 2024,
+    "value": 100
+   }
+  }
+ }
+}

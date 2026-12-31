@@ -18,6 +18,15 @@ const KP26_STATUS = "Public, v0.1.2 latest released. OSF preregistered " +
 // Declared before first use (compare selectors use CI at section 8);
 // a later declaration crashed the whole script (router/language/Ask dead).
 const CI = D.country_index || {countries: [], continents: {}};
+// The monthly run brings newer values than the sealed country index. The
+// index file stays as it was sealed; the app shows the newest read.
+const kp26M = (D.monthly || {}).month ? D.monthly : null;
+if (kp26M) for (const c of CI.countries) if (c.snapshot_iso3)
+  for (const code of Object.keys(c.latest_values))
+    c.latest_values[code] = (kp26M.latest[c.code_alpha2] || {})[code] || null;
+const kp26ValuesDate = kp26M ? kp26M.retrieved : CI.checked_date;
+const kp26Day = iso => new Date(iso + "T12:00:00Z").toLocaleDateString("en-GB",
+  {day: "numeric", month: "long", year: "numeric", timeZone: "UTC"});
 // Declared before first use: compare tray reads it at section 8;
 // a later declaration crashed the whole script (nav/language/Ask dead).
 const kp26Store = (() => { const mem = {}; return {
@@ -70,6 +79,9 @@ function dcBulkHtml(dc) {
   return `<p class="meta"><strong>Bulk decisions inside:</strong> ${esc(tierText)}. ` +
     `Deep checked decision records: ${dc.deep_records} for this country ` +
     `(deep layer is India + Pakistan only; bulk is not deep checking).</p>` +
+    ((kp26M && kp26M.projects_by_country[dc.code_alpha2]) ? `<p class="meta">Newer than these counts: ` +
+      `${kp26M.projects_by_country[dc.code_alpha2]} World Bank project(s) with a board date since ${esc(kp26Day(kp26M.projects_since))}, ` +
+      `read on ${esc(kp26Day(kp26M.retrieved))}. They are listed below.</p>` : "") +
     (rows ? `<div class="compare-scroll"><table class="compare-table">` +
       `<thead><tr><th scope="col">Type · years · source</th>` +
       `<th scope="col">Count</th></tr></thead>` +
@@ -101,7 +113,7 @@ $("heroBadges").innerHTML = [
   "Origins to 2026",
   "Forecasts 3 months to 5 years (demo)",
   `Fresh ${R.fresh_this_month.month}: ${R.fresh_this_month.items.length} checked item(s)`,
-  `Records checked ${R.checked_date} · country data 2026-12-30 · not live`
+  `Records checked ${R.checked_date} · country data ${kp26ValuesDate} · not live`
 ].map(b => `<span class="badge">${esc(b)}</span>`).join("");
 
 
@@ -113,6 +125,21 @@ const kp26MonthOver = new Date().toISOString().substring(0, 7) > fresh.month;
 $("freshCoverage").textContent = (kp26MonthOver
   ? `A new month has started and has no checked item yet: unknown, not "nothing happened". Below is the last checked month. ` : "") +
   `Fresh month ${fresh.month} · checked ${fresh.checked_date}. ${fresh.coverage_label}`;
+// What the monthly run read and what changed; counts, never a news feed.
+if (kp26M) {
+  const n = x => x.toLocaleString("en-GB"), seal = kp26M.seal;
+  $("monthlyRun").innerHTML = `<div class="card"><h3>Monthly data check: ${esc(kp26Day(kp26M.retrieved))}</h3>
+    <ul><li><strong>${n(kp26M.values_read)}</strong> values read from the World Bank for ${n(kp26M.countries_with_values)} countries,
+      in ${n(kp26M.series_read)} measures. The World Bank last updated them on ${esc(kp26M.source_last_updated.map(kp26Day).join(", "))}.</li>
+    <li>Compared with ${esc(kp26M.compared_with)}: <strong>${n(kp26M.new_values)}</strong> new, ${n(kp26M.revised_values)} revised,
+      ${n(kp26M.withdrawn_values)} withdrawn.</li>
+    <li><strong>${n(kp26M.projects_read)}</strong> World Bank projects with a board date since ${esc(kp26Day(kp26M.projects_since))} (${esc(Object.entries(kp26M.projects_by_status).map(([k, v]) => n(v) + " " + k.toLowerCase()).join(", "))}); ${n(kp26M.projects_on_country_pages)} of them belong to one of the 249 entries and are on its page.</li>
+    ${kp26M.gaps.map(g => `<li class="warn">Gap: ${esc(g)}</li>`).join("")}
+    ${kp26M.missed_months.length ? `<li class="warn">Months without data, left as gaps: ${esc(kp26M.missed_months.join(", "))}</li>` : ""}
+    ${seal && seal.month > kp26M.month ? `<li class="warn">Gap: no data was read in ${esc(seal.month)}. It is not filled in later.</li>` : ""}
+    <li>${seal && seal.month >= kp26M.month ? `Month ${esc(seal.month)} sealed on ${esc(kp26Day(seal.sealed))}: ${seal.completeness_h1.numerator} of ${seal.completeness_h1.denominator} countries have a checked decision from the last 12 months.`
+      : "A month is sealed on its 10th day."} Forecasts issued: ${(D.forecast_report || {}).sealed_forecasts || 0}.</li></ul></div>`;
+}
 $("freshItems").innerHTML = fresh.items.length ? fresh.items.map(f => `
   <article class="timeline-item fresh-item">
     <span class="date">${esc(f.date)}</span>
@@ -988,7 +1015,7 @@ function countryAnswer(c, level) {
       <th scope="col">Year</th><th scope="col">Source</th></tr></thead><tbody>
       ${keyNums.map(([label, value, year]) => `<tr><th scope="row">${esc(label)}</th>` +
         `<td>${esc(value)}</td><td>${esc(year)}</td>` +
-        `<td>World Bank WDI, checked snapshot ${esc(FR.checked_date)}</td></tr>`).join("")}
+        `<td>World Bank WDI, read ${esc(kp26ValuesDate)}</td></tr>`).join("")}
       </tbody></table></div>` :
       `<p class="meta"><strong>Key numbers:</strong> unknown — no joined latest values inside, never zero.</p>`}
     ${level !== "simple" ? `<h5>Decisions and fresh</h5>` +
@@ -2157,6 +2184,7 @@ function kp26CountryDetail(code) {
     `<div class="detail-grid"><div class="card"><h3>Latest values (standard)</h3>` +
     (known.length ? `<ul>${known.map(([k, v]) => `<li>${esc(kp26IndicatorLabel(k))}: <strong>${esc(kp26Round(v.value))}</strong> (${esc(v.year)}) <span class="meta">${esc(k)}</span></li>`).join("")}</ul>`
       : `<p>Unknown — no joined latest values.</p>`) +
+    `<p class="meta">World Bank, CC BY 4.0, read on ${esc(kp26Day(kp26ValuesDate))}.</p>` +
     `<p class="meta">Unknown series: ${vals.filter(([, v]) => !v).map(([k]) => esc(k)).join(", ") || "none"}</p></div>` +
     `<div class="card"><h3>Decisions, fresh, promises</h3>` +
     (recs.length ? `<ul>${recs.map(r => `<li>${esc(r.title)} (${esc(r.date_label)})</li>`).join("")}</ul>` : `<p>Deep checked: unknown yet — ${esc(fr ? fr.decision_records_note : "")}</p>`) +
@@ -2856,6 +2884,30 @@ async function kp26LoadShard(path) {
       reg.active.postMessage({kp26Keep: new URL(path, location.href).href})).catch(() => {});
   return j;
 }
+// The country file holds everything up to its own date; the monthly run adds
+// what came later. A withdrawn value (null) leaves the list.
+async function kp26WithMonthly(shard) {
+  if (!kp26M || shard.kp26Month === kp26M.month) return shard;
+  let more;
+  try { more = await kp26LoadShard("app/monthly/additions.json"); }
+  catch (e) { return shard; }
+  for (const [code, years] of Object.entries(more.series[shard.code_alpha2] || {})) {
+    // The 12 country-page measures stand in both lists.
+    for (const home of code in (CI.series || {})
+      ? [shard.indicators_wdi, shard.indicators_snapshot12] : [shard.indicators_wdi]) {
+      const per = home[code] = home[code] || {};
+      for (const [y, v] of Object.entries(years)) if (v === null) delete per[y]; else per[y] = v;
+    }
+  }
+  const have = new Map(shard.wb_projects.map(p => [p.id, p]));
+  for (const p of more.projects[shard.code_alpha2] || []) have.set(p.id, p);
+  shard.wb_projects = [...have.values()];
+  const counts = Object.values(shard.indicators_wdi).map(per => Object.keys(per).length);
+  shard.indicator_values_known = counts.reduce((a, b) => a + b, 0);
+  shard.indicator_series_known = counts.filter(Boolean).length;
+  shard.kp26Month = kp26M.month;
+  return shard;
+}
 const kp26Num = v => typeof v !== "number" ? String(v) : Math.abs(v) >= 1
   ? v.toLocaleString("en-GB", {maximumFractionDigits: 2})
   : v.toLocaleString("en-GB", {maximumSignificantDigits: 4});
@@ -2863,8 +2915,8 @@ function kp26ShardRows(shard, dataset) {
   if (dataset === "deep") return shard.deep_records.map(r => ({
     year: r.year_start, title: r.title, detail: `${r.date_label} · ${r.claim_type} · ${r.ledger_kind} · sectors ${r.sectors.join(", ")} · ${r.summary} Unknown: ${(r.unknowns||[]).join("; ") || "none stated"}`}));
   if (dataset === "wb") return shard.wb_projects.map(p => ({
-    year: (p.boardapprovaldate || "").substring(0, 4) || "undated",
-    title: `${p.id} · ${p.project_name}`,
+    year: (p.boardapprovaldate || "").substring(0, 4) || "undated", day: p.boardapprovaldate || "",
+    title: `${p.id} · ${p.project_name}${p.parent ? ` (adds to ${p.parent})` : ""}`,
     detail: `${p.boardapprovaldate || "date unknown"} · status ${p.status || "unknown"} · sectors ${(p.sector||[]).map(s=>s.Name).join(", ") || "unknown"} · commitment ${p.totalcommamt ? "US$ " + p.totalcommamt : "unknown"}`,
     url: /^https:\/\//.test(p.url || "") ? p.url : ""}));
   if (dataset === "q4") return shard.unsc_q4_2026_votes.map(r => ({
@@ -2888,7 +2940,7 @@ function kp26ShardRows(shard, dataset) {
       detail: `${kp26Num(v)} · ${code} · topics ${(((window.KP26_IND_CAT||{})[code]||{}).topics||[]).join(", ") || "unknown"} · missing years unknown, never zero`})));
   if (dataset === "snapshot") return Object.entries(shard.indicators_snapshot12).flatMap(([code, ys]) =>
     Object.entries(ys).map(([y, v]) => ({year: y, title: kp26IndicatorLabel(code),
-      detail: `${kp26Num(v)} · ${code} · sealed snapshot series`})));
+      detail: `${kp26Num(v)} · ${code} · country-page series, World Bank`})));
   if (dataset === "sectors") return Object.entries(shard.sectors).map(([s, n]) => ({
     year: "all years", title: s, detail: `${n.toLocaleString()} project/series link(s) inside for this country`}));
   return [];
@@ -2918,7 +2970,7 @@ function kp26ExplorerHtml(code) {
 async function kp26MountExplorer(code) {
   const host = $("shardExplorer"); if (!host) return;
   let shard;
-  try { shard = await kp26LoadShard(`app/shards/${code}.json`);
+  try { shard = await kp26WithMonthly(await kp26LoadShard(`app/shards/${code}.json`));
     if (!window.KP26_IND_CAT) { const ix = await kp26LoadShard("app/shards/index.json");
       window.KP26_IND_CAT = ix.indicator_catalogue || {}; } }
   catch (e) { $("shardStatus").textContent =
@@ -2929,7 +2981,7 @@ async function kp26MountExplorer(code) {
     const yearOf = r => /^-?\d+$/.test(r.year) ? Number(r.year) : -1e9;
     const rows = kp26ShardRows(shard, v);
     return [v, v === "sectors" ? rows : rows.map((r, i) => [r, i])
-      .sort((a, b) => yearOf(b[0]) - yearOf(a[0]) || a[1] - b[1]).map(([r]) => r)];
+      .sort((a, b) => yearOf(b[0]) - yearOf(a[0]) || (b[0].day || "").localeCompare(a[0].day || "") || a[1] - b[1]).map(([r]) => r)];
   }));
   const deepCovered = !!(frByCode[code] || {}).deep_decision_coverage;
   // The two fixed lines of "counts" say "unknown" when nothing is inside.

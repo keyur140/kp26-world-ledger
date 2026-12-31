@@ -71,6 +71,23 @@ const check = (name, ok, seen) => { if (!ok) failed++;
   await page.goto("about:blank"); await page.goto(base + "#/country/DE"); await page.ready();
   check("a direct link to a country shows its data", await page.locator("#shardOut tbody tr").count() > 0,
     await page.textContent("#shardStatus"));
+  // The monthly run: its newest project and its newest values are shown.
+  const more = JSON.parse(fs.readFileSync(path.join(ROOT, "app/monthly/additions.json")));
+  const [cc, rows] = Object.entries(more.projects).sort((a, b) =>
+    b[1][0].boardapprovaldate.localeCompare(a[1][0].boardapprovaldate))[0] || [];
+  if (cc) {
+    await page.to("#/country/" + cc); await page.ready();
+    await page.selectOption("#shardDataset", "wb"); await page.fill("#shardSearch", rows[0].id);
+    const row = await page.textContent("#shardOut");
+    check(`newest World Bank project (${rows[0].id}, ${cc}) is on its country page`,
+      row.includes(rows[0].project_name) && row.includes(rows[0].boardapprovaldate), row.slice(0, 200));
+  }
+  await page.to("#/country/IN"); await page.ready();
+  const shown = await page.evaluate(() => {
+    const v = KP26_DATA.monthly.latest.IN["NY.GDP.PCAP.CD"];
+    return {year: v.year, text: document.querySelector("#detailOut .detail-grid").textContent}; });
+  check("a country page shows the newest value of the monthly run", shown.text.includes(`(${shown.year})`) &&
+    shown.year >= Number(more.month.slice(0, 4)) - 2, shown.text.slice(0, 200));
   // 2. Every country opens on data whenever any data is inside.
   const codes = JSON.parse(fs.readFileSync(path.join(ROOT, "app/shards/index.json"))).countries.map(c => c.code_alpha2);
   const empty = [];
