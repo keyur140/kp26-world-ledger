@@ -1,7 +1,7 @@
 # Sector completeness matrix - waves 1+2 (2026-12-29)
 
 Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab (independent; not an official Brunel project).
-OSF: **HELD - not submitted.** Coverage is exact per staging manifest; a sector with no licence-clear source says so. Years are to 2026 only where the source actually reaches 2026.
+OSF preregistration: 10.17605/OSF.IO/EJZV4. Coverage is exact per staging manifest; a sector with no licence-clear source says so. Years are to 2026 only where the source actually reaches 2026.
 
 | Sector | Source(s) | Licence | Coverage (exact, years) | Denominator | Gap | Files | Bytes |
 |---|---|---|---|---|---|---:|---:|

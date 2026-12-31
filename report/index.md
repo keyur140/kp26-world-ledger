@@ -1,6 +1,6 @@
 # KP26 World Ledger report system - waves 1+2
 
-Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab (independent). OSF: **HELD - not submitted.** Private, unreleased.
+Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab (independent). Public. OSF preregistration: 10.17605/OSF.IO/EJZV4.
 
 - Countries: 249 pages in `countries/`; continents: 7 pages in `continents/`.
 - Bulk: 152 files, 224,872,684 bytes; buckets {'bulk': {'files': 128, 'bytes': 205997055}, 'bulk_sa': {'files': 5, 'bytes': 18685897}, 'quarantine_nc': {'files': 19, 'bytes': 189732}}.

@@ -1,6 +1,6 @@
 # St Kitts & Nevis (KN)
 
-Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab. OSF HELD. Unknown means unknown, never zero.
+Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab. OSF preregistration: 10.17605/OSF.IO/EJZV4. Unknown means unknown, never zero.
 
 - Continent: North America; coverage tier 1; ISO3 KNA
 - Latest snapshot values: 7/12 series present: EG.ELC.ACCS.ZS 2024=100; NV.AGR.TOTL.ZS 2024=1.28792753551453; NV.IND.MANF.ZS 2024=3.89777095810853; NV.SRV.TOTL.ZS 2024=66.1311026415219; NY.GDP.MKTP.KD.ZG 2024=0.312226855858171; NY.GDP.PCAP.CD 2024=23960.6534357084; NY.GNP.PCAP.CD 2024=21960

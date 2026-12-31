@@ -85,8 +85,8 @@ class TestAboutTrustAndReadablePages(unittest.TestCase):
         for needle in ["KEYUR SHAILESHKUMAR PATEL",
                        "kp26.research.lab@gmail.com",
                        "0009-0008-5261-043X", "github.com/",
-                       "KP26 (Muse assistant)", "only AI assistant",
-                       "not an author", "AGPL-3.0-only or commercial",
+                       "KP26 (Muse assistant)", "Claude (Anthropic)",
+                       "Neither is an author", "AGPL-3.0-only or commercial",
                        "CC BY 4.0", "not an official Brunel",
                        'id="aboutPanel"', 'id="aboutDownload"',
                        'id="aboutShare"', 'id="aboutChips"']:

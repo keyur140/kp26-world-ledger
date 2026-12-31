@@ -7,4 +7,4 @@ python3 tools/monthly_update.py --validate
 PYTHONPATH=src python3 -m world_ledger countries --search India
 python3 -m unittest discover -s tests
 ```
-Open `index.html` offline, or serve over http(s) for the advanced PWA: Ask the Ledger (inside data only, label/source/unknown), forecast report for all 249 countries, install prompt when the browser offers it, offline status, sticky navigation, simple + standard reading. No APK yet — an APK wrapper is a later step, not claimed. GitHub Pages (github.io) and the Wiki project page unlock when the repo goes public; while private, these wiki source pages live in `docs/wiki/`. Back: [Home](Home.md)
+Open `index.html` offline, or serve over http(s) for the advanced PWA: Ask the Ledger (inside data only, label/source/unknown), forecast report for all 249 countries, install prompt when the browser offers it, offline status, sticky navigation, simple + standard reading. The app: https://keyur140.github.io/kp26-world-ledger/. There is no public Android app file. These pages are kept in `docs/wiki/` and copied to the Wiki. Back: [Home](Home.md)

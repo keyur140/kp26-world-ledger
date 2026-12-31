@@ -12,9 +12,11 @@ been read; there is no paid bug-bounty programme.
 
 ## Scope and posture
 
-- Private, unreleased build. No live service, no user accounts, no
-  personal data collection. The UI/PWA runs offline from local files.
-- CI runs with `permissions: contents: read` and writes nothing.
+- Public repository and app. No server of its own, no user accounts, no
+  personal data collection. The app keeps its settings and favourites on
+  the device and works offline.
+- Tests run with `permissions: contents: read`. Only the release, the
+  wiki copy and the Scorecard workflow may write, each to its own place.
 - Snapshots are SHA-256 sealed with a Merkle root; restore is
   hash-gated and refuses on mismatch.
 - Ingestion is licence-gated (`data/source_registry.json`); unverified
@@ -25,5 +27,5 @@ been read; there is no paid bug-bounty programme.
 
 No external security audit or penetration test has been done. See
 `docs/SECURITY_AND_ETHICS.md` for the full posture and not-yet-done
-list. Supported version: the current private `main` only; there is
-no public release yet.
+list. Fixes go to the current `main`, which the app
+serves, and to the next release.

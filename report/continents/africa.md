@@ -1,6 +1,6 @@
 # Africa (58 frame entries)
 
-Author: KEYUR SHAILESHKUMAR PATEL. OSF HELD.
+Author: KEYUR SHAILESHKUMAR PATEL. OSF preregistration: 10.17605/OSF.IO/EJZV4.
 
 - [Algeria](../countries/algeria.md)
 - [Angola](../countries/angola.md)

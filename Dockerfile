@@ -1,6 +1,6 @@
 # KP26 World Ledger reproducibility image. Author: KEYUR SHAILESHKUMAR PATEL
 # Pins the runtime only; upstream data vintages may revise (see
-# docs/ADVERSARIAL_AUDIT.md). Private, unreleased. OSF HELD.
+# docs/ADVERSARIAL_AUDIT.md). OSF: 10.17605/OSF.IO/EJZV4.
 FROM python:3.12-slim
 WORKDIR /ledger
 COPY . /ledger

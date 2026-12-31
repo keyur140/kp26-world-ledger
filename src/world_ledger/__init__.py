@@ -3,7 +3,7 @@
 # ORCID: https://orcid.org/0009-0008-5261-043X
 # SPDX-License-Identifier: AGPL-3.0-only
 # Dual-licensed: AGPL-3.0-only or commercial (see LICENSE, COMMERCIAL.md).
-"""KP26 World Ledger package (local, private, unreleased).
+"""KP26 World Ledger package.
 
 Wraps the existing tools/ pipeline and adds chunk storage, exact
 pack/restore, retrieval, forecast scoring and protocol-seal checks.

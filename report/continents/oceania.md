@@ -1,6 +1,6 @@
 # Oceania (29 frame entries)
 
-Author: KEYUR SHAILESHKUMAR PATEL. OSF HELD.
+Author: KEYUR SHAILESHKUMAR PATEL. OSF preregistration: 10.17605/OSF.IO/EJZV4.
 
 - [Australia](../countries/australia.md)
 - [Christmas Island](../countries/christmas-island.md)

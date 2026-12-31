@@ -1,6 +1,6 @@
 # Korea (North) (KP)
 
-Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab. OSF HELD. Unknown means unknown, never zero.
+Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab. OSF preregistration: 10.17605/OSF.IO/EJZV4. Unknown means unknown, never zero.
 
 - Continent: Asia; coverage tier 1; ISO3 PRK
 - Latest snapshot values: 1/12 series present: EG.ELC.ACCS.ZS 2024=61.4

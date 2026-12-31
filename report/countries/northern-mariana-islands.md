@@ -1,6 +1,6 @@
 # Northern Mariana Islands (MP)
 
-Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab. OSF HELD. Unknown means unknown, never zero.
+Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab. OSF preregistration: 10.17605/OSF.IO/EJZV4. Unknown means unknown, never zero.
 
 - Continent: Oceania; coverage tier 1; ISO3 MNP
 - Latest snapshot values: 6/12 series present: EG.ELC.ACCS.ZS 2024=100; NE.EXP.GNFS.ZS 2022=22.2627737226277; NE.IMP.GNFS.ZS 2022=70.8941605839416; NE.TRD.GNFS.ZS 2022=93.1569343065693; NY.GDP.MKTP.KD.ZG 2022=16.6427546628408; NY.GDP.PCAP.CD 2022=23785.754590043

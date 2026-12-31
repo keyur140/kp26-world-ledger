@@ -1,6 +1,6 @@
 # St Vincent (VC)
 
-Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab. OSF HELD. Unknown means unknown, never zero.
+Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab. OSF preregistration: 10.17605/OSF.IO/EJZV4. Unknown means unknown, never zero.
 
 - Continent: North America; coverage tier 1; ISO3 VCT
 - Latest snapshot values: 7/12 series present: EG.ELC.ACCS.ZS 2024=100; NV.AGR.TOTL.ZS 2024=3.41904790086438; NV.IND.MANF.ZS 2024=3.55385025102828; NV.SRV.TOTL.ZS 2024=65.0631762721561; NY.GDP.MKTP.KD.ZG 2024=4.49996880167222; NY.GDP.PCAP.CD 2024=11195.8115784545; NY.GNP.PCAP.CD 2024=10960

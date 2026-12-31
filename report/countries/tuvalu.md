@@ -1,6 +1,6 @@
 # Tuvalu (TV)
 
-Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab. OSF HELD. Unknown means unknown, never zero.
+Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab. OSF preregistration: 10.17605/OSF.IO/EJZV4. Unknown means unknown, never zero.
 
 - Continent: Oceania; coverage tier 1; ISO3 TUV
 - Latest snapshot values: 8/12 series present: EG.ELC.ACCS.ZS 2024=100; NV.AGR.TOTL.ZS 2015=15.9163265306122; NV.IND.MANF.ZS 2011=1.02631578947368; NY.GDP.MKTP.KD.ZG 2024=7.95454545454545; NY.GDP.PCAP.CD 2024=6636.04359768118; NY.GNP.PCAP.CD 2024=8740; SI.POV.DDAY 2010=9; SI.POV.GINI 2010=39.1

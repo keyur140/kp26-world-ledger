@@ -1,6 +1,6 @@
 # Trinidad & Tobago (TT)
 
-Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab. OSF HELD. Unknown means unknown, never zero.
+Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab. OSF preregistration: 10.17605/OSF.IO/EJZV4. Unknown means unknown, never zero.
 
 - Continent: North America; coverage tier 1; ISO3 TTO
 - Latest snapshot values: 9/12 series present: EG.ELC.ACCS.ZS 2024=100; NV.AGR.TOTL.ZS 2024=0.793916848702414; NV.IND.MANF.ZS 2024=14.400412526928; NV.SRV.TOTL.ZS 2024=58.873278447178; NY.GDP.MKTP.KD.ZG 2024=2.59217103595945; NY.GDP.PCAP.CD 2024=18945.1474641817; NY.GNP.PCAP.CD 2024=19400; SI.POV.DDAY 1992=3.2; SI.POV.GINI 1992=40.2

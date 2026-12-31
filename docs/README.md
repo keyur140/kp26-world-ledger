@@ -78,6 +78,7 @@ All documentation is made in the code repository itself. Every doc:
 - [../CODE_OF_CONDUCT.md](../CODE_OF_CONDUCT.md) — respectful, evidence-first participation
 - [../SUPPORT.md](../SUPPORT.md) — where questions, security and licence queries go
 - `../.github/ISSUE_TEMPLATE/` + `../.github/PULL_REQUEST_TEMPLATE.md` — bug, data-correction and reproduction templates; PR evidence checklist
+- [../ISSUES.md](../ISSUES.md) — known faults and limits, open and repaired
 - [../CHANGELOG.md](../CHANGELOG.md) — dated record, not rewritten
 - [../CITATION.cff](../CITATION.cff) — citation metadata (Zenodo DOI 10.5281/zenodo.25774259; OSF DOI 10.17605/OSF.IO/EJZV4)
 

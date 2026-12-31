@@ -1,6 +1,6 @@
 # Dominica (DM)
 
-Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab. OSF HELD. Unknown means unknown, never zero.
+Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab. OSF preregistration: 10.17605/OSF.IO/EJZV4. Unknown means unknown, never zero.
 
 - Continent: North America; coverage tier 1; ISO3 DMA
 - Latest snapshot values: 7/12 series present: EG.ELC.ACCS.ZS 2024=100; NV.AGR.TOTL.ZS 2024=12.2237873525522; NV.IND.MANF.ZS 2024=4.73392187012764; NV.SRV.TOTL.ZS 2024=56.9414724889515; NY.GDP.MKTP.KD.ZG 2024=2.052738472526; NY.GDP.PCAP.CD 2024=10405.2787777582; NY.GNP.PCAP.CD 2024=9930

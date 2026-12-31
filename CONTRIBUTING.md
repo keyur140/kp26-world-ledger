@@ -2,8 +2,7 @@
 
 Author: KEYUR SHAILESHKUMAR PATEL
 
-This project is local and private for now. These rules apply from the
-start so the history stays clean if it ever goes public.
+These rules keep the history of this public project clean.
 
 ## Branches and merging
 
@@ -43,8 +42,7 @@ is not verified in `data/source_registry.json`.
 
 ## Main-branch protection
 
-`main` is protected by rule, and by GitHub branch protection when the
-private repo is pushed: no direct pushes to `main` by anyone,
+`main` is protected by rule: no direct pushes to `main` by anyone,
 including the author’s tools; every change arrives by branch + pull
 request, checks green, and only Keyur merges. Contributors work from
 a fork or their own branch and never commit to `main`.

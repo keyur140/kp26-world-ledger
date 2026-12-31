@@ -32,11 +32,11 @@ jobs:
       contents: write
       actions: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: main
           fetch-depth: 0
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
       - name: Six-month guard
@@ -72,6 +72,8 @@ jobs:
         if: steps.guard.outputs.run == 'true'
         id: bump
         run: |
+          # the storage measurement compares with brotli
+          python3 -m pip install --quiet brotli==1.2.0
           version=$(python3 tools/auto_release_bump.py)
           echo "version=$version" >> "$GITHUB_OUTPUT"
           echo "New version v$version"

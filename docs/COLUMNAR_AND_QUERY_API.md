@@ -1,6 +1,6 @@
 # Columnar export + query API spec - wave 1
 
-Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab. OSF HELD.
+Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab. OSF: 10.17605/OSF.IO/EJZV4.
 
 ## Columnar export
 - Canonical stored form: processed `csv.gz` / `json.gz` per dataset

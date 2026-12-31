@@ -1,6 +1,6 @@
 # Correction workflow - never overwrite
 
-Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab. OSF HELD.
+Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab. OSF: 10.17605/OSF.IO/EJZV4.
 
 1. Report: use the data-correction issue template; cite file path,
    SHA-256 from `data/bulk_index.json`, and the exact value challenged.

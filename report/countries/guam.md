@@ -1,6 +1,6 @@
 # Guam (GU)
 
-Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab. OSF HELD. Unknown means unknown, never zero.
+Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab. OSF preregistration: 10.17605/OSF.IO/EJZV4. Unknown means unknown, never zero.
 
 - Continent: Oceania; coverage tier 1; ISO3 GUM
 - Latest snapshot values: 6/12 series present: EG.ELC.ACCS.ZS 2024=100; NE.EXP.GNFS.ZS 2022=7.88712011577424; NE.IMP.GNFS.ZS 2022=63.9797395079595; NE.TRD.GNFS.ZS 2022=71.8668596237337; NY.GDP.MKTP.KD.ZG 2022=5.09986426216793; NY.GDP.PCAP.CD 2022=41833.1517132825
