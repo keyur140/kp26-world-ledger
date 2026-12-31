@@ -1,6 +1,6 @@
 # Monaco (MC)
 
-Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab. OSF HELD. Unknown means unknown, never zero.
+Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab. OSF preregistration: 10.17605/OSF.IO/EJZV4. Unknown means unknown, never zero.
 
 - Continent: Europe; coverage tier 1; ISO3 MCO
 - Latest snapshot values: 4/12 series present: EG.ELC.ACCS.ZS 2024=100; NV.SRV.TOTL.ZS 2024=89.0778324549399; NY.GDP.MKTP.KD.ZG 2024=8.78048204716602; NY.GDP.PCAP.CD 2024=288671.215642473

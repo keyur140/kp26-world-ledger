@@ -1,6 +1,6 @@
 # St Maarten (Dutch) (SX)
 
-Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab. OSF HELD. Unknown means unknown, never zero.
+Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab. OSF preregistration: 10.17605/OSF.IO/EJZV4. Unknown means unknown, never zero.
 
 - Continent: North America; coverage tier 1; ISO3 SXM
 - Latest snapshot values: 7/12 series present: EG.ELC.ACCS.ZS 2024=100; NV.AGR.TOTL.ZS 2013=0.0764609503003823; NV.IND.MANF.ZS 2021=1.17053397088981; NV.SRV.TOTL.ZS 2021=89.3434063425011; NY.GDP.MKTP.KD.ZG 2024=3.00000089532888; NY.GDP.PCAP.CD 2024=41472.5870367865; NY.GNP.PCAP.CD 2024=38820

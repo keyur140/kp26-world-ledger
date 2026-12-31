@@ -1,6 +1,6 @@
 # Antarctica (4 frame entries)
 
-Author: KEYUR SHAILESHKUMAR PATEL. OSF HELD.
+Author: KEYUR SHAILESHKUMAR PATEL. OSF preregistration: 10.17605/OSF.IO/EJZV4.
 
 - [Antarctica](../countries/antarctica.md)
 - [Bouvet Island](../countries/bouvet-island.md)

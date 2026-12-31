@@ -1,6 +1,6 @@
 # North America (41 frame entries)
 
-Author: KEYUR SHAILESHKUMAR PATEL. OSF HELD.
+Author: KEYUR SHAILESHKUMAR PATEL. OSF preregistration: 10.17605/OSF.IO/EJZV4.
 
 - [Anguilla](../countries/anguilla.md)
 - [Antigua & Barbuda](../countries/antigua-barbuda.md)

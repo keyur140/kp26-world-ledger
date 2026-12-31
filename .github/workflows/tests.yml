@@ -12,8 +12,8 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
       - name: Run unit tests
@@ -34,3 +34,22 @@ jobs:
           for cmd in validate ingest-world-bank snapshot seal chunk shrink-pack restore query countries country forecast-score study-check; do
             PYTHONPATH=src python3 -m world_ledger "$cmd" --help
           done
+      - name: Check that SHA256SUMS fits every file
+        run: python3 tools/sums.py --check
+      - name: Verify the ledger independently
+        run: python3 tools/verify_ledger.py
+      - name: Check the wiki pages and their links
+        run: python3 tools/wiki_pages.py /tmp/pages
+
+  app:
+    name: App in a real browser
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Open the app in Chrome
+        run: |
+          npm install --no-save --no-audit --no-fund --prefix /tmp/pw playwright-core@1.63.0
+          NODE_PATH=/tmp/pw/node_modules node tools/browser_check.cjs

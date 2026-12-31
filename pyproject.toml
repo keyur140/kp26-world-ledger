@@ -33,7 +33,7 @@ Documentation = "https://github.com/keyur140/kp26-world-ledger/wiki"
 Changelog = "https://github.com/keyur140/kp26-world-ledger/blob/main/CHANGELOG.md"
 Issues = "https://github.com/keyur140/kp26-world-ledger/issues"
 OSF = "https://doi.org/10.17605/OSF.IO/EJZV4"
-Zenodo = "https://doi.org/10.5281/zenodo.25774259"
+Zenodo = "https://doi.org/10.5281/zenodo.25768572"
 
 [project.scripts]
 world-ledger = "world_ledger.cli:main"

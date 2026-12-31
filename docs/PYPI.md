@@ -65,7 +65,7 @@ issued.
 - [Novelty and state (SOTA comparison)](https://github.com/keyur140/kp26-world-ledger/blob/main/docs/NOVELTY_AND_STATE.md)
 - [Changelog](https://github.com/keyur140/kp26-world-ledger/blob/main/CHANGELOG.md)
 - [OSF preregistration, DOI 10.17605/OSF.IO/EJZV4](https://doi.org/10.17605/OSF.IO/EJZV4)
-- [Zenodo archive of v0.1.2, DOI 10.5281/zenodo.25774259](https://doi.org/10.5281/zenodo.25774259)
+- [Zenodo archive, DOI for all versions 10.5281/zenodo.25768572](https://doi.org/10.5281/zenodo.25768572)
 
 ## Author, licence and citation
 
@@ -84,5 +84,5 @@ Third-party data keeps its own terms. To cite the project, use
 [CITATION.cff](https://github.com/keyur140/kp26-world-ledger/blob/main/CITATION.cff).
 
 KP26, the Muse assistant, helped to build and test this project under
-the author's direction; it is credited as the only assistant used and
-is not an author.
+the author's direction. Claude (Anthropic) checked and repaired it on
+31 December 2026. Neither is an author.

@@ -1,6 +1,6 @@
 # Europe (51 frame entries)
 
-Author: KEYUR SHAILESHKUMAR PATEL. OSF HELD.
+Author: KEYUR SHAILESHKUMAR PATEL. OSF preregistration: 10.17605/OSF.IO/EJZV4.
 
 - [Albania](../countries/albania.md)
 - [Andorra](../countries/andorra.md)

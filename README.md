@@ -1,8 +1,9 @@
 # 🌍 KP26 World Ledger — Global Uncertainty, Decisions and Forecasts
 
-![KP26 World Ledger data-art banner: 249 countries, India special focus, 120,593 snapshot values, 108 source families, 210/210 tests, 152 bulk files, with dot columns showing country counts by continent](assets/banner.png)
+![KP26 World Ledger data-art banner: 249 countries, India special focus, 120,593 snapshot values, 108 source families, tested in CI, 152 bulk files, with dot columns showing country counts by continent](assets/banner.png)
 
-[![Tests](https://img.shields.io/badge/tests-210%2F210-brightgreen)](#rebuild-validate-seal-test)
+[![Tests](https://github.com/keyur140/kp26-world-ledger/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/kp26-world-ledger/actions/workflows/tests.yml)
+[![Open the app](https://img.shields.io/badge/app-open_it-0f766e)](https://keyur140.github.io/kp26-world-ledger/)
 [![Countries](https://img.shields.io/badge/countries-249_by_name-blue)](docs/COUNTRIES.md)
 [![Snapshot](https://img.shields.io/badge/snapshot-296_entities-orange)](docs/WORLD_SNAPSHOT.md)
 [![Licence](https://img.shields.io/badge/code-AGPL--3.0--only_or_commercial-purple)](LICENSE)
@@ -11,6 +12,10 @@
 [![OSF](https://img.shields.io/badge/OSF-10.17605%2FOSF.IO%2FEJZV4-blue)](https://doi.org/10.17605/OSF.IO/EJZV4)
 [![Zenodo](https://zenodo.org/badge/DOI/10.5281/zenodo.25774259.svg)](https://doi.org/10.5281/zenodo.25774259)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0008--5261--043X-green)](https://orcid.org/0009-0008-5261-043X)
+
+## [Open the app](https://keyur140.github.io/kp26-world-ledger/)
+
+It opens in any browser, can be installed, and works offline once opened.
 
 **Every country by name. Every decision in the checked record. Every claim
 labelled, sourced and checkable. India special focus — never India only.**
@@ -29,7 +34,7 @@ what is not, no unverified world-first claim.
 | 🧪 Exploratory Run A (till 2022) | No-change baseline **54/60** vs drift 5, log-drift 1 — honest null |
 | 🔭 Exploratory Run B (till 2026) | Indicators 2024 · ledger Dec 2026 · probabilities **0** |
 | 🏁 Final live-data run (2026-12-29) | 152 files · 24/24 sectors · 249 countries · probabilities **0** · [results](docs/FINAL_EXPLORATORY_RUN_2026-12-29.md) · [full PDF 20pp, all 249 countries](docs/FINAL_EXPLORATORY_RUN_2026-12-29.pdf) |
-| ✅ Tests | **210/210** · validator VALID · independent verifier `tools/verify_ledger.py` (24/24 sectors non-empty) |
+| ✅ Tests | **226/226** in Python, plus 64 checks in a real browser · validator VALID · independent verifier `tools/verify_ledger.py` (24/24 sectors non-empty) |
 | 📅 Monthly | Snapshot + fresh signals + forecast scoring, 1st monthly from 1 Jan 2027, readiness-gate permitting; never publishes without Keyur approval |
 | 🗳️ Decision coverage | **195 A + 49 B + 4 C = 248/249** any record inside, tiers separate; **1 UNKNOWN**; deep checked India + Pakistan only |
 | 📄 HDSR proposal | Harvard Data Science Review **proposal** submitted 2026-12-30, **HDSR-2026-333** — proposal only, not an accepted paper |
@@ -186,7 +191,7 @@ known-answer/readiness gates before any claim, scoring against a
 no-change baseline, null results published (Run A 54/60 honest null),
 every claim labelled, licence-gated ingestion, hash-verified exact
 restore. Honest status: the Method's principles are implemented and
-tested here (210/210); the `kp26kit` package itself is not imported yet
+tested here; the `kp26kit` package itself is not imported yet
 — sealing is a local SHA-256 manifest, and kp26kit integration is the
 named next test. Full credit and principle-by-principle mapping:
 [docs/KP26_METHOD_CREDIT.md](docs/KP26_METHOD_CREDIT.md).
@@ -210,9 +215,9 @@ so the seal stays valid).*
 Computer Science, Brunel University London, UK; (2) Independent researcher.
 *Conducted independently; not an official Brunel University London project.*
 KP26 Research Lab is the author's personal research name, not a registered
-company. Assistant used: KP26 (Muse assistant) — the only AI assistant used
-to draft, build and test this prototype; no other assistant. The
-author, KEYUR SHAILESHKUMAR PATEL, takes responsibility for decisions. Contact: kp26.research.lab@gmail.com
+company. AI assistants used: KP26 (Muse assistant) to draft, build and test; Claude
+(Anthropic) to check and repair the app on 31 December 2026. Neither is an
+author. The author, KEYUR SHAILESHKUMAR PATEL, takes responsibility for decisions. Contact: kp26.research.lab@gmail.com
 
 > **Public repo. Not a live feed.**
 > GitHub repo `keyur140/kp26-world-ledger` is public (2026-12-29) and
@@ -390,7 +395,8 @@ Advanced PWA: **Ask the Ledger** (any country/decision/forecast, answers only fr
 Or serve locally:
 
 ```bash
-cd ~/workspace/kp26-global-uncertainty
+git clone https://github.com/keyur140/kp26-world-ledger
+cd kp26-world-ledger
 python3 -m http.server 8000
 # then open http://localhost:8000
 ```
@@ -415,7 +421,14 @@ python3 tools/monthly_update.py --seal 2026-12
 python3 tools/build_app_data.py  # after sealing, so checker shows snapshot hash
 python3 tools/evidence_pack.py 2026-12  # Shrink-layer pack manifest (designed)
 python3 -m unittest discover -s tests -v
+node tools/browser_check.cjs  # the app in a real browser (npm install --no-save playwright-core)
+python3 tools/sums.py  # SHA256SUMS last; --check compares
 ```
+
+The steps that read `data/bulk/`, `data/bulk_sa/` and `data/quarantine_nc/`
+need the bulk files. Those 152 files (225 MB) are not in this repository;
+`data/bulk_index.json` lists each with its source, licence and SHA-256.
+Known faults and limits: [ISSUES.md](ISSUES.md).
 
 The monthly pipeline refuses unlabelled or unsourced records and seals a
 SHA-256 snapshot manifest. Monthly schedule set 2026-12-28 (1st monthly, first run 1 Jan 2027); it never publishes without Keyur approval.

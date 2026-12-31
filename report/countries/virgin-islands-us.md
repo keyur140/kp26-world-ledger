@@ -1,6 +1,6 @@
 # Virgin Islands (US) (VI)
 
-Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab. OSF HELD. Unknown means unknown, never zero.
+Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab. OSF preregistration: 10.17605/OSF.IO/EJZV4. Unknown means unknown, never zero.
 
 - Continent: North America; coverage tier 1; ISO3 VIR
 - Latest snapshot values: 6/12 series present: EG.ELC.ACCS.ZS 2024=100; NE.EXP.GNFS.ZS 2022=97.3672945205479; NE.IMP.GNFS.ZS 2022=108.26198630137; NE.TRD.GNFS.ZS 2022=205.629280821918; NY.GDP.MKTP.KD.ZG 2022=-1.31123206333498; NY.GDP.PCAP.CD 2022=44320.909185774

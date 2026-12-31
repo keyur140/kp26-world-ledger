@@ -8,6 +8,13 @@
 const D = window.KP26_DATA;
 const R = D.records;
 const countries = D.countries;
+// Release facts in one place. The sealed records file keeps the status
+// line it was sealed with; the app shows the current one below. The DOI
+// is the one for all versions, so it stays right after a new release.
+const KP26_DOI_ALL = "10.5281/zenodo.25768572";
+const KP26_STATUS = "Public, v0.1.2 latest released. OSF preregistered " +
+  "10.17605/OSF.IO/EJZV4. Zenodo (all versions) " + KP26_DOI_ALL +
+  ". Not a live feed.";
 // Declared before first use (compare selectors use CI at section 8);
 // a later declaration crashed the whole script (router/language/Ask dead).
 const CI = D.country_index || {countries: [], continents: {}};
@@ -94,13 +101,18 @@ $("heroBadges").innerHTML = [
   "Origins to 2026",
   "Forecasts 3 months to 5 years (demo)",
   `Fresh ${R.fresh_this_month.month}: ${R.fresh_this_month.items.length} checked item(s)`,
-  "Checked 2026-12-28 · not live"
+  `Records checked ${R.checked_date} · country data 2026-12-30 · not live`
 ].map(b => `<span class="badge">${esc(b)}</span>`).join("");
 
 
 // Fresh this month + all-signals taxonomy.
 const fresh = R.fresh_this_month;
-$("freshCoverage").textContent = `Fresh month ${fresh.month} · checked ${fresh.checked_date}. ${fresh.coverage_label}`;
+// The month in the panel is the month that was checked. When the calendar
+// has moved on, say so instead of calling last month's items fresh.
+const kp26MonthOver = new Date().toISOString().substring(0, 7) > fresh.month;
+$("freshCoverage").textContent = (kp26MonthOver
+  ? `A new month has started and has no checked item yet: unknown, not "nothing happened". Below is the last checked month. ` : "") +
+  `Fresh month ${fresh.month} · checked ${fresh.checked_date}. ${fresh.coverage_label}`;
 $("freshItems").innerHTML = fresh.items.length ? fresh.items.map(f => `
   <article class="timeline-item fresh-item">
     <span class="date">${esc(f.date)}</span>
@@ -504,20 +516,21 @@ function kp26AboutBody() {
     `decisions, data and forecasts — origins to 2026, every country by ` +
     `name, unknowns labelled unknown. Made by ${KP26_ABOUT.author} ` +
     `(KP26 Research Lab, his personal research name, not a registered ` +
-    `company). Contact: ${KP26_ABOUT.email}. Assistant used: KP26 ` +
-    `(Muse assistant), the only AI assistant; the author takes ` +
-    `responsibility for decisions.\n\n## Standard\nAuthor: ` +
+    `company). Contact: ${KP26_ABOUT.email}. AI assistants used: KP26 ` +
+    `(Muse assistant) to draft, build and test; Claude (Anthropic) to ` +
+    `check and repair the app on 31 December 2026. Neither is an author; ` +
+    `the author takes responsibility for decisions.\n\n## Standard\nAuthor: ` +
     `${KP26_ABOUT.author}, MSc Artificial Intelligence student, ` +
     `Department of Computer Science, Brunel University London, UK; ` +
     `independent researcher. Conducted independently; not an official ` +
     `Brunel University London project. ORCID https://orcid.org/` +
     `${KP26_ABOUT.orcid}. GitHub: github.com/${KP26_ABOUT.github} ` +
     `(this repo is public, v0.1.2 latest released; OSF preregistered ` +
-    `10.17605/OSF.IO/EJZV4; Zenodo 10.5281/zenodo.25774259; not a live feed). ` +
+    `10.17605/OSF.IO/EJZV4; Zenodo ${KP26_DOI_ALL}; not a live feed). ` +
     `Licences: code AGPL-3.0-only or commercial; documents CC BY 4.0; ` +
     `third-party data keeps its own terms (ShareAlike stays ShareAlike, ` +
     `NonCommercial quarantine is not for commercial redistribution). ` +
-    `Status inside: ${R.status} Checked ${R.checked_date}; ` +
+    `Status: ${KP26_STATUS} Checked ${R.checked_date}; ` +
     `${countries.length} country/territory frame entries, ` +
     `${R.records.length} ledger records, deep decisions India + Pakistan ` +
     `only today. Forecasts: sealed 0, probabilities 0 — nothing claimed ` +
@@ -546,7 +559,7 @@ function kp26AboutBody() {
       `${countries.length} country/territory frame entries by name, ` +
       `${R.records.length} ledger records (deep: India + Pakistan only ` +
       `today), licence-sorted bulk data across 24 sectors. Status: ` +
-      `${esc(R.status)} Checked ${esc(R.checked_date)}. Not a live feed.`) +
+      `${esc(KP26_STATUS)} Checked ${esc(R.checked_date)}. Not a live feed.`) +
     card("Contact",
       `Email <a href="mailto:${esc(KP26_ABOUT.email)}">` +
       `${esc(KP26_ABOUT.email)}</a> — corrections welcome, with a source.`,
@@ -556,14 +569,14 @@ function kp26AboutBody() {
       `rel="noopener">github.com/${esc(KP26_ABOUT.github)}</a> ` +
       `(this World Ledger repo is public, v0.1.2 latest released; OSF ` +
       `preregistered 10.17605/OSF.IO/EJZV4; Zenodo ` +
-      `10.5281/zenodo.25774259).`) +
+      `${KP26_DOI_ALL}).`) +
     card("Assistant credit — transparency",
       `<strong>KP26 (Muse assistant)</strong> helped build and test ` +
-      `this project. It is the <strong>only AI assistant</strong> used ` +
-      `here; it is not an author.`,
+      `this project. <strong>Claude (Anthropic)</strong> checked and ` +
+      `repaired the app on 31 December 2026. Neither is an author.`,
       `KP26, the Muse personal assistant, was used to draft, build and ` +
-      `test this prototype, under the author's direction and checks. ` +
-      `No other assistant. Authorship and responsibility stay with ` +
+      `test this project, under the author's direction and checks. ` +
+      `Claude's repairs are listed in CHANGELOG.md. Authorship and responsibility stay with ` +
       `${esc(KP26_ABOUT.author)}.`) +
     card("Licences — what you may reuse",
       `Code: <strong>AGPL-3.0-only or commercial</strong>. Documents: ` +
@@ -612,21 +625,22 @@ function kp26AboutAnswer(q, level) {
      `MSc Artificial Intelligence student at Brunel University London ` +
      `and independent researcher; conducted independently, not an ` +
      `official Brunel project. ORCID ${A.orcid}.`],
-    [/contact|email|reach|correction/,
+    [/\b(contact|e-?mail|corrections?)\b|\breach (you|the author|keyur)\b/,
      `Email ${A.email}. Corrections welcome — please include a source.`,
      `ORCID https://orcid.org/${A.orcid} · GitHub github.com/` +
      `${A.github}. This repo is public, v0.1.2 latest released; Zenodo ` +
-     `10.5281/zenodo.25774259.`],
+     `${KP26_DOI_ALL}.`],
     [/orcid|github/,
      `ORCID ${A.orcid}; GitHub github.com/${A.github}.`,
      `Author ${A.author}. The World Ledger repo is public and ` +
-     `v0.1.2 latest released; OSF 10.17605/OSF.IO/EJZV4; Zenodo 10.5281/zenodo.25774259.`],
-    [/assistant|muse|which ai|chatgpt|claude|helped build/,
-     `KP26 (Muse assistant) — the only AI assistant used here. ` +
-     `It is not an author.`,
+     `v0.1.2 latest released; OSF 10.17605/OSF.IO/EJZV4; Zenodo ${KP26_DOI_ALL}.`],
+    [/\b(assistants?|muse|which ai|chatgpt|claude)\b|helped build/,
+     `KP26 (Muse assistant) helped build and test it; Claude ` +
+     `(Anthropic) checked and repaired the app on 31 December 2026. ` +
+     `Neither is an author.`,
      `Used to draft, build and test under the author's direction and ` +
-     `checks. No other assistant. Responsibility: ${A.author}.`],
-    [/licen[cs]e|reuse|copyright|commercial/,
+     `checks. Responsibility: ${A.author}.`],
+    [/\b(licen[cs]es?|reuse|copyright|commercial use)\b/,
      `Code AGPL-3.0-only or commercial; documents CC BY 4.0 with credit.`,
      `Third-party data keeps its own terms; ShareAlike stays ` +
      `ShareAlike; NonCommercial quarantine is not for commercial ` +
@@ -637,13 +651,13 @@ function kp26AboutAnswer(q, level) {
      `Not an official Brunel University London project; no Brunel ` +
      `endorsement is claimed. KP26 Research Lab is the author's ` +
      `personal research name, not a registered company.`],
-    [/publish|public|osf|live|released/,
+    [/\b(published|publish|released|osf|preregist\w*|live)\b|\b(is|this|it|repo) public\b/,
      `Public, v0.1.2 latest released, OSF preregistered, Zenodo ` +
-     `10.5281/zenodo.25774259 — not a live feed, ` +
+     `${KP26_DOI_ALL} — not a live feed, ` +
      `checked ${R.checked_date}.`,
-     `Status inside: ${R.status} Release steps each need ` +
+     `Status: ${KP26_STATUS} Release steps each need ` +
      `the author's exact approval; nothing here claims otherwise.`],
-    [/trust|believe|reliable|unknown|guess/,
+    [/\b(trust|believe|reliable|guess|guessing)\b|what is unknown\W*$/,
      `Check it yourself: every fact shows source + date, missing ` +
      `is labelled unknown, never zero or guessed.`,
      `${countries.length} frame entries, ${R.records.length} ledger ` +
@@ -653,8 +667,8 @@ function kp26AboutAnswer(q, level) {
      `KP26 World Ledger: a checkable library of world decisions, ` +
      `data and forecasts, origins to 2026, for every human.`,
      `KP26 Research Lab is ${A.author}'s personal research name. ` +
-     `Contact ${A.email}; assistant KP26 (Muse assistant), only ` +
-     `assistant, not author.`],
+     `Contact ${A.email}; assistants KP26 (Muse assistant) ` +
+     `and Claude (Anthropic), not authors.`],
   ];
   const hit = qa.find(([re]) => re.test(q));
   if (!hit) return null;
@@ -901,11 +915,15 @@ renderEveryCountry();
 
 // PWA offline shell: http(s) only, so file:// opening never errors.
 if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
-  navigator.serviceWorker.register("sw.js").then(reg => {
-    reg.addEventListener("updatefound", () => {
-      $("installStatus").textContent = "Update downloaded — reopen to use the newest checked snapshot";
-    });
-  }).catch(() => {
+  // A page that already had a worker gets an update; the first visit only
+  // saves the app for offline use, so it must not talk about an update.
+  const kp26HadWorker = !!navigator.serviceWorker.controller;
+  navigator.serviceWorker.addEventListener("controllerchange", () => {
+    $("installStatus").textContent = kp26HadWorker
+      ? "Update downloaded — reopen to use the newest checked snapshot"
+      : "Saved on this device — works offline; a country works offline after you open it once";
+  });
+  navigator.serviceWorker.register("sw.js").catch(() => {
     $("installStatus").textContent = "Offline shell unavailable in this browser — page still works";
   });
 }
@@ -950,7 +968,8 @@ function countryAnswer(c, level) {
     `${known.length} of ${vals.length || 12} latest series are known` +
     (keyNums.length ? ` — for example ${keyNums[0][0]} ` +
       `${keyNums[0][1]} in ${keyNums[0][2]}` : "") +
-    `. ${recs.length ? recs.length + " deep checked decision record(s) are inside" :
+    `. ${recs.length && !c.deep_decision_coverage ? recs.length + " checked record(s) mention it; that is not deep coverage (deep: India + Pakistan only)" :
+      recs.length ? recs.length + " deep checked decision record(s) are inside" :
       "No deep checked decision record yet (deep: India + Pakistan only)"}` +
     `${dcByCode[c.code_alpha2] ? "; bulk decision-like records inside: " +
       dcBulkTotal(dcByCode[c.code_alpha2]).toLocaleString() +
@@ -1017,6 +1036,47 @@ const KP26_COUNTRY_ALIASES={"ભારત":"india","भारत":"india","પ�
 const KP26_ASK_ALIASES={ind:"india",pak:"pakistan",usa:"united states",
  us:"united states",uk:"britain",uae:"united arab emirates",
  hows:"how is",howz:"how is",whats:"what is",pls:"please",plz:"please"};
+// One name finder for Ask and Search. Names come from the frame and the
+// sealed snapshot; everyday names and short forms are listed here by code.
+const KP26_NAME_ALIASES={GB:["uk","britain","great britain","england","scotland","wales","british"],
+ US:["usa","america","united states of america","american"],AE:["uae","emirates"],
+ KR:["south korea","republic of korea","korea","korean"],KP:["north korea","dprk","korea"],
+ CI:["ivory coast"],CD:["dr congo","drc","d r congo","democratic republic of congo","democratic republic of the congo","congo kinshasa","congo"],
+ CG:["republic of congo","republic of the congo","congo brazzaville","congo"],
+ CF:["central african republic"],MM:["myanmar","burma"],SZ:["eswatini","swaziland"],
+ VI:["us virgin islands"],VG:["british virgin islands"],WS:["samoa","western samoa"],AS:["american samoa"],
+ SX:["sint maarten","st maarten"],MF:["st martin"],TC:["turks and caicos","turks and caicos islands"],
+ VC:["st vincent and the grenadines","st vincent and grenadines"],CC:["cocos islands","keeling islands"],
+ TF:["french southern territories"],HM:["heard island"],GS:["south georgia"],SJ:["svalbard"],
+ VA:["vatican","holy see"],TL:["timor leste"],TR:["turkiye","turkish"],CZ:["czechia"],NL:["holland","dutch"],
+ PS:["palestinian territories","gaza","west bank"],MK:["macedonia"],FM:["federated states of micronesia"],
+ IN:["indian","bharat"],PK:["pakistani"],CN:["chinese"],DE:["german"],FR:["french"],JP:["japanese"],
+ RU:["russian"],ES:["spanish"],IT:["italian"],BR:["brazilian"],CA:["canadian"],AU:["australian"]};
+const kp26Fold=s=>String(s??"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")
+ .replace(/&/g," and ").replace(/['’]/g," ").replace(/\bsaint\b/g,"st").replace(/[^\p{L}\p{N}\p{M}]+/gu," ").trim();
+const KP26_NAME_LIST=(()=>{const seen=new Map();
+ const add=(name,c)=>{const k=kp26Fold(name);if(k.length<2)return;
+  if(!seen.has(k))seen.set(k,[]);if(!seen.get(k).includes(c))seen.get(k).push(c);};
+ for(const c of FR.countries){const ci=ciByCode[c.code_alpha2]||{};
+  add(c.name,c);if(ci.snapshot_name)add(ci.snapshot_name,c);
+  for(const n of KP26_NAME_ALIASES[c.code_alpha2]||[])add(n,c);}
+ return [...seen].sort((x,y)=>y[0].length-x[0].length);})();
+// Whole names only, longest first, each word used once: "Somalia" is not
+// Mali, "Romania" is not Oman, "South Sudan" is not Sudan.
+function kp26FindCountries(raw){
+ let rest=" "+kp26Fold(raw)+" ";const found=[];
+ for(const [name,cs] of KP26_NAME_LIST){const at=rest.indexOf(" "+name+" ");
+  if(at<0)continue;
+  found.push([at,cs]);rest=rest.split(" "+name+" ").join(" ".repeat(name.length+2));}
+ // Codes only when typed as codes: "US", "IN" yes, "tell us", "in" no.
+ const text=String(raw??"").trim(),one=/^[a-z]{2,3}$/i.test(text);
+ if(one||text!==text.toUpperCase())for(const m of text.replace(/\./g,"").match(one?/[A-Za-z]{2,3}/g:/\b[A-Z]{2,3}\b/g)||[]){
+  const u=m.toUpperCase(),c=FR.countries.find(x=>x.code_alpha2===u||(ciByCode[x.code_alpha2]||{}).snapshot_iso3===u);
+  if(c&&!found.some(f=>f[1].includes(c))){found.push([rest.length,[c]]);
+   rest=rest.replace(" "+m.toLowerCase()+" "," ");}}
+ const hits=[];found.sort((x,y)=>x[0]-y[0]).forEach(([,cs])=>cs.forEach(c=>{if(!hits.includes(c))hits.push(c);}));
+ return {hits,rest:rest.replace(/\s+/g," ").trim()};
+}
 function kp26EditDistance(a,b){
  const d=Array.from({length:a.length+1},(_,i)=>[i,...Array(b.length).fill(0)]);
  for(let j=0;j<=b.length;j++)d[0][j]=j;
@@ -1024,8 +1084,9 @@ function kp26EditDistance(a,b){
   d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));
  return d[a.length][b.length];
 }
-function kp26FuzzyCountries(q){
- const toks=q.split(/[^a-z]+/).filter(t=>t.length>=3);
+const KP26_NOT_NAMES=new Set(["north","south","east","west","central","united","saint","island","islands","republic","states","state","territory","land","northern","southern","western","eastern"]);
+function kp26FuzzyCountries(q,stop){
+ const toks=kp26Fold(q).split(/[^a-z]+/).filter(t=>t.length>=3&&!KP26_NOT_NAMES.has(t)&&!(stop&&stop.has(t)));
  const hits=[];
  for(const t of toks){
   if(KP26_ASK_ALIASES[t]){
@@ -1033,12 +1094,12 @@ function kp26FuzzyCountries(q){
    if(c&&!hits.includes(c))hits.push(c); continue;
   }
   // Unique prefix (ind -> India handled by alias; keny -> Kenya)
-  const pref=FR.countries.filter(c=>c.name.toLowerCase().startsWith(t)&&t.length>=4);
+  const pref=t.length>=4?FR.countries.filter(c=>kp26Fold(c.name).startsWith(t)):[];
   if(pref.length===1){if(!hits.includes(pref[0]))hits.push(pref[0]);continue;}
   // One-typo match on a country name word (indiaa, pakstan, kenyaa)
-  if(t.length>=4){
-   const near=FR.countries.filter(c=>c.name.toLowerCase().split(/[^a-z]+/)
-     .some(w=>w.length>=4&&kp26EditDistance(t,w)<=1));
+  if(t.length>=5){
+   const near=FR.countries.filter(c=>kp26Fold(c.name).split(" ")
+     .some(w=>w.length>=4&&!KP26_NOT_NAMES.has(w)&&kp26EditDistance(t,w)<=1));
    if(near.length===1&&!hits.includes(near[0]))hits.push(near[0]);
   }
  }
@@ -1052,39 +1113,51 @@ function kp26NormalizeQuestion(raw){
  for(const dict of Object.values(window.KP26_DICT||{}))
    for(const [en,tr] of Object.entries(dict))if(tr&&tr.length>1)rev[tr.toLowerCase()]=en;
  q=q.split(/(\s+)/).map(t=>rev[t]||t).join("");
+ // Country names out first: "New Zealand" is no question about news.
+ const {hits,rest}=kp26FindCountries(/[a-z]/i.test(raw)&&kp26Fold(raw)===kp26Fold(q)?raw:q);
  const year=(q.match(/\b(1[5-9]\d\d|20\d\d)\b/)||[])[1]||null;
+ const followUp=/\b(it|that|there|same|more)\b/.test(rest);
  const sectors=["health","education","economy","trade","energy","climate","food","water","technology","law","elections","budgets","infrastructure","demographics","culture","religion","sport","disasters","space","cyber","migration","conflict","military"];
- const sector=sectors.find(x=>q.includes(x))||kp26AskContext.sector;
- const intent=/forecast|future|predict|will|probability/.test(q)?"forecast"
-  :/fresh|month|latest|new/.test(q)?"fresh"
-  :/decision|treaty|promise|happened|history/.test(q)?"decisions":"general";
- return {q:q.trim(),year,sector,intent};
+ const sector=sectors.find(x=>rest.includes(x))||(followUp?kp26AskContext.sector:null);
+ const intent=/forecast|future|predict|\bwill\b|probability/.test(rest)?"forecast"
+  :/\b(fresh|month|latest|new|news)\b/.test(rest)?"fresh"
+  :/decision|treaty|treaties|promise|happened|history/.test(rest)?"decisions":"general";
+ return {q:q.trim(),year,sector,intent,hits,rest,followUp};
 }
 function askLedger(raw) {
   const parsed = kp26NormalizeQuestion(raw); const q = parsed.q;
   const level = $("askLevel").value || "both";
   if (!q) { $("askOut").innerHTML = `<p class="note">Ask about a country, a decision, or a forecast — for example “India forecast”.</p>`; return; }
-  const tokens = q.split(/[^a-z0-9]+/).filter(t => t.length > 2 &&
+  const tokens = parsed.rest.split(/[^\p{L}\p{N}\p{M}]+/u).filter(t => t.length > 2 &&
     !["the", "what", "about", "show", "tell", "forecast", "forecasts", "decision", "decisions", "country", "will", "happen"].includes(t));
-  const wantsForecast = /forecast|future|predict|will/.test(q);
-  let countryHits = FR.countries.filter(c =>
-    q.includes(c.name.toLowerCase()) || tokens.includes(c.code_alpha2.toLowerCase()));
-  if (!countryHits.length) countryHits = kp26FuzzyCountries(q);
+  const wantsForecast = parsed.intent === "forecast";
+  let countryHits = parsed.hits;
   // Unknown-entity guard: a leftover content word (e.g. "Atlantis")
   // must answer unknown, never reuse context or loose-match fresh.
-  const stop=new Set(["what","about","show","tell","forecast","forecasts","decision","decisions","country","will","happen","fresh","month","latest","history","promise","treaty","sector","health","education","economy","trade","energy","climate","food","water","technology","law","elections","budgets","infrastructure","demographics","culture","religion","sport","disasters","space","cyber","migration","conflict","military","doing","known","unknown","inside","there","same","more","please","this","that","with","from","have","does","when","where","which","who","made","contact","assistant","helped","build","published","yet","indus"]);
+  const stop=new Set(["what","about","show","tell","forecast","forecasts","decision","decisions","country","will","happen","fresh","month","latest","history","promise","treaty","sector","health","education","economy","trade","energy","climate","food","water","technology","law","elections","budgets","infrastructure","demographics","culture","religion","sport","disasters","space","cyber","migration","conflict","military","doing","known","unknown","inside","there","same","more","please","this","that","with","from","have","does","when","where","which","who","made","contact","assistant","helped","build","published","yet","indus","doing","how","country","countries","between","and","for","are","was","were","did","has","its","their","any","all","much","many"]);
+  if (!countryHits.length) countryHits = kp26FuzzyCountries(parsed.rest, stop);
   const leftover=tokens.filter(t=>!stop.has(t)&&!/^\d+$/.test(t));
   const unknownEntity=!countryHits.length&&leftover.length>0;
-  if (!countryHits.length && !unknownEntity && kp26AskContext.country && /\b(it|that|there|same|more)\b|what about it\b/.test(q))
+  if (!countryHits.length && !unknownEntity && kp26AskContext.country && parsed.followUp)
     countryHits = FR.countries.filter(c => c.name === kp26AskContext.country);
   if (countryHits.length) kp26AskContext.country = countryHits[0].name;
   kp26AskContext.sector = parsed.sector; kp26AskContext.intent = parsed.intent;
-  const recordHits = R.records.filter(r => tokens.length &&
-    tokens.every(t => `${r.title} ${r.summary} ${r.countries.join(" ")}`.toLowerCase().includes(t)));
-  const freshHits = unknownEntity ? [] : fresh.items.filter(f => tokens.length &&
-    tokens.every(t => stop.has(t) || `${f.title} ${f.summary} ${f.actor}`.toLowerCase().includes(t)));
+  // A named country selects by code, the other words by text, so
+  // "US decisions" finds the record that lists the United States.
+  const codes = countryHits.map(c => c.code_alpha2);
+  const words = tokens.filter(t => !stop.has(t) &&
+    !countryHits.some(c => kp26Fold(c.name).split(" ").some(w => kp26EditDistance(t, w) <= 1)));
+  const inText = (text, ts) => ts.every(t => kp26Fold(text).includes(t));
+  const asked = words.length || codes.length;
+  const recordHits = R.records.filter(r => (asked || tokens.length) &&
+    (!codes.length || codes.some(c => r.countries.includes(c))) &&
+    inText(`${r.title} ${r.summary} ${r.date_label} ${r.year_start} ${r.sectors.join(" ")}`, asked ? words : tokens));
+  const freshHits = unknownEntity || wantsForecast ? [] : fresh.items.filter(f =>
+    (asked || parsed.intent === "fresh") && (!codes.length || codes.some(c => f.countries.includes(c))) &&
+    inText(`${f.title} ${f.summary} ${f.actor}`, words));
   let html = "";
-  const aboutHtml = kp26AboutAnswer(q, level);
+  // A named country is a question about that country, not about the lab.
+  const aboutHtml = countryHits.length ? null : kp26AboutAnswer(q, level);
   if (aboutHtml) html += aboutHtml;
   if (countryHits.length && !aboutHtml) html += (countryHits.length > 1 ? `<p class="note">${countryHits.length} countries matched — all shown, no top-N cut.</p>` : "") + countryHits.map(c => countryAnswer(c, level)).join("");
   if (recordHits.length && !wantsForecast && !aboutHtml &&
@@ -1103,6 +1176,9 @@ function askLedger(raw) {
    `<p class="meta">Five checks: retrieval inside only ✓ · citation ✓ · hash ✓ · unknown-if-absent ✓ · no-invent ✓</p>`;
   $("askOut").innerHTML = html;
   if (window.KP26_TRANSLATE) window.KP26_TRANSLATE(kp26Lang);
+  // On a small screen the answer lies below the example questions.
+  const box = $("askOut").getBoundingClientRect();
+  if (box.top > window.innerHeight * 0.6) window.scrollBy(0, box.top - window.innerHeight * 0.3);
 }
 $("askBtn").addEventListener("click", () => askLedger($("askInput").value));
 $("askOut").addEventListener("click", e => {
@@ -1312,7 +1388,7 @@ if ($("bulkNote")) {
     `Scope ${$("bulkScope").value} sector ${$("bulkSector").value}\n\n` +
     sliceNoNc().map(e => `- ${e.source} (${e.bucket}): ${e.coverage}\n` +
       `  Licence: ${e.licence}\n  Gap: ${e.gap}\n  ${e.path} sha256=${e.sha256}`).join("\n") +
-    `\n\nNC quarantine excluded. OSF HELD.\n`));
+    `\n\nNC quarantine excluded. OSF preregistration: 10.17605/OSF.IO/EJZV4.\n`));
   $("dlData").addEventListener("click", () => kp26ChooseDownload(
     "world-ledger-data-slice", "KP26 World Ledger data slice",
     JSON.stringify({author: "KEYUR SHAILESHKUMAR PATEL", nc_excluded: true,
@@ -1338,7 +1414,8 @@ function kp26ShowPage() {
   let page = KP26_ROUTES.includes(raw) ? raw : (KP26_LEGACY[raw] || "home");
   if (parts.length === 2 && ["country","continent","sector","entity"].includes(parts[0])) {
     page = "detail";
-    const arg = decodeURIComponent(parts[1]);
+    let arg = parts[1];
+    try { arg = decodeURIComponent(arg); } catch (e) { /* broken address: shown as unknown */ }
     if (parts[0] === "country") kp26CountryDetail(arg);
     else if (parts[0] === "continent") kp26ContinentDetail(arg);
     else if (parts[0] === "sector") kp26SectorDetail(arg);
@@ -1350,7 +1427,11 @@ function kp26ShowPage() {
   document.querySelectorAll("[data-nav]").forEach(a => {
     const navPage = (page === "detail" || page === "compare")
       ? "countries" : page;
-    if (a.dataset.nav === navPage) a.setAttribute("aria-current", "page");
+    if (a.dataset.nav === navPage) {
+      a.setAttribute("aria-current", "page");
+      const bar = a.closest(".bottom-nav");
+      if (bar) bar.scrollLeft = a.offsetLeft - (bar.clientWidth - a.offsetWidth) / 2;
+    }
     else a.removeAttribute("aria-current");
   });
   document.title = "KP26 World Ledger — " +
@@ -2070,7 +2151,8 @@ function kp26CountryDetail(code) {
   const recs = (fr && fr.decision_records_inside) || [];
   const html = `<p class="level level-simple"><strong>Simple:</strong> ${esc(c.name)} is in ${esc(c.continent_primary)}, coverage tier ${c.coverage_tier}${c.special_focus ? ", special focus" : ""}. ` +
     `${known.length} of ${vals.length} latest snapshot series are known; the rest are unknown, never zero. ` +
-    `${recs.length ? recs.length + " deep checked decision record(s) inside." : "No deep checked decision record yet (deep: India + Pakistan only)."} ` +
+    `${recs.length && !(fr && fr.deep_decision_coverage) ? recs.length + " checked record(s) mention it; that is not deep coverage (deep: India + Pakistan only)." :
+      recs.length ? recs.length + " deep checked decision record(s) inside." : "No deep checked decision record yet (deep: India + Pakistan only)."} ` +
     `${dcByCode[code] ? "Bulk decision-like records inside: " + dcBulkTotal(dcByCode[code]).toLocaleString() + " (tier " + dcByCode[code].decision_tier + ")." : ""} Forecast not issued (sealed 0, no probability).</p>` +
     `<div class="detail-grid"><div class="card"><h3>Latest values (standard)</h3>` +
     (known.length ? `<ul>${known.map(([k, v]) => `<li>${esc(kp26IndicatorLabel(k))}: <strong>${esc(kp26Round(v.value))}</strong> (${esc(v.year)}) <span class="meta">${esc(k)}</span></li>`).join("")}</ul>`
@@ -2402,6 +2484,8 @@ function kp26ApplyFilters(page) {
   const f = Object.fromEntries([...bar.querySelectorAll("[name]")]
     .map(el => [el.name, el.value.trim()]));
   const items = kp26FilterItems(page);
+  // No cards, nothing to filter: Ask before a question, Compare, Download.
+  bar.style.display = items.length ? "" : "none";
   let shown = 0;
   const has = (el, s) => !s || el.textContent.toLowerCase().includes(s.toLowerCase());
   items.forEach(el => {
@@ -2433,7 +2517,8 @@ function kp26ApplyFilters(page) {
     ? `Showing ${document.querySelectorAll('[data-page="countries"] .country-card:not([hidden])').length} of ${countries.length} countries by name`
     : page === "decisions"
     ? `Showing ${shown} cards on this page · ${R.records.length} ledger records inside (${audit.counts.decisions_loaded} decisions)`
-    : `Showing ${shown} of ${items.length} cards on this page`;
+    : items.length ? `Showing ${shown} of ${items.length} cards on this page`
+    : "Nothing to filter on this page yet";
   const active = Object.entries(f).filter(([, v]) => v);
   bar.querySelector(".filter-chips").innerHTML = active.map(([k, v]) =>
     `<button type="button" class="chip" data-chip="${esc(k)}" ` +
@@ -2461,16 +2546,28 @@ function kp26InitFilters() {
 }
 // Global search: pages, countries, continents, sectors, entities inside only.
 $("globalSearch").addEventListener("input", () => {
-  const q = $("globalSearch").value.trim().toLowerCase(), out = $("searchOut");
+  const raw = $("globalSearch").value.trim(), q = kp26Fold(raw), out = $("searchOut");
   if (q.length < 2) { out.innerHTML = ""; return; }
+  // Best first: exact name or short form, then starts with, then contains.
+  const rank = s => { const f = kp26Fold(s); return f === q ? 0 : f.startsWith(q) ? 1 : f.includes(" " + q) ? 2 : f.includes(q) ? 3 : 9; };
+  const top = (items, name, n) => items.map(x => [rank(name(x)), x]).filter(([r]) => r < 9)
+    .sort((a, b) => a[0] - b[0]).filter((_, i) => i < n).map(([, x]) => x);
   const hits = [];
-  KP26_PAGES.filter(p => p.includes(q)).forEach(p => hits.push([`Page: ${p}`, `#/${p}`]));
-  (D.country_index.countries || []).filter(c => c.name.toLowerCase().includes(q))
-    .filter((_, i) => i < 8).forEach(c => hits.push([`${c.name} (${c.code_alpha2}) · ${c.continent_primary}`, `#/country/${c.code_alpha2}`]));
-  [...new Set(D.bulk_summary.entries.flatMap(e => e.sectors))].filter(s => s.includes(q))
+  const place = c => hits.push([`${c.name} (${c.code_alpha2}) · ${c.continent}`, `#/country/${c.code_alpha2}`]);
+  const exact = kp26FindCountries(raw).hits;
+  exact.forEach(place);
+  [...KP26_PAGES, "compare"].filter(p => p.includes(q)).forEach(p => hits.push([`Page: ${p}`, `#/${p}`]));
+  Object.keys(CI.continents || {}).filter(n => kp26Fold(n).includes(q))
+    .forEach(n => hits.push([`Continent: ${n}`, `#/continent/${encodeURIComponent(n)}`]));
+  top(FR.countries, c => `${c.name} ${(ciByCode[c.code_alpha2] || {}).snapshot_name || ""}`, 8)
+    .filter(c => !exact.includes(c)).forEach(place);
+  [...new Set(D.bulk_summary.entries.flatMap(e => e.sectors))].filter(s => kp26Fold(s).includes(q))
     .forEach(s => hits.push([`Sector: ${s}`, `#/sector/${encodeURIComponent(s)}`]));
-  [...new Set(D.bulk_summary.entries.map(e => e.source))].filter(s => s.toLowerCase().includes(q))
-    .filter((_, i) => i < 8).forEach(s => hits.push([`Entity/source: ${s}`, `#/entity/${encodeURIComponent(s)}`]));
+  top(Object.keys((FR.countries.length && (CI.countries[0] || {}).latest_values) || {}), kp26IndicatorLabel, 6)
+    .forEach(c => hits.push([`Measure: ${kp26IndicatorLabel(c)} — pick a country on Earth`, "#/earth"]));
+  top(R.records, r => r.title, 5).forEach(r => hits.push([`Record: ${r.title} (${r.date_label})`, "#/decisions"]));
+  top([...new Set(D.bulk_summary.entries.map(e => e.source))], s => s, 8)
+    .forEach(s => hits.push([`Entity/source: ${s}`, `#/entity/${encodeURIComponent(s)}`]));
   out.innerHTML = hits.length ? hits.map(([t, h]) => `<a href="${esc(h)}">${esc(t)}</a>`).join("")
     : `<p class="note">Unknown — nothing inside matches. Never guessed.</p>`;
 });
@@ -2601,7 +2698,7 @@ document.addEventListener("keydown", e => {
     compare: ["Any countries and continents side by side in one readable table. Scroll sideways; headings stay in place.",
       `No selection limit. Continent values are medians of known values with known counts; unknown stays unknown.`],
     about: ["Who made this, how to contact them, what you may reuse, and why you can check every line yourself.",
-      `Author ${KP26_ABOUT.author} · ORCID ${KP26_ABOUT.orcid} · assistant KP26 (Muse assistant), only assistant, not author.`],
+      `Author ${KP26_ABOUT.author} · ORCID ${KP26_ABOUT.orcid} · assistants KP26 (Muse assistant) and Claude (Anthropic), not authors.`],
   };
   Object.entries(intros).forEach(([page, [simple, standard]]) => {
     const first = document.querySelector(`main [data-page="${page}"]`);
@@ -2626,8 +2723,8 @@ document.addEventListener("keydown", e => {
   });
 })();
 kp26RenderHomeLocal(); kp26RenderCompare(); kp26InitFilters();
-
-kp26ShowPage();
+// The first page is shown by the last line of this file: a country address
+// opened directly needs everything declared below.
 
 // ---- Language architecture (2026-12-29): framework + starter packs ----
 // Honest coverage: English full UI; Gujarati/Hindi starter packs in the
@@ -2669,10 +2766,17 @@ function kp26LangValidation(code) {
   return KP26_I18N[code] ? KP26_I18N[code].validation
     : "machine/unchecked — no validated pack yet, English shown (not translated)";
 }
+// Translated languages first; the others are listed as what they are.
+function kp26LangOptions() {
+  const opts = has => KP26_LANGS.filter(([code]) => !!KP26_I18N[code] === has)
+    .map(([code, name]) => `<option value="${code}">${esc(name)}</option>`).join("");
+  $("langSel").innerHTML = `<optgroup label="Translated">${opts(true)}</optgroup>` +
+    `<optgroup label="Not translated yet: shows English">${opts(false)}</optgroup>`;
+}
 function kp26ApplyLang(code) {
   kp26Lang = code; kp26Store.set("kp26-lang", code);
   const pack = KP26_I18N[code] || KP26_I18N.en;
-  document.documentElement.lang = code;
+  document.documentElement.lang = KP26_I18N[code] ? code : "en";
   document.documentElement.dir =
     (KP26_RTL.has(code) && KP26_I18N[code]) ? "rtl" : "ltr"; // unchecked RTL: English shown, stays LTR honestly
   document.querySelectorAll("[data-nav]").forEach(a => {
@@ -2689,8 +2793,7 @@ function kp26ApplyLang(code) {
       new Intl.NumberFormat(code).format(249) + " " + ((window.KP26_DICT||{})[code]?.countries || "countries");
   } catch (e) { $("localeDate").textContent = ""; }
 }
-$("langSel").innerHTML = KP26_LANGS.map(([code, name]) =>
-  `<option value="${code}">${esc(name)}${KP26_I18N[code] ? "" : " (unchecked)"}</option>`).join("");
+kp26LangOptions();
 $("langSel").value = KP26_LANGS.some(([c]) => c === kp26Lang) ? kp26Lang : "en";
 /* Switch order matters: generic DOM translation first, then
    kp26ApplyLang last so bottom/top/side nav and all chrome labels
@@ -2723,8 +2826,7 @@ Object.assign(KP26_I18N, {
 });
 if (!KP26_LANGS.some(([c]) => c === "mai")) KP26_LANGS.push(["mai","मैथिली"]);
 // Rebuild selector now packs exist; re-apply saved language.
-$("langSel").innerHTML = KP26_LANGS.map(([code, name]) =>
-  `<option value="${code}">${esc(name)}${KP26_I18N[code] ? "" : " (unchecked)"}</option>`).join("");
+kp26LangOptions();
 $("langSel").value = KP26_LANGS.some(([c]) => c === kp26Lang) ? kp26Lang : "en";
 kp26SetLang($("langSel").value);
 
@@ -2746,18 +2848,28 @@ async function kp26LoadShard(path) {
   if (kp26ShardCache[path]) return kp26ShardCache[path];
   const r = await fetch(path);
   if (!r.ok) throw new Error("shard " + r.status);
-  const j = await r.json(); kp26ShardCache[path] = j; return j;
+  const j = await r.json(); kp26ShardCache[path] = j;
+  // On the first visit the worker starts after this file was loaded, so
+  // hand it the address: an opened country must also open offline.
+  if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol))
+    navigator.serviceWorker.ready.then(reg => reg.active &&
+      reg.active.postMessage({kp26Keep: new URL(path, location.href).href})).catch(() => {});
+  return j;
 }
+const kp26Num = v => typeof v !== "number" ? String(v) : Math.abs(v) >= 1
+  ? v.toLocaleString("en-GB", {maximumFractionDigits: 2})
+  : v.toLocaleString("en-GB", {maximumSignificantDigits: 4});
 function kp26ShardRows(shard, dataset) {
   if (dataset === "deep") return shard.deep_records.map(r => ({
     year: r.year_start, title: r.title, detail: `${r.date_label} · ${r.claim_type} · ${r.ledger_kind} · sectors ${r.sectors.join(", ")} · ${r.summary} Unknown: ${(r.unknowns||[]).join("; ") || "none stated"}`}));
   if (dataset === "wb") return shard.wb_projects.map(p => ({
     year: (p.boardapprovaldate || "").substring(0, 4) || "undated",
     title: `${p.id} · ${p.project_name}`,
-    detail: `${p.boardapprovaldate || "date unknown"} · status ${p.status || "unknown"} · sectors ${(p.sector||[]).map(s=>s.Name).join(", ") || "unknown"} · commitment ${p.totalcommamt ?? "unknown"} · ${p.url || ""}`}));
+    detail: `${p.boardapprovaldate || "date unknown"} · status ${p.status || "unknown"} · sectors ${(p.sector||[]).map(s=>s.Name).join(", ") || "unknown"} · commitment ${p.totalcommamt ? "US$ " + p.totalcommamt : "unknown"}`,
+    url: /^https:\/\//.test(p.url || "") ? p.url : ""}));
   if (dataset === "q4") return shard.unsc_q4_2026_votes.map(r => ({
     year: 2026, title: `UNSC ${r.resolution} · vote ${r.vote}`,
-    detail: `${r.date} · draft ${r.draft} · outcome ${r.outcome} · member ${r.member}`}));
+    detail: `${r.date} · draft ${r.draft} · outcome ${r.outcome} · member ${r.member} · source UN DPPA Peace and Security Data Hub via HDX, CC BY-IGO`}));
   if (dataset === "relief") return shard.reliefweb_rows_detail.map(r => ({
     year: r.year, title: `${r.type_name} (${r.type_code})`,
     detail: `${r.disaster_country_type_count} disaster-country-type row(s) · context, NOT a decision`}));
@@ -2773,28 +2885,29 @@ function kp26ShardRows(shard, dataset) {
   if (dataset === "indicators") return Object.entries(shard.indicators_wdi).flatMap(([code, ys]) =>
     Object.entries(ys).map(([y, v]) => ({year: y,
       title: `${((window.KP26_IND_CAT||{})[code]||{}).name || code}`,
-      detail: `${v} · ${code} · topics ${(((window.KP26_IND_CAT||{})[code]||{}).topics||[]).join(", ") || "unknown"} · missing years unknown, never zero`})));
+      detail: `${kp26Num(v)} · ${code} · topics ${(((window.KP26_IND_CAT||{})[code]||{}).topics||[]).join(", ") || "unknown"} · missing years unknown, never zero`})));
   if (dataset === "snapshot") return Object.entries(shard.indicators_snapshot12).flatMap(([code, ys]) =>
     Object.entries(ys).map(([y, v]) => ({year: y, title: kp26IndicatorLabel(code),
-      detail: `${v} · ${code} · sealed snapshot series`})));
+      detail: `${kp26Num(v)} · ${code} · sealed snapshot series`})));
   if (dataset === "sectors") return Object.entries(shard.sectors).map(([s, n]) => ({
     year: "all years", title: s, detail: `${n.toLocaleString()} project/series link(s) inside for this country`}));
   return [];
 }
+// Order matters: a country opens on the first dataset that has rows.
+const KP26_DATASETS = [["wb", "World Bank projects (full rows)"],
+  ["indicators", "WDI indicators — all series, all years"],
+  ["snapshot", "Snapshot 12 series — all years"],
+  ["deep", "Deep checked decisions"],
+  ["counts", "Bulk counts by year + Wikidata/Factbook"],
+  ["q4", "UNSC Q4 2026 vote rows"], ["relief", "ReliefWeb context rows"],
+  ["sectors", "Sectors"]];
 function kp26ExplorerHtml(code) {
   return `<div class="card" id="shardExplorer"><h3>All data inside for this country — every record, searchable</h3>
   <p class="meta">Lazy-loaded shard <code>app/shards/${esc(code)}.json</code>. Deep records, World Bank projects (full rows),
   UNSC Q4 2026 votes, ReliefWeb rows, counts by year (UNGA/UNSC/IPU NC counts only), WDI indicators all years,
   snapshot series, sectors. Unknown labelled, never zero-filled. 25 rows per page — not a dump.</p>
-  <p><label>Dataset <select id="shardDataset">
-    <option value="wb">World Bank projects (full rows)</option>
-    <option value="deep">Deep checked decisions</option>
-    <option value="counts">Bulk counts by year + Wikidata/Factbook</option>
-    <option value="indicators">WDI indicators — all series, all years</option>
-    <option value="snapshot">Snapshot 12 series — all years</option>
-    <option value="q4">UNSC Q4 2026 vote rows</option>
-    <option value="relief">ReliefWeb context rows</option>
-    <option value="sectors">Sectors</option></select></label>
+  <p><label>Dataset <select id="shardDataset">${KP26_DATASETS.map(([v, t]) =>
+    `<option value="${v}">${esc(t)}</option>`).join("")}</select></label>
   <label>Search <input id="shardSearch" type="search" placeholder="word, code, sector…"></label>
   <label>Year <input id="shardYear" type="search" inputmode="numeric" placeholder="e.g. 2020"></label></p>
   <p class="meta" id="shardStatus">Loading shard…</p><div id="shardOut"></div>
@@ -2810,25 +2923,47 @@ async function kp26MountExplorer(code) {
       window.KP26_IND_CAT = ix.indicator_catalogue || {}; } }
   catch (e) { $("shardStatus").textContent =
     "Unknown — shard could not load in this browser (offline/file mode). Data is in app/shards/" + code + ".json in the repo; nothing guessed."; return; }
+  if (!host.isConnected) return; // the reader has moved on meanwhile
+  // Rows once per dataset, newest year first; entries without a year last.
+  const sets = Object.fromEntries(KP26_DATASETS.map(([v]) => {
+    const yearOf = r => /^-?\d+$/.test(r.year) ? Number(r.year) : -1e9;
+    const rows = kp26ShardRows(shard, v);
+    return [v, v === "sectors" ? rows : rows.map((r, i) => [r, i])
+      .sort((a, b) => yearOf(b[0]) - yearOf(a[0]) || a[1] - b[1]).map(([r]) => r)];
+  }));
+  const deepCovered = !!(frByCode[code] || {}).deep_decision_coverage;
+  // The two fixed lines of "counts" say "unknown" when nothing is inside.
+  const filled = v => v === "counts" ? Object.keys(shard.bulk_by_year).some(k =>
+      Object.keys(shard.bulk_by_year[k]).length) || shard.wikidata_elections_count > 0 ||
+      shard.factbook_gov_field_names.length > 0 : sets[v].length > 0;
+  const pick = $("shardDataset");
+  KP26_DATASETS.forEach(([v, t], i) => { pick.options[i].textContent =
+    `${v === "deep" && !deepCovered ? "Checked records that mention it" : t} · ${filled(v) ? sets[v].length.toLocaleString() : "none inside"}`; });
+  pick.value = (KP26_DATASETS.find(([v]) => filled(v)) || ["wb"])[0];
   let page = 0;
   const render = () => {
-    const ds = $("shardDataset").value, q = $("shardSearch").value.trim().toLowerCase(),
+    const ds = pick.value, q = $("shardSearch").value.trim().toLowerCase(),
       y = $("shardYear").value.trim();
-    const all = kp26ShardRows(shard, ds);
+    const all = sets[ds];
     const rows = all.filter(r => (!y || String(r.year) === y) &&
       (!q || `${r.title} ${r.detail} ${r.year}`.toLowerCase().includes(q)));
     const pages = Math.max(1, Math.ceil(rows.length / 25));
     page = Math.min(page, pages - 1);
+    const others = KP26_DATASETS.filter(([v]) => v !== ds && filled(v)).map(([, t]) => t);
     $("shardStatus").textContent = `${shard.name}: ${all.length.toLocaleString()} row(s) in dataset; ` +
-      `showing ${rows.length.toLocaleString()} after filters. Deep ${shard.deep_records.length}, ` +
-      `WB projects ${shard.wb_projects.length.toLocaleString()}, indicator values ${shard.indicator_values_known.toLocaleString()} ` +
-      `across ${shard.indicator_series_known} series. ${shard.deep_note}`;
+      `showing ${rows.length.toLocaleString()} after filters. Inside for this country: ` +
+      `World Bank projects ${shard.wb_projects.length.toLocaleString()}, indicator values ${shard.indicator_values_known.toLocaleString()} ` +
+      `across ${shard.indicator_series_known} series, checked records ${shard.deep_records.length}` +
+      (deepCovered ? " (deep coverage)." : ". Deep coverage is India + Pakistan only; elsewhere unknown, never 'no decisions happened'.");
     $("shardOut").innerHTML = rows.length ? `<div class="compare-scroll"><table class="compare-table">
       <thead><tr><th scope="col">Year</th><th scope="col">Record</th><th scope="col">Detail (inside facts)</th></tr></thead>
       <tbody>${rows.slice(page*25, page*25+25).map(r =>
-        `<tr><td>${esc(r.year)}</td><th scope="row">${esc(r.title)}</th><td>${esc(r.detail)}</td></tr>`).join("")}</tbody></table></div>`
-      : `<p class="warn">Unknown — no row inside matches these filters. That is not "nothing happened".</p>`;
+        `<tr><td>${esc(r.year)}</td><th scope="row">${r.url ? `<a href="${esc(r.url)}" rel="noopener">${esc(r.title)}</a>` : esc(r.title)}</th><td>${esc(r.detail)}</td></tr>`).join("")}</tbody></table></div>`
+      : all.length ? `<p class="warn">Unknown — no row inside matches these filters. That is not "nothing happened".</p>`
+      : `<p class="note">This dataset has no row for ${esc(shard.name)}: unknown, not zero. ` +
+        `${others.length ? "Data is inside under: " + esc(others.join("; ")) + "." : "No other dataset has rows for it either."}</p>`;
     $("shardPage").textContent = `Page ${page+1} of ${pages}`;
+    $("shardPrev").disabled = page === 0; $("shardNext").disabled = page >= pages - 1;
   };
   ["shardDataset","shardSearch","shardYear"].forEach(id =>
     $(id).addEventListener("input", () => { page = 0; render(); }));
@@ -2844,7 +2979,7 @@ async function kp26MountContinent(name) {
     host.innerHTML = `<h3>All data inside — ${esc(name)} totals</h3>
     <p class="meta">${s.totals.countries} countries · deep records ${s.totals.deep_records} ·
     WB projects ${s.totals.wb_projects.toLocaleString()} · indicator values ${s.totals.indicator_values.toLocaleString()} ·
-    tiers ${esc(JSON.stringify(s.totals.decision_tiers))}. ${esc(s.note)}</p>
+    decision tiers ${esc(Object.entries(s.totals.decision_tiers).map(([t, n]) => `${t}: ${n}`).join(", "))}. ${esc(s.note)}</p>
     <div class="compare-scroll"><table class="compare-table"><thead><tr><th scope="col">Country</th>
     <th scope="col">Tier</th><th scope="col">Deep</th><th scope="col">WB projects</th><th scope="col">Indicator values</th></tr></thead>
     <tbody>${s.countries.map(c => `<tr><th scope="row"><a href="#/country/${esc(c.code_alpha2)}">${esc(c.name)} (${esc(c.code_alpha2)})</a></th>
@@ -2852,3 +2987,6 @@ async function kp26MountContinent(name) {
     <td>${c.indicator_values.toLocaleString()}</td></tr>`).join("")}</tbody></table></div>`;
   } catch (e) { host.innerHTML = `<p class="warn">Unknown — continent shard could not load here; nothing guessed.</p>`; }
 }
+
+// Last line on purpose, see kp26InitFilters above.
+kp26ShowPage();

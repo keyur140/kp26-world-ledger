@@ -1,6 +1,6 @@
 # Turks & Caicos Is (TC)
 
-Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab. OSF HELD. Unknown means unknown, never zero.
+Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab. OSF preregistration: 10.17605/OSF.IO/EJZV4. Unknown means unknown, never zero.
 
 - Continent: North America; coverage tier 1; ISO3 TCA
 - Latest snapshot values: 7/12 series present: EG.ELC.ACCS.ZS 2024=100; NV.AGR.TOTL.ZS 2024=0.351671672268128; NV.IND.MANF.ZS 2024=0.446951892369447; NV.SRV.TOTL.ZS 2024=72.6356697517672; NY.GDP.MKTP.KD.ZG 2024=5.63682517443362; NY.GDP.PCAP.CD 2024=37506.7798431288; NY.GNP.PCAP.CD 2024=35880

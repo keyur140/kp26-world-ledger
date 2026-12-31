@@ -5,7 +5,7 @@
 """Generate report/ (index + continent + 249 country pages, decision
 effect-chain template, 2016 example) and docs/SECTOR_COMPLETENESS.md
 from country_index + bulk_index + records + forecast_report.
-Unknowns stay visible; nothing is invented. OSF HELD.
+Unknowns stay visible; nothing is invented.
 """
 import json
 import re
@@ -120,7 +120,7 @@ def sector_matrix_md(index):
         "# Sector completeness matrix - waves 1+2 (2026-12-29)", "",
         "Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab "
         "(independent; not an official Brunel project).",
-        "OSF: **HELD - not submitted.** Coverage is exact per staging "
+        "OSF preregistration: 10.17605/OSF.IO/EJZV4. Coverage is exact per staging "
         "manifest; a sector with no licence-clear source says so. "
         "Years are to 2026 only where the source actually reaches 2026.",
         "", "| Sector | Source(s) | Licence | Coverage (exact, years) "
@@ -149,7 +149,8 @@ def country_page(c, fr, records, index):
     lines = [f"# {c['name']} ({c['code_alpha2']})"
              + (" - special focus" if c.get("special_focus") else ""), "",
              "Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab. "
-             "OSF HELD. Unknown means unknown, never zero.", "",
+             "OSF preregistration: 10.17605/OSF.IO/EJZV4. "
+             "Unknown means unknown, never zero.", "",
              f"- Continent: {c['continent_primary']}; coverage tier "
              f"{c['coverage_tier']}; ISO3 {c.get('snapshot_iso3') or 'unknown'}",
              f"- Latest snapshot values: {len(known)}/12 series present"
@@ -214,7 +215,7 @@ def main():
         names = ci["grouped_names"].get(continent, [])
         (report / "continents" / f"{slug(continent)}.md").write_text(
             f"# {continent} ({count} frame entries)\n\n"
-            "Author: KEYUR SHAILESHKUMAR PATEL. OSF HELD.\n\n"
+            "Author: KEYUR SHAILESHKUMAR PATEL. OSF preregistration: 10.17605/OSF.IO/EJZV4.\n\n"
             + "\n".join(f"- [{n}](../countries/{slug(n)}.md)" for n in names)
             + "\n")
     (report / "decision_template.md").write_text(TEMPLATE)
@@ -232,7 +233,7 @@ def main():
     lines = [
         "# KP26 World Ledger report system - waves 1+2", "",
         "Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab "
-        "(independent). OSF: **HELD - not submitted.** Private, unreleased.",
+        "(independent). Public. OSF preregistration: 10.17605/OSF.IO/EJZV4.",
         "", f"- Countries: {len(ci['countries'])} pages in `countries/`; "
         f"continents: {len(ci['continents'])} pages in `continents/`.",
         f"- Bulk: {index['total_files']} files, {index['total_bytes']:,} "

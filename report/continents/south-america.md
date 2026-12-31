@@ -1,6 +1,6 @@
 # South America (14 frame entries)
 
-Author: KEYUR SHAILESHKUMAR PATEL. OSF HELD.
+Author: KEYUR SHAILESHKUMAR PATEL. OSF preregistration: 10.17605/OSF.IO/EJZV4.
 
 - [Argentina](../countries/argentina.md)
 - [Bolivia](../countries/bolivia.md)

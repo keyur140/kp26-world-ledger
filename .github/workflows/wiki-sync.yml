@@ -1,0 +1,41 @@
+# KP26 World Ledger. Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab.
+# SPDX-License-Identifier: AGPL-3.0-only
+# Copies docs/wiki/ to the GitHub wiki whenever it changes on main. The wiki
+# is never edited by hand: a page that is not in docs/wiki/ is removed.
+name: wiki-sync
+on:
+  push:
+    branches: [main]
+    paths: ["docs/wiki/**", "tools/wiki_pages.py", ".github/workflows/wiki-sync.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: wiki-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write   # push to the wiki
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Copy docs/wiki/ to the GitHub wiki
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 tools/wiki_pages.py /tmp/pages
+          git clone -q "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.wiki.git" /tmp/wiki
+          rsync -a --checksum --delete --exclude .git /tmp/pages/ /tmp/wiki/
+          diff -r --exclude .git /tmp/pages /tmp/wiki
+          cd /tmp/wiki
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "wiki already up to date"; exit 0; fi
+          git commit -q -m "Sync wiki from docs/wiki/ at ${GITHUB_SHA::7}"
+          git push -q origin HEAD
+          git log --stat -1 | cat

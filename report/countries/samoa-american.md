@@ -1,6 +1,6 @@
 # Samoa (American) (AS)
 
-Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab. OSF HELD. Unknown means unknown, never zero.
+Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab. OSF preregistration: 10.17605/OSF.IO/EJZV4. Unknown means unknown, never zero.
 
 - Continent: Oceania; coverage tier 1; ISO3 ASM
 - Latest snapshot values: 5/12 series present: NE.EXP.GNFS.ZS 2022=46.9575200918485; NE.IMP.GNFS.ZS 2022=77.7267508610792; NE.TRD.GNFS.ZS 2022=124.684270952928; NY.GDP.MKTP.KD.ZG 2022=1.73501577287065; NY.GDP.PCAP.CD 2022=18017.4589383973

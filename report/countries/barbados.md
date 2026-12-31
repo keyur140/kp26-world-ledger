@@ -1,6 +1,6 @@
 # Barbados (BB)
 
-Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab. OSF HELD. Unknown means unknown, never zero.
+Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab. OSF preregistration: 10.17605/OSF.IO/EJZV4. Unknown means unknown, never zero.
 
 - Continent: North America; coverage tier 1; ISO3 BRB
 - Latest snapshot values: 9/12 series present: EG.ELC.ACCS.ZS 2024=100; NV.AGR.TOTL.ZS 2024=1.55475800099254; NV.IND.MANF.ZS 2024=4.94955595317238; NV.SRV.TOTL.ZS 2024=75.841887607388; NY.GDP.MKTP.KD.ZG 2024=3.3669492581395; NY.GDP.PCAP.CD 2024=26897.2002039176; NY.GNP.PCAP.CD 2024=25360; SI.POV.DDAY 2016=1.7; SI.POV.GINI 2016=34.1

@@ -30,16 +30,23 @@ def verify(root):
     root = Path(root)
     errors, checks = [], {}
     index = json.loads((root / "data/bulk_index.json").read_text())
+    # The bulk files are not on GitHub. A copy without any of them is a
+    # clone: the rest is verified and the result says what was not. A copy
+    # with some of them is damaged: each missing one is an error.
+    absent = [e["path"] for e in index["entries"]
+              if not (root / e["path"]).is_file()]
+    clone = len(absent) == len(index["entries"])
+    checks["bulk_files_not_here"] = len(absent)
     for e in index["entries"]:
         p = root / e["path"]
-        if not p.is_file():
+        if p.is_file():
+            data = p.read_bytes()
+            if len(data) != e["bytes"]:
+                errors.append(f"bytes mismatch {e['path']}")
+            if hashlib.sha256(data).hexdigest() != e["sha256"]:
+                errors.append(f"sha256 mismatch {e['path']}")
+        elif not clone:
             errors.append(f"missing {e['path']}")
-            continue
-        data = p.read_bytes()
-        if len(data) != e["bytes"]:
-            errors.append(f"bytes mismatch {e['path']}")
-        if hashlib.sha256(data).hexdigest() != e["sha256"]:
-            errors.append(f"sha256 mismatch {e['path']}")
         if e["bytes"] >= 50_000_000:
             errors.append(f"file >=50MB {e['path']}")
         lic = e["licence"].upper()
@@ -101,7 +108,10 @@ def main(argv=None):
                       {s["source"]: s["status"]
                        for s in checks["source_health"]},
                       "errors": errors}, indent=1))
-    print("VERIFIED" if not errors else f"FAILED {len(errors)} errors")
+    here = checks["bulk_files"] - checks["bulk_files_not_here"]
+    print(f"FAILED {len(errors)} errors" if errors else "VERIFIED" if here else
+          f"VERIFIED without the {checks['bulk_files']} bulk files, which "
+          "are not in this copy: their bytes were not checked")
     return 0 if not errors else 1
 
 

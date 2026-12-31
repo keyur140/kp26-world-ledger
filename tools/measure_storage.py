@@ -374,6 +374,13 @@ def shrink_local_test() -> dict:
         except Exception:
             pass
     if not SHRINK_REPO.exists():
+        # The container is not on GitHub. Keep the dated measurement while
+        # the measured file is still the same; never drop it silently.
+        if existing_path.exists():
+            prev = json.loads(existing_path.read_text(
+                encoding="utf-8")).get("shrink_local_test", {})
+            if prev.get("original_sha256") == sha(src.read_bytes()):
+                return dict(prev, container_on_github=False)
         return {"status": "designed_not_integrated",
                 "note": "kp26shrink.py not found locally; not tested."}
     with tempfile.TemporaryDirectory() as tmp:

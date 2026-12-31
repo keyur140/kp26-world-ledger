@@ -1,6 +1,6 @@
 # Nauru (NR)
 
-Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab. OSF HELD. Unknown means unknown, never zero.
+Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab. OSF preregistration: 10.17605/OSF.IO/EJZV4. Unknown means unknown, never zero.
 
 - Continent: Oceania; coverage tier 1; ISO3 NRU
 - Latest snapshot values: 9/12 series present: EG.ELC.ACCS.ZS 2024=100; NE.EXP.GNFS.ZS 2024=53.515625; NE.IMP.GNFS.ZS 2024=107.03125; NE.TRD.GNFS.ZS 2024=160.546875; NY.GDP.MKTP.KD.ZG 2024=1.44927536231899; NY.GDP.PCAP.CD 2024=14048.163961344; NY.GNP.PCAP.CD 2024=21940; SI.POV.DDAY 2012=9.7; SI.POV.GINI 2012=32.4
