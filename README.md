@@ -8,7 +8,7 @@
 [![Snapshot](https://img.shields.io/badge/snapshot-296_entities-orange)](docs/WORLD_SNAPSHOT.md)
 [![Licence](https://img.shields.io/badge/code-AGPL--3.0--only_or_commercial-purple)](LICENSE)
 [![Docs](https://img.shields.io/badge/docs-CC_BY_4.0-teal)](LICENSE-DOCS.md)
-[![Status](https://img.shields.io/badge/status-public_v0.1.2-brightgreen)](#limits-and-not-tested)
+[![Status](https://img.shields.io/badge/status-public_v0.1.3-brightgreen)](#limits-and-not-tested)
 [![OSF](https://img.shields.io/badge/OSF-10.17605%2FOSF.IO%2FEJZV4-blue)](https://doi.org/10.17605/OSF.IO/EJZV4)
 [![Zenodo](https://zenodo.org/badge/DOI/10.5281/zenodo.25774259.svg)](https://doi.org/10.5281/zenodo.25774259)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0008--5261--043X-green)](https://orcid.org/0009-0008-5261-043X)

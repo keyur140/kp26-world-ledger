@@ -12,7 +12,7 @@ const countries = D.countries;
 // line it was sealed with; the app shows the current one below. The DOI
 // is the one for all versions, so it stays right after a new release.
 const KP26_DOI_ALL = "10.5281/zenodo.25768572";
-const KP26_STATUS = "Public, v0.1.2 latest released. OSF preregistered " +
+const KP26_STATUS = "Public, v0.1.3 latest released. OSF preregistered " +
   "10.17605/OSF.IO/EJZV4. Zenodo (all versions) " + KP26_DOI_ALL +
   ". Not a live feed.";
 // Declared before first use (compare selectors use CI at section 8);
@@ -552,7 +552,7 @@ function kp26AboutBody() {
     `independent researcher. Conducted independently; not an official ` +
     `Brunel University London project. ORCID https://orcid.org/` +
     `${KP26_ABOUT.orcid}. GitHub: github.com/${KP26_ABOUT.github} ` +
-    `(this repo is public, v0.1.2 latest released; OSF preregistered ` +
+    `(this repo is public, v0.1.3 latest released; OSF preregistered ` +
     `10.17605/OSF.IO/EJZV4; Zenodo ${KP26_DOI_ALL}; not a live feed). ` +
     `Licences: code AGPL-3.0-only or commercial; documents CC BY 4.0; ` +
     `third-party data keeps its own terms (ShareAlike stays ShareAlike, ` +
@@ -594,7 +594,7 @@ function kp26AboutBody() {
       `rel="noopener">${esc(KP26_ABOUT.orcid)}</a> · GitHub ` +
       `<a href="https://github.com/${esc(KP26_ABOUT.github)}" ` +
       `rel="noopener">github.com/${esc(KP26_ABOUT.github)}</a> ` +
-      `(this World Ledger repo is public, v0.1.2 latest released; OSF ` +
+      `(this World Ledger repo is public, v0.1.3 latest released; OSF ` +
       `preregistered 10.17605/OSF.IO/EJZV4; Zenodo ` +
       `${KP26_DOI_ALL}).`) +
     card("Assistant credit — transparency",
@@ -655,12 +655,12 @@ function kp26AboutAnswer(q, level) {
     [/\b(contact|e-?mail|corrections?)\b|\breach (you|the author|keyur)\b/,
      `Email ${A.email}. Corrections welcome — please include a source.`,
      `ORCID https://orcid.org/${A.orcid} · GitHub github.com/` +
-     `${A.github}. This repo is public, v0.1.2 latest released; Zenodo ` +
+     `${A.github}. This repo is public, v0.1.3 latest released; Zenodo ` +
      `${KP26_DOI_ALL}.`],
     [/orcid|github/,
      `ORCID ${A.orcid}; GitHub github.com/${A.github}.`,
      `Author ${A.author}. The World Ledger repo is public and ` +
-     `v0.1.2 latest released; OSF 10.17605/OSF.IO/EJZV4; Zenodo ${KP26_DOI_ALL}.`],
+     `v0.1.3 latest released; OSF 10.17605/OSF.IO/EJZV4; Zenodo ${KP26_DOI_ALL}.`],
     [/\b(assistants?|muse|which ai|chatgpt|claude)\b|helped build/,
      `KP26 (Muse assistant) helped build and test it; Claude ` +
      `(Anthropic) checked and repaired the app on 31 December 2026. ` +
@@ -679,7 +679,7 @@ function kp26AboutAnswer(q, level) {
      `endorsement is claimed. KP26 Research Lab is the author's ` +
      `personal research name, not a registered company.`],
     [/\b(published|publish|released|osf|preregist\w*|live)\b|\b(is|this|it|repo) public\b/,
-     `Public, v0.1.2 latest released, OSF preregistered, Zenodo ` +
+     `Public, v0.1.3 latest released, OSF preregistered, Zenodo ` +
      `${KP26_DOI_ALL} — not a live feed, ` +
      `checked ${R.checked_date}.`,
      `Status: ${KP26_STATUS} Release steps each need ` +

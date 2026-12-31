@@ -4,7 +4,7 @@
 // Cache-first for the local shell only. This never makes data "live":
 // the snapshot inside is labelled with its checked date in the app.
 "use strict";
-const CACHE = "kp26-world-ledger-2026-12-v21";
+const CACHE = "kp26-world-ledger-2026-12-v22";
 // Other KP26 apps live on the same origin (keyur140.github.io) and keep
 // their own offline copies there: only this app's caches may be touched.
 const MINE = "kp26-world-ledger-";

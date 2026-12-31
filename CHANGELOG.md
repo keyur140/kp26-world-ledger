@@ -15,6 +15,10 @@ Dated entries are records of what happened; they are not rewritten.
 
 - PyPI long description prepared for the next release (2026-12-30): `docs/PYPI.md` added and wired as `readme` in `pyproject.toml`, with `[project.urls]` (Homepage, App, Documentation, Changelog, Issues, OSF, Zenodo). The published v0.1.2 PyPI page has no project description and PyPI metadata cannot be edited after upload, so the description appears only from the next version Keyur approves; no release was made for this fix.
 
+## 0.1.3 - 2026-12-31
+
+- Six-month auto snapshot release v0.1.3 (2026-12-31): patch bump by the auto-release workflow (author-approved 2026-12-29), tests gate green before release; GitHub release, PyPI publish and Zenodo archive follow from the tag. Previous Zenodo DOI stays labelled v0.1.2 until the new archive DOI is connected.
+
 ## 0.1.2 - 2026-12-30
 
 - Zenodo v0.1.2 DOI [10.5281/zenodo.25774259](https://doi.org/10.5281/zenodo.25774259) published and connected everywhere current (2026-12-30); v0.1.1 DOI [10.5281/zenodo.25772509](https://doi.org/10.5281/zenodo.25772509) and v0.1.0 DOI [10.5281/zenodo.25768573](https://doi.org/10.5281/zenodo.25768573) kept in dated/historical records. No new release for this DOI sync.
