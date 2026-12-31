@@ -88,7 +88,20 @@ def main() -> None:
                 "coverage", "denominator", "gap", "rows", "bytes",
                 "sha256", "retrieved", "commercial_redistribution")}
                 for e in bi["entries"]]}
-    payload = {"bulk_summary": bulk_summary, "records": records, "countries": countries["countries"],
+    # The newest monthly run: newest values per country, counts of what
+    # changed, and the seal of day 10 once it exists.
+    monthly = {}
+    runs = sorted((ROOT / "data" / "monthly").glob("*/summary.json"))
+    if runs:
+        monthly = {k: v for k, v in load_json(runs[-1]).items()
+                   if k not in ("pack", "additions_sha256")}
+        extra = load_json(ROOT / "app" / "monthly" / "additions.json")
+        monthly["projects_by_country"] = {
+            cc: len(rows) for cc, rows in extra["projects"].items()}
+        # The newest seal; it can be of a later month that has no data (a gap).
+        seals = sorted((ROOT / "data" / "monthly").glob("*/seal.json"))
+        monthly["seal"] = load_json(seals[-1]) if seals else None
+    payload = {"monthly": monthly, "bulk_summary": bulk_summary, "records": records, "countries": countries["countries"],
                "source_registry": registry, "storage": storage,
                "indicators": indicators, "world_summary": world_summary,
                "country_index": country_index,

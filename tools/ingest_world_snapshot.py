@@ -35,6 +35,7 @@ import argparse
 import gzip
 import hashlib
 import json
+import re
 import sys
 import time
 import urllib.request
@@ -87,6 +88,8 @@ JOINT_OR_NC_MARKERS = ("UNICEF", "WHO", "JME", "JMP", "IGME", "WUP",
                        "United Nations", "Tracking SDG7", "CC BY-NC",
                        "NonCommercial", "non-commercial")
 
+NC_MARKERS = ("CC BY-NC", "NonCommercial", "non-commercial")
+
 
 def sha256_bytes(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
@@ -132,6 +135,15 @@ def primary_source(source_org: str) -> str:
 
 def gate_passes(source_org: str) -> bool:
     primary = primary_source(source_org)
+    # BUG FIX 2026-12-31: the note after the organisation is about the data,
+    # not about its owner. "SDG 7.1.1 Electrification Dataset, World Bank
+    # (WB), ... note: ... when a new Tracking SDG7 report is released" was
+    # refused, so a new fetch of the 12 series would have stopped. Terms
+    # that forbid commercial use still count wherever they stand.
+    if any(marker in primary for marker in NC_MARKERS):
+        return False
+    primary = re.split(r",\s*(?:uri|note|publisher|type|date \w+):",
+                       primary)[0]
     if any(marker in primary for marker in JOINT_OR_NC_MARKERS):
         return False  # joint/third-party/NC: refused, see note above
     return any(marker in primary for marker in ALLOWED_PRIMARY_MARKERS)
@@ -387,14 +399,16 @@ def chunk_stats(data: bytes) -> dict:
     }
 
 
-def pack_container(raw: bytes, retrieved: str) -> tuple[bytes, dict]:
+def pack_container(raw: bytes, retrieved: str,
+                   name: str = "data/world_snapshot.json"
+                   ) -> tuple[bytes, dict]:
     import brotli
     payload = brotli.compress(raw, quality=11)
     stats = chunk_stats(raw)
     header = {
         "container": "KP26SNAP1 exact container (brotli-11 payload)",
         "author": "KEYUR SHAILESHKUMAR PATEL",
-        "file": "data/world_snapshot.json",
+        "file": name,
         "retrieved_date": retrieved,
         "codec": "brotli quality 11",
         "raw_bytes": len(raw),

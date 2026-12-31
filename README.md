@@ -35,7 +35,7 @@ what is not, no unverified world-first claim.
 | 🔭 Exploratory Run B (till 2026) | Indicators 2024 · ledger Dec 2026 · probabilities **0** |
 | 🏁 Final live-data run (2026-12-29) | 152 files · 24/24 sectors · 249 countries · probabilities **0** · [results](docs/FINAL_EXPLORATORY_RUN_2026-12-29.md) · [full PDF 20pp, all 249 countries](docs/FINAL_EXPLORATORY_RUN_2026-12-29.pdf) |
 | ✅ Tests | **226/226** in Python, plus 64 checks in a real browser · validator VALID · independent verifier `tools/verify_ledger.py` (24/24 sectors non-empty) |
-| 📅 Monthly | Snapshot + fresh signals + forecast scoring, 1st monthly from 1 Jan 2027, readiness-gate permitting; never publishes without Keyur approval |
+| 📅 Monthly | Runs by itself from 1 Jan 2027: data on days 1–3, seal on day 10. Forecasts only when a method passes the readiness gate; nothing is published without Keyur approval |
 | 🗳️ Decision coverage | **195 A + 49 B + 4 C = 248/249** any record inside, tiers separate; **1 UNKNOWN**; deep checked India + Pakistan only |
 | 📄 HDSR proposal | Harvard Data Science Review **proposal** submitted 2026-12-30, **HDSR-2026-333** — proposal only, not an accepted paper |
 | 🔒 Status | Public, **v0.1.2 latest released** (consistency sync, 2026-12-30) · **OSF preregistered** [10.17605/OSF.IO/EJZV4](https://doi.org/10.17605/OSF.IO/EJZV4) ([OSF](https://osf.io/ejzv4/overview)) · **Zenodo v0.1.2** [10.5281/zenodo.25774259](https://doi.org/10.5281/zenodo.25774259) · PyPI `pip install kp26-world-ledger` |
@@ -431,7 +431,7 @@ need the bulk files. Those 152 files (225 MB) are not in this repository;
 Known faults and limits: [ISSUES.md](ISSUES.md).
 
 The monthly pipeline refuses unlabelled or unsourced records and seals a
-SHA-256 snapshot manifest. Monthly schedule set 2026-12-28 (1st monthly, first run 1 Jan 2027); it never publishes without Keyur approval.
+SHA-256 snapshot manifest. The data part runs by itself (`.github/workflows/monthly-update.yml`, first run 1 Jan 2027); nothing is published without Keyur approval.
 Design: `docs/MONTHLY_UPDATE.md`, `docs/SIGNALS.md`, `docs/CHECKER_LANGUAGE.md`, `docs/KP26_TECH.md`, `docs/COMPLETENESS.md`, `docs/SOURCE_REGISTRY.md`,
 `docs/SOURCES_AND_LICENCES.md`, `docs/STORAGE_SHRINK.md`. Data audit: `docs/DATA_CATALOGUE.md`.
 Schema: `docs/SCHEMA.md` and `schema/`. Brief: `PROJECT_BRIEF.md`.

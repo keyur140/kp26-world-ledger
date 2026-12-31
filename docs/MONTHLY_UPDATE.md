@@ -1,13 +1,58 @@
-# Monthly update pipeline (design + local skeleton)
+# Monthly update
 
 KP26 World Ledger — Global Uncertainty, Decisions and Forecasts.
 
 Author: KEYUR SHAILESHKUMAR PATEL · KP26 Research Lab (independent).
-Status: local design and runnable skeleton only. No cron, no online
-automation, no public schedule is switched on. Switching any of that on
-needs Keyur's separate yes.
+Status since 31 December 2026: the data part runs by itself every month
+(`.github/workflows/monthly-update.yml`). Nothing it makes reaches the public
+app before Keyur merges it. The checked decision records are still added by
+hand, and no forecast is issued before a method passes the readiness gate.
 
-## Monthly cycle, KP26 way
+## What happens in a month
+
+| Day | What | By |
+|---|---|---|
+| 1 to 3, 05:17 UTC | Read the World Bank, compare with the month before, renew the app data, run every test. The first day that succeeds ends the step. | workflow |
+| after that | A branch `monthly/YYYY-MM-fetch` and an issue with a link are ready. Merging puts the data into the live app. | Keyur |
+| 4 to 9 | New decision records, each with source, label and date. Day 9: due forecasts are scored; new ones only if they pass the readiness gate. | by hand |
+| 10, 05:17 UTC | Completeness with numerator and denominator (H1), checker lines (H3), exact restore (H4), report `report/monthly/YYYY-MM.md`, chained seal. Branch and issue as above. | workflow |
+
+The dates are those of the registered schedule (OSF 10.17605/OSF.IO/EJZV4).
+GitHub may start a scheduled job later than its minute.
+
+**What is read.** The 12 country-page measures from 1960 to this year, the 480
+other World Bank measures of the app for the last ten years, and the World Bank
+projects with a board date since 1 January 2025. The World Bank states a
+licence for each measure; the run reads it every month and refuses a measure
+that is no longer CC BY 4.0. Older revisions of the 480 measures (before the
+ten years) are not looked for. The other 37 sources are not read by itself.
+
+**What is kept.** `data/monthly/YYYY-MM/` holds an exact pack of everything
+that was read and a summary with the counts of new, revised and withdrawn
+values. `app/monthly/additions.json` is what the app shows on top of its
+country files. Projects of a region or of a code outside the 249 entries
+(Kosovo, "World", "Western and Central Africa") are kept in the pack and
+named in the summary; no country page shows them. Sealed files of earlier months are never changed.
+
+**Merge the data before day 10.** If the branch of days 1 to 3 is still
+unmerged on day 10, the seal stops with an error instead of recording a gap;
+merge the data and start the seal by hand.
+
+**When something fails.** A red step writes nothing, and GitHub sends a
+message. If the projects cannot be read, the rest of the month stands and the
+gap is stated. A month without data is published as a gap and never filled in
+later: the tool has no option for another month than the present one.
+
+```bash
+python3 tools/monthly_run.py status    # what this month has so far
+python3 tools/monthly_run.py verify    # restore every month and compare
+```
+
+By hand: Actions, monthly-update, Run workflow, choose fetch or seal. To let
+the workflow write to main without a merge, set the repository variable
+`MONTHLY_PUBLISH` to `main`; it is not set.
+
+## The full cycle, KP26 way
 
 1. **Collect** — download only catalogued sources whose licence was re-checked
    that month. Record URL, download date, vintage and SHA-256 of every raw
@@ -36,7 +81,7 @@ needs Keyur's separate yes.
 8. **Report** — what changed, what is stale, what is unknown, what was not
    tested. Keyur approves before anything public changes.
 
-## Runnable skeleton
+## Checks of the checked records
 
 ```bash
 python3 tools/build_countries.py      # rebuild all-country frame
@@ -51,9 +96,9 @@ canonical data/docs and a manifest hash. It refuses to seal invalid records.
 
 ## Not built yet
 
-Automatic downloaders, source-page archiving, indicator ingestion, correlation
-computation, forecast issuance/scoring runs, and any scheduling. Each is a
-separate approved step.
+Automatic downloads from the other sources, source-page archiving, a monthly
+correlation run, and a forecast method. Each is a separate approved step.
+
 ## Live-run PDF rule (2026-12-29, author instruction)
 
 Every live-run PDF is **code-generated from inside data with full detail** — all 249 countries by name grouped by continent, all sectors, all sources, all checked decisions, forecast horizons and gaps, colourful charts/tables, simple + standard reading. Never a hand-written summary PDF. Generator: `tools/build_final_pdf.py`; verify page count and that extracted text contains all 249 country names before reporting done.

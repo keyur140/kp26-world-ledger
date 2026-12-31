@@ -4,16 +4,16 @@
 // Cache-first for the local shell only. This never makes data "live":
 // the snapshot inside is labelled with its checked date in the app.
 "use strict";
-const CACHE = "kp26-world-ledger-2026-12-v20";
+const CACHE = "kp26-world-ledger-2026-12-v21";
 // Other KP26 apps live on the same origin (keyur140.github.io) and keep
 // their own offline copies there: only this app's caches may be touched.
 const MINE = "kp26-world-ledger-";
 const SHELL = [
   "./", "./index.html", "./app/styles.css", "./app/data.js", "./app/app.js",
   "./app/i18n-dict.js", "./app/i18n.js", "./app/ui-fonts.css", "./app/pdf-fonts.js", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png",
-  "./app/shards/index.json"
+  "./app/shards/index.json", "./app/monthly/additions.json"
 ];
-const isShard = url => new URL(url).pathname.includes("/app/shards/");
+const isShard = url => /\/app\/(shards|monthly)\//.test(new URL(url).pathname);
 self.addEventListener("install", event => {
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE);

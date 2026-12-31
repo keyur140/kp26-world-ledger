@@ -30,7 +30,10 @@ every change.
 |---|---|---|---|---|
 | D1 | 30 Dec 2026 | Limit | Deep checked decision records exist for India and Pakistan only. | Everywhere else the app says "unknown". |
 | D2 | 31 Dec 2026 | Limit | The 152 bulk files (225 MB) are not in this repository, so the steps that read them cannot be repeated from a clone. | `data/bulk_index.json` names each with source, licence and SHA-256. |
-| D3 | 31 Dec 2026 | Limit | The monthly update is started by hand. No job runs it by itself. When a month has no checked item yet, the app says so. | [docs/MONTHLY_UPDATE.md](docs/MONTHLY_UPDATE.md) |
+| D3 | 31 Dec 2026 | Fixed | No job ran the monthly update; it had to be started by hand. | `.github/workflows/monthly-update.yml` reads the data on days 1 to 3 and seals on day 10; it is published after the author's merge. The checked decision records are still added by hand. [docs/MONTHLY_UPDATE.md](docs/MONTHLY_UPDATE.md) |
+| D4 | 31 Dec 2026 | Fixed | The country pages said 2024 for "latest" although the World Bank already had 2025, because the reader of the 12 measures stopped at 2024. | The monthly run reads up to the current year. |
+| D5 | 31 Dec 2026 | Fixed | World Bank projects ended in December 2024. Of the 1,014 projects with a board date in 2025 or 2026 that belong to a country here, 677 were missing and 337 stood there without a date, 336 of them as "Pipeline". | The monthly run reads them. The sealed counts by year stay as they were and say so. |
+| D6 | 31 Dec 2026 | Fixed | A new fetch of the 12 measures would have stopped: "Access to electricity" was refused because a note of the World Bank names the report "Tracking SDG7". The owner is the World Bank and the licence is CC BY 4.0. | `gate_passes` reads the owner, not the note, and the monthly run reads the licence field itself. |
 
 ## Project and package
 
