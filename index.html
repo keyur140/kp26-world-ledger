@@ -29,15 +29,15 @@
 <button id="pageDownload" type="button">↓ Download this page</button><button id="pageShare" type="button">Share</button></span>
 <div id="searchOut" class="search-out" aria-live="polite"></div></header>
 <header class="hero" data-page="home">
-  <p class="kicker">KP26 Research Lab · public v0.1.3 latest released · OSF 10.17605/OSF.IO/EJZV4 · Zenodo 10.5281/zenodo.25768572 (all versions)</p>
   <h1>KP26 World Ledger</h1>
-  <p class="sub"><strong>Global Uncertainty, Decisions and Forecasts</strong></p>
-  <p class="sub">How the world is moving — every decision in the checked record,
-  connections and checked forecasts, with every claim labelled. Simple on top, evidence underneath.</p>
+  <p class="sub">Every country by name, with its newest numbers, checked decisions and their sources.
+  Each month the data is read again and sealed. What is not known is shown as unknown.</p>
   <p class="author">Author: KEYUR SHAILESHKUMAR PATEL ·
   <a href="https://orcid.org/0009-0008-5261-043X">ORCID 0009-0008-5261-043X</a> ·
   Independent research, not an official Brunel University London project.</p>
-  <div class="badges" id="heroBadges"></div>
+  <p class="kicker">KP26 Research Lab · public v0.1.3 latest released · OSF 10.17605/OSF.IO/EJZV4 · Zenodo 10.5281/zenodo.25768572 (all versions)</p>
+  <div id="homeSummary"></div>
+  <details class="hero-more"><summary>More counts</summary><div class="badges" id="heroBadges"></div></details>
   <div class="app-status" role="status">
     <span id="netStatus">Checking connection…</span>
     <span id="installStatus"></span>
@@ -48,10 +48,6 @@
 <main>
 <section data-page="home" aria-labelledby="homeH" class="home-panel">
 <h2 id="homeH">Start here — pick one page</h2>
-<p class="note"><strong>Simple:</strong> one page at a time, big cards, easy
-navigation on phone, tablet and laptop. <strong>Standard:</strong> the same
-checked data, labels, sources and unknowns as before — nothing removed,
-only organised into pages.</p>
 <div id="homeLocal"></div><div class="grid page-cards"><a class="card page-card" href="#/earth"><span class="page-icon" aria-hidden="true">◎</span><strong>Earth</strong><span>How the whole world is moving, origins to 2026.</span></a><a class="card page-card" href="#/countries"><span class="page-icon" aria-hidden="true">▦</span><strong>Countries</strong><span>All 249 by name. India special focus.</span></a><a class="card page-card" href="#/sectors"><span class="page-icon" aria-hidden="true">▤</span><strong>Sectors</strong><span>24 sectors, compare scope, licence and gaps.</span></a><a class="card page-card" href="#/decisions"><span class="page-icon" aria-hidden="true">§</span><strong>Decisions</strong><span>Checked decision ledger, nothing hidden.</span></a><a class="card page-card" href="#/compare"><span class="page-icon" aria-hidden="true">⇄</span><strong>Compare</strong><span>Any countries and continents, no limit, one readable table.</span></a><a class="card page-card" href="#/forecast"><span class="page-icon" aria-hidden="true">↗</span><strong>Forecast</strong><span>Every country, 3 months to 5 years, no guessing.</span></a><a class="card page-card" href="#/ask"><span class="page-icon" aria-hidden="true">?</span><strong>Ask</strong><span>Answers only from inside data, five checks.</span></a><a class="card page-card" href="#/download"><span class="page-icon" aria-hidden="true">↓</span><strong>Download</strong><span>Build your own report or data slice.</span></a><a class="card page-card" href="#/about"><span class="page-icon" aria-hidden="true">♥</span><strong>About / Trust</strong><span>Sources, licences, limits and honesty.</span></a></div></section>
   <section data-page="ask" aria-labelledby="askH" id="askSection" class="ask-panel">
     <h2 id="askH">Ask the Ledger</h2>
@@ -75,7 +71,7 @@ only organised into pages.</p>
   </section>
 
   <section data-page="home" aria-labelledby="freshH" class="fresh-panel">
-    <h2 id="freshH">1 · Fresh this month</h2>
+    <h2 id="freshH">Fresh this month</h2>
     <p class="note">This month's sourced announcements and decisions from summits,
     talks, governments and global bodies — newest first, labelled, with source
     and checked date. Harsh decisions carry a fast-effect flag.</p>
@@ -90,7 +86,7 @@ only organised into pages.</p>
   </section>
 
   <section data-page="decisions" aria-labelledby="ledgerH" class="ledger-panel">
-    <h2 id="ledgerH">2 · Everything view — decision ledger</h2>
+    <h2 id="ledgerH">Everything view — decision ledger</h2>
     <p class="note"><strong>Everything, not only the biggest stuff.</strong>
     Each and every decision made or taken within the stated coverage is
     listed here, with events, context and gaps kept visible beside them.
@@ -122,7 +118,7 @@ only organised into pages.</p>
   </section>
 
   <section data-page="decisions" aria-labelledby="checkerH" class="checker-panel">
-    <h2 id="checkerH">3 · Open checker — every line proves itself</h2>
+    <h2 id="checkerH">Open checker — every line proves itself</h2>
     <p class="note">Every answer, change and effect line carries a claim ID.
     Open a line to see its label, records, sources, date, checked date,
     reasoning chain and snapshot hash. No line without a claim ID is allowed.</p>
@@ -150,7 +146,7 @@ only organised into pages.</p>
   </section>
 
   <section data-page="about" aria-labelledby="languageH">
-    <h2 id="languageH">4 · Language engine (Vidya Open layer)</h2>
+    <h2 id="languageH">Language engine (Vidya Open layer)</h2>
     <p class="note" id="languageNote"></p>
     <h3>Explain the words</h3>
     <div class="grid" id="glossary"></div>
@@ -159,7 +155,7 @@ only organised into pages.</p>
   </section>
 
   <section data-page="about" aria-labelledby="techH">
-    <h2 id="techH">5 · KP26 lab tech inside (mixed advanced)</h2>
+    <h2 id="techH">KP26 lab tech inside (mixed advanced)</h2>
     <p class="note">Every KP26 Research Lab technology that genuinely fits,
     with honest status: <strong>integrated</strong> means built and run here,
     <strong>designed</strong> means built in this prototype in that style but
@@ -171,18 +167,18 @@ only organised into pages.</p>
   </section>
 
   <section data-page="earth" aria-labelledby="worldH">
-    <h2 id="worldH">6 · Central world view</h2>
+    <h2 id="worldH">Central world view</h2>
     <div class="grid" id="worldGrid"></div>
     <p class="note" id="correlationPolicy"></p>
   </section>
 
   <section data-page="earth" aria-labelledby="continentH">
-    <h2 id="continentH">7 · Seven continents</h2>
+    <h2 id="continentH">Seven continents</h2>
     <div class="grid continents" id="continentGrid"></div>
   </section>
 
   <section data-page="countries" aria-labelledby="selectH">
-    <h2 id="selectH">8 · Select any countries and continents — compare all</h2>
+    <h2 id="selectH">Select any countries and continents — compare all</h2>
     <p class="note">Select 1, 2, 3 or all 249 countries, and any continents.
       No limit. Add, remove, clear, or select all countries in a continent,
       then compare side by side and download the comparison.</p>
@@ -199,7 +195,7 @@ only organised into pages.</p>
   </section>
 
   <section data-page="decisions" aria-labelledby="deepH" id="deepSection">
-    <h2 id="deepH">9 · Deep example: India + Pakistan, origins to 2026</h2>
+    <h2 id="deepH">Deep example: India + Pakistan, origins to 2026</h2>
     <div class="card answer">
       <h3>Clear answer first</h3>
       <p id="clearAnswer"></p>
@@ -232,21 +228,24 @@ only organised into pages.</p>
   </section>
 
   <section data-page="forecast" aria-labelledby="forecastH">
-    <h2 id="forecastH">10 · Forecasts 3 months to 5 years (format demo)</h2>
+    <h2 id="forecastH">Forecasts</h2>
+    <div id="forecastStatus"></div>
+    <details class="fold"><summary>How a forecast will look: the format for 7 horizons (demo, not a forecast)</summary>
     <p class="warn" id="forecastLabel"></p>
     <div class="grid" id="forecasts"></div>
     <p class="note" id="scoringNote"></p>
+    </details>
   </section>
 
   <section data-page="about" aria-labelledby="trustH">
-    <h2 id="trustH">11 · Trust, freshness and coverage</h2>
+    <h2 id="trustH">Trust, freshness and coverage</h2>
     <div class="card" id="trustPanel"></div>
     <h3>Sources used in this example</h3>
     <div id="sources"></div>
   </section>
 
   <section data-page="about" aria-labelledby="registryH">
-    <h2 id="registryH">12 · Source registry — double-checked, counted honestly</h2>
+    <h2 id="registryH">Source registry — double-checked, counted honestly</h2>
     <p class="note" id="registryHonesty"></p>
     <div id="registryCounts"></div>
     <h3>Monthly living architecture</h3>
@@ -256,7 +255,7 @@ only organised into pages.</p>
   </section>
 
   <section data-page="about" aria-labelledby="universeH">
-    <h2 id="universeH">13 · Decision universe — every single decision</h2>
+    <h2 id="universeH">Decision universe — every single decision</h2>
     <p class="note" id="universePrinciple"></p>
     <div id="universeTiers"></div>
     <h3>Known denominators only</h3>
@@ -264,7 +263,7 @@ only organised into pages.</p>
   </section>
 
   <section data-page="download" aria-labelledby="storageH">
-    <h2 id="storageH">14 · Storage &amp; KP26 Shrink — measured, not promised</h2>
+    <h2 id="storageH">Storage &amp; KP26 Shrink — measured, not promised</h2>
     <p class="note" id="storageMethod"></p>
     <div id="storageFiles"></div>
     <h3>Per decision record and projections</h3>
@@ -276,49 +275,9 @@ only organised into pages.</p>
     <div id="storageChunks"></div>
   </section>
 
-  <section data-page="forecast" aria-labelledby="multiverseH">
-    <h2 id="multiverseH">15 · Information multiverse — five universes, one big multiverse</h2>
-    <p class="warn" id="multiverseNote"></p>
-    <div id="multiverseCards"></div>
-    <h3>Empirical sub-universes (labelled views, no decoration)</h3>
-    <div id="empiricalViews"></div>
-    <h3>Forecasts use all KP26 engines by role</h3>
-    <div id="multiverseRoles"></div>
-    <div id="retrievalTiming"></div>
-  </section>
-  <section data-page="sectors" aria-labelledby="indicatorsH">
-    <h2 id="indicatorsH">16 · First numeric indicators — World Bank, licence-checked</h2>
-    <p class="note" id="indicatorsNote"></p>
-    <div id="indicatorCards"></div>
-    <h3>Correlations — correlation, never causation</h3>
-    <div id="correlationCards"></div>
-  </section>
-  <section data-page="earth" aria-labelledby="worldSnapH">
-    <h2 id="worldSnapH">17 · Whole-world snapshot — every economy, sealed</h2>
-    <p class="note" id="worldSnapNote"></p>
-    <div id="worldSnapCoverage"></div>
-    <h3>Continent coverage (simple + standard)</h3>
-    <div id="worldSnapContinents"></div>
-    <h3>Pick a country — latest values</h3>
-    <label>Country <select id="worldCountry"></select></label>
-    <div id="worldCountryCards"></div>
-    <h3>Strongest 2024 correlations — correlation, never causation</h3>
-    <div id="worldCorr"></div>
-  </section>
-  <section data-page="countries" aria-labelledby="everyCountryH">
-    <h2 id="everyCountryH">18 · Every country by name — India special</h2>
-    <p class="note" id="everyCountryNote"></p>
-    <div id="indiaSpecial"></div>
-    <div class="filters">
-      <label>Search by name or code <input id="countrySearch" type="search" placeholder="India, Kenya, BR…"></label>
-      <label>Continent <select id="countryContinent"><option value="">All seven continents</option></select></label>
-    </div>
-    <p class="note" id="countryShowing" role="status"></p>
-    <div id="everyCountry"></div>
-  </section>
   <section data-page="forecast" aria-labelledby="forecastReportH" id="forecastReportSection">
-    <h2 id="forecastReportH">19 · Forecast report — every country, no guessing</h2>
-    <p class="note" id="forecastReportNote"></p>
+    <h2 id="forecastReportH">Every country: what is known today</h2>
+    <details class="fold"><summary>How to read this list</summary><p class="note" id="forecastReportNote"></p></details>
     <div class="filters">
       <label>Search country <input id="frSearch" type="search" placeholder="India, Kenya, BR…"></label>
       <label>Continent <select id="frContinent"><option value="">All seven continents</option></select></label>
@@ -330,8 +289,49 @@ only organised into pages.</p>
     <div id="forecastReport"></div>
   </section>
 
+  <section data-page="forecast" aria-labelledby="multiverseH">
+    <h2 id="multiverseH">Information multiverse — five universes, one big multiverse</h2>
+    <p class="warn" id="multiverseNote"></p>
+    <div id="multiverseCards"></div>
+    <h3>Empirical sub-universes (labelled views, no decoration)</h3>
+    <div id="empiricalViews"></div>
+    <h3>Forecasts use all KP26 engines by role</h3>
+    <div id="multiverseRoles"></div>
+    <div id="retrievalTiming"></div>
+  </section>
+  <section data-page="sectors" aria-labelledby="indicatorsH">
+    <h2 id="indicatorsH">First numeric indicators — World Bank, licence-checked</h2>
+    <p class="note" id="indicatorsNote"></p>
+    <div id="indicatorCards"></div>
+    <h3>Correlations — correlation, never causation</h3>
+    <div id="correlationCards"></div>
+  </section>
+  <section data-page="earth" aria-labelledby="worldSnapH">
+    <h2 id="worldSnapH">Whole-world snapshot — every economy, sealed</h2>
+    <p class="note" id="worldSnapNote"></p>
+    <div id="worldSnapCoverage"></div>
+    <h3>Continent coverage (simple + standard)</h3>
+    <div id="worldSnapContinents"></div>
+    <h3>Pick a country — latest values</h3>
+    <label>Country <select id="worldCountry"></select></label>
+    <div id="worldCountryCards"></div>
+    <h3>Strongest 2024 correlations — correlation, never causation</h3>
+    <div id="worldCorr"></div>
+  </section>
+  <section data-page="countries" aria-labelledby="everyCountryH">
+    <h2 id="everyCountryH">Every country by name — India special</h2>
+    <p class="note" id="everyCountryNote"></p>
+    <div id="indiaSpecial"></div>
+    <div class="filters">
+      <label>Search by name or code <input id="countrySearch" type="search" placeholder="India, Kenya, BR…"></label>
+      <label>Continent <select id="countryContinent"><option value="">All seven continents</option></select></label>
+    </div>
+    <p class="note" id="countryShowing" role="status"></p>
+    <div id="everyCountry"></div>
+  </section>
+
   <section data-page="sectors" aria-labelledby="bulkH" id="bulkSection">
-    <h2 id="bulkH">20 · All-data waves 1+2 — Earth view, sectors, compare, download builder</h2>
+    <h2 id="bulkH">All-data waves 1+2 — Earth view, sectors, compare, download builder</h2>
     <p class="note" id="bulkNote"></p>
     <div class="filters">
       <label>Scope <select id="bulkScope">
