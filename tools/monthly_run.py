@@ -374,6 +374,12 @@ def fetch(now_utc):
                  "merkle_root_sha256": header["merkle_root_sha256"]},
         "latest": latest_values(now, wb.SERIES)})
     renew(month)
+    # The read changes files that the newest seal names (sw.js, the storage
+    # pages). A seal of its own keeps "the newest seal fits the files" true
+    # between day 1 and day 10; the seal of day 10 follows it in the chain.
+    chain(f"{month}-fetch", [*folder.iterdir(), ADDITIONS],
+          f"Monthly read {month}, made {today} by tools/monthly_run.py. "
+          f"Data read {today}. The seal of the month follows on day 10.")
     print(f"READ {month}")
     status(month)
 
@@ -424,6 +430,28 @@ def claim_lines():
             "orphans": orphans}
 
 
+def chain(name, added, note, month=None):
+    """The next seal in the chain, for the files as they are now."""
+    last = (ROOT / "snapshots" / "LATEST").read_text().strip()
+    prev = load(ROOT / "snapshots" / last / "MANIFEST.json")
+    if last == name:
+        raise SystemExit(f"seal {name} exists already")
+    files = set(prev["files"]) | {str(p.relative_to(ROOT)) for p in added}
+    manifest = {k: v for k, v in prev.items() if k != "manifest_sha256"}
+    manifest.update(
+        month=month or name,
+        files={f: sha(ROOT / f) for f in sorted(files)},
+        previous_seal=last, previous_manifest_sha256=prev["manifest_sha256"],
+        note=note)
+    manifest["manifest_sha256"] = hashlib.sha256(
+        json.dumps(manifest, sort_keys=True).encode()).hexdigest()
+    dump(ROOT / "snapshots" / name / "MANIFEST.json", manifest)
+    (ROOT / "snapshots" / "LATEST").write_text(name + "\n")
+    subprocess.run([sys.executable, "tools/sums.py"], cwd=ROOT, check=True,
+                   stdout=subprocess.DEVNULL)
+    return manifest["manifest_sha256"]
+
+
 def seal(now_utc):
     month, today = f"{now_utc:%Y-%m}", f"{now_utc:%Y-%m-%d}"
     folder, out = MONTHLY / month, ROOT / "snapshots" / month
@@ -453,24 +481,12 @@ def seal(now_utc):
     report.write_text(text, encoding="utf-8")
     renew(month)
 
-    last = (ROOT / "snapshots" / "LATEST").read_text().strip()
-    prev = load(ROOT / "snapshots" / last / "MANIFEST.json")
-    files = set(prev["files"]) | {
-        str(p.relative_to(ROOT)) for p in
-        [*folder.iterdir(), report] + ([ADDITIONS] if have else [])}
-    manifest = {k: v for k, v in prev.items() if k != "manifest_sha256"}
-    manifest.update(
-        month=month, files={f: sha(ROOT / f) for f in sorted(files)},
-        previous_seal=last, previous_manifest_sha256=prev["manifest_sha256"],
-        note=f"Monthly seal {month}, made {today} by tools/monthly_run.py. "
-             + ("Data read " + summary["retrieved"] if have
-                else "GAP: no data was read this month") + ".")
-    manifest["manifest_sha256"] = hashlib.sha256(
-        json.dumps(manifest, sort_keys=True).encode()).hexdigest()
-    dump(out / "MANIFEST.json", manifest)
-    (ROOT / "snapshots" / "LATEST").write_text(month + "\n")
-    subprocess.run([sys.executable, "tools/sums.py"], cwd=ROOT, check=True)
-    print(f"SEALED {month} {manifest['manifest_sha256']}")
+    digest = chain(
+        month, [*folder.iterdir(), report] + ([ADDITIONS] if have else []),
+        f"Monthly seal {month}, made {today} by tools/monthly_run.py. "
+        + ("Data read " + summary["retrieved"] if have
+           else "GAP: no data was read this month") + ".")
+    print(f"SEALED {month} {digest}")
 
 
 def report_text(s, r):

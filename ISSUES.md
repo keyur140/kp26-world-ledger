@@ -34,6 +34,8 @@ every change.
 | D4 | 31 Dec 2026 | Fixed | The country pages said 2024 for "latest" although the World Bank already had 2025, because the reader of the 12 measures stopped at 2024. | The monthly run reads up to the current year. |
 | D5 | 31 Dec 2026 | Fixed | World Bank projects ended in December 2024. Of the 1,014 projects with a board date in 2025 or 2026 that belong to a country here, 677 were missing and 337 stood there without a date, 336 of them as "Pipeline". | The monthly run reads them. The sealed counts by year stay as they were and say so. |
 | D6 | 31 Dec 2026 | Fixed | A new fetch of the 12 measures would have stopped: "Access to electricity" was refused because a note of the World Bank names the report "Tracking SDG7". The owner is the World Bank and the licence is CC BY 4.0. | `gate_passes` reads the owner, not the note, and the monthly run reads the licence field itself. |
+| D7 | 1 Jan 2027 | Fixed | The first monthly read on GitHub stopped at the tests and wrote nothing. The read renews the offline worker and the storage pages, which the newest seal names, and it wrote no seal of its own. The read of 31 Dec 2026 had been sealed by hand, so the fault did not show. | The read now writes the seal `snapshots/YYYY-MM-fetch`; the seal of day 10 follows it. Rehearsed with the real read of January and every test of the workflow. |
+| D8 | 1 Jan 2027 | Fixed | The workflow chose between read and seal by the day on which a run started. GitHub starts schedules hours late; a read of day 3 that started on day 4 would have sealed the month as a gap. | The step follows the schedule that fired. A read that starts after day 3 reads nothing and says so. |
 
 ## Project and package
 
@@ -44,5 +46,6 @@ every change.
 | P3 | 31 Dec 2026 | Fixed | The half-yearly release would have stopped on GitHub, because the storage measurement needs the package brotli and nothing installed it. | |
 | P4 | 31 Dec 2026 | Fixed | `SHA256SUMS` did not fit two files, named 153 files that are not here and left out two. | `python3 tools/sums.py --check` runs on every change. |
 | P7 | 31 Dec 2026 | Fixed | `tools/verify_ledger.py` failed with 152 errors in every clone, because the bulk files are not on GitHub. | It now verifies the rest and says that the bulk files were not checked. |
+| P8 | 1 Jan 2027 | Fixed on main, in the package from the next release | `world-ledger snapshot` without a month checked the seal whose name sorts last (`world-2026-12-28`) and reported "SEAL BROKEN". The newest seal was sound. | It checks the seal that `snapshots/LATEST` names. With version 0.1.3 from PyPI, name the seal: `world-ledger snapshot --month <name>`. |
 | P5 | 31 Dec 2026 | Fixed with the next copy | The published wiki described folders and scripts that this repository does not have, and named "AGPL v3 or later" as the licence. The licence is AGPL-3.0-only or commercial. | The wiki is now copied from `docs/wiki/`. |
 | P6 | 31 Dec 2026 | Limit | The package `kp26kit` is not used by this code; sealing is a local SHA-256 list. | [docs/KP26_METHOD_CREDIT.md](docs/KP26_METHOD_CREDIT.md) |

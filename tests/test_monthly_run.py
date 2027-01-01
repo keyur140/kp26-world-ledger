@@ -72,6 +72,50 @@ class Rules(unittest.TestCase):
         self.assertFalse(run.claim_lines()["orphans"])
 
 
+class Seals(unittest.TestCase):
+    """A read changes files that the newest seal names, so it seals too."""
+
+    def test_a_read_leaves_a_seal_that_fits_the_files(self):
+        import hashlib
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            root = pathlib.Path(tmp)
+            (root / "sw.js").write_text("old worker")
+            before = {"month": "2026-12-x", "note": "before",
+                      "files": {"sw.js": run.sha(root / "sw.js")},
+                      "manifest_sha256": "a" * 64}
+            run.dump(root / "snapshots/2026-12-x/MANIFEST.json", before)
+            (root / "snapshots/LATEST").write_text("2026-12-x\n")
+            (root / "sw.js").write_text("new worker")       # what a read does
+            (root / "data.kp26").write_text("the month")
+            with mock.patch.object(run, "ROOT", root), \
+                    mock.patch.object(run.subprocess, "run") as sums:
+                digest = run.chain("2027-01-fetch", [root / "data.kp26"], "n")
+                with self.assertRaises(SystemExit):
+                    run.chain("2027-01-fetch", [], "twice")
+            made = run.load(root / "snapshots/2027-01-fetch/MANIFEST.json")
+            self.assertEqual(sums.call_count, 1)
+            self.assertEqual((root / "snapshots/LATEST").read_text().strip(),
+                             "2027-01-fetch")
+            self.assertEqual(made["previous_seal"], "2026-12-x")
+            self.assertEqual(made["previous_manifest_sha256"], "a" * 64)
+            self.assertEqual(sorted(made["files"]), ["data.kp26", "sw.js"])
+            for rel, want in made["files"].items():
+                self.assertEqual(run.sha(root / rel), want, rel)
+            body = {k: v for k, v in made.items() if k != "manifest_sha256"}
+            self.assertEqual(hashlib.sha256(json.dumps(
+                body, sort_keys=True).encode()).hexdigest(), digest)
+
+    def test_the_package_checks_the_seal_that_the_pointer_names(self):
+        sys.path.insert(0, str(ROOT / "src"))
+        from world_ledger import snapshot
+        newest = snapshot.latest_manifest(ROOT)
+        self.assertEqual(
+            newest.parent.name,
+            (ROOT / "snapshots/LATEST").read_text(encoding="utf-8").strip())
+        self.assertEqual(snapshot.verify_manifest(ROOT, newest), [])
+
+
 class Published(unittest.TestCase):
     def test_app_data_shows_the_newest_month(self):
         summary = run.load(run.MONTHLY / run.done_months()[-1] / "summary.json")
