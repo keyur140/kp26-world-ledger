@@ -105,6 +105,23 @@ const list = items => `<ul>${items.map(i => `<li>${esc(i)}</li>`).join("")}</ul>
   const a=$("netStatus"); if(a)a.textContent=t;
   const b=$("topNet"); if(b)b.textContent=navigator.onLine?"Online · data inside, not live":"Offline · data inside still works";})();
 
+// Home summary: what this is today, in one note and four numbers.
+(function kp26HomeSummary() {
+  const el = $("homeSummary"); if (!el) return;
+  const n = x => Number(x).toLocaleString("en-GB");
+  const issued = (D.forecast_report || {}).sealed_forecasts || 0;
+  const tile = (big, small, href) => `<a class="stat" href="${href}"><strong>${esc(big)}</strong><span>${esc(small)}</span></a>`;
+  el.innerHTML = `<p class="status-note"><strong>${kp26M ? `Data read on ${esc(kp26Day(kp26M.retrieved))}.` : `Records checked ${esc(R.checked_date)}.`}</strong>
+    ${kp26M ? `Compared with the month before: ${n(kp26M.new_values)} new, ${n(kp26M.revised_values)} revised, ${n(kp26M.withdrawn_values)} withdrawn values.` : ""}
+    <strong>${issued ? `${n(issued)} sealed forecasts.` : "No forecast is issued yet:"}</strong>
+    ${issued ? "" : "a forecast appears only after a method passes the registered test."}</p>
+    <div class="stats">${tile(n(countries.length), "countries and territories, each by name", "#/countries")}
+    ${kp26M ? tile(n(kp26M.values_read), `World Bank values in ${n(kp26M.series_read)} measures`, "#/sectors")
+            : tile(n(R.records.length), "ledger records", "#/decisions")}
+    ${tile(n(R.completeness_audit.counts.decisions_loaded), "checked decisions, each with its source", "#/decisions")}
+    ${tile(n(issued), "forecasts issued so far", "#/forecast")}</div>`;
+})();
+
 // Hero badges: counts computed from loaded data only.
 $("heroBadges").innerHTML = [
   `${countries.length} country/territory frame entries`,
@@ -1234,6 +1251,12 @@ $("forecastReportNote").textContent = FR.countries.length
   : "Forecast report not loaded — unknown, not zero.";
 $("frContinent").innerHTML += Object.keys(FR.continents || {})
   .map(c => `<option value="${esc(c)}">${esc(c)} (${FR.continents[c]})</option>`).join("");
+$("forecastStatus").innerHTML = `<p class="status-note"><strong>${FR.sealed_forecasts
+  ? `${FR.sealed_forecasts} sealed forecasts, ${FR.probabilities_issued} with a probability.`
+  : "No forecast is issued yet."}</strong> A forecast is shown here only after a method passes the test
+  that was registered before the data was opened. Until then this page shows, for every country, what is
+  known today and what is not. ${kp26M ? `The numbers were last read on ${esc(kp26Day(kp26M.retrieved))}.` : ""}
+  Tap a country to open it.</p>`;
 function renderForecastReport() {
   const q = $("frSearch").value.trim().toLowerCase();
   const cont = $("frContinent").value, deep = $("frDeep").value;
@@ -1249,10 +1272,12 @@ function renderForecastReport() {
     return `<h3>${esc(name)} (${inCont.length})</h3>` + inCont.map(c => {
       const ci = ciByCode[c.code_alpha2] || {};
       const known = Object.values(ci.latest_values || {}).filter(Boolean).length;
-      return `<article class="timeline-item fr-item" data-country="${esc(c.name)}">
-        <h4>${c.special_focus ? "★ " : ""}${esc(c.name)} (${esc(c.code_alpha2)}) · Tier ${c.coverage_tier}</h4>
+      return `<details class="timeline-item fr-item" data-country="${esc(c.name)}">
+        <summary><h4>${c.special_focus ? "★ " : ""}${esc(c.name)} (${esc(c.code_alpha2)})</h4>
+        <span class="tag">${known}/12 newest values</span>
+        ${c.decision_records_inside.length ? `<span class="tag">${c.decision_records_inside.length} checked record(s)</span>` : ""}</summary>
         ${tag(c.deep_decision_coverage ? "report" : "unknown")}
-        <span class="tag">sealed 0 · probability not issued</span>
+        <span class="tag">Tier ${c.coverage_tier} · sealed 0 · probability not issued</span>
         <p class="level level-simple"><strong>Simple:</strong> ${c.deep_decision_coverage
           ? `${c.decision_records_inside.length} checked record(s) inside; forecast not issued yet, so what will happen is not claimed.`
           : "No checked decision record yet — unknown, never guessed. Forecast not issued."}</p>
@@ -1262,7 +1287,8 @@ function renderForecastReport() {
         ${c.decision_records_inside.length
           ? `<p class="meta"><strong>Decisions/records inside:</strong> ${c.decision_records_inside.map(r => `${esc(r.title)} (${esc(r.date_label)})`).join(" · ")}</p>`
           : `<p class="meta"><strong>Unknown:</strong> ${esc(c.decision_records_note)}</p>`}
-      </article>`;
+        <p><a href="#/country/${esc(c.code_alpha2)}">Open the page of ${esc(c.name)}</a></p>
+      </details>`;
     }).join("");
   }).join("");
 }
