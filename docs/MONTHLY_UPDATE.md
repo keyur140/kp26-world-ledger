@@ -12,7 +12,7 @@ hand, and no forecast is issued before a method passes the readiness gate.
 
 | Day | What | By |
 |---|---|---|
-| 1 to 3, 05:17 UTC | Read the World Bank, compare with the month before, renew the app data, run every test. The first day that succeeds ends the step. | workflow |
+| 1 to 3, 05:17 UTC | Read the World Bank, compare with the month before, renew the app data, write the seal `snapshots/YYYY-MM-fetch`, run every test. The first day that succeeds ends the step. | workflow |
 | after that | A branch `monthly/YYYY-MM-fetch` and an issue with a link are ready. Merging puts the data into the live app. | Keyur |
 | 4 to 9 | New decision records, each with source, label and date. Day 9: due forecasts are scored; new ones only if they pass the readiness gate. | by hand |
 | 10, 05:17 UTC | Completeness with numerator and denominator (H1), checker lines (H3), exact restore (H4), report `report/monthly/YYYY-MM.md`, chained seal. Branch and issue as above. | workflow |
@@ -33,6 +33,17 @@ values. `app/monthly/additions.json` is what the app shows on top of its
 country files. Projects of a region or of a code outside the 249 entries
 (Kosovo, "World", "Western and Central Africa") are kept in the pack and
 named in the summary; no country page shows them. Sealed files of earlier months are never changed.
+
+**Two seals in a month.** The read changes files that the newest seal names
+(the offline worker and the storage pages), so it writes a seal of its own,
+`snapshots/YYYY-MM-fetch`. The seal of day 10, `snapshots/YYYY-MM`, follows it
+in the chain. `snapshots/LATEST` names the newest one, and
+`world-ledger snapshot` checks that one.
+
+**GitHub starts schedules late.** In December 2026 the daily jobs of this
+account started about eight hours after their time. The step follows the
+schedule that fired, not the day of the start: a read that starts after day 3
+reads nothing and says so, and is never taken for the seal.
 
 **Merge the data before day 10.** If the branch of days 1 to 3 is still
 unmerged on day 10, the seal stops with an error instead of recording a gap;

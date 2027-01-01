@@ -5,6 +5,7 @@ Dated entries are records of what happened; they are not rewritten.
 
 ## Unreleased
 
+- **First monthly read repaired (2027-01-01).** The scheduled read of 1 January had not started four hours after its time (GitHub starts this account's schedules about eight hours late). Started by hand, it read the World Bank and then stopped at one test, so nothing was written: the read changes files that the newest seal names and wrote no seal of its own. It now writes `snapshots/YYYY-MM-fetch`, and the seal of day 10 follows it. The workflow follows the schedule that fired, so a late read is never taken for the seal. `world-ledger snapshot` checks the seal that `snapshots/LATEST` names. ISSUES D7, D8, P8.
 - Zenodo v0.1.3 DOI [10.5281/zenodo.25843718](https://doi.org/10.5281/zenodo.25843718) archived 2026-12-31. Living pages now give the DOI for all versions, [10.5281/zenodo.25768572](https://doi.org/10.5281/zenodo.25768572), which stays right after each release, and the release tool renews the status lines of the README and moves the "Unreleased" entries under the new version. No new release for this sync.
 
 ## 0.1.3 - 2026-12-31

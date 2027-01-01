@@ -108,9 +108,19 @@ def verify_manifest(root, manifest_path) -> list:
 
 
 def latest_manifest(root):
-    """Newest snapshots/*/MANIFEST.json by month name, or None."""
+    """The newest seal, or None.
+
+    snapshots/LATEST names it. Seals are not named so that the newest sorts
+    last, so the name order is used only where that pointer is missing.
+    """
     snapshots = Path(root) / "snapshots"
     if not snapshots.is_dir():
         return None
+    pointer = snapshots / "LATEST"
+    if pointer.is_file():
+        named = (snapshots / pointer.read_text(encoding="utf-8").strip()
+                 / "MANIFEST.json")
+        if named.is_file():
+            return named
     found = sorted(snapshots.glob("*/MANIFEST.json"))
     return found[-1] if found else None

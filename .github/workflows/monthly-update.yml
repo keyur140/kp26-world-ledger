@@ -50,13 +50,20 @@ jobs:
         id: due
         env:
           ASKED: ${{ inputs.step }}
+          CRON: ${{ github.event.schedule }}
         run: |
           month=$(date -u +%Y-%m)
           step=$ASKED
+          # GitHub can start a schedule hours late. The step follows the
+          # schedule that fired, not the day on which the run started.
           if [ -z "$step" ]; then
-            if [ "$(date -u +%-d)" -le 3 ]; then step=fetch; else step=seal; fi
+            if [ "$CRON" = "17 5 10 * *" ]; then step=seal; else step=fetch; fi
           fi
           run=true
+          if [ -z "$ASKED" ] && [ "$step" = fetch ] && [ "$(date -u +%-d)" -gt 3 ]; then
+            echo "::warning::The read of days 1 to 3 started late, on day $(date -u +%-d). Nothing is read; start it by hand if it is wanted."
+            run=false
+          fi
           if [ "$step" = fetch ] && [ -f "data/monthly/$month/summary.json" ]; then run=false; fi
           if [ "$step" = seal ] && [ -f "snapshots/$month/MANIFEST.json" ]; then run=false; fi
           if [ "$step" = seal ] && [ ! -f "data/monthly/$month/summary.json" ] \
